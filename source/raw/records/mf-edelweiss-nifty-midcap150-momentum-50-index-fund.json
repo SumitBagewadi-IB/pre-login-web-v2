@@ -1,60 +1,213 @@
 {
  "slug": "edelweiss-nifty-midcap150-momentum-50-index-fund",
  "name": "Edelweiss Nifty Midcap150 Momentum 50 Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Thematic-Factor-based",
+ "rank": "31",
+ "rating": "2/5",
+ "nav_date": "2026-12-16",
+ "nav": "18.34",
+ "aum": "1,823.09 Cr",
+ "expense": "1.31",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 3.1,
+   "vs": 0.59,
+   "rank": "30"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 8.32,
+   "vs": 1.51,
+   "rank": "7"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 16.17,
+   "vs": 5.2,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "Strong 3Y track record vs category",
+  "No lock-in period",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "1Y category rank outside top 15 (#30)",
+  "Overall rank #31 in category"
+ ],
+ "details": {
+  "ISIN": "INF754K01PZ7",
+  "NAV": "₹18.34",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹1,823.09 Cr",
+  "Expense Ratio": "1.31%",
+  "Risk": "Very High",
+  "Rating": "2 / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2008-04-30"
+ },
+ "objective": "The scheme seeks to provide returns before expenses that closely correspond to the total returns of the Nifty Midcap150 Momentum 50 Index subject to tracking errors.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.50%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Manasi Jalgaonkar",
+  "bio": "PGDM, BMS Prior to joining the Edelweiss AMC, she was associated with ICICI AMC and Randstad."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Laurus Labs Ltd.",
+   "sector": "Healthcare",
+   "value": "156.68",
+   "pct": "8.59"
+  },
+  {
+   "company": "Multi Commodity Exchange Of India Ltd.",
+   "sector": "Services",
+   "value": "127.97",
+   "pct": "7.02"
+  },
+  {
+   "company": "Cummins India Ltd.",
+   "sector": "Capital Goods",
+   "value": "86.49",
+   "pct": "5.16"
+  },
+  {
+   "company": "The Federal Bank Ltd.",
+   "sector": "Financial",
+   "value": "93.95",
+   "pct": "5.15"
+  },
+  {
+   "company": "BSE Ltd.",
+   "sector": "Services",
+   "value": "92.43",
+   "pct": "5.07"
+  },
+  {
+   "company": "Coforge Ltd.",
+   "sector": "Technology",
+   "value": "46.53",
+   "pct": "4.69"
+  },
+  {
+   "company": "The Indian Hotels Company Ltd.",
+   "sector": "Services",
+   "value": "45.80",
+   "pct": "4.62"
+  },
+  {
+   "company": "Max Healthcare Institute Ltd.",
+   "sector": "Healthcare",
+   "value": "62.99",
+   "pct": "4.61"
+  },
+  {
+   "company": "Bharat Heavy Electricals Ltd.",
+   "sector": "Capital Goods",
+   "value": "80.14",
+   "pct": "4.40"
+  },
+  {
+   "company": "GE Vernova T&D India Ltd",
+   "sector": "Capital Goods",
+   "value": "77.64",
+   "pct": "4.26"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Edelweiss Gold and Silver ETF FoF",
+   "cat": "Commodities Gold & Silver",
+   "r3": "24.79%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "20.8%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Edelweiss Emerging Markets Opportunities Equity Offshore Fund",
+   "cat": "Equity International",
+   "r3": "17.92%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Edelweiss Nifty Midcap150 Momentum 50 Index Fund?",
+   "The latest Net Asset Value (NAV) of Edelweiss Nifty Midcap150 Momentum 50 Index Fund is ₹18.34 as of 2026-12-16."
+  ],
+  [
+   "Which category does Edelweiss Nifty Midcap150 Momentum 50 Index Fund belong to?",
+   "Edelweiss Nifty Midcap150 Momentum 50 Index Fund is classified as a Thematic-Factor-based fund."
+  ],
+  [
+   "Which fund house manages Edelweiss Nifty Midcap150 Momentum 50 Index Fund?",
+   "Edelweiss Nifty Midcap150 Momentum 50 Index Fund is managed by Edelweiss Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Edelweiss Nifty Midcap150 Momentum 50 Index Fund?",
+   "The Assets Under Management (AUM) of Edelweiss Nifty Midcap150 Momentum 50 Index Fund is ₹1,823.09 Cr."
+  ],
+  [
+   "What is the expense ratio of Edelweiss Nifty Midcap150 Momentum 50 Index Fund?",
+   "The expense ratio of Edelweiss Nifty Midcap150 Momentum 50 Index Fund is 1.31%."
+  ],
+  [
+   "Who is the fund manager of Edelweiss Nifty Midcap150 Momentum 50 Index Fund?",
+   "Edelweiss Nifty Midcap150 Momentum 50 Index Fund is managed by Manasi Jalgaonkar."
+  ],
+  [
+   "What is the minimum SIP amount for Edelweiss Nifty Midcap150 Momentum 50 Index Fund?",
+   "The minimum SIP investment for Edelweiss Nifty Midcap150 Momentum 50 Index Fund is ₹100."
+  ],
+  [
+   "What is the exit load for Edelweiss Nifty Midcap150 Momentum 50 Index Fund?",
+   "The exit load for Edelweiss Nifty Midcap150 Momentum 50 Index Fund is 0.5%."
+  ],
+  [
+   "What is the risk level of Edelweiss Nifty Midcap150 Momentum 50 Index Fund?",
+   "As per the SEBI Riskometer, Edelweiss Nifty Midcap150 Momentum 50 Index Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Edelweiss Nifty Midcap150 Momentum 50 Index Fund?",
+   "Edelweiss Nifty Midcap150 Momentum 50 Index Fund has delivered 3.1% (1Y), 8.32% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Edelweiss Nifty Midcap150 Momentum 50 Index Fund launched?",
+   "Edelweiss Nifty Midcap150 Momentum 50 Index Fund was launched on 2008-04-30."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

@@ -1,60 +1,129 @@
 {
  "slug": "mirae-asset-nifty-metal-etf-fof",
- "name": "Mirae Asset Nifty Metal Etf Fof",
- "category": "Mutual fund",
+ "name": "Mirae Asset Nifty Metal ETF FoF",
+ "category": "Sectoral-Other",
  "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "9.34",
+ "aum": "119.51 Cr",
+ "expense": "0.69",
+ "risk": "Very High",
  "returns": [
   {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": -6.56,
+   "vs": -22.32,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF769K01QJ7",
+  "NAV": "₹9.34",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹119.51 Cr",
+  "Expense Ratio": "0.69%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹99",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No"
+ },
+ "objective": "",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Sudip Shere",
+  "bio": "PGDM in Supply Chain Management & BSC Statistics. Prior to joining Mirae Asset AMC, he was associated with ICICI Prudential Asset Management Company Limited, Avenue Supermart Limited and Cipla Limited."
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "Mirae Asset NYSE FANG+ ETF FoF",
+   "cat": "Equity International",
+   "r3": "49.7%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Mirae Asset S&P 500 Top 50 ETF FoF",
+   "cat": "Equity International",
+   "r3": "36.46%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Mirae Asset Global X Artificial Intelligence & Technology ETF FoF",
+   "cat": "Equity International",
+   "r3": "25.21%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Mirae Asset Nifty Metal ETF FoF?",
+   "The latest Net Asset Value (NAV) of Mirae Asset Nifty Metal ETF FoF is ₹9.34 as of 2026-12-16."
+  ],
+  [
+   "Which category does Mirae Asset Nifty Metal ETF FoF belong to?",
+   "Mirae Asset Nifty Metal ETF FoF is classified as a Sectoral-Other fund."
+  ],
+  [
+   "Which fund house manages Mirae Asset Nifty Metal ETF FoF?",
+   "Mirae Asset Nifty Metal ETF FoF is managed by Mirae Asset Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Mirae Asset Nifty Metal ETF FoF?",
+   "The Assets Under Management (AUM) of Mirae Asset Nifty Metal ETF FoF is ₹119.51 Cr."
+  ],
+  [
+   "What is the expense ratio of Mirae Asset Nifty Metal ETF FoF?",
+   "The expense ratio of Mirae Asset Nifty Metal ETF FoF is 0.69%."
+  ],
+  [
+   "Who is the fund manager of Mirae Asset Nifty Metal ETF FoF?",
+   "Mirae Asset Nifty Metal ETF FoF is managed by Sudip Shere."
+  ],
+  [
+   "What is the minimum SIP amount for Mirae Asset Nifty Metal ETF FoF?",
+   "The minimum SIP investment for Mirae Asset Nifty Metal ETF FoF is ₹99."
+  ],
+  [
+   "What is the risk level of Mirae Asset Nifty Metal ETF FoF?",
+   "As per the SEBI Riskometer, Mirae Asset Nifty Metal ETF FoF carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Mirae Asset Nifty Metal ETF FoF?",
+   "Mirae Asset Nifty Metal ETF FoF has delivered 0% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

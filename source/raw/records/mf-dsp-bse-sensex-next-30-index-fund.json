@@ -1,60 +1,197 @@
 {
  "slug": "dsp-bse-sensex-next-30-index-fund",
- "name": "Dsp Bse Sensex Next 30 Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "DSP BSE Sensex Next 30 Index Fund",
+ "category": "Large Cap",
+ "rank": "39",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "12.1",
+ "aum": "26.46 Cr",
+ "expense": "1.09",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.85,
+   "vs": 3.9,
+   "rank": "15"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 10.68,
+   "vs": -4.83,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Decent 1Y category rank (#15)"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Overall rank #39 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF740KA1UY5",
+  "NAV": "₹12.1",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹26.46 Cr",
+  "Expense Ratio": "1.09%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1996-12-16"
+ },
+ "objective": "The scheme seeks to generate returns that are commensurate with the performance of the BSE SENSEX Next 30 Index, subject to tracking error.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Ravi Gehani",
+  "bio": "Mr. Gehani has done B.Com and MMS- Finance. Prior to joining DSP Mutual Fund, he has worked with Muthoot Exim Pvt Ltd., Bullion Price Risk, Products and Operations, S-Ancial Global Solutions Pvt Ltd. and Latin Manharlal Commodities Pvt Ltd."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Divi's Laboratories Ltd.",
+   "sector": "Healthcare",
+   "value": "1.53",
+   "pct": "5.77"
+  },
+  {
+   "company": "Bharat Electronics Ltd.",
+   "sector": "Capital Goods",
+   "value": "0.59",
+   "pct": "5.64"
+  },
+  {
+   "company": "Trent Ltd.",
+   "sector": "Services",
+   "value": "0.53",
+   "pct": "5.09"
+  },
+  {
+   "company": "Hindalco Industries Ltd.",
+   "sector": "Metals & Mining",
+   "value": "1.34",
+   "pct": "5.06"
+  },
+  {
+   "company": "Interglobe Aviation Ltd.",
+   "sector": "Services",
+   "value": "0.69",
+   "pct": "5.06"
+  },
+  {
+   "company": "Shriram Finance Ltd",
+   "sector": "Financial",
+   "value": "1.31",
+   "pct": "4.95"
+  },
+  {
+   "company": "JSW Steel Ltd.",
+   "sector": "Metals & Mining",
+   "value": "1.28",
+   "pct": "4.84"
+  },
+  {
+   "company": "Vedanta Ltd.",
+   "sector": "Metals & Mining",
+   "value": "0.85",
+   "pct": "4.68"
+  },
+  {
+   "company": "Bajaj Auto Ltd.",
+   "sector": "Automobile",
+   "value": "1.12",
+   "pct": "4.24"
+  }
+ ],
+ "similar": [
+  {
+   "name": "DSP World Gold Mining Overseas Equity Omni FoF",
+   "cat": "Equity International",
+   "r3": "42.22%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "DSP Gold ETF",
+   "cat": "Commodities Gold",
+   "r3": "24.77%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "DSP Gold ETF FoF",
+   "cat": "Commodities Gold",
+   "r3": "23.79%",
+   "rating": "3 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of DSP BSE Sensex Next 30 Index Fund?",
+   "The latest Net Asset Value (NAV) of DSP BSE Sensex Next 30 Index Fund is ₹12.1 as of 2026-12-16."
+  ],
+  [
+   "Which category does DSP BSE Sensex Next 30 Index Fund belong to?",
+   "DSP BSE Sensex Next 30 Index Fund is classified as a Large Cap fund."
+  ],
+  [
+   "Which fund house manages DSP BSE Sensex Next 30 Index Fund?",
+   "DSP BSE Sensex Next 30 Index Fund is managed by DSP Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of DSP BSE Sensex Next 30 Index Fund?",
+   "The Assets Under Management (AUM) of DSP BSE Sensex Next 30 Index Fund is ₹26.46 Cr."
+  ],
+  [
+   "What is the expense ratio of DSP BSE Sensex Next 30 Index Fund?",
+   "The expense ratio of DSP BSE Sensex Next 30 Index Fund is 1.09%."
+  ],
+  [
+   "Who is the fund manager of DSP BSE Sensex Next 30 Index Fund?",
+   "DSP BSE Sensex Next 30 Index Fund is managed by Ravi Gehani."
+  ],
+  [
+   "What is the minimum SIP amount for DSP BSE Sensex Next 30 Index Fund?",
+   "The minimum SIP investment for DSP BSE Sensex Next 30 Index Fund is ₹100."
+  ],
+  [
+   "What is the risk level of DSP BSE Sensex Next 30 Index Fund?",
+   "As per the SEBI Riskometer, DSP BSE Sensex Next 30 Index Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of DSP BSE Sensex Next 30 Index Fund?",
+   "DSP BSE Sensex Next 30 Index Fund has delivered 6.85% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was DSP BSE Sensex Next 30 Index Fund launched?",
+   "DSP BSE Sensex Next 30 Index Fund was launched on 1996-12-16."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

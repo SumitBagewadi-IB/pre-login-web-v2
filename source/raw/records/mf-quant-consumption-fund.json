@@ -1,60 +1,208 @@
 {
  "slug": "quant-consumption-fund",
  "name": "Quant Consumption Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Thematic-Consumption",
+ "rank": "11",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "9.78",
+ "aum": "176.37 Cr",
+ "expense": "3.11",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 3.16,
+   "vs": -0.26,
+   "rank": "9"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": -0.76,
+   "vs": -14.22,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period",
+  "Decent 1Y category rank (#9)"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Higher expense ratio (3.11%)",
+  "Overall rank #11 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF966L01DI7",
+  "NAV": "₹9.78",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹176.37 Cr",
+  "Expense Ratio": "3.11%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹1000",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1996-04-15"
+ },
+ "objective": "The scheme seeks to generate capital appreciation & provide long-term growth opportunities by investing in a portfolio of Consumption driven companies. There is no assurance that the investment objective of the Scheme will be realized.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Yug Tibrewal",
+  "bio": "B.M.S, CFA L1 Yug is an investment professional with over 2 years of experience in dealing related activities"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Reliance Industries Ltd.",
+   "sector": "Energy",
+   "value": "26.64",
+   "pct": "10.02"
+  },
+  {
+   "company": "ITC Ltd.",
+   "sector": "Consumer Staples",
+   "value": "17.38",
+   "pct": "9.85"
+  },
+  {
+   "company": "Gillette India Ltd.",
+   "sector": "Consumer Staples",
+   "value": "32.85",
+   "pct": "9.77"
+  },
+  {
+   "company": "LG Electronics India Ltd.",
+   "sector": "Consumer Discretionary",
+   "value": "16.15",
+   "pct": "9.39"
+  },
+  {
+   "company": "Aurobindo Pharma Ltd.",
+   "sector": "Healthcare",
+   "value": "16.15",
+   "pct": "9.39"
+  },
+  {
+   "company": "Zydus Wellness Ltd.",
+   "sector": "Consumer Staples",
+   "value": "23.08",
+   "pct": "9.30"
+  },
+  {
+   "company": "ICICI Prudential Asset Management Company Ltd.",
+   "sector": "Financial",
+   "value": "16.21",
+   "pct": "9.19"
+  },
+  {
+   "company": "Nestle India Ltd.",
+   "sector": "Consumer Staples",
+   "value": "26.97",
+   "pct": "8.70"
+  },
+  {
+   "company": "Safari Industries (India) Ltd.",
+   "sector": "Consumer Discretionary",
+   "value": "16.51",
+   "pct": "8.56"
+  },
+  {
+   "company": "HFCL Ltd.",
+   "sector": "Communication",
+   "value": "16.23",
+   "pct": "8.42"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Quant Multi Asset Allocation Fund",
+   "cat": "Hybrid Multi Asset Allocation",
+   "r3": "14.29%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "Quant BFSI Fund",
+   "cat": "Equity Sectoral-Banking & Financial Services",
+   "r3": "11.33%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "Quant ESG Integration Strategy Fund",
+   "cat": "Equity Thematic-ESG",
+   "r3": "11.29%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Quant Consumption Fund?",
+   "The latest Net Asset Value (NAV) of Quant Consumption Fund is ₹9.78 as of 2026-12-16."
+  ],
+  [
+   "Which category does Quant Consumption Fund belong to?",
+   "Quant Consumption Fund is classified as a Thematic-Consumption fund."
+  ],
+  [
+   "Which fund house manages Quant Consumption Fund?",
+   "Quant Consumption Fund is managed by Quant Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Quant Consumption Fund?",
+   "The Assets Under Management (AUM) of Quant Consumption Fund is ₹176.37 Cr."
+  ],
+  [
+   "What is the expense ratio of Quant Consumption Fund?",
+   "The expense ratio of Quant Consumption Fund is 3.11%."
+  ],
+  [
+   "Who is the fund manager of Quant Consumption Fund?",
+   "Quant Consumption Fund is managed by Yug Tibrewal."
+  ],
+  [
+   "What is the minimum SIP amount for Quant Consumption Fund?",
+   "The minimum SIP investment for Quant Consumption Fund is ₹1,000."
+  ],
+  [
+   "What is the exit load for Quant Consumption Fund?",
+   "The exit load for Quant Consumption Fund is 1%."
+  ],
+  [
+   "What is the risk level of Quant Consumption Fund?",
+   "As per the SEBI Riskometer, Quant Consumption Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Quant Consumption Fund?",
+   "Quant Consumption Fund has delivered 3.16% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Quant Consumption Fund launched?",
+   "Quant Consumption Fund was launched on 1996-04-15."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

@@ -1,60 +1,207 @@
 {
  "slug": "edelweiss-liquid-fund",
- "name": "Edelweiss Liquid Fund",
- "category": "Mutual fund",
+ "name": "Edelweiss Liquid Fund - Retail Plan",
+ "category": "Liquid",
  "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "3323.05",
+ "aum": "17,405.19 Cr",
  "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "risk": "Low To Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.59,
+   "vs": 0.46,
+   "rank": null
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.83,
+   "vs": 0.37,
+   "rank": null
   },
   {
    "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.36,
+   "vs": 0.2,
+   "rank": null
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.8,
+   "vs": -0.09,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "Strong 3Y track record vs category",
+  "Above category avg 5Y returns",
+  "No lock-in period"
+ ],
+ "cons": [
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF754K01HE9",
+  "NAV": "₹3323.05",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹17,405.19 Cr",
+  "Risk": "Low To Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2008-04-30"
+ },
+ "objective": "The Scheme aims to provide reasonable returns, commensurate with low risk while providing a high level of liquidity, through a portfolio of money market and debt securities.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.01%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Hetul Raval",
+  "bio": "Mr. Hetul Raval has completed his MMS in Finance. Prior to joining Edelweiss Mutual Fund, he has worked with A. K. Capital Finance Ltd., A.K. Stockmart Pvt. Ltd. and Kotak Mahindra Bank Ltd."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "ICICI Bank Ltd. 15/09/2026",
+   "sector": "Financial",
+   "value": "947.79",
+   "pct": "7.14"
+  },
+  {
+   "company": "State Bank of India 27/12/2024",
+   "sector": "Financial",
+   "value": "373.17",
+   "pct": "6.32"
+  },
+  {
+   "company": "HDFC Bank Ltd. 22/12/2025",
+   "sector": "Financial",
+   "value": "597.99",
+   "pct": "5.85"
+  },
+  {
+   "company": "Axis Bank Ltd. 05/03/2026",
+   "sector": "Financial",
+   "value": "546.79",
+   "pct": "5.40"
+  },
+  {
+   "company": "Hindustan Petroleum Corporation Ltd. 28-D 19/06/2026",
+   "sector": "Energy",
+   "value": "747.74",
+   "pct": "4.91"
+  },
+  {
+   "company": "Reliance Industries Ltd. 40-D 24/12/2025",
+   "sector": "Energy",
+   "value": "498.15",
+   "pct": "4.88"
+  },
+  {
+   "company": "HDFC Bank Ltd. 24/03/2026",
+   "sector": "Financial",
+   "value": "448.43",
+   "pct": "4.22"
+  },
+  {
+   "company": "Larsen & Toubro Ltd. 36-D 18/03/2026",
+   "sector": "Construction",
+   "value": "398.90",
+   "pct": "3.75"
+  },
+  {
+   "company": "HDFC Bank Ltd. 30/01/2025",
+   "sector": "Financial",
+   "value": "198.85",
+   "pct": "3.62"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Edelweiss Gold and Silver ETF FoF",
+   "cat": "Commodities Gold & Silver",
+   "r3": "24.79%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "20.8%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Edelweiss Emerging Markets Opportunities Equity Offshore Fund",
+   "cat": "Equity International",
+   "r3": "17.92%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Edelweiss Liquid Fund - Retail Plan?",
+   "The latest Net Asset Value (NAV) of Edelweiss Liquid Fund - Retail Plan is ₹3,323.05 as of 2026-12-16."
+  ],
+  [
+   "Which category does Edelweiss Liquid Fund - Retail Plan belong to?",
+   "Edelweiss Liquid Fund - Retail Plan is classified as a Liquid fund."
+  ],
+  [
+   "Which fund house manages Edelweiss Liquid Fund - Retail Plan?",
+   "Edelweiss Liquid Fund - Retail Plan is managed by Edelweiss Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Edelweiss Liquid Fund - Retail Plan?",
+   "The Assets Under Management (AUM) of Edelweiss Liquid Fund - Retail Plan is ₹17,405.19 Cr."
+  ],
+  [
+   "Who is the fund manager of Edelweiss Liquid Fund - Retail Plan?",
+   "Edelweiss Liquid Fund - Retail Plan is managed by Hetul Raval."
+  ],
+  [
+   "What is the minimum SIP amount for Edelweiss Liquid Fund - Retail Plan?",
+   "The minimum SIP investment for Edelweiss Liquid Fund - Retail Plan is ₹100."
+  ],
+  [
+   "What is the exit load for Edelweiss Liquid Fund - Retail Plan?",
+   "The exit load for Edelweiss Liquid Fund - Retail Plan is 0.01%."
+  ],
+  [
+   "What is the risk level of Edelweiss Liquid Fund - Retail Plan?",
+   "As per the SEBI Riskometer, Edelweiss Liquid Fund - Retail Plan carries a Low To Moderate risk level."
+  ],
+  [
+   "What are the historical returns of Edelweiss Liquid Fund - Retail Plan?",
+   "Edelweiss Liquid Fund - Retail Plan has delivered 6.59% (1Y), 6.83% (3Y) and 6.36% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Edelweiss Liquid Fund - Retail Plan launched?",
+   "Edelweiss Liquid Fund - Retail Plan was launched on 2008-04-30."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

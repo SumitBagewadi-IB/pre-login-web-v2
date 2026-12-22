@@ -1,60 +1,93 @@
 {
  "slug": "aditya-birla-sun-life-fixed-maturity-plan-series-ut-91-days",
- "name": "Aditya Birla Sun Life Fixed Maturity Plan Series Ut 91 Days",
- "category": "Mutual fund",
+ "name": "Aditya Birla Sun Life Fixed Maturity Plan - Series UT (91 Days)",
+ "category": "Fixed Maturity",
  "rank": "",
- "rating": "",
+ "rating": "Not Rated",
  "nav_date": "",
  "nav": "",
  "aum": "",
  "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
- "returns": [
-  {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  }
+ "risk": "Low To Moderate",
+ "returns": [],
+ "pros": [
+  "No lock-in period"
  ],
- "pros": [],
  "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "details": {
+  "ISIN": "INF209KB15Z2",
+  "Risk": "Low To Moderate",
+  "Rating": "Not Rated / 5",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "No",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1994-12-23"
+ },
+ "objective": "The scheme seeks to generate income by investing in a portfolio of fixed income securities maturing on or before the duration of the scheme.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "",
+  "bio": ""
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "Aditya Birla Sun Life Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.21%",
+   "rating": "2 /5"
+  },
+  {
+   "name": "Aditya Birla Sun Life Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.2%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Aditya Birla Sun Life Nifty Healthcare ETF",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "22.83%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "Which category does Aditya Birla Sun Life Fixed Maturity Plan - Series UT (91 Days) belong to?",
+   "Aditya Birla Sun Life Fixed Maturity Plan - Series UT (91 Days) is classified as a Fixed Maturity fund."
+  ],
+  [
+   "Which fund house manages Aditya Birla Sun Life Fixed Maturity Plan - Series UT (91 Days)?",
+   "Aditya Birla Sun Life Fixed Maturity Plan - Series UT (91 Days) is managed by Aditya Birla Sun Life Mutual Fund."
+  ],
+  [
+   "What is the risk level of Aditya Birla Sun Life Fixed Maturity Plan - Series UT (91 Days)?",
+   "As per the SEBI Riskometer, Aditya Birla Sun Life Fixed Maturity Plan - Series UT (91 Days) carries a Low To Moderate risk level."
+  ],
+  [
+   "When was Aditya Birla Sun Life Fixed Maturity Plan - Series UT (91 Days) launched?",
+   "Aditya Birla Sun Life Fixed Maturity Plan - Series UT (91 Days) was launched on 1994-12-23."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

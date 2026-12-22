@@ -1,60 +1,185 @@
 {
  "slug": "axis-crisil-ibx-aaa-bond-financial-services-sep-2027-index-fund",
- "name": "Axis Crisil Ibx Aaa Bond Financial Services Sep 2027 Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "Axis CRISIL-IBX AAA Bond Financial Services - Sep 2027 Index Fund",
+ "category": "Target Maturity",
+ "rank": "15",
+ "rating": "Not Rated",
+ "nav_date": "2026-09-11",
+ "nav": "11.36",
+ "aum": "5.34 Cr",
+ "expense": "1.06",
+ "risk": "Low To Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.04,
+   "vs": 1.38,
+   "rank": "15"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.34,
+   "vs": 0.68,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Decent 1Y category rank (#15)",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Overall rank #15 in category"
+ ],
+ "details": {
+  "ISIN": "INF846K014Y6",
+  "NAV": "₹11.36",
+  "NAV Date": "2026-09-11",
+  "AUM": "₹5.34 Cr",
+  "Expense Ratio": "1.06%",
+  "Risk": "Low To Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹1000",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2009-09-04"
+ },
+ "objective": "The scheme seeks to provide investment returns before fees and expenses that closely corresponding to the total returns of the securities as represented by the CRISIL-IBX AAA Financial Services Index  Sep 2027, subject to tracking error/ tracking difference.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Aditya Pagaria",
+  "bio": "Mr. Pagaria is a Bachelor in Management Studies and holds a Post Graduate Diploma in Business Management from Institute Of Technology And Management, SK Somaiya College.  Prior to joining Axis AMC he was associated with ICICI Prudential AMC (Nov 2011-Jul 2016) as Fund Manager - Fixed Income Operations."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Power Finance Corporation Ltd. 7.15 08/09/2027",
+   "sector": "Financial",
+   "value": "1.00",
+   "pct": "12.07"
+  },
+  {
+   "company": "LIC Housing Finance Ltd. 7.93 14/07/2027",
+   "sector": "Financial",
+   "value": "0.50",
+   "pct": "9.39"
+  },
+  {
+   "company": "REC Ltd. 7.56 31/08/2027",
+   "sector": "Financial",
+   "value": "0.50",
+   "pct": "9.38"
+  },
+  {
+   "company": "HDB Financial Services Ltd. 7.65 10/09/2027",
+   "sector": "Financial",
+   "value": "0.50",
+   "pct": "9.36"
+  },
+  {
+   "company": "Mahindra & Mahindra Financial Services Ltd. 7.9 30/08/2027",
+   "sector": "Financial",
+   "value": "0.30",
+   "pct": "5.63"
+  },
+  {
+   "company": "Bajaj Housing Finance Ltd. 8.1 08/07/2027",
+   "sector": "Financial",
+   "value": "0.25",
+   "pct": "4.70"
+  },
+  {
+   "company": "Bajaj Finance Ltd. 8.12 10/09/2027",
+   "sector": "Financial",
+   "value": "0.25",
+   "pct": "4.70"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Axis Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.03%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "Axis Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "23.87%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Axis Silver FoF",
+   "cat": "Commodities Silver",
+   "r3": "23.19%",
+   "rating": "4 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Axis CRISIL-IBX AAA Bond Financial Services - Sep 2027 Index Fund?",
+   "The latest Net Asset Value (NAV) of Axis CRISIL-IBX AAA Bond Financial Services - Sep 2027 Index Fund is ₹11.36 as of 2026-09-11."
+  ],
+  [
+   "Which category does Axis CRISIL-IBX AAA Bond Financial Services - Sep 2027 Index Fund belong to?",
+   "Axis CRISIL-IBX AAA Bond Financial Services - Sep 2027 Index Fund is classified as a Target Maturity fund."
+  ],
+  [
+   "Which fund house manages Axis CRISIL-IBX AAA Bond Financial Services - Sep 2027 Index Fund?",
+   "Axis CRISIL-IBX AAA Bond Financial Services - Sep 2027 Index Fund is managed by Axis Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Axis CRISIL-IBX AAA Bond Financial Services - Sep 2027 Index Fund?",
+   "The Assets Under Management (AUM) of Axis CRISIL-IBX AAA Bond Financial Services - Sep 2027 Index Fund is ₹5.34 Cr."
+  ],
+  [
+   "What is the expense ratio of Axis CRISIL-IBX AAA Bond Financial Services - Sep 2027 Index Fund?",
+   "The expense ratio of Axis CRISIL-IBX AAA Bond Financial Services - Sep 2027 Index Fund is 1.06%."
+  ],
+  [
+   "Who is the fund manager of Axis CRISIL-IBX AAA Bond Financial Services - Sep 2027 Index Fund?",
+   "Axis CRISIL-IBX AAA Bond Financial Services - Sep 2027 Index Fund is managed by Aditya Pagaria."
+  ],
+  [
+   "What is the minimum SIP amount for Axis CRISIL-IBX AAA Bond Financial Services - Sep 2027 Index Fund?",
+   "The minimum SIP investment for Axis CRISIL-IBX AAA Bond Financial Services - Sep 2027 Index Fund is ₹1,000."
+  ],
+  [
+   "What is the risk level of Axis CRISIL-IBX AAA Bond Financial Services - Sep 2027 Index Fund?",
+   "As per the SEBI Riskometer, Axis CRISIL-IBX AAA Bond Financial Services - Sep 2027 Index Fund carries a Low To Moderate risk level."
+  ],
+  [
+   "What are the historical returns of Axis CRISIL-IBX AAA Bond Financial Services - Sep 2027 Index Fund?",
+   "Axis CRISIL-IBX AAA Bond Financial Services - Sep 2027 Index Fund has delivered 6.04% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-09-11."
+  ],
+  [
+   "When was Axis CRISIL-IBX AAA Bond Financial Services - Sep 2027 Index Fund launched?",
+   "Axis CRISIL-IBX AAA Bond Financial Services - Sep 2027 Index Fund was launched on 2009-09-04."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

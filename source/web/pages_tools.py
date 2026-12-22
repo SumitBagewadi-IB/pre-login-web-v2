@@ -185,52 +185,132 @@ def screener():
                 body, '/stock/screener', [faq_ld(faqs), ldjson('Stock screener', [('Home', ''), ('Stocks', '/stock'), ('Stock screener', '/stock/screener')])], scripts=('assets/tools-ss-data.js',) + SCRIPT)
 
 # ================================================================= 2. CORPORATE ACTIONS
+# Rebuilt page. Data: assets/ca-data.js (window.IB_CAD), written by build_assets() below once every page module has registered,
+# so the stock links can be resolved with L(). Page script: js/ca.js. Classes: ds-ca-* (css/tools2.css).
+import functools
+import html as _hl
+
+REC_DIR = os.path.normpath(os.path.join(HERE, '..', 'raw', 'records'))
+_MON3 = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+def _dfmt(iso):
+    y, m, d = iso.split('-')
+    return f'{d} {_MON3[int(m) - 1]} {y}'
+
+@functools.lru_cache(maxsize=None)
+def _rec_symbol(slug):
+    """Trading symbol of a stock, read from the record's own page description ('Check X Ltd (SYMBOL) Share Price Today ...'). '' when unknown."""
+    try:
+        with open(os.path.join(REC_DIR, f'stock-{slug}.json'), encoding='utf-8') as fh: d = json.load(fh)
+    except Exception:
+        return ''
+    m = re.search(r'\(([^()\s]{1,20})\)\s+Share Price', _hl.unescape(d.get('description') or ''))
+    return m.group(1) if m else ''
+
+def _clean_desc(s):
+    """The exchange text arrives with words run together ('Ltdhas', 'SharesTrading', 'eUect'). Fix the common cases, nothing else."""
+    s = re.sub(r'\b(Ltd|Limited|Ltd\.)[- ]?(?=has informed)', r'\1 ', s)
+    s = s.replace('eUect', 'effect')
+    s = re.sub(r'(?<=[a-z]{3})(?=[A-Z][a-z])', ' ', s)
+    return re.sub(r'\s{2,}', ' ', s).strip()
+
+CA_KEY = {'Dividend': 'dividend', 'Bonus': 'bonus', 'Rights': 'rights', 'Board meeting': 'board', 'Buyback': 'buyback', 'Split': 'split'}
+CA_TYPES = [('all', 'All'), ('dividend', 'Dividends'), ('split', 'Splits'), ('bonus', 'Bonus'), ('rights', 'Rights'), ('buyback', 'Buybacks'), ('board', 'Board meetings')]
+
+def _ca_kind(text):
+    """interim, final or special when the notice names exactly one of them; '' otherwise."""
+    kinds = [k for k in ('interim', 'final', 'special') if re.search(r'\b' + k + r'\b', text, re.I)]
+    return kinds[0] if len(kinds) == 1 else ''
+
+def _ca_payload():
+    """Rows for the page script. Index: 0 name, 1 symbol, 2 stock page href, 3 slug, 4 logo file, 5 market cap class, 6 types (primary first),
+    7 amount or ratio, 8 rights premium, 9 record date, 10 ex-date (board meetings: meeting date), 11 announced, 12 text, 13 dividend kind, 14 per share or per unit."""
+    rows = []
+    for x, r in zip(CA_RAW, CA_ROWS):
+        slug = x['sl'] or ''
+        sym = x['sy'] or (_rec_symbol(slug) if slug else '')
+        txt = x['ds']
+        unit = 'unit' if re.search(r'per unit', txt, re.I) and not re.search(r'per (equity )?share', txt, re.I) else 'share'
+        rows.append([x['n'], sym, L('/stock/' + slug) if slug else '', slug, x['lg'] or (sym.lower() + '.webp' if sym else ''), (x['mc'] or '').capitalize(),
+                     [CA_KEY[t] for t in r[3]], x['dt'], x['pr'], x['rd'], x['cd'], x['an'], _clean_desc(r[9]),
+                     _ca_kind(txt) if x['ev'] == 'Dividend' else '', unit])
+    return {'asof': TOOLS_SNAP, 'site': SITE, 'rows': rows}
+
+def _write_asset(out, name, var, obj):
+    with open(os.path.join(out, name), 'w', encoding='utf-8') as fh:
+        fh.write(f'window.{var}=' + json.dumps(obj, ensure_ascii=False, separators=(',', ':')) + ';')
+
+def _t2_search(id_, label, ph):
+    return f'<div class="ds-search">{ico("search")}<input id="{id_}" type="search" placeholder="{E(ph)}" aria-label="{E(label)}" autocomplete="off" enterkeyhint="search"></div>'
+
+def _t2_chip(v, label, on=False, count=False):
+    c = ' <span class="ds-ca-n" data-n></span>' if count else ''   # the space keeps "Open now 5" readable for screen readers
+    return f'<button type="button" data-v="{E(v)}" aria-pressed="{"true" if on else "false"}"{" class=on" if on else ""}>{label}{c}</button>'
+
+def _ca_window():
+    drb = sorted(x['cd'] for x in CA_RAW if x['ev'] != 'BoardMeetings')
+    bm = sorted(x['cd'] for x in CA_RAW if x['ev'] == 'BoardMeetings')
+    return drb[0], drb[-1], bm[0], bm[-1]
+
 def corp_actions():
+    d0, d1, b0, b1 = _ca_window()
     faqs = [
         ('What are corporate actions?', 'A corporate action is a decision by a listed company that changes its shares or what shareholders receive, such as a dividend, bonus issue, stock split, rights issue or buyback.'),
-        ('What is the record date and the ex-date?', 'The record date is the day the company checks who owns the shares. To get a dividend or bonus you must buy before the ex-date, which is usually one trading day before the record date.'),
+        ('What is the record date and the ex-date?', 'The record date is the day the company checks who owns the shares. To get a dividend or bonus you must buy before the ex-date. Under the current T+1 settlement the ex-date and the record date usually fall on the same day.'),
         ('What does a bonus ratio like 2:5 mean?', 'It means 2 new shares for every 5 shares you hold. Your holding grows and the price adjusts, so the total value stays the same on the day.'),
         ('What is a rights issue?', 'A rights issue gives existing shareholders the right, not the obligation, to buy new shares at a set price. A ratio of 3:8 means 3 new shares for every 8 held.'),
-        ('Why do the split and buyback tabs show board meetings?', 'A split or buyback is only final after the board and sometimes shareholders approve it. The tabs list board meetings that will consider one. The terms come after the meeting.'),
-        ('Where does this data come from?', f'It is a snapshot of the live Indiabulls corporate actions page taken on {TOOLS_SNAP}, from BSE and NSE announcements. Dividends, bonus and rights run from 10 Nov 2026 to 08 Jan 2027, and board meetings from 03 Dec 2026.'),
+        ('Why do the split and buyback filters show board meetings?', 'A split or buyback is only final after the board and sometimes shareholders approve it. These filters list the board meetings that will consider one. The terms come after the meeting.'),
+        ('Can I add a record date to my calendar?', 'Yes. Open any card and choose Add to calendar. You get a calendar file (.ics) for that date with a reminder the day before. To add everything on screen at once, use Add all to calendar above the list.'),
+        ('Where does this data come from?', f'It is a snapshot of the live Indiabulls corporate actions page taken on {TOOLS_SNAP}, from BSE and NSE announcements. Ex-dates for dividends, bonus and rights run from {_dfmt(d0)} to {_dfmt(d1)}, and board meetings from {_dfmt(b0)} to {_dfmt(b1)}. After the last date the list has no newer entries until the live feed is connected.'),
     ]
-    tabs_l = [('all', 'All'), ('Dividend', 'Dividends'), ('Split', 'Splits'), ('Bonus', 'Bonus'), ('Rights', 'Rights'), ('Buyback', 'Buybacks'), ('Board meeting', 'Board meetings')]
-    tb = '<div class="ds-tabs" role="tablist" aria-label="Type of corporate action" id="ca-tabs">' + ''.join(
-        f'<button type="button" role="tab" id="ca-t-{i}" aria-selected="{"true" if i == 0 else "false"}" tabindex="{0 if i == 0 else -1}" data-v="{v}" aria-controls="ca-panel">{l} <span class="ds-tl-cnt" data-c></span></button>' for i, (v, l) in enumerate(tabs_l)) + '</div>'
-    chips_when = chips('ca-when', [('up', 'Upcoming'), ('past', 'Past'), ('all', 'All dates')], 'Upcoming or past')
-    qr = chips('ca-range', [('7', '7 days'), ('15', '15 days'), ('30', '30 days'), ('custom', 'Custom')], 'Date range')
-    lm = E(json.dumps(_local_map()), quote=True)
-    ctrl = (f'<div class="ds-tl-cac"><div class="ds-tl-row">{chips_when}{qr}</div>'
-            f'<div class="ds-tl-dates"><div class="ds-tl-d"><label for="ca-from">From</label><div class="ds-in"><input id="ca-from" type="date" aria-label="From date"></div></div>'
-            f'<div class="ds-tl-d"><label for="ca-to">To</label><div class="ds-in"><input id="ca-to" type="date" aria-label="To date"></div></div>'
-            f'<div class="ds-tl-d ds-tl-dq">{search_box("ca-q", "Search by company or symbol", "Search company or symbol")}</div></div></div>')
-    tool = (f'<div class="ds-tl-ca" data-tl="ca" data-lm="{lm}" id="ca-root">{tb}<div id="ca-panel" role="tabpanel" aria-labelledby="ca-t-0" style="margin-top:20px">{ctrl}'
-            f'<div class="ds-tl-info"><p class="ds-tl-count" id="ca-count" role="status" aria-live="polite"></p><button type="button" class="ds-link" id="ca-reset" hidden>Reset filters</button></div>'
-            f'<p class="ds-note ds-tl-tabnote" id="ca-tabnote" hidden></p>'
-            f'<div id="ca-list" class="ds-tl-calist"></div>'
-            f'<div class="ds-empty ds-tl-ecard" id="ca-empty" hidden><p id="ca-emptytxt">Nothing in this range.</p><button type="button" class="ds-btn ds-btn-s" id="ca-all">Show all dates</button></div>'
-            f'<nav class="ds-tl-pager" id="ca-pager" aria-label="Pagination"></nav>'
-            f'{tl_note(f"Snapshot of the live Indiabulls corporate actions page, {TOOLS_SNAP}. Source: BSE and NSE announcements. Dividend, bonus and rights entries cover 10 Nov 2026 to 08 Jan 2027, and board meetings 03 Dec 2026 to 08 Jan 2027. Dividend amounts are per share. Dates are IST.")}</div></div>')
-    summ = ('<div class="ds-card"><h2 class="ds-h3" style="margin-top:0">Reading the list</h2><ul class="ds-list">'
-            '<li><strong>Dividend:</strong> cash per share, shown in ₹.</li><li><strong>Bonus 2:5:</strong> 2 new shares for every 5 held.</li>'
-            '<li><strong>Rights 3:8:</strong> the right to buy 3 new shares for every 8 held.</li>'
-            '<li><strong>Splits and buybacks</strong> appear as board meetings until approved.</li></ul></div>')
-    body = hero('stock-corporate-actions', 'Corporate actions', 'Dividends, bonus issues, stock splits, rights issues, buybacks and board meetings by date. Search a company, pick a range and never miss a record date.',
-                None, lead=False, actions=False, extra=summ, crumbs=[('Home', '/'), ('Stocks', '/stock'), ('Corporate actions', None)])
-    body += section('Corporate actions list', tool, id='actions')
+    when = ''.join(_t2_chip(v, l, v == 'up') for v, l in [('up', 'Upcoming'), ('past', 'Past'), ('all', 'All dates')])
+    rng = ''.join(_t2_chip(v, l, v == 'any') for v, l in [('any', 'Any'), ('7', '7 days'), ('15', '15 days'), ('30', '30 days'), ('custom', 'Custom')])
+    typ = ''.join(_t2_chip(v, l, v == 'all', True) for v, l in CA_TYPES)
+    skel = '<div class="ds-card ds-flush ds-ca-sk" aria-hidden="true"><div class="ds-sk"></div></div>' * 3
+    tool = (f'<div class="ds-ca" id="ca-root" data-site="{SITE}" data-asof="{E(TOOLS_SNAP)}">'
+            f'<div class="ds-card ds-ca-sum" id="ca-sum" aria-label="Summary"><div class="ds-sk ds-ca-sumsk"></div></div>'
+            f'<div class="ds-ca-ctl">'
+            f'<div class="ds-ca-row"><div class="ds-ca-g"><span class="ds-ca-lab" id="ca-lw">Show</span><div class="ds-chips ds-filter" role="group" aria-labelledby="ca-lw" id="ca-when">{when}</div></div>'
+            f'<div class="ds-ca-g"><span class="ds-ca-lab" id="ca-lr">Within</span><div class="ds-chips ds-filter" role="group" aria-labelledby="ca-lr" id="ca-range">{rng}</div></div></div>'
+            f'<div class="ds-ca-dates" id="ca-dates" hidden><div><label for="ca-from">From</label><div class="ds-in"><input id="ca-from" type="date" autocomplete="off"></div></div>'
+            f'<div><label for="ca-to">To</label><div class="ds-in"><input id="ca-to" type="date" autocomplete="off"></div></div><p class="ds-ca-hint" id="ca-hint"></p></div>'
+            f'<div class="ds-ca-row ds-ca-row2"><div class="ds-chips ds-filter" role="group" aria-label="Type of corporate action" id="ca-type">{typ}</div>'
+            f'{_t2_search("ca-q", "Search by company name or symbol", "Search company or symbol")}</div></div>'
+            f'<div class="ds-ca-bar"><p class="ds-ca-count" id="ca-count" role="status" aria-live="polite"></p>'
+            f'<div class="ds-ca-acts"><button type="button" class="ds-link" id="ca-reset" hidden>Reset filters</button>'
+            f'<button type="button" class="ds-link" id="ca-ics" hidden>Add all to calendar</button></div></div>'
+            f'<p class="ds-note ds-ca-tnote" id="ca-tnote" hidden></p>'
+            f'<div id="ca-list" class="ds-ca-days" aria-label="Corporate actions by date">{skel}</div>'
+            f'<div class="ds-card ds-empty ds-ca-empty" id="ca-empty" hidden></div>'
+            f'<div class="ds-ca-moreb"><button type="button" class="ds-btn ds-btn-s" id="ca-more" hidden>Load more</button></div>'
+            f'<p class="ds-sr" id="ca-live" role="status" aria-live="polite"></p>'
+            f'<noscript><p class="ds-note">Turn on JavaScript to filter the list. The key dates are explained below.</p></noscript>'
+            f'<p class="ds-note">Snapshot of the live Indiabulls corporate actions page, {TOOLS_SNAP}. Source: BSE and NSE announcements. Ex-dates for dividends, bonus and rights run from {_dfmt(d0)} to {_dfmt(d1)}, board meetings from {_dfmt(b0)} to {_dfmt(b1)}. '
+            f'Dividend amounts are per share (per unit for trusts). Today is worked out in IST from your device clock. Not a recommendation.</p></div>')
+    legend = ('<div class="ds-card"><ul class="ds-list">'
+              '<li><strong>Dividend:</strong> cash per share, in ₹. Interim, final or special where the notice says so.</li>'
+              '<li><strong>Bonus 2:5:</strong> 2 new shares for every 5 held.</li>'
+              '<li><strong>Rights 3:8:</strong> the right to buy 3 new shares for every 8 held, at the premium shown.</li>'
+              '<li><strong>Splits and buybacks</strong> appear as board meetings until the company announces the terms.</li></ul></div>')
+    body = hero('stock-corporate-actions', 'Corporate actions',
+                'Dividends, bonus issues, stock splits, rights issues, buybacks and board meetings by date. Search a company, pick a range and never miss a record date.',
+                ['Every ex-date and record date in one dated list', 'Filter by type, date range or company', 'Add any date to your calendar in one tap'],
+                lead=False, actions=False, crumbs=[('Home', '/'), ('Stocks', '/stock'), ('Corporate actions', None)])
+    body += section(f'Corporate actions list {tag("Snapshot, " + TOOLS_SNAP)}', tool, id='actions')
     body += band('Own the stock before the record date.', 'Open a free Demat account and buy at ₹11 flat per executed order*.', ('Open free account', ONBOARD), ('Download app', APP))
     body += section('Key dates to know', feat_grid([
         ('clock', 'Announcement date', 'The day the company tells the exchange. Terms such as the amount or ratio are set here.', None, None),
         ('target', 'Record date', 'The day the company checks the shareholder list to decide who gets the benefit.', None, None),
         ('gift', 'Ex-date', 'Buy before this date to be eligible. From the ex-date the price adjusts for the benefit.', None, None)], 3))
+    body += section('How to read the list', legend)
     body += related([('search', 'Stock screener', 'Filter stocks by market cap, price and sector.', '/stock/screener', None),
                      ('bell', 'News and events', 'Results calendar and market news.', '/news-and-events', None),
                      ('chart', 'Market movers', 'Top gainers and losers on NSE today.', '/stock/market-movers', None)])
     body += section('Frequently asked questions', faq(faqs))
     body += '<p class="ds-fine" style="margin-top:24px">Corporate action details come from exchange filings and can change. Check the company announcement before you act. Investments in the securities market are subject to market risks.</p>'
     return page('stock-corporate-actions', 'Corporate Actions: Dividends, Bonus, Splits, Rights and Buybacks | Indiabulls Securities',
-                'Latest and upcoming corporate actions: dividends, bonus issues, stock splits, rights issues, buybacks and board meetings with record dates. Search by company.',
-                body, '/stock/corporate-actions', [faq_ld(faqs), ldjson('Corporate actions', [('Home', ''), ('Stocks', '/stock'), ('Corporate actions', '/stock/corporate-actions')])], scripts=('assets/tools-ca-data.js',) + SCRIPT)
+                'Latest and upcoming corporate actions: dividends, bonus issues, stock splits, rights issues, buybacks and board meetings with record dates. Search by company and add dates to your calendar.',
+                body, '/stock/corporate-actions', [faq_ld(faqs), ldjson('Corporate actions', [('Home', ''), ('Stocks', '/stock'), ('Corporate actions', '/stock/corporate-actions')])],
+                scripts=('assets/ca-data.js', 'assets/ca.js'))
 
 # ================================================================= 3. MF SCREENER
 def mf_filters():
@@ -360,35 +440,62 @@ def mf_compare():
                 body, '/mutual-fund/scheme-comparison', [faq_ld(faqs), ldjson('Compare funds', [('Home', ''), ('Mutual funds', '/mutual-fund'), ('Compare funds', '/mutual-fund/scheme-comparison')])], scripts=('assets/tools-mf-data.js',) + SCRIPT)
 
 # ================================================================= 5. NFO
+# Rebuilt page. The 22 offers are inlined as JSON (small), status and countdown are worked out in the browser from today's date. Script: js/nfo.js. Classes: ds-nfo-*.
+NFO_YEAR = 2026   # the live list prints "20th November" without a year; the snapshot is from 10 Dec 2026
+_MONTHS = {m: i + 1 for i, m in enumerate(['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'])}
+_NFO_AMC = {'bajaj': 'Bajaj Finserv', 'dsp': 'DSP', 'barodabnp': 'Baroda BNP Paribas', 'quant': 'Quant', 'nippon': 'Nippon India', 'mirae': 'Mirae Asset', 'kotak': 'Kotak Mahindra',
+            'invesco': 'Invesco India', 'sbi': 'SBI', 'abcmf': 'Aditya Birla Sun Life', 'axis': 'Axis', 'whiteoak': 'WhiteOak Capital', 'bandhan': 'Bandhan', 'canara': 'Canara Robeco'}
+
+def _nfo_date(s, year):
+    m = re.match(r'\s*(\d+)\w*\s+([A-Za-z]+)', s)
+    return f'{year}-{_MONTHS[m.group(2).lower()]:02d}-{int(m.group(1)):02d}'
+
+def _nfo_items():
+    out = []
+    for x in _load('nfo.json'):
+        o = _nfo_date(x['openDate'], NFO_YEAR)
+        c = _nfo_date(x['closeDate'], NFO_YEAR)
+        if c < o: c = _nfo_date(x['closeDate'], NFO_YEAR + 1)   # an offer that runs over New Year
+        m = re.search(r'/([a-z0-9]+)B\.png$', x.get('logoUrl') or '')
+        amc = _NFO_AMC.get(m.group(1), '') if m else ''
+        out.append(dict(n=x['schName'], href=L('/mutual-fund/' + x['slug']), cat=x['category'], sub=x['subCategory'], min=x['minInitialInv'], o=o, c=c,
+                        amc=(amc + ' Mutual Fund') if amc else '', lg=x.get('logoUrl') or ''))
+    return out
+
 def nfo():
-    N = _load('nfo.json')
-    items = [dict(n=x['schName'], sl=x['slug'], cat=x['category'], sub=x['subCategory'], min=x['minInitialInv'], o=x['openDate'], c=x['closeDate'], rt=x['rating'], lg=x['logoUrl']) for x in N]
-    cats = sorted({i['cat'] for i in items})
+    items = _nfo_items()
+    order = ['Equity', 'Debt', 'Hybrid']
+    cats = sorted({i['cat'] for i in items}, key=lambda c: (order.index(c) if c in order else 99, c))
     faqs = [
         ('What is an NFO?', 'A new fund offer (NFO) is the first time a new mutual fund scheme is open for subscription. During the offer period you can buy units at the initial offer price, which is usually ₹10 a unit.'),
         ('Is an NFO cheaper because the unit price is ₹10?', 'No. A low unit price does not mean a cheaper fund. Your returns depend on what the fund buys and how it is managed, not on the NAV number.'),
         ('Should I invest in every NFO?', 'Not necessarily. A new scheme has no track record. Check what it adds that existing funds do not, its cost and its risk. If a similar fund already exists, compare the two.'),
         ('How do I apply for an NFO with Indiabulls?', 'Open a free account, choose the NFO, enter the amount (at least the minimum) and pay by UPI or net banking before the offer closes.'),
         ('What happens after the NFO closes?', 'Units are allotted and the scheme opens for regular buying and selling at its daily NAV. You can then also start a SIP.'),
-        ('How is the status worked out?', 'It is calculated from the dates in the list and today’s date. Open means today falls between the open and close dates. Upcoming means it opens later. Closed means the close date has passed.'),
+        ('How is the status worked out?', 'It is calculated from the open and close dates in the list and today’s date, in IST. Open means today falls between the open and close dates, including both. Upcoming means it opens later. Closed means the close date has passed.'),
+        ('What is the minimum amount?', 'The minimum is the smallest first investment the scheme accepts. It differs by scheme, so check it on the card before you apply.'),
     ]
-    lm = E(json.dumps(_local_map()), quote=True)
     sj = E(json.dumps(items, ensure_ascii=False, separators=(',', ':')), quote=False).replace('</', '<\\/')
-    stat = chips('nfo-status', [('all', 'All'), ('open', 'Open now'), ('upcoming', 'Upcoming'), ('closed', 'Closed')], 'NFO status')
-    catc = chips('nfo-cat', [('all', 'All categories')] + [(c, c) for c in cats], 'NFO category')
-    tool = (f'<div class="ds-tl-nfo" data-tl="nfo" data-lm="{lm}" data-onboard="{ONBOARD}" id="nfo-root"><script type="application/json" id="nfo-data">{sj}</script>'
-            f'<div class="ds-toolbar ds-tl-tb">{search_box("nfo-q", "Search NFOs by name", "Search NFO by name")}<div class="ds-tl-row">{stat}</div></div>'
-            f'<div class="ds-tl-row" style="margin-bottom:16px">{catc}</div>'
-            f'<div class="ds-tl-info"><p class="ds-tl-count" id="nfo-count" role="status" aria-live="polite"></p><button type="button" class="ds-link" id="nfo-reset" hidden>Reset filters</button></div>'
-            f'<div class="ds-grid ds-grid-3 ds-tl-ngrid" id="nfo-grid"></div>'
-            f'<div class="ds-empty ds-tl-ecard" id="nfo-empty" hidden><p>No NFOs match these filters.</p><button type="button" class="ds-btn ds-btn-s" id="nfo-all">Show all NFOs</button></div>'
-            f'{tl_note(f"Snapshot of the live Indiabulls NFO list, {TOOLS_SNAP}: {len(items)} offers. Dates are as published (year taken as 2026) and the status is worked out from today’s date. Minimum amount is the first investment. Check the scheme documents for the offer price and exit load.")}</div>')
-    summ = ('<div class="ds-card"><h2 class="ds-h3" style="margin-top:0">About NFOs</h2><ul class="ds-list">'
-            '<li>An NFO is a new fund’s first subscription window.</li><li>Units are usually offered at ₹10 each.</li>'
-            '<li>A new fund has no track record. Read the scheme documents first.</li></ul></div>')
-    body = hero('mf-nfo', 'New fund offerings (NFO)', 'NFO is the first subscription offering for a new fund. It is the period during which you can subscribe to the new fund at its initial offer price. See which NFOs are open, upcoming or closed.',
-                None, lead=False, actions=False, extra=summ, crumbs=[('Home', '/'), ('Mutual funds', '/mutual-fund'), ('NFO list', None)])
-    body += section(f'NFO list (<span id="nfo-total">{len(items)}</span>)', tool, id='nfos')
+    stat = ''.join(_t2_chip(v, l, v == 'open', True) for v, l in [('open', 'Open now'), ('upcoming', 'Upcoming'), ('closed', 'Closed'), ('all', 'All')])
+    catc = ''.join(_t2_chip(v, l, v == 'all', True) for v, l in [('all', 'All categories')] + [(c, c) for c in cats])
+    srt = ''.join(f'<option value="{v}">{t}</option>' for v, t in [('closing', 'Closing soonest'), ('newest', 'Newest first'), ('min', 'Minimum amount: low to high')])
+    skel = '<div class="ds-card ds-flush ds-nfo-sk" aria-hidden="true"><div class="ds-sk"></div></div>' * 3
+    tool = (f'<div class="ds-nfo" id="nfo-root" data-onboard="{ONBOARD}" data-asof="{E(TOOLS_SNAP)}"><script type="application/json" id="nfo-data">{sj}</script>'
+            f'<div class="ds-nfo-ctl"><div class="ds-nfo-row"><div class="ds-chips ds-filter" role="group" aria-label="NFO status" id="nfo-status">{stat}</div>'
+            f'<div class="ds-nfo-tools">{_t2_search("nfo-q", "Search NFOs by fund name or fund house", "Search NFO or fund house")}'
+            f'<div class="ds-nfo-sort"><label class="ds-sr" for="nfo-sort">Sort by</label><select class="ds-sel" id="nfo-sort">{srt}</select></div></div></div>'
+            f'<div class="ds-chips ds-filter" role="group" aria-label="NFO category" id="nfo-cat">{catc}</div></div>'
+            f'<div class="ds-nfo-bar"><p class="ds-nfo-count" id="nfo-count" role="status" aria-live="polite"></p><button type="button" class="ds-link" id="nfo-reset" hidden>Reset filters</button></div>'
+            f'<div class="ds-nfo-grid" id="nfo-grid" aria-label="New fund offers">{skel}</div>'
+            f'<div class="ds-card ds-empty ds-nfo-empty" id="nfo-empty" hidden></div>'
+            f'<noscript><p class="ds-note">Turn on JavaScript to see which offers are open today.</p></noscript>'
+            f'<p class="ds-note">Snapshot of the live Indiabulls NFO list, {TOOLS_SNAP}: {len(items)} offers. The live list gives dates without a year, so the year is taken as {NFO_YEAR}. '
+            f'Status and countdown are worked out from today’s date in IST. Minimum amount is the first investment. Check the scheme documents for the offer price and exit load.</p></div>')
+    body = hero('mf-nfo', 'New fund offerings (NFO)',
+                'NFO is the first subscription offering for a new fund. It is the period during which you can subscribe to the new fund at its initial offer price. See which NFOs are open, upcoming or closed.',
+                ['An NFO is a new fund’s first subscription window', 'Units are usually offered at ₹10 each', 'A new fund has no track record, so read the scheme documents first'],
+                lead=False, actions=False, crumbs=[('Home', '/'), ('Mutual funds', '/mutual-fund'), ('NFO list', None)])
+    body += section(f'NFO list {tag("Snapshot, " + TOOLS_SNAP)}', tool, id='nfos')
     body += band('Apply for an NFO in minutes.', 'Open a free account, pick the offer and pay by UPI before it closes.', ('Open free account', ONBOARD), ('Download app', APP))
     body += section('How to apply', steps([
         ('Open your account', 'Open a free Demat and mutual fund account. Keep your PAN and bank details ready.'),
@@ -401,104 +508,153 @@ def nfo():
     body += section('Frequently asked questions', faq(faqs))
     body += '<p class="ds-fine" style="margin-top:24px">Mutual fund investments are subject to market risks. Read all scheme related documents carefully before investing. Past performance is not a guide to future returns.</p>'
     return page('mf-nfo', 'NFO List: Open, Upcoming and Closed New Fund Offers | Indiabulls Securities',
-                'New fund offers (NFO) open, upcoming and closed, with open and close dates, category and minimum investment. Apply with a free account.',
-                body, '/mutual-fund/nfo', [faq_ld(faqs), ldjson('NFO list', [('Home', ''), ('Mutual funds', '/mutual-fund'), ('NFO list', '/mutual-fund/nfo')])], scripts=SCRIPT)
+                'New fund offers (NFO) open, upcoming and closed, with open and close dates, category and minimum investment. See how many days are left and apply with a free account.',
+                body, '/mutual-fund/nfo', [faq_ld(faqs), ldjson('NFO list', [('Home', ''), ('Mutual funds', '/mutual-fund'), ('NFO list', '/mutual-fund/nfo')])], scripts=('assets/nfo.js',))
 
 # ================================================================= 6. A TO Z LISTS
+# Rebuilt pages. Letter pages and the ETF root carry the whole list in the markup (crawlable). The stocks root carries the first AZ_SSR names and
+# the script adds the rest in chunks from assets/az-data.js (window.IB_AZS, written by build_assets). Script: js/az.js. Classes: ds-az-*.
 LETTERS = list(string.ascii_lowercase) + ['others']
 def lab(l): return 'Others' if l == 'others' else l.upper()
+AZ_SSR = 120      # names in the markup of the stocks root
+AZ_CHUNK = 300    # names the script adds per click
 
 KINDS = {
-    'stock': dict(root='/stock/stocks-list', pre='stocks-list', noun='stocks', Noun='Stocks', one='stock', all='All stocks', data=STK, group='Stocks',
-                  link=lambda s: f'{LIVE}/stock/{s}', other='/etf/etf-list', other_lab='ETFs A to Z'),
-    'etf': dict(root='/etf/etf-list', pre='etf-list', noun='ETFs', Noun='ETFs', one='ETF', all='All ETFs', data=ETF, group='Stocks',
-                link=lambda s: f'{LIVE}/stock/{s}', other='/stock/stocks-list', other_lab='Stocks A to Z'),
+    'stock': dict(root='/stock/stocks-list', pre='stocks-list', noun='stocks', Noun='Stocks', one='stock', all='All stocks', group='Stocks', other='etf', other_lab='ETFs A to Z'),
+    'etf': dict(root='/etf/etf-list', pre='etf-list', noun='ETFs', Noun='ETFs', one='ETF', all='All ETFs', group='Stocks', other='stock', other_lab='Stocks A to Z'),
 }
+
+@functools.lru_cache(maxsize=None)
+def _az_rows(kind):
+    """letter -> [(name, slug, symbol)], each letter sorted by name (symbol '' when the stock's own page does not give one)."""
+    return {l: sorted(((n, s, _rec_symbol(s)) for n, s, _ in v['items']), key=lambda t: t[0].lower()) for l, v in AZ[kind].items()}
+
+def _slug_file(slug):
+    return 'stock-' + re.sub(r'[^a-z0-9]+', '-', slug.lower()).strip('-') + '.html'
+
+def _az_payload():
+    """Stocks in root order (letters a to z, then others; by name inside a letter). Item: [name, slug, symbol] plus a 4th value only when the page is
+    not the usual local file: 1 = live site page, or the explicit href."""
+    d = _az_rows('stock'); items = []
+    for l in LETTERS:
+        for n, s, sy in d.get(l, []):
+            h = L('/stock/' + s)
+            x = [n, s, sy]
+            if h.startswith('http'): x.append(1)
+            elif h != _slug_file(s): x.append(h)
+            items.append(x)
+    return {'asof': TOOLS_SNAP, 'site': SITE, 'letters': LETTERS, 'counts': [len(d.get(l, [])) for l in LETTERS], 'items': items}
+
+def build_assets(out):
+    """Called by build.py after every page module has registered: data files that need the full page registry (L())."""
+    _write_asset(out, 'ca-data.js', 'IB_CAD', _ca_payload())
+    _write_asset(out, 'az-data.js', 'IB_AZS', _az_payload())
+
+def _az_li(n, s, sy):
+    h = L('/stock/' + s)
+    sym = f'<span class="s">{E(sy)}</span>' if sy else ''
+    return f'<li><a class="ds-az-i" href="{E(h)}"{" rel=noopener" if h.startswith("http") else ""}><span class="n">{E(n)}</span>{sym}</a></li>'
+
+def _az_group(l, rows, noun, one, n):
+    """One letter heading and its names. n = how many names the letter has in all (rows can be the first part only)."""
+    return (f'<section class="ds-az-g" data-l="{l}"><h3 class="ds-az-lh" id="az-g-{l}"><span>{lab(l)}</span> <small>{inr(n)} {noun if n != 1 else one}</small></h3>'
+            f'<ul class="ds-az-grid">{"".join(_az_li(*t) for t in rows)}</ul></section>')
 
 def az_page(kind, letter):
     """One template for every A to Z page. letter = '' for the root list."""
-    K = KINDS[kind]
-    data = K['data']
+    K = KINDS[kind]; O = KINDS[K['other']]
+    data = _az_rows(kind); odata = _az_rows(K['other'])
     counts = {l: len(data.get(l, [])) for l in LETTERS}
     total = sum(counts.values())
+    noun, one = K['noun'], K['one']
     if letter:
-        items = sorted(data.get(letter, []), key=lambda t: t[0].lower())
+        rows = data.get(letter, [])
+        cnt = len(rows)
         shown_letter = lab(letter)
         h1 = f"{K['Noun']} starting with ‘{shown_letter}’" if letter != 'others' else f"{K['Noun']} starting with numbers and symbols"
-        cnt = len(items)
         slug = f"{K['pre']}-{letter}"
     else:
-        items = sorted({(n, s) for v in data.values() for n, s in v}, key=lambda t: t[0].lower())
-        h1 = K['all']; cnt = len(items); slug = K['pre']
-    # letter strip
-    lis = ''
+        cnt = total; h1 = K['all']; slug = K['pre']
+    # ---- directory switcher (links between the two directories, keeps the letter when the other one has it)
+    def sw(k, text, n):
+        KK = KINDS[k]; dd = odata if k != kind else data
+        href = L(KK['root'] + (f'/{letter}' if letter and dd.get(letter) else ''))
+        return f'<a href="{E(href)}"{" aria-current=page" if k == kind else ""}>{text} <span class="ds-az-c">{inr(n)}</span></a>'
+    switch = (f'<nav class="ds-tabs ds-az-sw" aria-label="Directory">{sw("stock", "Stocks", sum(len(v) for v in _az_rows("stock").values()))}'
+              f'{sw("etf", "ETFs", sum(len(v) for v in _az_rows("etf").values()))}</nav>')
+    # ---- letter strip: real links to the letter pages, sticky, empty letters disabled
+    cells = (f'<li><a class="ds-az-l" href="{E(L(K["root"]))}"{" aria-current=page" if not letter else ""} aria-label="All {noun}, {inr(total)}"><b>All</b><small>{inr(total)}</small></a></li>')
     for l in LETTERS:
-        n = counts[l]; cur = (l == letter)
+        n = counts[l]
+        name = lab(l) if l != 'others' else 'Numbers and symbols'
         if n:
-            href = L(f"{K['root']}/{l}")
-            lis += f'<li><a href="{E(href)}"{" aria-current=page" if cur else ""}><b>{lab(l)}</b><small>{inr(n)}</small></a></li>'
+            href = E(L(K['root'] + '/' + l))
+            cur = ' aria-current=page' if l == letter else ''
+            cells += (f'<li><a class="ds-az-l" href="{href}"{cur} data-l="{l}" aria-label="{name}, {inr(n)} {noun if n != 1 else one}"><b>{lab(l)}</b><small>{inr(n)}</small></a></li>')
         else:
-            lis += f'<li><span class="ds-tl-off" aria-disabled="true"><b>{lab(l)}</b><small>0</small></span></li>'
-    allcur = ' aria-current=page' if not letter else ''
-    strip = (f'<nav class="ds-tl-letters" aria-label="Browse {K["noun"]} by first letter"><ul><li><a href="{E(L(K["root"]))}"{allcur}><b>All</b><small>{inr(total)}</small></a></li>{lis}</ul></nav>')
-    lm = _local_map()
-    def tile(n, s):
-        href = (lm.get(s) or K['link'](s))
-        return f'<li data-n="{E(n.lower())}"><a href="{E(href)}"{"" if s in lm else " rel=noopener"}><span>{E(n)}</span></a></li>'
-    # root of the stocks list is paginated client-side from the shared data file; only the first page is in the markup
-    PAGE = 100
-    render = items if (kind == 'etf' or letter) else items[:PAGE]
-    lst = ''.join(tile(n, s) for n, s in render)
-    ssr = (kind == 'stock' and not letter)
-    noun = K['noun']
-    one = K['one']
-    lm_json = E(json.dumps(lm), quote=True)
-    tool = (f'<div data-tl="az" data-kind="{kind}" data-page="{PAGE}" data-total="{cnt}" data-lm="{lm_json}" data-noun="{noun}" data-ssr="{1 if ssr else 0}" id="az-root">'
-            f'<div class="ds-toolbar ds-tl-tb">{search_box("az-q", "Search in " + noun + " list", "Search " + noun + " by name")}'
-            f'<p class="ds-tl-count" id="az-count" role="status" aria-live="polite">{inr(cnt)} {noun if cnt != 1 else one} found</p></div>'
-            f'<ul class="ds-tl-azgrid" id="az-list">{lst}</ul>'
-            f'<div class="ds-empty ds-tl-ecard" id="az-empty" hidden><p>No {K["noun"]} match your search.</p><button type="button" class="ds-btn ds-btn-s" id="az-clear">Clear search</button></div>'
-            f'<nav class="ds-tl-pager" id="az-pager" aria-label="Pagination"></nav>'
-            f'<p class="ds-tl-btt"><a class="ds-link" href="#top" id="az-top">Back to top</a></p>'
-            f'{tl_note("List from the live Indiabulls " + noun + " directory, " + TOOLS_SNAP + ". Each link opens the live stock page on indiabullssecurities.com.")}</div>')
-    plural = K['noun']
+            what = lab(l) if l != 'others' else 'a number or symbol'
+            cells += f'<li><span class="ds-az-l" aria-disabled="true" aria-label="{name}, none" title="No {noun} start with {what}"><b>{lab(l)}</b><small>0</small></span></li>'
+    strip = f'<nav class="ds-az-strip" id="az-strip" aria-label="Browse {noun} by first letter"><ul>{cells}</ul></nav>'
+    # ---- the list
+    grouped = not letter
+    if letter:
+        lst = f'<ul class="ds-az-grid">{"".join(_az_li(*t) for t in rows)}</ul>'
+        have = cnt
+    elif kind == 'stock':
+        flat = [(l, t) for l in LETTERS for t in data.get(l, [])][:AZ_SSR]
+        lst = ''.join(_az_group(l, [t for ll, t in flat if ll == l], noun, one, counts[l]) for l in LETTERS if any(ll == l for ll, _ in flat))
+        have = len(flat)
+    else:
+        lst = ''.join(_az_group(l, data[l], noun, one, counts[l]) for l in LETTERS if data.get(l))
+        have = cnt
+    mode = 'chunk' if (kind == 'stock' and not letter) else 'dom'
+    root_href = L(KINDS[kind]['root'])
+    tool = (f'<div class="ds-az" id="az-root" data-kind="{kind}" data-mode="{mode}" data-grouped="{1 if grouped else 0}" data-letter="{letter}" data-total="{cnt}" data-have="{have}" '
+            f'data-chunk="{AZ_CHUNK}" data-noun="{noun}" data-one="{one}" data-root="{E(root_href)}" data-site="{SITE}">'
+            f'{switch}{strip}'
+            f'<div class="ds-az-tb">{_t2_search("az-q", "Search in the " + noun + " list", "Search " + noun + " by name or symbol")}'
+            f'<p class="ds-az-count" id="az-count" role="status" aria-live="polite">{inr(cnt)} {noun if cnt != 1 else one}</p></div>'
+            f'<div id="az-list" class="ds-az-list" aria-label="{E(h1)}">{lst}</div>'
+            f'<div class="ds-card ds-empty ds-az-empty" id="az-empty" hidden></div>'
+            f'<div class="ds-az-moreb"><button type="button" class="ds-btn ds-btn-s" id="az-more" hidden>Show more</button></div>'
+            f'<noscript><p class="ds-note">Turn on JavaScript to search the list. Every letter above opens its own page.</p></noscript>'
+            f'<p class="ds-note">List from the live Indiabulls {noun} directory, {TOOLS_SNAP}. Symbols come from each stock page where it gives one. Each link opens the stock page to see the price and trade.</p>'
+            f'<p class="ds-az-btt"><a class="ds-link" href="#top" id="az-btt">Back to top</a></p>'
+            f'<button type="button" class="ds-icon-btn ds-az-top" id="az-top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 14 6-6 6 6"/></svg></button></div>')
     faqs = [
-        (f'How do I find {"a stock" if kind == "stock" else "an ETF"} on this list?', f'Pick the first letter of the name from the strip, or type part of the name in the search box. Search works inside the list you are viewing.'),
+        (f'How do I find {"a stock" if kind == "stock" else "an ETF"} on this list?', f'Pick the first letter of the name from the strip, or type part of the name or its symbol in the search box. Search works inside the list you are viewing, so on the All page it searches every name.'),
         ('Why is a company listed under a different letter?', 'Names follow the way the exchange lists them. If you cannot find a company under its brand name, try its registered name or check the Others list for names that start with a number.'),
-        ('Can I trade these ' + plural + ' with Indiabulls?' , 'Yes. Open a free Demat account and trade any listed ' + ('stock' if kind == 'stock' else 'ETF') + ' on NSE or BSE at ₹11 flat per executed order*.'),
+        ('Can I trade these ' + noun + ' with Indiabulls?', 'Yes. Open a free Demat account and trade any listed ' + ('stock' if kind == 'stock' else 'ETF') + ' on NSE or BSE at ₹11 flat per executed order*.'),
     ]
     if kind == 'stock':
         faqs.insert(2, ('Are ETFs included in the stocks list?', 'Yes. ETFs trade on the exchange like stocks, so some appear here too. The ETFs A to Z list shows them on their own.'))
-    switch = (f'<div class="ds-tabs" aria-label="Directory">'
-              f'<a href="{E(L("/stock/stocks-list"))}"{" aria-current=page" if kind == "stock" else ""}>Stocks A to Z</a>'
-              f'<a href="{E(L("/etf/etf-list"))}"{" aria-current=page" if kind == "etf" else ""}>ETFs A to Z</a></div>')
-    crumbs = [('Home', '/'), (K['Noun'] if kind == 'stock' else 'ETFs', '/stock' if kind == 'stock' else '/etf'), (K['all'].replace('All ', 'All ') if not letter else K['all'], K['root'] if letter else None)]
+    crumbs = [('Home', '/'), (K['Noun'] if kind == 'stock' else 'ETFs', '/stock' if kind == 'stock' else '/etf'), (K['all'], K['root'] if letter else None)]
     if letter: crumbs.append((lab(letter), None))
-    sub = (f'{inr(cnt)} {plural if cnt != 1 else K["one"]} found. Browse by first letter, search by name, then open a page to see the price and trade.' if letter
-           else f'Browse {inr(total)} {plural} by first letter or search the full list by name.')
+    sub = (f'{inr(cnt)} {noun if cnt != 1 else one} found. Browse by first letter, search by name, then open a page to see the price and trade.' if letter
+           else f'Browse {inr(total)} {noun} by first letter or search the full list by name or symbol.')
     body = hero(slug, h1, sub, None, lead=False, actions=False, extra=None, crumbs=crumbs)
-    body += section('Browse by letter', switch + '<div style="height:16px"></div>' + strip, id='letters')
-    body += section(f'{h1} (<span id="az-n">{inr(cnt)}</span>)' if False else (h1 if letter else f'{K["all"]} A to Z'), tool, id='list')
-    body += band(f'Trade any of these {plural} at ₹11 flat.', 'Open a free Demat account in minutes. No account opening charges.', ('Open free account', ONBOARD), ('Download app', APP))
+    body += section(f'Browse {noun} by letter', tool, id='list')
+    body += band(f'Trade any of these {noun} at ₹11 flat.', 'Open a free Demat account in minutes. No account opening charges.', ('Open free account', ONBOARD), ('Download app', APP))
     body += related([('search', 'Stock screener', 'Filter stocks by market cap, price and sector.', '/stock/screener', None),
                      ('chart', 'Market movers', 'Top gainers and losers on NSE today.', '/stock/market-movers', None),
-                     ('layers', K['other_lab'], 'Switch to the other directory.', K['other'], None)])
+                     ('layers', K['other_lab'], 'Switch to the other directory.', O['root'], None)])
     body += section('Frequently asked questions', faq(faqs))
     body += '<p class="ds-fine" style="margin-top:24px">Investments in the securities market are subject to market risks. Read all related documents carefully before investing. A listing here is not a recommendation.</p>'
     crumb_ld = [('Home', '')] + [(t, h) for t, h in crumbs if h is not None]
     if letter: crumb_ld.append((lab(letter), f"{K['root']}/{letter}"))
     else: crumb_ld.append((K['all'], K['root']))
-    title = (f"{h1} | {'Stocks' if kind == 'stock' else 'ETFs'} A to Z | Indiabulls Securities" if letter else f"{K['all']} A to Z: Complete List of {K['Noun']} | Indiabulls Securities")
-    desc = (f'{inr(cnt)} {plural} that start with {shown_letter if letter != "others" else "a number or symbol"}. Search the list and open a {K["one"]} page to see the price and trade at ₹11 flat.' if letter
-            else f'Complete A to Z list of {inr(total)} {plural} on NSE and BSE. Browse by letter, search by name and trade at ₹11 flat per executed order.')
+    title = (f"{h1} | {K['Noun']} A to Z | Indiabulls Securities" if letter else f"{K['all']} A to Z: Complete List of {K['Noun']} | Indiabulls Securities")
+    desc = (f'{inr(cnt)} {noun} that start with {shown_letter if letter != "others" else "a number or symbol"}. Search the list and open a {one} page to see the price and trade at ₹11 flat.' if letter
+            else f'Complete A to Z list of {inr(total)} {noun} on NSE and BSE. Browse by letter, search by name and trade at ₹11 flat per executed order.')
     path = f"{K['root']}/{letter}" if letter else K['root']
-    return page(slug, title, desc, body, '/stock', [faq_ld(faqs), ldjson(h1, crumb_ld)], scripts=(('assets/tools-az-stocks.js',) if ssr else ()) + SCRIPT, path=path)
+    return page(slug, title, desc, body, '/stock', [faq_ld(faqs), ldjson(h1, crumb_ld)],
+                scripts=(('assets/az-data.js',) if mode == 'chunk' else ()) + ('assets/az.js',), path=path)
 
 # ================================================================= registration
-reg('/stock/screener', 'stock-screener.html', screener, label='Stock screener', desc='Filter stocks by market cap, price, sector', group='Tools', k='screener filter stocks scan')
+# moved to pages_screeners.py (rebuilt): reg('/stock/screener', 'stock-screener.html', screener, label='Stock screener', desc='Filter stocks by market cap, price, sector', group='Tools', k='screener filter stocks scan')
 reg('/stock/corporate-actions', 'stock-corporate-actions.html', corp_actions, label='Corporate actions', desc='Dividends, bonus, splits, rights, buybacks', group='Tools', k='dividend bonus split rights buyback record date')
-reg('/mutual-fund/screener', 'mf-screener.html', mf_screener, label='Mutual fund screener', desc='Filter funds by category, risk, rating', group='Mutual funds', k='fund screener filter amc')
-reg('/mutual-fund/scheme-comparison', 'mf-scheme-comparison.html', mf_compare, label='Compare mutual funds', desc='Scheme comparison side by side', group='Mutual funds', k='compare scheme comparison')
+# moved to pages_screeners.py (rebuilt): reg('/mutual-fund/screener', 'mf-screener.html', mf_screener, label='Mutual fund screener', desc='Filter funds by category, risk, rating', group='Mutual funds', k='fund screener filter amc')
+# moved to pages_screeners.py (rebuilt): reg('/mutual-fund/scheme-comparison', 'mf-scheme-comparison.html', mf_compare, label='Compare mutual funds', desc='Scheme comparison side by side', group='Mutual funds', k='compare scheme comparison')
 reg('/mutual-fund/nfo', 'mf-nfo.html', nfo, label='NFO list', desc='Open, upcoming and closed new fund offers', group='Mutual funds', k='nfo new fund offer')
 reg('/stock/stocks-list', 'stocks-list.html', lambda: az_page('stock', ''), label='Stocks A to Z', desc='Every listed stock by name', group='Stocks', k='stocks list a to z directory')
 reg('/etf/etf-list', 'etf-list.html', lambda: az_page('etf', ''), label='ETFs A to Z', desc='Every ETF by name', group='Stocks', k='etf list a to z directory')

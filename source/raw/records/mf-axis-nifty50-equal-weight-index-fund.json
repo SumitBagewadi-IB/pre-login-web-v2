@@ -1,60 +1,195 @@
 {
  "slug": "axis-nifty50-equal-weight-index-fund",
  "name": "Axis Nifty50 Equal Weight Index Fund",
- "category": "Mutual fund",
+ "category": "Large Cap",
  "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "rating": "Not Rated",
+ "nav_date": "2026-12-15",
+ "nav": "10.5",
+ "aum": "94.57 Cr",
+ "expense": "1.65",
+ "risk": "Very High",
  "returns": [
   {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 4.2,
+   "vs": -11.31,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Higher expense ratio (1.65%)",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF846KA1556",
+  "NAV": "₹10.5",
+  "NAV Date": "2026-12-15",
+  "AUM": "₹94.57 Cr",
+  "Expense Ratio": "1.65%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No"
+ },
+ "objective": "",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.25%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Nandik Mallik",
+  "bio": "Mr. Mallik holds B.Tech degree and has also done PGDM (IIM Calcutta) and MS- Finance (London Business School). Prior to joining the Axis MF, he was working with Avendus Capital Public Markets Alternate Strategies LLP, ICICI Prudential Asset Management Company Ltd, Edelweiss AMC, DC India Capital, Credit-Suisse (London), BNP Paribas (London), NM Rothschild (Mumbai) and Fair Isaac (Bangalore)."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "2.21",
+   "pct": "2.33"
+  },
+  {
+   "company": "BSE Ltd.",
+   "sector": "Services",
+   "value": "2.21",
+   "pct": "2.33"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "2.20",
+   "pct": "2.33"
+  },
+  {
+   "company": "Tata Consultancy Services Ltd.",
+   "sector": "Technology",
+   "value": "2.17",
+   "pct": "2.29"
+  },
+  {
+   "company": "Trent Ltd.",
+   "sector": "Services",
+   "value": "2.15",
+   "pct": "2.28"
+  },
+  {
+   "company": "Tech Mahindra Ltd.",
+   "sector": "Technology",
+   "value": "2.13",
+   "pct": "2.26"
+  },
+  {
+   "company": "Bharti Airtel Ltd.",
+   "sector": "Communication",
+   "value": "2.09",
+   "pct": "2.21"
+  },
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "2.07",
+   "pct": "2.18"
+  },
+  {
+   "company": "State Bank of India",
+   "sector": "Financial",
+   "value": "2.06",
+   "pct": "2.18"
+  },
+  {
+   "company": "Infosys Ltd.",
+   "sector": "Technology",
+   "value": "2.06",
+   "pct": "2.18"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Axis Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.03%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "Axis Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "23.87%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Axis Silver FoF",
+   "cat": "Commodities Silver",
+   "r3": "23.19%",
+   "rating": "4 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Axis Nifty50 Equal Weight Index Fund?",
+   "The latest Net Asset Value (NAV) of Axis Nifty50 Equal Weight Index Fund is ₹10.5 as of 2026-12-15."
+  ],
+  [
+   "Which category does Axis Nifty50 Equal Weight Index Fund belong to?",
+   "Axis Nifty50 Equal Weight Index Fund is classified as a Large Cap fund."
+  ],
+  [
+   "Which fund house manages Axis Nifty50 Equal Weight Index Fund?",
+   "Axis Nifty50 Equal Weight Index Fund is managed by Axis Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Axis Nifty50 Equal Weight Index Fund?",
+   "The Assets Under Management (AUM) of Axis Nifty50 Equal Weight Index Fund is ₹94.57 Cr."
+  ],
+  [
+   "What is the expense ratio of Axis Nifty50 Equal Weight Index Fund?",
+   "The expense ratio of Axis Nifty50 Equal Weight Index Fund is 1.65%."
+  ],
+  [
+   "Who is the fund manager of Axis Nifty50 Equal Weight Index Fund?",
+   "Axis Nifty50 Equal Weight Index Fund is managed by Nandik Mallik."
+  ],
+  [
+   "What is the minimum SIP amount for Axis Nifty50 Equal Weight Index Fund?",
+   "The minimum SIP investment for Axis Nifty50 Equal Weight Index Fund is ₹100."
+  ],
+  [
+   "What is the exit load for Axis Nifty50 Equal Weight Index Fund?",
+   "The exit load for Axis Nifty50 Equal Weight Index Fund is 0.25%."
+  ],
+  [
+   "What is the risk level of Axis Nifty50 Equal Weight Index Fund?",
+   "As per the SEBI Riskometer, Axis Nifty50 Equal Weight Index Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Axis Nifty50 Equal Weight Index Fund?",
+   "Axis Nifty50 Equal Weight Index Fund has delivered 0% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-15."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

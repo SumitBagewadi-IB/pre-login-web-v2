@@ -1,60 +1,213 @@
 {
  "slug": "sbi-nifty-smallcap-250-index-fund",
- "name": "Sbi Nifty Smallcap 250 Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "SBI Nifty Smallcap 250 Index Fund",
+ "category": "Small Cap",
+ "rank": "38",
+ "rating": "3/5",
+ "nav_date": "2026-12-16",
+ "nav": "19.14",
+ "aum": "2,023 Cr",
+ "expense": "0.88",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 9.36,
+   "vs": -3.4,
+   "rank": "37"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 8.5,
+   "vs": -1.95,
+   "rank": "26"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 16.69,
+   "vs": 0.34,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "1Y category rank outside top 15 (#37)",
+  "Overall rank #38 in category"
+ ],
+ "details": {
+  "ISIN": "INF200KA13P9",
+  "NAV": "₹19.14",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹2,023 Cr",
+  "Expense Ratio": "0.88%",
+  "Risk": "Very High",
+  "Rating": "3 / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1987-06-29"
+ },
+ "objective": "The scheme is seeks to provide returns that closely correspond to the total returns of the securities as represented by the underlying index, subject to tracking error.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.25%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Viral Chhadva",
+  "bio": "Mr. Chhadva has done MFM (Finance) and CFA Prior to joining SBI Mutual Fund, he has worked with India Infoline Ltd. and ICICI Securities"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Multi Commodity Exchange Of India Ltd.",
+   "sector": "Services",
+   "value": "46.42",
+   "pct": "3.26"
+  },
+  {
+   "company": "Multi Commodity Exchange Of India Ltd.",
+   "sector": "Services",
+   "value": "42.70",
+   "pct": "2.83"
+  },
+  {
+   "company": "Laurus Labs Ltd.",
+   "sector": "Healthcare",
+   "value": "31.13",
+   "pct": "2.19"
+  },
+  {
+   "company": "Sona BLW Precision Forgings Ltd.",
+   "sector": "Automobile",
+   "value": "32.64",
+   "pct": "1.82"
+  },
+  {
+   "company": "Navin Fluorine International Ltd.",
+   "sector": "Chemicals",
+   "value": "30.21",
+   "pct": "1.69"
+  },
+  {
+   "company": "Ather Energy Ltd.",
+   "sector": "Automobile",
+   "value": "30.04",
+   "pct": "1.68"
+  },
+  {
+   "company": "Blue Star Ltd.",
+   "sector": "Consumer Discretionary",
+   "value": "17.62",
+   "pct": "1.62"
+  },
+  {
+   "company": "Karur Vysya Bank Ltd.",
+   "sector": "Financial",
+   "value": "26.24",
+   "pct": "1.47"
+  },
+  {
+   "company": "Welspun Corp Ltd.",
+   "sector": "Metals & Mining",
+   "value": "24.01",
+   "pct": "1.34"
+  },
+  {
+   "company": "360 One Wam Ltd.",
+   "sector": "Financial",
+   "value": "13.75",
+   "pct": "1.27"
+  }
+ ],
+ "similar": [
+  {
+   "name": "SBI Healthcare Opportunities Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "25.3%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "SBI Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.37%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "SBI Children's Fund - Investment Plan",
+   "cat": "Equity Flexi Cap",
+   "r3": "17.55%",
+   "rating": "5 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of SBI Nifty Smallcap 250 Index Fund?",
+   "The latest Net Asset Value (NAV) of SBI Nifty Smallcap 250 Index Fund is ₹19.14 as of 2026-12-16."
+  ],
+  [
+   "Which category does SBI Nifty Smallcap 250 Index Fund belong to?",
+   "SBI Nifty Smallcap 250 Index Fund is classified as a Small Cap fund."
+  ],
+  [
+   "Which fund house manages SBI Nifty Smallcap 250 Index Fund?",
+   "SBI Nifty Smallcap 250 Index Fund is managed by SBI Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of SBI Nifty Smallcap 250 Index Fund?",
+   "The Assets Under Management (AUM) of SBI Nifty Smallcap 250 Index Fund is ₹2,023 Cr."
+  ],
+  [
+   "What is the expense ratio of SBI Nifty Smallcap 250 Index Fund?",
+   "The expense ratio of SBI Nifty Smallcap 250 Index Fund is 0.88%."
+  ],
+  [
+   "Who is the fund manager of SBI Nifty Smallcap 250 Index Fund?",
+   "SBI Nifty Smallcap 250 Index Fund is managed by Viral Chhadva."
+  ],
+  [
+   "What is the minimum SIP amount for SBI Nifty Smallcap 250 Index Fund?",
+   "The minimum SIP investment for SBI Nifty Smallcap 250 Index Fund is ₹500."
+  ],
+  [
+   "What is the exit load for SBI Nifty Smallcap 250 Index Fund?",
+   "The exit load for SBI Nifty Smallcap 250 Index Fund is 0.25%."
+  ],
+  [
+   "What is the risk level of SBI Nifty Smallcap 250 Index Fund?",
+   "As per the SEBI Riskometer, SBI Nifty Smallcap 250 Index Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of SBI Nifty Smallcap 250 Index Fund?",
+   "SBI Nifty Smallcap 250 Index Fund has delivered 9.36% (1Y), 8.5% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was SBI Nifty Smallcap 250 Index Fund launched?",
+   "SBI Nifty Smallcap 250 Index Fund was launched on 1987-06-29."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

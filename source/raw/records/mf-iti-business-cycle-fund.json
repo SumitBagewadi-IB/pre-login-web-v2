@@ -1,60 +1,195 @@
 {
  "slug": "iti-business-cycle-fund",
- "name": "Iti Business Cycle Fund",
- "category": "Mutual fund",
+ "name": "ITI Business Cycle Fund",
+ "category": "Thematic-Business Cycle",
  "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "10.67",
+ "aum": "122.14 Cr",
+ "expense": "3.38",
+ "risk": "Very High",
  "returns": [
   {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.66,
+   "vs": -5.51,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Higher expense ratio (3.38%)",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF00XX01DJ5",
+  "NAV": "₹10.67",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹122.14 Cr",
+  "Expense Ratio": "3.38%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No"
+ },
+ "objective": "",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.50%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Alok Ranjan",
+  "bio": "Mr. Ranjan has done MBA (Finance), BSc Physics (Honors) Prior to joining ITI Mutual Fund,he was associated with IDBI Asset Management Limited, Shriram Asset Management Ltd. as Fund Manager (Equity), Way2wealth Securities Ltd. as Head of Research and Advisory and First Global Ltd. as Vice President- Research."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "6.77",
+   "pct": "5.54"
+  },
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "4.77",
+   "pct": "3.91"
+  },
+  {
+   "company": "Bharti Airtel Ltd.",
+   "sector": "Communication",
+   "value": "4.60",
+   "pct": "3.77"
+  },
+  {
+   "company": "Axis Bank Ltd.",
+   "sector": "Financial",
+   "value": "3.51",
+   "pct": "2.87"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "3.50",
+   "pct": "2.86"
+  },
+  {
+   "company": "Mahindra & Mahindra Ltd.",
+   "sector": "Automobile",
+   "value": "2.66",
+   "pct": "2.86"
+  },
+  {
+   "company": "Eternal Ltd.",
+   "sector": "Services",
+   "value": "3.04",
+   "pct": "2.49"
+  },
+  {
+   "company": "Bharat Electronics Ltd.",
+   "sector": "Capital Goods",
+   "value": "2.24",
+   "pct": "2.18"
+  },
+  {
+   "company": "Reliance Industries Ltd.",
+   "sector": "Energy",
+   "value": "2.62",
+   "pct": "2.14"
+  },
+  {
+   "company": "Bajaj Finance Ltd.",
+   "sector": "Financial",
+   "value": "2.33",
+   "pct": "1.91"
+  }
+ ],
+ "similar": [
+  {
+   "name": "ITI Pharma and Healthcare Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "19.1%",
+   "rating": "2 /5"
+  },
+  {
+   "name": "ITI Small Cap Fund",
+   "cat": "Equity Small Cap",
+   "r3": "16.78%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "ITI Flexi Cap Fund",
+   "cat": "Equity Flexi Cap",
+   "r3": "14.74%",
+   "rating": "5 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of ITI Business Cycle Fund?",
+   "The latest Net Asset Value (NAV) of ITI Business Cycle Fund is ₹10.67 as of 2026-12-16."
+  ],
+  [
+   "Which category does ITI Business Cycle Fund belong to?",
+   "ITI Business Cycle Fund is classified as a Thematic-Business Cycle fund."
+  ],
+  [
+   "Which fund house manages ITI Business Cycle Fund?",
+   "ITI Business Cycle Fund is managed by ITI Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of ITI Business Cycle Fund?",
+   "The Assets Under Management (AUM) of ITI Business Cycle Fund is ₹122.14 Cr."
+  ],
+  [
+   "What is the expense ratio of ITI Business Cycle Fund?",
+   "The expense ratio of ITI Business Cycle Fund is 3.38%."
+  ],
+  [
+   "Who is the fund manager of ITI Business Cycle Fund?",
+   "ITI Business Cycle Fund is managed by Alok Ranjan."
+  ],
+  [
+   "What is the minimum SIP amount for ITI Business Cycle Fund?",
+   "The minimum SIP investment for ITI Business Cycle Fund is ₹500."
+  ],
+  [
+   "What is the exit load for ITI Business Cycle Fund?",
+   "The exit load for ITI Business Cycle Fund is 0.5%."
+  ],
+  [
+   "What is the risk level of ITI Business Cycle Fund?",
+   "As per the SEBI Riskometer, ITI Business Cycle Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of ITI Business Cycle Fund?",
+   "ITI Business Cycle Fund has delivered 0% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

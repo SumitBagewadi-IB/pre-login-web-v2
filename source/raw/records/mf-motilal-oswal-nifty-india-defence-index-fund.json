@@ -1,60 +1,207 @@
 {
  "slug": "motilal-oswal-nifty-india-defence-index-fund",
  "name": "Motilal Oswal Nifty India Defence Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Thematic-Other",
+ "rank": "7",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-15",
+ "nav": "12.61",
+ "aum": "5,671.18 Cr",
+ "expense": "1.14",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 29.94,
+   "vs": 21.43,
+   "rank": "7"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 9.76,
+   "vs": -4.96,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Decent 1Y category rank (#7)",
+  "Overall top-10 rank in category (#7)"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF247L01CV7",
+  "NAV": "₹12.61",
+  "NAV Date": "2026-12-15",
+  "AUM": "₹5,671.18 Cr",
+  "Expense Ratio": "1.14%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹500",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2009-12-29"
+ },
+ "objective": "The scheme seeks to provide returns that, before expenses, correspond to the total returns of the securities as represented by Nifty India Defence Total Return Index, subject to tracking error.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Dishant Mehta",
+  "bio": "Bachelors of Science (B.SC) Mr. Dishant Mehta has more than 11 years of experience and expertise in Financial markets across different segment -Equities, Derivatives, Commodities and Currencies"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Hindustan Aeronautics Ltd.",
+   "sector": "Capital Goods",
+   "value": "1234.54",
+   "pct": "21.77"
+  },
+  {
+   "company": "Bharat Electronics Ltd.",
+   "sector": "Capital Goods",
+   "value": "1172.36",
+   "pct": "20.67"
+  },
+  {
+   "company": "Bharat Forge Ltd.",
+   "sector": "Automobile",
+   "value": "701.55",
+   "pct": "12.37"
+  },
+  {
+   "company": "Solar Industries India Ltd.",
+   "sector": "Chemicals",
+   "value": "674.56",
+   "pct": "11.89"
+  },
+  {
+   "company": "Mazagon Dock Shipbuilders Ltd.",
+   "sector": "Capital Goods",
+   "value": "189.65",
+   "pct": "8.08"
+  },
+  {
+   "company": "Astra Microwave Products Ltd.",
+   "sector": "Communication",
+   "value": "203.15",
+   "pct": "3.58"
+  },
+  {
+   "company": "Mazagon Dock Shipbuilders Ltd.",
+   "sector": "Capital Goods",
+   "value": "202.01",
+   "pct": "3.56"
+  },
+  {
+   "company": "Data Patterns (India) Ltd.",
+   "sector": "Capital Goods",
+   "value": "179.72",
+   "pct": "3.17"
+  },
+  {
+   "company": "MTAR Technologies Ltd.",
+   "sector": "Capital Goods",
+   "value": "176.32",
+   "pct": "3.11"
+  },
+  {
+   "company": "BEML Ltd.",
+   "sector": "Capital Goods",
+   "value": "112.66",
+   "pct": "2.89"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Motilal Oswal Nasdaq 100 FOF",
+   "cat": "Equity International",
+   "r3": "28.43%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Motilal Oswal Nasdaq Q50 ETF",
+   "cat": "Equity International",
+   "r3": "23.92%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Motilal Oswal Gold and Silver Passive FoF",
+   "cat": "Commodities Gold & Silver",
+   "r3": "23.5%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Motilal Oswal Nifty India Defence Index Fund?",
+   "The latest Net Asset Value (NAV) of Motilal Oswal Nifty India Defence Index Fund is ₹12.61 as of 2026-12-15."
+  ],
+  [
+   "Which category does Motilal Oswal Nifty India Defence Index Fund belong to?",
+   "Motilal Oswal Nifty India Defence Index Fund is classified as a Thematic-Other fund."
+  ],
+  [
+   "Which fund house manages Motilal Oswal Nifty India Defence Index Fund?",
+   "Motilal Oswal Nifty India Defence Index Fund is managed by Motilal Oswal Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Motilal Oswal Nifty India Defence Index Fund?",
+   "The Assets Under Management (AUM) of Motilal Oswal Nifty India Defence Index Fund is ₹5,671.18 Cr."
+  ],
+  [
+   "What is the expense ratio of Motilal Oswal Nifty India Defence Index Fund?",
+   "The expense ratio of Motilal Oswal Nifty India Defence Index Fund is 1.14%."
+  ],
+  [
+   "Who is the fund manager of Motilal Oswal Nifty India Defence Index Fund?",
+   "Motilal Oswal Nifty India Defence Index Fund is managed by Dishant Mehta."
+  ],
+  [
+   "What is the minimum SIP amount for Motilal Oswal Nifty India Defence Index Fund?",
+   "The minimum SIP investment for Motilal Oswal Nifty India Defence Index Fund is ₹500."
+  ],
+  [
+   "What is the exit load for Motilal Oswal Nifty India Defence Index Fund?",
+   "The exit load for Motilal Oswal Nifty India Defence Index Fund is 1%."
+  ],
+  [
+   "What is the risk level of Motilal Oswal Nifty India Defence Index Fund?",
+   "As per the SEBI Riskometer, Motilal Oswal Nifty India Defence Index Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Motilal Oswal Nifty India Defence Index Fund?",
+   "Motilal Oswal Nifty India Defence Index Fund has delivered 29.94% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-15."
+  ],
+  [
+   "When was Motilal Oswal Nifty India Defence Index Fund launched?",
+   "Motilal Oswal Nifty India Defence Index Fund was launched on 2009-12-29."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

@@ -1,60 +1,203 @@
 {
  "slug": "franklin-india-ultra-short-term-fund",
  "name": "Franklin India Ultra Short Term Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Ultra Short Term",
+ "rank": "17",
+ "rating": "3/5",
+ "nav_date": "2026-12-16",
+ "nav": "11.58",
+ "aum": "332.36 Cr",
+ "expense": "0.71",
+ "risk": "Low To Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.96,
+   "vs": -0.11,
+   "rank": "17"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.58,
+   "vs": 0.08,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "1Y category rank outside top 15 (#17)",
+  "Overall rank #17 in category"
+ ],
+ "details": {
+  "ISIN": "INF090I01XJ8",
+  "NAV": "₹11.58",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹332.36 Cr",
+  "Expense Ratio": "0.71%",
+  "Risk": "Low To Moderate",
+  "Rating": "3 / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1996-02-19"
+ },
+ "objective": "The scheme seeks to to provide a combination of regular income and high liquidity by investing primarily in a mix of short term debt and money market instruments.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Rohan Maru",
+  "bio": "Mr. Maru is M.Com and MBA in Finance. Prior to joining Franklin India Mutual Fund, he has worked with ICICI Prudential Mutual Fund, Kotak Mahindra AMC as Fixed Income Dealer and Integreon Managed Solutions as a Research Associate."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "PNB Housing Finance Ltd. 8.43 14/03/2025",
+   "sector": "Financial",
+   "value": "26.19",
+   "pct": "11.66"
+  },
+  {
+   "company": "REC Ltd. 5.94 31/01/2026",
+   "sector": "Financial",
+   "value": "26.35",
+   "pct": "9.56"
+  },
+  {
+   "company": "Canara Bank 30/01/2026",
+   "sector": "Financial",
+   "value": "23.97",
+   "pct": "9.53"
+  },
+  {
+   "company": "HDFC Bank Ltd. 30/01/2026",
+   "sector": "Financial",
+   "value": "23.97",
+   "pct": "9.53"
+  },
+  {
+   "company": "Indian Railway Finance Corporation Ltd. 7.23 15/10/2026",
+   "sector": "Financial",
+   "value": "25.71",
+   "pct": "9.13"
+  },
+  {
+   "company": "HDFC Bank Ltd. 24/02/2027",
+   "sector": "Financial",
+   "value": "23.44",
+   "pct": "9.02"
+  },
+  {
+   "company": "Sundaram Finance Ltd. 6.99 28/05/2027",
+   "sector": "Financial",
+   "value": "25.31",
+   "pct": "8.99"
+  },
+  {
+   "company": "Canara Bank 18/03/2026",
+   "sector": "Financial",
+   "value": "24.93",
+   "pct": "8.81"
+  },
+  {
+   "company": "Punjab National Bank 20/03/2026",
+   "sector": "Financial",
+   "value": "24.92",
+   "pct": "8.81"
+  },
+  {
+   "company": "Bank Of Baroda 24/02/2026",
+   "sector": "Financial",
+   "value": "24.89",
+   "pct": "8.76"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Franklin Asian Equity Fund",
+   "cat": "Equity International",
+   "r3": "18.05%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Franklin India Opportunities Fund",
+   "cat": "Equity Thematic-Other",
+   "r3": "12.91%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Franklin U.S. Opportunities Equity Active FoF",
+   "cat": "Equity International",
+   "r3": "12.04%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Franklin India Ultra Short Term Fund?",
+   "The latest Net Asset Value (NAV) of Franklin India Ultra Short Term Fund is ₹11.58 as of 2026-12-16."
+  ],
+  [
+   "Which category does Franklin India Ultra Short Term Fund belong to?",
+   "Franklin India Ultra Short Term Fund is classified as a Ultra Short Term fund."
+  ],
+  [
+   "Which fund house manages Franklin India Ultra Short Term Fund?",
+   "Franklin India Ultra Short Term Fund is managed by Franklin Templeton Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Franklin India Ultra Short Term Fund?",
+   "The Assets Under Management (AUM) of Franklin India Ultra Short Term Fund is ₹332.36 Cr."
+  ],
+  [
+   "What is the expense ratio of Franklin India Ultra Short Term Fund?",
+   "The expense ratio of Franklin India Ultra Short Term Fund is 0.71%."
+  ],
+  [
+   "Who is the fund manager of Franklin India Ultra Short Term Fund?",
+   "Franklin India Ultra Short Term Fund is managed by Rohan Maru."
+  ],
+  [
+   "What is the minimum SIP amount for Franklin India Ultra Short Term Fund?",
+   "The minimum SIP investment for Franklin India Ultra Short Term Fund is ₹500."
+  ],
+  [
+   "What is the risk level of Franklin India Ultra Short Term Fund?",
+   "As per the SEBI Riskometer, Franklin India Ultra Short Term Fund carries a Low To Moderate risk level."
+  ],
+  [
+   "What are the historical returns of Franklin India Ultra Short Term Fund?",
+   "Franklin India Ultra Short Term Fund has delivered 5.96% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Franklin India Ultra Short Term Fund launched?",
+   "Franklin India Ultra Short Term Fund was launched on 1996-02-19."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

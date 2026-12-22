@@ -1,60 +1,214 @@
 {
  "slug": "bandhan-financial-services-fund",
  "name": "Bandhan Financial Services Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Sectoral-Banking & Financial Services",
+ "rank": "57",
+ "rating": "4/5",
+ "nav_date": "2026-12-16",
+ "nav": "15.63",
+ "aum": "2,023 Cr",
+ "expense": "2.43",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 2.88,
+   "vs": -5.74,
+   "rank": "58"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 10.07,
+   "vs": -1.47,
+   "rank": "25"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 14.09,
+   "vs": -4.82,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Higher expense ratio (2.43%)",
+  "1Y category rank outside top 15 (#58)",
+  "Overall rank #57 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF194KB1GE6",
+  "NAV": "₹15.63",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹2,023 Cr",
+  "Expense Ratio": "2.43%",
+  "Risk": "Very High",
+  "Rating": "4 / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1999-12-20"
+ },
+ "objective": "The Scheme seeks to generate long-term capital appreciation by investing predominantly in equity and equity related instruments of companies engaged in financial services",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.50%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Harshvardhan Agrawal",
+  "bio": "Mr. Agrawal has done BE, MBA and CFA Prior to joining Bandhan Mutual Fund, he has worked with Infina Finance Private Ltd, iAlpha Enterprises, Motilal Oswal Financial Services and Aranca India Pvt Ltd."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "181.10",
+   "pct": "15.45"
+  },
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "154.59",
+   "pct": "13.19"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "73.74",
+   "pct": "6.29"
+  },
+  {
+   "company": "Bajaj Finance Ltd.",
+   "sector": "Financial",
+   "value": "59.35",
+   "pct": "5.06"
+  },
+  {
+   "company": "Axis Bank Ltd.",
+   "sector": "Financial",
+   "value": "55.15",
+   "pct": "4.70"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "49.59",
+   "pct": "4.35"
+  },
+  {
+   "company": "State Bank of India",
+   "sector": "Financial",
+   "value": "50.00",
+   "pct": "4.26"
+  },
+  {
+   "company": "Bajaj Finance Ltd.",
+   "sector": "Financial",
+   "value": "39.00",
+   "pct": "3.75"
+  },
+  {
+   "company": "Cholamandalam Investment and Finance Company Ltd.",
+   "sector": "Financial",
+   "value": "36.90",
+   "pct": "3.15"
+  },
+  {
+   "company": "Shriram Finance Ltd",
+   "sector": "Financial",
+   "value": "26.03",
+   "pct": "2.72"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Bandhan Small Cap Fund",
+   "cat": "Equity Small Cap",
+   "r3": "16.48%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "Bandhan Transportation and Logistics Fund",
+   "cat": "Equity Sectoral-Auto & Transportation",
+   "r3": "15.28%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Bandhan US specific Equity Active FoF",
+   "cat": "Equity International",
+   "r3": "13.41%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Bandhan Financial Services Fund?",
+   "The latest Net Asset Value (NAV) of Bandhan Financial Services Fund is ₹15.63 as of 2026-12-16."
+  ],
+  [
+   "Which category does Bandhan Financial Services Fund belong to?",
+   "Bandhan Financial Services Fund is classified as a Sectoral-Banking & Financial Services fund."
+  ],
+  [
+   "Which fund house manages Bandhan Financial Services Fund?",
+   "Bandhan Financial Services Fund is managed by Bandhan Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Bandhan Financial Services Fund?",
+   "The Assets Under Management (AUM) of Bandhan Financial Services Fund is ₹2,023 Cr."
+  ],
+  [
+   "What is the expense ratio of Bandhan Financial Services Fund?",
+   "The expense ratio of Bandhan Financial Services Fund is 2.43%."
+  ],
+  [
+   "Who is the fund manager of Bandhan Financial Services Fund?",
+   "Bandhan Financial Services Fund is managed by Harshvardhan Agrawal."
+  ],
+  [
+   "What is the minimum SIP amount for Bandhan Financial Services Fund?",
+   "The minimum SIP investment for Bandhan Financial Services Fund is ₹100."
+  ],
+  [
+   "What is the exit load for Bandhan Financial Services Fund?",
+   "The exit load for Bandhan Financial Services Fund is 0.5%."
+  ],
+  [
+   "What is the risk level of Bandhan Financial Services Fund?",
+   "As per the SEBI Riskometer, Bandhan Financial Services Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Bandhan Financial Services Fund?",
+   "Bandhan Financial Services Fund has delivered 2.88% (1Y), 10.07% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Bandhan Financial Services Fund launched?",
+   "Bandhan Financial Services Fund was launched on 1999-12-20."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

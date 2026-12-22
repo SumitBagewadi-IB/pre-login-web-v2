@@ -1,60 +1,93 @@
 {
  "slug": "icici-prudential-fixed-maturity-plan-series-89-91-days-plan-g",
- "name": "Icici Prudential Fixed Maturity Plan Series 89 91 Days Plan G",
- "category": "Mutual fund",
+ "name": "ICICI Prudential Fixed Maturity Plan - Series 89 91 Days Plan G",
+ "category": "Fixed Maturity",
  "rank": "",
- "rating": "",
+ "rating": "Not Rated",
  "nav_date": "",
  "nav": "",
  "aum": "",
  "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
- "returns": [
-  {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  }
+ "risk": "Low To Moderate",
+ "returns": [],
+ "pros": [
+  "No lock-in period"
  ],
- "pros": [],
  "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "details": {
+  "ISIN": "INF109KC14V4",
+  "Risk": "Low To Moderate",
+  "Rating": "Not Rated / 5",
+  "Min Additional Inv.": "₹5000",
+  "SIP Allowed": "No",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1993-10-12"
+ },
+ "objective": "The Scheme seek to generate income by investing in a portfolio of fixed income securities/debt instruments maturing on or before the maturity of the Scheme.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "",
+  "bio": ""
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "ICICI Prudential Strategic Metal and Energy Equity FoF",
+   "cat": "Equity International",
+   "r3": "26.21%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "ICICI Prudential Gold ETF FoF",
+   "cat": "Commodities Gold",
+   "r3": "24.43%",
+   "rating": "2 /5"
+  },
+  {
+   "name": "ICICI Prudential Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.11%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "Which category does ICICI Prudential Fixed Maturity Plan - Series 89 91 Days Plan G belong to?",
+   "ICICI Prudential Fixed Maturity Plan - Series 89 91 Days Plan G is classified as a Fixed Maturity fund."
+  ],
+  [
+   "Which fund house manages ICICI Prudential Fixed Maturity Plan - Series 89 91 Days Plan G?",
+   "ICICI Prudential Fixed Maturity Plan - Series 89 91 Days Plan G is managed by ICICI Prudential Mutual Fund."
+  ],
+  [
+   "What is the risk level of ICICI Prudential Fixed Maturity Plan - Series 89 91 Days Plan G?",
+   "As per the SEBI Riskometer, ICICI Prudential Fixed Maturity Plan - Series 89 91 Days Plan G carries a Low To Moderate risk level."
+  ],
+  [
+   "When was ICICI Prudential Fixed Maturity Plan - Series 89 91 Days Plan G launched?",
+   "ICICI Prudential Fixed Maturity Plan - Series 89 91 Days Plan G was launched on 1993-10-12."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

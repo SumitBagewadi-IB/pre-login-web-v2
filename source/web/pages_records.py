@@ -2,6 +2,7 @@
 import glob, json, os, re
 from shell import *
 from pages_c import mf_scheme, ipo_detail, index_detail
+import pages_stock   # stock details template (replaces the bare stock_page below)
 
 HERE=os.path.dirname(os.path.abspath(__file__))
 REC=os.path.join(os.path.dirname(HERE),'raw','records')
@@ -48,7 +49,7 @@ def mf_wrapper(d):
         name=d.get('name',d.get('slug','Mutual fund').replace('-',' ').title()); slug=d.get('slug','mutual-fund')
         body=hero('mf-detail',name,f'Mutual fund scheme detail for {name}.',None,lead=False,crumbs=[('Home','/'),('Mutual funds','/mutual-fund'),(name,None)])
         body+=section('Scheme snapshot','<div class="ds-card"><p class="ds-p">The live NAV and scheme metrics could not be embedded reliably. Connect the mutual-fund record feed for NAV, returns, holdings and expense ratio.</p></div>')
-        body+=band('Start a SIP','Open a free account and invest in mutual funds.','Open free account',ONBOARD)
+        body+=band('Start a SIP','Open a free account and invest in mutual funds.',('Open free account',ONBOARD),('Download app',APP))
         return page('mf-'+slug,f'{name}: NAV, Returns & SIP | Indiabulls Securities',f'Mutual fund scheme detail for {name}.',body,'/mutual-fund')
 
 def index_wrapper(d):
@@ -57,7 +58,7 @@ def index_wrapper(d):
         name=d.get('name',d.get('slug','Index').replace('-',' ').title()); slug=d.get('slug','index')
         body=hero('index-detail',name,f'NSE index detail for {name}.',None,lead=False,crumbs=[('Home','/'),('Indices','/indices'),(name,None)])
         body+=section('Index level','<div class="ds-card"><p class="ds-p">Live index values were not embedded in this snapshot. Connect the index market-data feed for level, ranges and change.</p></div>')
-        body+=band('Invest in the index','Explore index funds and ETFs.','Explore ETFs','/etf')
+        body+=band('Invest in the index','Explore index funds and ETFs.',('Explore ETFs',L('/etf')),('Open free account',ONBOARD))
         return page('index-'+slug,f'{name}: Live Level & 52-Week Range | Indiabulls Securities',f'Index detail for {name}.',body,'/indices',robots='noindex, follow, max-image-preview:large')
 
 def ipo_wrapper(d):
@@ -66,7 +67,7 @@ def ipo_wrapper(d):
         name=d.get('compDetails',{}).get('compName',d.get('slug','IPO').replace('-',' ').title()); slug=d.get('slug','ipo')
         body=hero('ipo-detail',name+' IPO','IPO issue detail.',None,lead=False,crumbs=[('Home','/'),('IPO','/ipo'),(name+' IPO',None)])
         body+=section('IPO details','<div class="ds-card"><p class="ds-p">Price band, dates and allotment details could not be embedded reliably. Connect the IPO record feed or read the offer document.</p></div>')
-        body+=band('Apply for this IPO','Open a free Demat account and apply with UPI.','Open free account',ONBOARD)
+        body+=band('Apply for this IPO','Open a free Demat account and apply with UPI.',('Open free account',ONBOARD),('Download app',APP))
         return page('ipo-'+slug,f'{name} IPO: Price Band, Dates & Lot Size | Indiabulls Securities',f'IPO detail for {name}.',body,'/ipo')
 
 records=glob.glob(os.path.join(REC,'*.json'))
@@ -77,7 +78,7 @@ for f in records:
     if name.startswith('stock-'):
         slug=d.get('slug')
         if slug and slug not in ('stocks-list',) and not slug.startswith('stocks-list-'):
-            reg('/stock/'+slug,slug_file('stock',slug),lambda d=d:stock_page(d),label=None)
+            reg('/stock/'+slug,slug_file('stock',slug),lambda d=d:pages_stock.page_for(d),label=None)
     elif name.startswith('mf-'):
         slug=d.get('slug')
         if slug and slug != 'hdfc-aggressive-hybrid-fund':

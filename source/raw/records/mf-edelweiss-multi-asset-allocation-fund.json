@@ -1,60 +1,213 @@
 {
  "slug": "edelweiss-multi-asset-allocation-fund",
  "name": "Edelweiss Multi Asset Allocation Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Multi Asset Allocation",
+ "rank": "2",
+ "rating": "4/5",
+ "nav_date": "2026-12-16",
+ "nav": "12.68",
+ "aum": "2,023 Cr",
+ "expense": "1.14",
+ "risk": "Low",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.16,
+   "vs": 3.98,
+   "rank": "3"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.05,
+   "vs": -4.03,
+   "rank": "10"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.05,
+   "vs": -6.04,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Top-5 ranked in category for 1Y (#3)",
+  "Overall top-10 rank in category (#2)"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF754K01RO7",
+  "NAV": "₹12.68",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹2,023 Cr",
+  "Expense Ratio": "1.14%",
+  "Risk": "Low",
+  "Rating": "4 / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2008-04-30"
+ },
+ "objective": "The Scheme seeks to provide the investors an opportunity to invest in an actively managed portfolio of multiple asset classes.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.10%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "NA"
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Kedar Karnik",
+  "bio": "Mr. Karnik is a BE and has done his Masters in Management Studies from Jamnalal Bajaj Institute of Management Studies. Prior to joining Edelwiess Mutual Fund he was associated with DSP MF, Axis Asset Management. He has also worked with HSBC and CRISIL Ltd.."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Reliance Industries Ltd.",
+   "sector": "Energy",
+   "value": "143.94",
+   "pct": "4.89"
+  },
+  {
+   "company": "Steel Authority Of India Ltd.",
+   "sector": "Metals & Mining",
+   "value": "87.55",
+   "pct": "2.97"
+  },
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "84.05",
+   "pct": "2.86"
+  },
+  {
+   "company": "Vodafone Idea Ltd.",
+   "sector": "Communication",
+   "value": "78.29",
+   "pct": "2.66"
+  },
+  {
+   "company": "Sun Pharmaceutical Industries Ltd. 27/10/2031",
+   "sector": "Healthcare",
+   "value": "74.82",
+   "pct": "2.54"
+  },
+  {
+   "company": "HDB Financial Services Ltd. 8.33 06/08/2027",
+   "sector": "Financial",
+   "value": "74.66",
+   "pct": "2.54"
+  },
+  {
+   "company": "Axis Bank Ltd. 25/06/2026",
+   "sector": "Financial",
+   "value": "48.05",
+   "pct": "1.99"
+  },
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "55.91",
+   "pct": "1.90"
+  },
+  {
+   "company": "Tata Capital Ltd. 8.51 10/11/2028",
+   "sector": "Financial",
+   "value": "49.86",
+   "pct": "1.69"
+  },
+  {
+   "company": "REC Ltd. 7.99 01/12/2031",
+   "sector": "Financial",
+   "value": "49.80",
+   "pct": "1.69"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Edelweiss Gold and Silver ETF FoF",
+   "cat": "Commodities Gold & Silver",
+   "r3": "24.79%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "20.8%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Edelweiss Emerging Markets Opportunities Equity Offshore Fund",
+   "cat": "Equity International",
+   "r3": "17.92%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Edelweiss Multi Asset Allocation Fund?",
+   "The latest Net Asset Value (NAV) of Edelweiss Multi Asset Allocation Fund is ₹12.68 as of 2026-12-16."
+  ],
+  [
+   "Which category does Edelweiss Multi Asset Allocation Fund belong to?",
+   "Edelweiss Multi Asset Allocation Fund is classified as a Multi Asset Allocation fund."
+  ],
+  [
+   "Which fund house manages Edelweiss Multi Asset Allocation Fund?",
+   "Edelweiss Multi Asset Allocation Fund is managed by Edelweiss Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Edelweiss Multi Asset Allocation Fund?",
+   "The Assets Under Management (AUM) of Edelweiss Multi Asset Allocation Fund is ₹2,023 Cr."
+  ],
+  [
+   "What is the expense ratio of Edelweiss Multi Asset Allocation Fund?",
+   "The expense ratio of Edelweiss Multi Asset Allocation Fund is 1.14%."
+  ],
+  [
+   "Who is the fund manager of Edelweiss Multi Asset Allocation Fund?",
+   "Edelweiss Multi Asset Allocation Fund is managed by Kedar Karnik."
+  ],
+  [
+   "What is the minimum SIP amount for Edelweiss Multi Asset Allocation Fund?",
+   "The minimum SIP investment for Edelweiss Multi Asset Allocation Fund is ₹100."
+  ],
+  [
+   "What is the exit load for Edelweiss Multi Asset Allocation Fund?",
+   "The exit load for Edelweiss Multi Asset Allocation Fund is 0.1%."
+  ],
+  [
+   "What is the risk level of Edelweiss Multi Asset Allocation Fund?",
+   "As per the SEBI Riskometer, Edelweiss Multi Asset Allocation Fund carries a Low risk level."
+  ],
+  [
+   "What are the historical returns of Edelweiss Multi Asset Allocation Fund?",
+   "Edelweiss Multi Asset Allocation Fund has delivered 6.16% (1Y), 7.05% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Edelweiss Multi Asset Allocation Fund launched?",
+   "Edelweiss Multi Asset Allocation Fund was launched on 2008-04-30."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

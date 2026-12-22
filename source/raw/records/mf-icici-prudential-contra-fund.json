@@ -1,60 +1,189 @@
 {
  "slug": "icici-prudential-contra-fund",
- "name": "Icici Prudential Contra Fund",
- "category": "Mutual fund",
+ "name": "ICICI Prudential Contra Fund",
+ "category": "Value Oriented",
  "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "rating": "Not Rated",
+ "nav_date": "2026-12-14",
+ "nav": "10.64",
+ "aum": "1,955.51 Cr",
+ "expense": "3.56",
+ "risk": "Very High",
  "returns": [
   {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.0,
+   "vs": -10.07,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Higher expense ratio (3.56%)",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF109K1A658",
+  "NAV": "₹10.64",
+  "NAV Date": "2026-12-14",
+  "AUM": "₹1,955.51 Cr",
+  "Expense Ratio": "3.56%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No"
+ },
+ "objective": "",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Sankaran Naren",
+  "bio": "Mr. Naren is a B.Tech from IIT Chennai and MBA (Finance)from IIM Kolkata. Prior to joining ICICI Prudential AMC he has worked with Refco Sify Securities India Pvt. Ltd., HDFC Securities Ltd. and Yoha Securities."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "189.16",
+   "pct": "9.67"
+  },
+  {
+   "company": "Natco Pharma Ltd.",
+   "sector": "Healthcare",
+   "value": "107.38",
+   "pct": "5.49"
+  },
+  {
+   "company": "Avenue Supermarts Ltd.",
+   "sector": "Services",
+   "value": "83.56",
+   "pct": "4.27"
+  },
+  {
+   "company": "Medplus Health Services Ltd.",
+   "sector": "Healthcare",
+   "value": "77.30",
+   "pct": "3.95"
+  },
+  {
+   "company": "Bajaj Finserv Ltd.",
+   "sector": "Financial",
+   "value": "75.24",
+   "pct": "3.85"
+  },
+  {
+   "company": "Tata Motors Passenger Vehicles Ltd.",
+   "sector": "Automobile",
+   "value": "70.58",
+   "pct": "3.61"
+  },
+  {
+   "company": "Pidilite Industries Ltd.",
+   "sector": "Chemicals",
+   "value": "65.47",
+   "pct": "3.35"
+  },
+  {
+   "company": "Hyundai Motor India Ltd.",
+   "sector": "Automobile",
+   "value": "56.31",
+   "pct": "2.88"
+  },
+  {
+   "company": "Britannia Industries Ltd.",
+   "sector": "Consumer Staples",
+   "value": "53.18",
+   "pct": "2.72"
+  }
+ ],
+ "similar": [
+  {
+   "name": "ICICI Prudential Strategic Metal and Energy Equity FoF",
+   "cat": "Equity International",
+   "r3": "26.21%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "ICICI Prudential Gold ETF FoF",
+   "cat": "Commodities Gold",
+   "r3": "24.43%",
+   "rating": "2 /5"
+  },
+  {
+   "name": "ICICI Prudential Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.11%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of ICICI Prudential Contra Fund?",
+   "The latest Net Asset Value (NAV) of ICICI Prudential Contra Fund is ₹10.64 as of 2026-12-14."
+  ],
+  [
+   "Which category does ICICI Prudential Contra Fund belong to?",
+   "ICICI Prudential Contra Fund is classified as a Value Oriented fund."
+  ],
+  [
+   "Which fund house manages ICICI Prudential Contra Fund?",
+   "ICICI Prudential Contra Fund is managed by ICICI Prudential Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of ICICI Prudential Contra Fund?",
+   "The Assets Under Management (AUM) of ICICI Prudential Contra Fund is ₹1,955.51 Cr."
+  ],
+  [
+   "What is the expense ratio of ICICI Prudential Contra Fund?",
+   "The expense ratio of ICICI Prudential Contra Fund is 3.56%."
+  ],
+  [
+   "Who is the fund manager of ICICI Prudential Contra Fund?",
+   "ICICI Prudential Contra Fund is managed by Sankaran Naren."
+  ],
+  [
+   "What is the minimum SIP amount for ICICI Prudential Contra Fund?",
+   "The minimum SIP investment for ICICI Prudential Contra Fund is ₹100."
+  ],
+  [
+   "What is the exit load for ICICI Prudential Contra Fund?",
+   "The exit load for ICICI Prudential Contra Fund is 1%."
+  ],
+  [
+   "What is the risk level of ICICI Prudential Contra Fund?",
+   "As per the SEBI Riskometer, ICICI Prudential Contra Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of ICICI Prudential Contra Fund?",
+   "ICICI Prudential Contra Fund has delivered 0% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-14."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

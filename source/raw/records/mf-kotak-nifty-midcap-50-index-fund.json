@@ -1,60 +1,203 @@
 {
  "slug": "kotak-nifty-midcap-50-index-fund",
  "name": "Kotak Nifty Midcap 50 Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Mid Cap",
+ "rank": "24",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "10.87",
+ "aum": "90.49 Cr",
+ "expense": "1.04",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 4.22,
+   "vs": -1.63,
+   "rank": "28"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 3.65,
+   "vs": -13.59,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "1Y category rank outside top 15 (#28)",
+  "Overall rank #24 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF174KA1SO5",
+  "NAV": "₹10.87",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹90.49 Cr",
+  "Expense Ratio": "1.04%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1994-08-05"
+ },
+ "objective": "The scheme seeks to provide returns that, before expenses, corresponding to the total returns of the securities as represented by the underlying index, subject to tracking errors.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Jeetu Valechha Sonar",
+  "bio": "Mr. Sonar is a Post Graduate Diploma in Management in Finance management Prior to joining Kotak AMC Limited, he has worked as institutional dealer with Kotak Securities Ltd. and is part of Kotak Group since 2014."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "BSE Ltd.",
+   "sector": "Services",
+   "value": "4.90",
+   "pct": "5.66"
+  },
+  {
+   "company": "Max Healthcare Institute Ltd.",
+   "sector": "Healthcare",
+   "value": "2.77",
+   "pct": "4.85"
+  },
+  {
+   "company": "Multi Commodity Exchange Of India Ltd.",
+   "sector": "Services",
+   "value": "4.09",
+   "pct": "4.51"
+  },
+  {
+   "company": "Laurus Labs Ltd.",
+   "sector": "Healthcare",
+   "value": "3.91",
+   "pct": "4.33"
+  },
+  {
+   "company": "The Federal Bank Ltd.",
+   "sector": "Financial",
+   "value": "3.64",
+   "pct": "4.02"
+  },
+  {
+   "company": "One 97 Communications Ltd.",
+   "sector": "Services",
+   "value": "3.09",
+   "pct": "3.42"
+  },
+  {
+   "company": "The Indian Hotels Company Ltd.",
+   "sector": "Services",
+   "value": "3.07",
+   "pct": "3.39"
+  },
+  {
+   "company": "Persistent Systems Ltd.",
+   "sector": "Technology",
+   "value": "2.94",
+   "pct": "3.25"
+  },
+  {
+   "company": "Cummins India Ltd.",
+   "sector": "Capital Goods",
+   "value": "2.18",
+   "pct": "3.24"
+  },
+  {
+   "company": "Hero Motocorp Ltd.",
+   "sector": "Automobile",
+   "value": "2.91",
+   "pct": "3.21"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Kotak Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.17%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Kotak Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.1%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Kotak Silver ETF FoF",
+   "cat": "Commodities Silver",
+   "r3": "23.15%",
+   "rating": "3 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Kotak Nifty Midcap 50 Index Fund?",
+   "The latest Net Asset Value (NAV) of Kotak Nifty Midcap 50 Index Fund is ₹10.87 as of 2026-12-16."
+  ],
+  [
+   "Which category does Kotak Nifty Midcap 50 Index Fund belong to?",
+   "Kotak Nifty Midcap 50 Index Fund is classified as a Mid Cap fund."
+  ],
+  [
+   "Which fund house manages Kotak Nifty Midcap 50 Index Fund?",
+   "Kotak Nifty Midcap 50 Index Fund is managed by Kotak Mahindra Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Kotak Nifty Midcap 50 Index Fund?",
+   "The Assets Under Management (AUM) of Kotak Nifty Midcap 50 Index Fund is ₹90.49 Cr."
+  ],
+  [
+   "What is the expense ratio of Kotak Nifty Midcap 50 Index Fund?",
+   "The expense ratio of Kotak Nifty Midcap 50 Index Fund is 1.04%."
+  ],
+  [
+   "Who is the fund manager of Kotak Nifty Midcap 50 Index Fund?",
+   "Kotak Nifty Midcap 50 Index Fund is managed by Jeetu Valechha Sonar."
+  ],
+  [
+   "What is the minimum SIP amount for Kotak Nifty Midcap 50 Index Fund?",
+   "The minimum SIP investment for Kotak Nifty Midcap 50 Index Fund is ₹100."
+  ],
+  [
+   "What is the risk level of Kotak Nifty Midcap 50 Index Fund?",
+   "As per the SEBI Riskometer, Kotak Nifty Midcap 50 Index Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Kotak Nifty Midcap 50 Index Fund?",
+   "Kotak Nifty Midcap 50 Index Fund has delivered 4.22% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Kotak Nifty Midcap 50 Index Fund launched?",
+   "Kotak Nifty Midcap 50 Index Fund was launched on 1994-08-05."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

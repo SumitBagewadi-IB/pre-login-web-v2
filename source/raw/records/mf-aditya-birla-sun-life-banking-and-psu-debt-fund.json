@@ -1,60 +1,208 @@
 {
  "slug": "aditya-birla-sun-life-banking-and-psu-debt-fund",
- "name": "Aditya Birla Sun Life Banking And Psu Debt Fund",
- "category": "Mutual fund",
+ "name": "Aditya Birla Sun Life Banking and PSU Debt Fund - Retail Plan",
+ "category": "Banking and PSU Debt",
  "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
+ "rating": "Not Rated",
+ "nav_date": "2026-06-19",
+ "nav": "576.69",
+ "aum": "8,963.04 Cr",
  "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "risk": "Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 4.54,
+   "vs": 0.42,
+   "rank": null
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.82,
+   "vs": 0.45,
+   "rank": null
   },
   {
    "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.97,
+   "vs": 0.23,
+   "rank": null
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.51,
+   "vs": 0.45,
+   "rank": null
   }
  ],
- "pros": [],
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "Strong 3Y track record vs category",
+  "Above category avg 5Y returns",
+  "No lock-in period",
+  "Outperforms category avg since launch"
+ ],
  "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "details": {
+  "ISIN": "INF209K01LT4",
+  "NAV": "₹576.69",
+  "NAV Date": "2026-06-19",
+  "AUM": "₹8,963.04 Cr",
+  "Risk": "Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹1999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "No",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1994-12-23"
+ },
+ "objective": "The scheme seeks to generate reasonable returns by primarily investing in debt and money market securities that are issued by Banks, Public Sector undertakings (PSUs) and Public Financial Institutions (PFIs) in India.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Harshil Suvarnkar",
+  "bio": "Mr. Suvarnkar has doneB.Com, Masters in Management Studies (Finance) and Post Graduate Diploma in Securities Law. Prior to Joining Aditya Birla Sun Life MF, he has worked with Indiabulls Housing Finance Limited,"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Power Finance Corporation Ltd. 7.77 15/07/2026",
+   "sector": "Financial",
+   "value": "300.62",
+   "pct": "3.35"
+  },
+  {
+   "company": "HDFC Bank Ltd. 22/01/2027",
+   "sector": "Financial",
+   "value": "233.96",
+   "pct": "2.61"
+  },
+  {
+   "company": "Indian Railway Finance Corporation Ltd. 6.58 30/05/2030",
+   "sector": "Financial",
+   "value": "197.07",
+   "pct": "2.20"
+  },
+  {
+   "company": "REC Ltd. 7.56 31/08/2027",
+   "sector": "Financial",
+   "value": "190.69",
+   "pct": "2.13"
+  },
+  {
+   "company": "HDFC Bank Ltd. 27/07/2032",
+   "sector": "Financial",
+   "value": "184.62",
+   "pct": "2.06"
+  },
+  {
+   "company": "Bajaj Finance Ltd. 7.82 31/01/2034",
+   "sector": "Financial",
+   "value": "165.19",
+   "pct": "1.84"
+  },
+  {
+   "company": "State Bank of India 7.42 29/08/2039",
+   "sector": "Financial",
+   "value": "161.26",
+   "pct": "1.80"
+  },
+  {
+   "company": "Indian Railway Finance Corporation Ltd. 6.78 30/04/2030",
+   "sector": "Financial",
+   "value": "161.20",
+   "pct": "1.80"
+  },
+  {
+   "company": "State Bank of India 5.83 26/10/2030",
+   "sector": "Financial",
+   "value": "154.23",
+   "pct": "1.72"
+  },
+  {
+   "company": "Power Finance Corporation Ltd. 7.6 13/04/2029",
+   "sector": "Financial",
+   "value": "151.80",
+   "pct": "1.69"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Aditya Birla Sun Life Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.21%",
+   "rating": "2 /5"
+  },
+  {
+   "name": "Aditya Birla Sun Life Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.2%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Aditya Birla Sun Life Nifty Healthcare ETF",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "22.83%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Aditya Birla Sun Life Banking and PSU Debt Fund - Retail Plan?",
+   "The latest Net Asset Value (NAV) of Aditya Birla Sun Life Banking and PSU Debt Fund - Retail Plan is ₹576.69 as of 2026-06-19."
+  ],
+  [
+   "Which category does Aditya Birla Sun Life Banking and PSU Debt Fund - Retail Plan belong to?",
+   "Aditya Birla Sun Life Banking and PSU Debt Fund - Retail Plan is classified as a Banking and PSU Debt fund."
+  ],
+  [
+   "Which fund house manages Aditya Birla Sun Life Banking and PSU Debt Fund - Retail Plan?",
+   "Aditya Birla Sun Life Banking and PSU Debt Fund - Retail Plan is managed by Aditya Birla Sun Life Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Aditya Birla Sun Life Banking and PSU Debt Fund - Retail Plan?",
+   "The Assets Under Management (AUM) of Aditya Birla Sun Life Banking and PSU Debt Fund - Retail Plan is ₹8,963.04 Cr."
+  ],
+  [
+   "Who is the fund manager of Aditya Birla Sun Life Banking and PSU Debt Fund - Retail Plan?",
+   "Aditya Birla Sun Life Banking and PSU Debt Fund - Retail Plan is managed by Harshil Suvarnkar."
+  ],
+  [
+   "What is the minimum SIP amount for Aditya Birla Sun Life Banking and PSU Debt Fund - Retail Plan?",
+   "The minimum SIP investment for Aditya Birla Sun Life Banking and PSU Debt Fund - Retail Plan is ₹100."
+  ],
+  [
+   "What is the risk level of Aditya Birla Sun Life Banking and PSU Debt Fund - Retail Plan?",
+   "As per the SEBI Riskometer, Aditya Birla Sun Life Banking and PSU Debt Fund - Retail Plan carries a Moderate risk level."
+  ],
+  [
+   "What are the historical returns of Aditya Birla Sun Life Banking and PSU Debt Fund - Retail Plan?",
+   "Aditya Birla Sun Life Banking and PSU Debt Fund - Retail Plan has delivered 4.54% (1Y), 6.82% (3Y) and 5.97% (5Y) annualised returns as of 2026-06-19."
+  ],
+  [
+   "When was Aditya Birla Sun Life Banking and PSU Debt Fund - Retail Plan launched?",
+   "Aditya Birla Sun Life Banking and PSU Debt Fund - Retail Plan was launched on 1994-12-23."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

@@ -1,60 +1,149 @@
 {
  "slug": "mirae-asset-long-term-fund",
  "name": "Mirae Asset Long Term Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Long Term",
+ "rank": "10",
+ "rating": "3/5",
+ "nav_date": "2026-12-16",
+ "nav": "10.47",
+ "aum": "22.54 Cr",
+ "expense": "0.78",
+ "risk": "Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 2.1,
+   "vs": -0.76,
+   "rank": "11"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 2.31,
+   "vs": -5.86,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period",
+  "Decent 1Y category rank (#11)",
+  "Overall top-10 rank in category (#10)"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF769K01MZ2",
+  "NAV": "₹10.47",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹22.54 Cr",
+  "Expense Ratio": "0.78%",
+  "Risk": "Moderate",
+  "Rating": "3 / 5",
+  "Min SIP Amount": "₹99",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2007-11-30"
+ },
+ "objective": "The scheme seeks to generate returns through an actively managed diversified portfolio of debt and money market instruments such that the Macaulay duration of the portfolio is greater than 7 years",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Kruti Chheta",
+  "bio": "Ms. Chheta has done BAF (Finance and Accounts) and MBA (Finance). Prior to joining Mirae Asset Mutual Fund, she has worked with A K Capital Services Ltd., Shriram Wealth Advisors Ltd. and Birla wealth management."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Power Finance Corporation Ltd. 7.62 15/07/2033",
+   "sector": "Financial",
+   "value": "0.98",
+   "pct": "4.34"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Mirae Asset NYSE FANG+ ETF FoF",
+   "cat": "Equity International",
+   "r3": "49.7%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Mirae Asset S&P 500 Top 50 ETF FoF",
+   "cat": "Equity International",
+   "r3": "36.46%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Mirae Asset Global X Artificial Intelligence & Technology ETF FoF",
+   "cat": "Equity International",
+   "r3": "25.21%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Mirae Asset Long Term Fund?",
+   "The latest Net Asset Value (NAV) of Mirae Asset Long Term Fund is ₹10.47 as of 2026-12-16."
+  ],
+  [
+   "Which category does Mirae Asset Long Term Fund belong to?",
+   "Mirae Asset Long Term Fund is classified as a Long Term fund."
+  ],
+  [
+   "Which fund house manages Mirae Asset Long Term Fund?",
+   "Mirae Asset Long Term Fund is managed by Mirae Asset Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Mirae Asset Long Term Fund?",
+   "The Assets Under Management (AUM) of Mirae Asset Long Term Fund is ₹22.54 Cr."
+  ],
+  [
+   "What is the expense ratio of Mirae Asset Long Term Fund?",
+   "The expense ratio of Mirae Asset Long Term Fund is 0.78%."
+  ],
+  [
+   "Who is the fund manager of Mirae Asset Long Term Fund?",
+   "Mirae Asset Long Term Fund is managed by Kruti Chheta."
+  ],
+  [
+   "What is the minimum SIP amount for Mirae Asset Long Term Fund?",
+   "The minimum SIP investment for Mirae Asset Long Term Fund is ₹99."
+  ],
+  [
+   "What is the risk level of Mirae Asset Long Term Fund?",
+   "As per the SEBI Riskometer, Mirae Asset Long Term Fund carries a Moderate risk level."
+  ],
+  [
+   "What are the historical returns of Mirae Asset Long Term Fund?",
+   "Mirae Asset Long Term Fund has delivered 2.1% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Mirae Asset Long Term Fund launched?",
+   "Mirae Asset Long Term Fund was launched on 2007-11-30."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

@@ -1,60 +1,201 @@
 {
  "slug": "sbi-nifty200-momentum-30-index-fund",
- "name": "Sbi Nifty200 Momentum 30 Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "SBI Nifty200 Momentum 30 Index Fund",
+ "category": "Thematic-Factor-based",
+ "rank": "78",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "9.55",
+ "aum": "119.21 Cr",
+ "expense": "1.12",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": -3.41,
+   "vs": -5.92,
+   "rank": "79"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": -3.16,
+   "vs": -14.13,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "1Y category rank outside top 15 (#79)",
+  "Overall rank #78 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF200KB1845",
+  "NAV": "₹9.55",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹119.21 Cr",
+  "Expense Ratio": "1.12%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1987-06-29"
+ },
+ "objective": "The scheme seeks to provide returns that correspond to the total returns of the securities as represented by the underlying index, subject to tracking error.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.25%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Viral Chhadva",
+  "bio": "Mr. Chhadva has done MFM (Finance) and CFA Prior to joining SBI Mutual Fund, he has worked with India Infoline Ltd. and ICICI Securities"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Laurus Labs Ltd.",
+   "sector": "Healthcare",
+   "value": "9.69",
+   "pct": "8.13"
+  },
+  {
+   "company": "Multi Commodity Exchange Of India Ltd.",
+   "sector": "Services",
+   "value": "8.56",
+   "pct": "7.18"
+  },
+  {
+   "company": "BSE Ltd.",
+   "sector": "Services",
+   "value": "6.18",
+   "pct": "5.18"
+  },
+  {
+   "company": "Bajaj Finserv Ltd.",
+   "sector": "Financial",
+   "value": "5.82",
+   "pct": "5.06"
+  },
+  {
+   "company": "State Bank of India",
+   "sector": "Financial",
+   "value": "6.30",
+   "pct": "5.03"
+  },
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "5.69",
+   "pct": "4.95"
+  },
+  {
+   "company": "Eicher Motors Ltd.",
+   "sector": "Automobile",
+   "value": "6.19",
+   "pct": "4.94"
+  },
+  {
+   "company": "Bharat Electronics Ltd.",
+   "sector": "Capital Goods",
+   "value": "5.67",
+   "pct": "4.93"
+  },
+  {
+   "company": "HDFC Life Insurance Co Ltd.",
+   "sector": "Insurance",
+   "value": "5.44",
+   "pct": "4.73"
+  }
+ ],
+ "similar": [
+  {
+   "name": "SBI Healthcare Opportunities Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "25.3%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "SBI Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.37%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "SBI Children's Fund - Investment Plan",
+   "cat": "Equity Flexi Cap",
+   "r3": "17.55%",
+   "rating": "5 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of SBI Nifty200 Momentum 30 Index Fund?",
+   "The latest Net Asset Value (NAV) of SBI Nifty200 Momentum 30 Index Fund is ₹9.55 as of 2026-12-16."
+  ],
+  [
+   "Which category does SBI Nifty200 Momentum 30 Index Fund belong to?",
+   "SBI Nifty200 Momentum 30 Index Fund is classified as a Thematic-Factor-based fund."
+  ],
+  [
+   "Which fund house manages SBI Nifty200 Momentum 30 Index Fund?",
+   "SBI Nifty200 Momentum 30 Index Fund is managed by SBI Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of SBI Nifty200 Momentum 30 Index Fund?",
+   "The Assets Under Management (AUM) of SBI Nifty200 Momentum 30 Index Fund is ₹119.21 Cr."
+  ],
+  [
+   "What is the expense ratio of SBI Nifty200 Momentum 30 Index Fund?",
+   "The expense ratio of SBI Nifty200 Momentum 30 Index Fund is 1.12%."
+  ],
+  [
+   "Who is the fund manager of SBI Nifty200 Momentum 30 Index Fund?",
+   "SBI Nifty200 Momentum 30 Index Fund is managed by Viral Chhadva."
+  ],
+  [
+   "What is the minimum SIP amount for SBI Nifty200 Momentum 30 Index Fund?",
+   "The minimum SIP investment for SBI Nifty200 Momentum 30 Index Fund is ₹500."
+  ],
+  [
+   "What is the exit load for SBI Nifty200 Momentum 30 Index Fund?",
+   "The exit load for SBI Nifty200 Momentum 30 Index Fund is 0.25%."
+  ],
+  [
+   "What is the risk level of SBI Nifty200 Momentum 30 Index Fund?",
+   "As per the SEBI Riskometer, SBI Nifty200 Momentum 30 Index Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of SBI Nifty200 Momentum 30 Index Fund?",
+   "SBI Nifty200 Momentum 30 Index Fund has delivered -3.41% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was SBI Nifty200 Momentum 30 Index Fund launched?",
+   "SBI Nifty200 Momentum 30 Index Fund was launched on 1987-06-29."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

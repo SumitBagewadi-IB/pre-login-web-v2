@@ -12,20 +12,27 @@ PAGES = {'index.html': pages_a.home, 'pricing.html': pages_a.pricing, 'calculato
          'mf-hdfc-aggressive-hybrid-fund.html': pages_c.mf_scheme, 'ipo-lalbaba-engineering-ltd.html': pages_c.ipo_detail, 'index-nifty-50.html': pages_c.index_detail}
 for r in shell.REG.values(): PAGES[r['file']] = r['fn']
 total = 0
-for name, fn in PAGES.items():
-    h = fn()
-    open(f'{OUT}/{name}', 'w', encoding='utf-8').write(h); total += len(h)
-print(len(PAGES), 'pages,', round(total / 1024), 'KB')
+if '--assets' not in sys.argv:   # --assets: refresh CSS, JS and search data only (quick loop while working on those)
+    for name, fn in PAGES.items():
+        h = fn()
+        open(f'{OUT}/{name}', 'w', encoding='utf-8').write(h); total += len(h)
+    print(len(PAGES), 'pages,', round(total / 1024), 'KB')
 # CSS: the canonical design system, then one partial per module (source/web/css/*.css)
 css = open(os.path.join(HERE, '..', '..', 'design-system', 'design-system.css'), encoding='utf-8').read()
 for f in sorted(glob.glob(os.path.join(HERE, 'css', '*.css'))):
     css += f'\n/* ---- {os.path.basename(f)} ---- */\n' + open(f, encoding='utf-8').read()
 open(OUT + '/assets/design-system.css', 'w', encoding='utf-8').write(css)
 shutil.copy(os.path.join(HERE, 'site.js'), OUT + '/assets/site.js')
+for hook in boot.HOOKS: hook(OUT + '/assets')   # data files written by page modules
 for f in glob.glob(os.path.join(HERE, 'js', '*.js')): shutil.copy(f, OUT + '/assets/' + os.path.basename(f))
 idx = menu.search_index(shell.L, shell.SITE, data)
 have = {i['u'] for i in idx}
 for p, r in shell.REG.items():
     if r['label'] and shell.L(p) not in have: idx.append(dict(t=r['label'], s=r['desc'], u=shell.L(p), g=r['group'], k=r['k']))
+import searchdata
+idx = searchdata.extra_items(idx, shell.L, shell)
+searchdata.tag_items(idx, shell.LOCAL, shell.SITE)
+n_stocks, n_funds = searchdata.write_datasets(OUT + '/assets', shell.LOCAL, shell.SITE)
+print('search datasets:', n_stocks, 'stocks,', n_funds, 'funds (loaded on demand)')
 open(OUT + '/assets/search-index.js', 'w', encoding='utf-8').write('window.IB_INDEX=' + json.dumps(idx, ensure_ascii=False, separators=(',', ':')) + ';')
 print('search index:', len(idx), 'entries; written to', OUT)

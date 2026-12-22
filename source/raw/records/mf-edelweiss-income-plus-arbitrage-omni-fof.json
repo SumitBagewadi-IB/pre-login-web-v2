@@ -1,60 +1,143 @@
 {
  "slug": "edelweiss-income-plus-arbitrage-omni-fof",
- "name": "Edelweiss Income Plus Arbitrage Omni Fof",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "Edelweiss Income Plus Arbitrage Omni FoF",
+ "category": "Income plus Arbitrage",
+ "rank": "6",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-15",
+ "nav": "10.73",
+ "aum": "112.08 Cr",
+ "expense": "0.29",
+ "risk": "Low To Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.23,
+   "vs": 0.21,
+   "rank": "6"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.15,
+   "vs": -1.02,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Low expense ratio (0.29%)",
+  "Decent 1Y category rank (#6)",
+  "Overall top-10 rank in category (#6)"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF754K01VJ9",
+  "NAV": "₹10.73",
+  "NAV Date": "2026-12-15",
+  "AUM": "₹112.08 Cr",
+  "Expense Ratio": "0.29%",
+  "Risk": "Low To Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2008-04-30"
+ },
+ "objective": "The scheme seek to generate long-term capital appreciation by investing in units of actively and passively managed debt oriented mutual fund schemes and actively managed arbitrage mutual fund schemes.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Dhawal Dalal",
+  "bio": "Mr. Dalal is a B.E and MBA. Prior to joining Edelweiss AMC he has worked with DSP Mutual Fund, Merrill Lynch Asset Management, Private Client Group and MLAM."
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "Edelweiss Gold and Silver ETF FoF",
+   "cat": "Commodities Gold & Silver",
+   "r3": "24.79%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "20.8%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Edelweiss Emerging Markets Opportunities Equity Offshore Fund",
+   "cat": "Equity International",
+   "r3": "17.92%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Edelweiss Income Plus Arbitrage Omni FoF?",
+   "The latest Net Asset Value (NAV) of Edelweiss Income Plus Arbitrage Omni FoF is ₹10.73 as of 2026-12-15."
+  ],
+  [
+   "Which category does Edelweiss Income Plus Arbitrage Omni FoF belong to?",
+   "Edelweiss Income Plus Arbitrage Omni FoF is classified as a Income plus Arbitrage fund."
+  ],
+  [
+   "Which fund house manages Edelweiss Income Plus Arbitrage Omni FoF?",
+   "Edelweiss Income Plus Arbitrage Omni FoF is managed by Edelweiss Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Edelweiss Income Plus Arbitrage Omni FoF?",
+   "The Assets Under Management (AUM) of Edelweiss Income Plus Arbitrage Omni FoF is ₹112.08 Cr."
+  ],
+  [
+   "What is the expense ratio of Edelweiss Income Plus Arbitrage Omni FoF?",
+   "The expense ratio of Edelweiss Income Plus Arbitrage Omni FoF is 0.29%."
+  ],
+  [
+   "Who is the fund manager of Edelweiss Income Plus Arbitrage Omni FoF?",
+   "Edelweiss Income Plus Arbitrage Omni FoF is managed by Dhawal Dalal."
+  ],
+  [
+   "What is the minimum SIP amount for Edelweiss Income Plus Arbitrage Omni FoF?",
+   "The minimum SIP investment for Edelweiss Income Plus Arbitrage Omni FoF is ₹100."
+  ],
+  [
+   "What is the risk level of Edelweiss Income Plus Arbitrage Omni FoF?",
+   "As per the SEBI Riskometer, Edelweiss Income Plus Arbitrage Omni FoF carries a Low To Moderate risk level."
+  ],
+  [
+   "What are the historical returns of Edelweiss Income Plus Arbitrage Omni FoF?",
+   "Edelweiss Income Plus Arbitrage Omni FoF has delivered 5.23% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-15."
+  ],
+  [
+   "When was Edelweiss Income Plus Arbitrage Omni FoF launched?",
+   "Edelweiss Income Plus Arbitrage Omni FoF was launched on 2008-04-30."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

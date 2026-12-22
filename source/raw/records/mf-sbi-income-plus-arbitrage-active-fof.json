@@ -1,60 +1,143 @@
 {
  "slug": "sbi-income-plus-arbitrage-active-fof",
- "name": "Sbi Income Plus Arbitrage Active Fof",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "SBI Income Plus Arbitrage Active FoF",
+ "category": "Income plus Arbitrage",
+ "rank": "4",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "10.86",
+ "aum": "1,796.92 Cr",
+ "expense": "0.21",
+ "risk": "Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.19,
+   "vs": 0.17,
+   "rank": "4"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.23,
+   "vs": -0.94,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Low expense ratio (0.21%)",
+  "Top-5 ranked in category for 1Y (#4)",
+  "Overall top-10 rank in category (#4)"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF200KB1720",
+  "NAV": "₹10.86",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹1,796.92 Cr",
+  "Expense Ratio": "0.21%",
+  "Risk": "Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1987-06-29"
+ },
+ "objective": "The scheme seeks to generate regular income and capital appreciation by investing in a mix of units of actively managed debt oriented schemes and actively managed Arbitrage mutual fund schemes.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Ardhendu Bhattacharya",
+  "bio": "Mr. Bhattacharya is a MBA (Marketing) and Bachelor of Engineering. Prior to joining SBI Mutual Fund, he has worked with ICICI Bank and Citibank."
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "SBI Healthcare Opportunities Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "25.3%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "SBI Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.37%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "SBI Children's Fund - Investment Plan",
+   "cat": "Equity Flexi Cap",
+   "r3": "17.55%",
+   "rating": "5 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of SBI Income Plus Arbitrage Active FoF?",
+   "The latest Net Asset Value (NAV) of SBI Income Plus Arbitrage Active FoF is ₹10.86 as of 2026-12-16."
+  ],
+  [
+   "Which category does SBI Income Plus Arbitrage Active FoF belong to?",
+   "SBI Income Plus Arbitrage Active FoF is classified as a Income plus Arbitrage fund."
+  ],
+  [
+   "Which fund house manages SBI Income Plus Arbitrage Active FoF?",
+   "SBI Income Plus Arbitrage Active FoF is managed by SBI Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of SBI Income Plus Arbitrage Active FoF?",
+   "The Assets Under Management (AUM) of SBI Income Plus Arbitrage Active FoF is ₹1,796.92 Cr."
+  ],
+  [
+   "What is the expense ratio of SBI Income Plus Arbitrage Active FoF?",
+   "The expense ratio of SBI Income Plus Arbitrage Active FoF is 0.21%."
+  ],
+  [
+   "Who is the fund manager of SBI Income Plus Arbitrage Active FoF?",
+   "SBI Income Plus Arbitrage Active FoF is managed by Ardhendu Bhattacharya."
+  ],
+  [
+   "What is the minimum SIP amount for SBI Income Plus Arbitrage Active FoF?",
+   "The minimum SIP investment for SBI Income Plus Arbitrage Active FoF is ₹500."
+  ],
+  [
+   "What is the risk level of SBI Income Plus Arbitrage Active FoF?",
+   "As per the SEBI Riskometer, SBI Income Plus Arbitrage Active FoF carries a Moderate risk level."
+  ],
+  [
+   "What are the historical returns of SBI Income Plus Arbitrage Active FoF?",
+   "SBI Income Plus Arbitrage Active FoF has delivered 5.19% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was SBI Income Plus Arbitrage Active FoF launched?",
+   "SBI Income Plus Arbitrage Active FoF was launched on 1987-06-29."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

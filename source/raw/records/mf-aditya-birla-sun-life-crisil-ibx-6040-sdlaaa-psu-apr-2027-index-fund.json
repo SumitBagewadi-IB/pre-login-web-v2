@@ -1,60 +1,214 @@
 {
  "slug": "aditya-birla-sun-life-crisil-ibx-6040-sdlaaa-psu-apr-2027-index-fund",
- "name": "Aditya Birla Sun Life Crisil Ibx 6040 Sdlaaa Psu Apr 2027 Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "Aditya Birla Sun Life CRISIL IBX 60:40 SDL+AAA PSU-Apr 2027 Index Fund",
+ "category": "Target Maturity",
+ "rank": "6",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "13.26",
+ "aum": "1,338.49 Cr",
+ "expense": "0.38",
+ "risk": "Low",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.81,
+   "vs": 1.15,
+   "rank": "7"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.13,
+   "vs": 0.31,
+   "rank": "11"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.17,
+   "vs": -0.49,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "Strong 3Y track record vs category",
+  "No lock-in period",
+  "Low expense ratio (0.38%)",
+  "Decent 1Y category rank (#7)",
+  "Overall top-10 rank in category (#6)"
+ ],
+ "cons": [
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF209KB17H6",
+  "NAV": "₹13.26",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹1,338.49 Cr",
+  "Expense Ratio": "0.38%",
+  "Risk": "Low",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹500",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1994-12-23"
+ },
+ "objective": "The scheme seeks to generate returns corresponding to the total returns of the securities as represented by the CRISIL IBX 60:40 SDL + AAA PSU Index - April 2027 before expenses, subject to tracking errors.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.50%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Mohit Sharma",
+  "bio": "Mr. Sharma is B Tech (IIT - Madras) and PGDCM (IIM Calcutta). Prior to joining Aditya Birla Sun Life AMC, he ran his own healthcare-tech business (June 2012 - May 2015). he has also worked as an Interest Rates Trader in Standard Chartered Bank (May 2007 - June 2011) and ICICI Bank Ltd (June 2006 - April 2007). He started his career in the Equity Research in Irevna Ltd (June 2005 - June 2006)."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "REC Ltd. 7.64 30/04/2027",
+   "sector": "Financial",
+   "value": "80.18",
+   "pct": "5.99"
+  },
+  {
+   "company": "REC Ltd. 7.95 12/03/2027",
+   "sector": "Financial",
+   "value": "59.95",
+   "pct": "4.48"
+  },
+  {
+   "company": "Power Finance Corporation Ltd. 7.23 05/01/2027",
+   "sector": "Financial",
+   "value": "49.95",
+   "pct": "3.73"
+  },
+  {
+   "company": "Power Finance Corporation Ltd. 7.64 25/08/2026",
+   "sector": "Financial",
+   "value": "50.03",
+   "pct": "3.68"
+  },
+  {
+   "company": "Power Finance Corporation Ltd. 7.13 15/07/2026",
+   "sector": "Financial",
+   "value": "49.90",
+   "pct": "3.42"
+  },
+  {
+   "company": "Power Finance Corporation Ltd. 7.7 15/09/2026",
+   "sector": "Financial",
+   "value": "40.07",
+   "pct": "2.94"
+  },
+  {
+   "company": "REC Ltd. 7.71 26/02/2027",
+   "sector": "Financial",
+   "value": "34.96",
+   "pct": "2.61"
+  },
+  {
+   "company": "Indian Railway Finance Corporation Ltd. 7.83 21/03/2027",
+   "sector": "Financial",
+   "value": "29.99",
+   "pct": "2.24"
+  },
+  {
+   "company": "Power Finance Corporation Ltd. 7.75 22/03/2027",
+   "sector": "Financial",
+   "value": "29.98",
+   "pct": "2.24"
+  },
+  {
+   "company": "Power Finance Corporation Ltd. 6.09 27/08/2026",
+   "sector": "Financial",
+   "value": "24.99",
+   "pct": "1.89"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Aditya Birla Sun Life Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.21%",
+   "rating": "2 /5"
+  },
+  {
+   "name": "Aditya Birla Sun Life Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.2%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Aditya Birla Sun Life Nifty Healthcare ETF",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "22.83%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Aditya Birla Sun Life CRISIL IBX 60:40 SDL+AAA PSU-Apr 2027 Index Fund?",
+   "The latest Net Asset Value (NAV) of Aditya Birla Sun Life CRISIL IBX 60:40 SDL+AAA PSU-Apr 2027 Index Fund is ₹13.26 as of 2026-12-16."
+  ],
+  [
+   "Which category does Aditya Birla Sun Life CRISIL IBX 60:40 SDL+AAA PSU-Apr 2027 Index Fund belong to?",
+   "Aditya Birla Sun Life CRISIL IBX 60:40 SDL+AAA PSU-Apr 2027 Index Fund is classified as a Target Maturity fund."
+  ],
+  [
+   "Which fund house manages Aditya Birla Sun Life CRISIL IBX 60:40 SDL+AAA PSU-Apr 2027 Index Fund?",
+   "Aditya Birla Sun Life CRISIL IBX 60:40 SDL+AAA PSU-Apr 2027 Index Fund is managed by Aditya Birla Sun Life Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Aditya Birla Sun Life CRISIL IBX 60:40 SDL+AAA PSU-Apr 2027 Index Fund?",
+   "The Assets Under Management (AUM) of Aditya Birla Sun Life CRISIL IBX 60:40 SDL+AAA PSU-Apr 2027 Index Fund is ₹1,338.49 Cr."
+  ],
+  [
+   "What is the expense ratio of Aditya Birla Sun Life CRISIL IBX 60:40 SDL+AAA PSU-Apr 2027 Index Fund?",
+   "The expense ratio of Aditya Birla Sun Life CRISIL IBX 60:40 SDL+AAA PSU-Apr 2027 Index Fund is 0.38%."
+  ],
+  [
+   "Who is the fund manager of Aditya Birla Sun Life CRISIL IBX 60:40 SDL+AAA PSU-Apr 2027 Index Fund?",
+   "Aditya Birla Sun Life CRISIL IBX 60:40 SDL+AAA PSU-Apr 2027 Index Fund is managed by Mohit Sharma."
+  ],
+  [
+   "What is the minimum SIP amount for Aditya Birla Sun Life CRISIL IBX 60:40 SDL+AAA PSU-Apr 2027 Index Fund?",
+   "The minimum SIP investment for Aditya Birla Sun Life CRISIL IBX 60:40 SDL+AAA PSU-Apr 2027 Index Fund is ₹500."
+  ],
+  [
+   "What is the exit load for Aditya Birla Sun Life CRISIL IBX 60:40 SDL+AAA PSU-Apr 2027 Index Fund?",
+   "The exit load for Aditya Birla Sun Life CRISIL IBX 60:40 SDL+AAA PSU-Apr 2027 Index Fund is 0.5%."
+  ],
+  [
+   "What is the risk level of Aditya Birla Sun Life CRISIL IBX 60:40 SDL+AAA PSU-Apr 2027 Index Fund?",
+   "As per the SEBI Riskometer, Aditya Birla Sun Life CRISIL IBX 60:40 SDL+AAA PSU-Apr 2027 Index Fund carries a Low risk level."
+  ],
+  [
+   "What are the historical returns of Aditya Birla Sun Life CRISIL IBX 60:40 SDL+AAA PSU-Apr 2027 Index Fund?",
+   "Aditya Birla Sun Life CRISIL IBX 60:40 SDL+AAA PSU-Apr 2027 Index Fund has delivered 5.81% (1Y), 7.13% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Aditya Birla Sun Life CRISIL IBX 60:40 SDL+AAA PSU-Apr 2027 Index Fund launched?",
+   "Aditya Birla Sun Life CRISIL IBX 60:40 SDL+AAA PSU-Apr 2027 Index Fund was launched on 1994-12-23."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

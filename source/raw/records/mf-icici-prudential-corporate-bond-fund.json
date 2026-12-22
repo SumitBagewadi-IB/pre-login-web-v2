@@ -1,60 +1,105 @@
 {
  "slug": "icici-prudential-corporate-bond-fund",
- "name": "Icici Prudential Corporate Bond Fund",
- "category": "Mutual fund",
+ "name": "ICICI Prudential Corporate Bond Fund - Retail Plan",
+ "category": "Corporate Bond",
  "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
+ "rating": "Not Rated",
+ "nav_date": "2020-04-24",
+ "nav": "22.79",
  "aum": "",
  "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
- "returns": [
-  {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  }
+ "risk": "Moderate",
+ "returns": [],
+ "pros": [
+  "No lock-in period"
  ],
- "pros": [],
  "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "details": {
+  "ISIN": "INF109K01CE7",
+  "NAV": "₹22.79",
+  "NAV Date": "2020-04-24",
+  "Risk": "Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹1000",
+  "Max SIP Amount": "₹1999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "No",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1993-10-12"
+ },
+ "objective": "The scheme seeks to generate income through investing predominantly in AA+ and above rated corporate bonds while maintaining the optimum balance of yield, safety and liquidity.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "",
+  "bio": ""
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "ICICI Prudential Strategic Metal and Energy Equity FoF",
+   "cat": "Equity International",
+   "r3": "26.21%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "ICICI Prudential Gold ETF FoF",
+   "cat": "Commodities Gold",
+   "r3": "24.43%",
+   "rating": "2 /5"
+  },
+  {
+   "name": "ICICI Prudential Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.11%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of ICICI Prudential Corporate Bond Fund - Retail Plan?",
+   "The latest Net Asset Value (NAV) of ICICI Prudential Corporate Bond Fund - Retail Plan is ₹22.79 as of 2020-04-24."
+  ],
+  [
+   "Which category does ICICI Prudential Corporate Bond Fund - Retail Plan belong to?",
+   "ICICI Prudential Corporate Bond Fund - Retail Plan is classified as a Corporate Bond fund."
+  ],
+  [
+   "Which fund house manages ICICI Prudential Corporate Bond Fund - Retail Plan?",
+   "ICICI Prudential Corporate Bond Fund - Retail Plan is managed by ICICI Prudential Mutual Fund."
+  ],
+  [
+   "What is the minimum SIP amount for ICICI Prudential Corporate Bond Fund - Retail Plan?",
+   "The minimum SIP investment for ICICI Prudential Corporate Bond Fund - Retail Plan is ₹1,000."
+  ],
+  [
+   "What is the risk level of ICICI Prudential Corporate Bond Fund - Retail Plan?",
+   "As per the SEBI Riskometer, ICICI Prudential Corporate Bond Fund - Retail Plan carries a Moderate risk level."
+  ],
+  [
+   "When was ICICI Prudential Corporate Bond Fund - Retail Plan launched?",
+   "ICICI Prudential Corporate Bond Fund - Retail Plan was launched on 1993-10-12."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

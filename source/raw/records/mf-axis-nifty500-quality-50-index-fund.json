@@ -1,60 +1,201 @@
 {
  "slug": "axis-nifty500-quality-50-index-fund",
  "name": "Axis Nifty500 Quality 50 Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Thematic-Factor-based",
+ "rank": "34",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "9.9",
+ "aum": "81.07 Cr",
+ "expense": "1.17",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 1.99,
+   "vs": -0.52,
+   "rank": "38"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": -0.83,
+   "vs": -11.8,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "1Y category rank outside top 15 (#38)",
+  "Overall rank #34 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF846KA1192",
+  "NAV": "₹9.9",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹81.07 Cr",
+  "Expense Ratio": "1.17%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2009-09-04"
+ },
+ "objective": "The schemes seeks to provide returns before expenses that correspond to the Nifty500 Quality 50 TRI subject to tracking error.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.25%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Rohit Gautam",
+  "bio": "B.Tech. from IIT Bombay, PGDM from IIM Ahmedabad Prior to joining the Axis MF, he was associated with IndiaFirst Life Insurance, Shriram AMC, Greater Pacific Capital."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Tata Consultancy Services Ltd.",
+   "sector": "Technology",
+   "value": "5.04",
+   "pct": "6.22"
+  },
+  {
+   "company": "Infosys Ltd.",
+   "sector": "Technology",
+   "value": "4.58",
+   "pct": "5.65"
+  },
+  {
+   "company": "BSE Ltd.",
+   "sector": "Services",
+   "value": "3.85",
+   "pct": "4.74"
+  },
+  {
+   "company": "Bharat Electronics Ltd.",
+   "sector": "Capital Goods",
+   "value": "3.47",
+   "pct": "4.28"
+  },
+  {
+   "company": "Adani Power Ltd.",
+   "sector": "Energy",
+   "value": "3.08",
+   "pct": "3.94"
+  },
+  {
+   "company": "Bajaj Auto Ltd.",
+   "sector": "Automobile",
+   "value": "2.95",
+   "pct": "3.63"
+  },
+  {
+   "company": "Britannia Industries Ltd.",
+   "sector": "Consumer Staples",
+   "value": "2.86",
+   "pct": "3.53"
+  },
+  {
+   "company": "Dixon Technologies (India) Ltd.",
+   "sector": "Capital Goods",
+   "value": "2.75",
+   "pct": "3.40"
+  },
+  {
+   "company": "Bharat Petroleum Corporation Ltd.",
+   "sector": "Energy",
+   "value": "2.62",
+   "pct": "3.35"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Axis Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.03%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "Axis Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "23.87%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Axis Silver FoF",
+   "cat": "Commodities Silver",
+   "r3": "23.19%",
+   "rating": "4 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Axis Nifty500 Quality 50 Index Fund?",
+   "The latest Net Asset Value (NAV) of Axis Nifty500 Quality 50 Index Fund is ₹9.9 as of 2026-12-16."
+  ],
+  [
+   "Which category does Axis Nifty500 Quality 50 Index Fund belong to?",
+   "Axis Nifty500 Quality 50 Index Fund is classified as a Thematic-Factor-based fund."
+  ],
+  [
+   "Which fund house manages Axis Nifty500 Quality 50 Index Fund?",
+   "Axis Nifty500 Quality 50 Index Fund is managed by Axis Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Axis Nifty500 Quality 50 Index Fund?",
+   "The Assets Under Management (AUM) of Axis Nifty500 Quality 50 Index Fund is ₹81.07 Cr."
+  ],
+  [
+   "What is the expense ratio of Axis Nifty500 Quality 50 Index Fund?",
+   "The expense ratio of Axis Nifty500 Quality 50 Index Fund is 1.17%."
+  ],
+  [
+   "Who is the fund manager of Axis Nifty500 Quality 50 Index Fund?",
+   "Axis Nifty500 Quality 50 Index Fund is managed by Rohit Gautam."
+  ],
+  [
+   "What is the minimum SIP amount for Axis Nifty500 Quality 50 Index Fund?",
+   "The minimum SIP investment for Axis Nifty500 Quality 50 Index Fund is ₹100."
+  ],
+  [
+   "What is the exit load for Axis Nifty500 Quality 50 Index Fund?",
+   "The exit load for Axis Nifty500 Quality 50 Index Fund is 0.25%."
+  ],
+  [
+   "What is the risk level of Axis Nifty500 Quality 50 Index Fund?",
+   "As per the SEBI Riskometer, Axis Nifty500 Quality 50 Index Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Axis Nifty500 Quality 50 Index Fund?",
+   "Axis Nifty500 Quality 50 Index Fund has delivered 1.99% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Axis Nifty500 Quality 50 Index Fund launched?",
+   "Axis Nifty500 Quality 50 Index Fund was launched on 2009-09-04."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

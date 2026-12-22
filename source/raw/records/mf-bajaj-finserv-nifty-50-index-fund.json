@@ -1,60 +1,203 @@
 {
  "slug": "bajaj-finserv-nifty-50-index-fund",
  "name": "Bajaj Finserv Nifty 50 Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Large Cap",
+ "rank": "150",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "10.38",
+ "aum": "40.28 Cr",
+ "expense": "1.09",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": -0.89,
+   "vs": -3.84,
+   "rank": "154"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 2.36,
+   "vs": -13.15,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "1Y category rank outside top 15 (#154)",
+  "Overall rank #150 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF0QA701AY1",
+  "NAV": "₹10.38",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹40.28 Cr",
+  "Expense Ratio": "1.09%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2021-10-18"
+ },
+ "objective": "The scheme seeks to invest in companies whose securities are included in the Nifty 50 Index and subject to tracking errors, to endeavor to achieve the returns of the Nifty 50 Index. This would be done by investing in all the stocks comprising Nifty 50 in approximately the same weightage that they represent in Nifty 50. The Scheme will not seek to outperform the Nifty 50 or to underperform it. The objective is that the performance of the NAV of the Scheme should track the performance of the Nifty 50 over the same period.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Ilesh Savla",
+  "bio": "Mr. Savla has done B.Com and MBA, Finance Prior to joining Bajaj Finserv Mutual Fund, he has worked with Reliance Nippon Life Insurance, Equirus Securities and Maybank KimEng Securities, SBI Capital Markets, Emkay Global Financial Services Ltd, Citi and ENAM"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "4.46",
+   "pct": "11.08"
+  },
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "4.02",
+   "pct": "9.99"
+  },
+  {
+   "company": "Reliance Industries Ltd.",
+   "sector": "Energy",
+   "value": "3.08",
+   "pct": "7.65"
+  },
+  {
+   "company": "Bharti Airtel Ltd.",
+   "sector": "Communication",
+   "value": "2.17",
+   "pct": "5.40"
+  },
+  {
+   "company": "Larsen & Toubro Ltd.",
+   "sector": "Construction",
+   "value": "1.64",
+   "pct": "4.07"
+  },
+  {
+   "company": "State Bank of India",
+   "sector": "Financial",
+   "value": "1.60",
+   "pct": "3.98"
+  },
+  {
+   "company": "Infosys Ltd.",
+   "sector": "Technology",
+   "value": "1.39",
+   "pct": "3.46"
+  },
+  {
+   "company": "Axis Bank Ltd.",
+   "sector": "Financial",
+   "value": "1.33",
+   "pct": "3.31"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "1.25",
+   "pct": "3.12"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "0.75",
+   "pct": "2.71"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Bajaj Finserv Flexi Cap Fund",
+   "cat": "Equity Flexi Cap",
+   "r3": "14.51%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "Bajaj Finserv Liquid Fund",
+   "cat": "Debt Liquid",
+   "r3": "6.72%",
+   "rating": "2 /5"
+  },
+  {
+   "name": "Bajaj Finserv Money Market Fund",
+   "cat": "Debt Money Market",
+   "r3": "6.64%",
+   "rating": "1 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Bajaj Finserv Nifty 50 Index Fund?",
+   "The latest Net Asset Value (NAV) of Bajaj Finserv Nifty 50 Index Fund is ₹10.38 as of 2026-12-16."
+  ],
+  [
+   "Which category does Bajaj Finserv Nifty 50 Index Fund belong to?",
+   "Bajaj Finserv Nifty 50 Index Fund is classified as a Large Cap fund."
+  ],
+  [
+   "Which fund house manages Bajaj Finserv Nifty 50 Index Fund?",
+   "Bajaj Finserv Nifty 50 Index Fund is managed by Bajaj Finserv Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Bajaj Finserv Nifty 50 Index Fund?",
+   "The Assets Under Management (AUM) of Bajaj Finserv Nifty 50 Index Fund is ₹40.28 Cr."
+  ],
+  [
+   "What is the expense ratio of Bajaj Finserv Nifty 50 Index Fund?",
+   "The expense ratio of Bajaj Finserv Nifty 50 Index Fund is 1.09%."
+  ],
+  [
+   "Who is the fund manager of Bajaj Finserv Nifty 50 Index Fund?",
+   "Bajaj Finserv Nifty 50 Index Fund is managed by Ilesh Savla."
+  ],
+  [
+   "What is the minimum SIP amount for Bajaj Finserv Nifty 50 Index Fund?",
+   "The minimum SIP investment for Bajaj Finserv Nifty 50 Index Fund is ₹500."
+  ],
+  [
+   "What is the risk level of Bajaj Finserv Nifty 50 Index Fund?",
+   "As per the SEBI Riskometer, Bajaj Finserv Nifty 50 Index Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Bajaj Finserv Nifty 50 Index Fund?",
+   "Bajaj Finserv Nifty 50 Index Fund has delivered -0.89% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Bajaj Finserv Nifty 50 Index Fund launched?",
+   "Bajaj Finserv Nifty 50 Index Fund was launched on 2021-10-18."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

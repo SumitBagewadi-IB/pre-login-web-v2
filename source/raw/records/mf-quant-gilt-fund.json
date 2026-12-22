@@ -1,60 +1,149 @@
 {
  "slug": "quant-gilt-fund",
  "name": "Quant Gilt Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Gilt",
+ "rank": "27",
+ "rating": "3/5",
+ "nav_date": "2026-12-16",
+ "nav": "12.16",
+ "aum": "72.56 Cr",
+ "expense": "1.51",
+ "risk": "Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 2.46,
+   "vs": -1.04,
+   "rank": "28"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 4.63,
+   "vs": -1.01,
+   "rank": "26"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.02,
+   "vs": -2.12,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Higher expense ratio (1.51%)",
+  "1Y category rank outside top 15 (#28)",
+  "Overall rank #27 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF966L01BI1",
+  "NAV": "₹12.16",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹72.56 Cr",
+  "Expense Ratio": "1.51%",
+  "Risk": "Moderate",
+  "Rating": "3 / 5",
+  "Min SIP Amount": "₹1000",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1996-04-15"
+ },
+ "objective": "The scheme seeks to generate returns through investments in sovereign securities issued by the Central Government and/or State Government. However, there can be no assurance that the investment objective of the Scheme will be realized.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Haroonvardhan Sirohi",
+  "bio": "B.Com (Honours) - Jindal School of Banking & Finance. Haroonvardhan has been working at quant Mutual Fund as a Trainee with the Investment Department assisting Fund Managers with research/ operations for the past seven months."
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "Quant Multi Asset Allocation Fund",
+   "cat": "Hybrid Multi Asset Allocation",
+   "r3": "14.29%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "Quant BFSI Fund",
+   "cat": "Equity Sectoral-Banking & Financial Services",
+   "r3": "11.33%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "Quant ESG Integration Strategy Fund",
+   "cat": "Equity Thematic-ESG",
+   "r3": "11.29%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Quant Gilt Fund?",
+   "The latest Net Asset Value (NAV) of Quant Gilt Fund is ₹12.16 as of 2026-12-16."
+  ],
+  [
+   "Which category does Quant Gilt Fund belong to?",
+   "Quant Gilt Fund is classified as a Gilt fund."
+  ],
+  [
+   "Which fund house manages Quant Gilt Fund?",
+   "Quant Gilt Fund is managed by Quant Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Quant Gilt Fund?",
+   "The Assets Under Management (AUM) of Quant Gilt Fund is ₹72.56 Cr."
+  ],
+  [
+   "What is the expense ratio of Quant Gilt Fund?",
+   "The expense ratio of Quant Gilt Fund is 1.51%."
+  ],
+  [
+   "Who is the fund manager of Quant Gilt Fund?",
+   "Quant Gilt Fund is managed by Haroonvardhan Sirohi."
+  ],
+  [
+   "What is the minimum SIP amount for Quant Gilt Fund?",
+   "The minimum SIP investment for Quant Gilt Fund is ₹1,000."
+  ],
+  [
+   "What is the risk level of Quant Gilt Fund?",
+   "As per the SEBI Riskometer, Quant Gilt Fund carries a Moderate risk level."
+  ],
+  [
+   "What are the historical returns of Quant Gilt Fund?",
+   "Quant Gilt Fund has delivered 2.46% (1Y), 4.63% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Quant Gilt Fund launched?",
+   "Quant Gilt Fund was launched on 1996-04-15."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

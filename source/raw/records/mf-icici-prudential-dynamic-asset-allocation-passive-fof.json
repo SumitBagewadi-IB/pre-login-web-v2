@@ -1,60 +1,130 @@
 {
  "slug": "icici-prudential-dynamic-asset-allocation-passive-fof",
- "name": "Icici Prudential Dynamic Asset Allocation Passive Fof",
- "category": "Mutual fund",
+ "name": "ICICI Prudential Dynamic Asset Allocation Passive FoF",
+ "category": "Dynamic Asset Allocation",
  "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "10.75",
+ "aum": "21.76 Cr",
+ "expense": "0.42",
+ "risk": "High",
  "returns": [
   {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.48,
+   "vs": -3.9,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period",
+  "Low expense ratio (0.42%)"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF109K1A633",
+  "NAV": "₹10.75",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹21.76 Cr",
+  "Expense Ratio": "0.42%",
+  "Risk": "High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹1000",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No"
+ },
+ "objective": "",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "NA"
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Ritesh Lunawat",
+  "bio": "Mr. Lunawat is B.Com and Chartered Accountant. He has been Working with ICICI Prudential AMC Since September 2013."
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "ICICI Prudential Strategic Metal and Energy Equity FoF",
+   "cat": "Equity International",
+   "r3": "26.21%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "ICICI Prudential Gold ETF FoF",
+   "cat": "Commodities Gold",
+   "r3": "24.43%",
+   "rating": "2 /5"
+  },
+  {
+   "name": "ICICI Prudential Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.11%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of ICICI Prudential Dynamic Asset Allocation Passive FoF?",
+   "The latest Net Asset Value (NAV) of ICICI Prudential Dynamic Asset Allocation Passive FoF is ₹10.75 as of 2026-12-16."
+  ],
+  [
+   "Which category does ICICI Prudential Dynamic Asset Allocation Passive FoF belong to?",
+   "ICICI Prudential Dynamic Asset Allocation Passive FoF is classified as a Dynamic Asset Allocation fund."
+  ],
+  [
+   "Which fund house manages ICICI Prudential Dynamic Asset Allocation Passive FoF?",
+   "ICICI Prudential Dynamic Asset Allocation Passive FoF is managed by ICICI Prudential Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of ICICI Prudential Dynamic Asset Allocation Passive FoF?",
+   "The Assets Under Management (AUM) of ICICI Prudential Dynamic Asset Allocation Passive FoF is ₹21.76 Cr."
+  ],
+  [
+   "What is the expense ratio of ICICI Prudential Dynamic Asset Allocation Passive FoF?",
+   "The expense ratio of ICICI Prudential Dynamic Asset Allocation Passive FoF is 0.42%."
+  ],
+  [
+   "Who is the fund manager of ICICI Prudential Dynamic Asset Allocation Passive FoF?",
+   "ICICI Prudential Dynamic Asset Allocation Passive FoF is managed by Ritesh Lunawat."
+  ],
+  [
+   "What is the minimum SIP amount for ICICI Prudential Dynamic Asset Allocation Passive FoF?",
+   "The minimum SIP investment for ICICI Prudential Dynamic Asset Allocation Passive FoF is ₹1,000."
+  ],
+  [
+   "What is the risk level of ICICI Prudential Dynamic Asset Allocation Passive FoF?",
+   "As per the SEBI Riskometer, ICICI Prudential Dynamic Asset Allocation Passive FoF carries a High risk level."
+  ],
+  [
+   "What are the historical returns of ICICI Prudential Dynamic Asset Allocation Passive FoF?",
+   "ICICI Prudential Dynamic Asset Allocation Passive FoF has delivered 0% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

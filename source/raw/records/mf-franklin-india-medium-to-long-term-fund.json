@@ -1,60 +1,173 @@
 {
  "slug": "franklin-india-medium-to-long-term-fund",
- "name": "Franklin India Medium To Long Term Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "Franklin India Medium to Long Term Fund",
+ "category": "Medium to Long Term",
+ "rank": "7",
+ "rating": "3/5",
+ "nav_date": "2026-12-16",
+ "nav": "11.21",
+ "aum": "28.96 Cr",
+ "expense": "0.85",
+ "risk": "Low To Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 3.5,
+   "vs": -0.1,
+   "rank": "7"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.27,
+   "vs": -2.8,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period",
+  "Decent 1Y category rank (#7)",
+  "Overall top-10 rank in category (#7)"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF090I01XD1",
+  "NAV": "₹11.21",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹28.96 Cr",
+  "Expense Ratio": "0.85%",
+  "Risk": "Low To Moderate",
+  "Rating": "3 / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1996-02-19"
+ },
+ "objective": "The scheme seeks to generate returns by investing in debt and money market instruments such that the Macaulay duration of the scheme portfolio is between 4 to 7 years.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Chandni Gupta",
+  "bio": "She holds B.E. degree in IT and CFA degree from CFA Institute, USA. Prior to joining Franklin India Mutual Fund, she has worked with ICICI Prudential Asset Management Company Limited Morgan Stanley Investment Management, HSBC Bank, Standard Chartered Mutual Fund."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Poonawalla Fincorp Ltd. 7.55 25/03/2027",
+   "sector": "Financial",
+   "value": "4.58",
+   "pct": "10.36"
+  },
+  {
+   "company": "LIC Housing Finance Ltd. 7.75 23/08/2029",
+   "sector": "Financial",
+   "value": "5.21",
+   "pct": "10.34"
+  },
+  {
+   "company": "ICICI Bank Ltd. 6.45 15/06/2028",
+   "sector": "Financial",
+   "value": "5.06",
+   "pct": "10.04"
+  },
+  {
+   "company": "Power Finance Corporation Ltd. 7.38 15/01/2032",
+   "sector": "Financial",
+   "value": "4.85",
+   "pct": "9.79"
+  },
+  {
+   "company": "Mankind Pharma Ltd. 7.97 16/11/2027",
+   "sector": "Healthcare",
+   "value": "5.16",
+   "pct": "9.67"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Franklin Asian Equity Fund",
+   "cat": "Equity International",
+   "r3": "18.05%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Franklin India Opportunities Fund",
+   "cat": "Equity Thematic-Other",
+   "r3": "12.91%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Franklin U.S. Opportunities Equity Active FoF",
+   "cat": "Equity International",
+   "r3": "12.04%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Franklin India Medium to Long Term Fund?",
+   "The latest Net Asset Value (NAV) of Franklin India Medium to Long Term Fund is ₹11.21 as of 2026-12-16."
+  ],
+  [
+   "Which category does Franklin India Medium to Long Term Fund belong to?",
+   "Franklin India Medium to Long Term Fund is classified as a Medium to Long Term fund."
+  ],
+  [
+   "Which fund house manages Franklin India Medium to Long Term Fund?",
+   "Franklin India Medium to Long Term Fund is managed by Franklin Templeton Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Franklin India Medium to Long Term Fund?",
+   "The Assets Under Management (AUM) of Franklin India Medium to Long Term Fund is ₹28.96 Cr."
+  ],
+  [
+   "What is the expense ratio of Franklin India Medium to Long Term Fund?",
+   "The expense ratio of Franklin India Medium to Long Term Fund is 0.85%."
+  ],
+  [
+   "Who is the fund manager of Franklin India Medium to Long Term Fund?",
+   "Franklin India Medium to Long Term Fund is managed by Chandni Gupta."
+  ],
+  [
+   "What is the minimum SIP amount for Franklin India Medium to Long Term Fund?",
+   "The minimum SIP investment for Franklin India Medium to Long Term Fund is ₹500."
+  ],
+  [
+   "What is the risk level of Franklin India Medium to Long Term Fund?",
+   "As per the SEBI Riskometer, Franklin India Medium to Long Term Fund carries a Low To Moderate risk level."
+  ],
+  [
+   "What are the historical returns of Franklin India Medium to Long Term Fund?",
+   "Franklin India Medium to Long Term Fund has delivered 3.5% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Franklin India Medium to Long Term Fund launched?",
+   "Franklin India Medium to Long Term Fund was launched on 1996-02-19."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

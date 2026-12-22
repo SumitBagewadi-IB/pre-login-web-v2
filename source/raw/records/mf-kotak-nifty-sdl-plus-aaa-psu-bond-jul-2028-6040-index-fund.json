@@ -1,60 +1,214 @@
 {
  "slug": "kotak-nifty-sdl-plus-aaa-psu-bond-jul-2028-6040-index-fund",
- "name": "Kotak Nifty Sdl Plus Aaa Psu Bond Jul 2028 6040 Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "Kotak Nifty SDL Plus AAA PSU Bond Jul 2028 60:40 Index Fund",
+ "category": "Target Maturity",
+ "rank": "41",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "13.31",
+ "aum": "495.17 Cr",
+ "expense": "0.4",
+ "risk": "Low To Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 4.61,
+   "vs": -0.05,
+   "rank": "40"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.01,
+   "vs": 0.19,
+   "rank": "20"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.08,
+   "vs": 0.42,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Strong 3Y track record vs category",
+  "No lock-in period",
+  "Low expense ratio (0.4%)",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "1Y category rank outside top 15 (#40)",
+  "Overall rank #41 in category"
+ ],
+ "details": {
+  "ISIN": "INF174KA1JQ9",
+  "NAV": "₹13.31",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹495.17 Cr",
+  "Expense Ratio": "0.4%",
+  "Risk": "Low To Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1994-08-05"
+ },
+ "objective": "The scheme seeks to track the Nifty SDL Plus AAA PSU Bond Jul 2028 60:40 Index by investing in SDLs and PSU Bonds, maturing on or before Jul 2028, subject to tracking difference.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.15%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Abhishek Bisen",
+  "bio": "Mr. Bisen is a BA and MBA in Finance. Prior to joining Kotak AMC, he was working with Securities Trading Corporation Of India Ltd where he was looking at Sales & Trading of Fixed Income Products apart from doing Portfolio Advisory. His earlier assignments also include 2 years of merchant banking experience with a leading merchant banking firm."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "REC Ltd. 7.77 31/03/2028",
+   "sector": "Financial",
+   "value": "34.71",
+   "pct": "7.01"
+  },
+  {
+   "company": "Power Finance Corporation Ltd. 7.77 15/04/2028",
+   "sector": "Financial",
+   "value": "19.84",
+   "pct": "4.01"
+  },
+  {
+   "company": "REC Ltd. 8.01 24/03/2028",
+   "sector": "Financial",
+   "value": "17.95",
+   "pct": "3.62"
+  },
+  {
+   "company": "Power Finance Corporation Ltd. 7.59 17/01/2028",
+   "sector": "Financial",
+   "value": "17.85",
+   "pct": "3.61"
+  },
+  {
+   "company": "Power Finance Corporation Ltd. 7.74 29/01/2028",
+   "sector": "Financial",
+   "value": "9.63",
+   "pct": "1.94"
+  },
+  {
+   "company": "REC Ltd. 7.55 31/03/2028",
+   "sector": "Financial",
+   "value": "8.90",
+   "pct": "1.80"
+  },
+  {
+   "company": "REC Ltd. 7.46 30/06/2028",
+   "sector": "Financial",
+   "value": "4.93",
+   "pct": "1.00"
+  },
+  {
+   "company": "Power Finance Corporation Ltd. 8.94 25/03/2028",
+   "sector": "Financial",
+   "value": "4.02",
+   "pct": "0.81"
+  },
+  {
+   "company": "Power Grid Corporation Of India Ltd. 8.4 27/05/2028",
+   "sector": "Energy",
+   "value": "3.31",
+   "pct": "0.67"
+  },
+  {
+   "company": "Power Finance Corporation Ltd. 7.85 03/04/2028",
+   "sector": "Financial",
+   "value": "2.99",
+   "pct": "0.60"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Kotak Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.17%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Kotak Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.1%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Kotak Silver ETF FoF",
+   "cat": "Commodities Silver",
+   "r3": "23.15%",
+   "rating": "3 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Kotak Nifty SDL Plus AAA PSU Bond Jul 2028 60:40 Index Fund?",
+   "The latest Net Asset Value (NAV) of Kotak Nifty SDL Plus AAA PSU Bond Jul 2028 60:40 Index Fund is ₹13.31 as of 2026-12-16."
+  ],
+  [
+   "Which category does Kotak Nifty SDL Plus AAA PSU Bond Jul 2028 60:40 Index Fund belong to?",
+   "Kotak Nifty SDL Plus AAA PSU Bond Jul 2028 60:40 Index Fund is classified as a Target Maturity fund."
+  ],
+  [
+   "Which fund house manages Kotak Nifty SDL Plus AAA PSU Bond Jul 2028 60:40 Index Fund?",
+   "Kotak Nifty SDL Plus AAA PSU Bond Jul 2028 60:40 Index Fund is managed by Kotak Mahindra Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Kotak Nifty SDL Plus AAA PSU Bond Jul 2028 60:40 Index Fund?",
+   "The Assets Under Management (AUM) of Kotak Nifty SDL Plus AAA PSU Bond Jul 2028 60:40 Index Fund is ₹495.17 Cr."
+  ],
+  [
+   "What is the expense ratio of Kotak Nifty SDL Plus AAA PSU Bond Jul 2028 60:40 Index Fund?",
+   "The expense ratio of Kotak Nifty SDL Plus AAA PSU Bond Jul 2028 60:40 Index Fund is 0.4%."
+  ],
+  [
+   "Who is the fund manager of Kotak Nifty SDL Plus AAA PSU Bond Jul 2028 60:40 Index Fund?",
+   "Kotak Nifty SDL Plus AAA PSU Bond Jul 2028 60:40 Index Fund is managed by Abhishek Bisen."
+  ],
+  [
+   "What is the minimum SIP amount for Kotak Nifty SDL Plus AAA PSU Bond Jul 2028 60:40 Index Fund?",
+   "The minimum SIP investment for Kotak Nifty SDL Plus AAA PSU Bond Jul 2028 60:40 Index Fund is ₹100."
+  ],
+  [
+   "What is the exit load for Kotak Nifty SDL Plus AAA PSU Bond Jul 2028 60:40 Index Fund?",
+   "The exit load for Kotak Nifty SDL Plus AAA PSU Bond Jul 2028 60:40 Index Fund is 0.15%."
+  ],
+  [
+   "What is the risk level of Kotak Nifty SDL Plus AAA PSU Bond Jul 2028 60:40 Index Fund?",
+   "As per the SEBI Riskometer, Kotak Nifty SDL Plus AAA PSU Bond Jul 2028 60:40 Index Fund carries a Low To Moderate risk level."
+  ],
+  [
+   "What are the historical returns of Kotak Nifty SDL Plus AAA PSU Bond Jul 2028 60:40 Index Fund?",
+   "Kotak Nifty SDL Plus AAA PSU Bond Jul 2028 60:40 Index Fund has delivered 4.61% (1Y), 7.01% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Kotak Nifty SDL Plus AAA PSU Bond Jul 2028 60:40 Index Fund launched?",
+   "Kotak Nifty SDL Plus AAA PSU Bond Jul 2028 60:40 Index Fund was launched on 1994-08-05."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

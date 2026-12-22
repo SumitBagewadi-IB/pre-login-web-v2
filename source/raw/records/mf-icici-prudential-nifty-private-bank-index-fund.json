@@ -1,60 +1,203 @@
 {
  "slug": "icici-prudential-nifty-private-bank-index-fund",
- "name": "Icici Prudential Nifty Private Bank Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "ICICI Prudential Nifty Private Bank Index Fund",
+ "category": "Sectoral-Banking & Financial Services",
+ "rank": "7",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "11.26",
+ "aum": "75.37 Cr",
+ "expense": "1.15",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 10.54,
+   "vs": 1.92,
+   "rank": "15"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 8.71,
+   "vs": -10.2,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Decent 1Y category rank (#15)",
+  "Overall top-10 rank in category (#7)"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF109K1A351",
+  "NAV": "₹11.26",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹75.37 Cr",
+  "Expense Ratio": "1.15%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹1000",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1993-10-12"
+ },
+ "objective": "The Scheme seeks to invest in companies whose securities are included in Nifty Private Bank Index, subject to tracking errors, to endeavor to achieve the returns of the above index. This would be done by investing in all the stocks comprising the Nifty Private Bank Index in the same weightage that they represent in Nifty Private Bank Index",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Venus Ahuja",
+  "bio": "Chartered Accountant and B.Com Mr. Venus Ahuja, who was previously part of the Investment Monitoring Team at ICICI AMC, has now been appointed as a Fund Manager and Dealer in the Investments Department of ICICI AMC"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "16.78",
+   "pct": "22.26"
+  },
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "15.70",
+   "pct": "20.83"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "14.88",
+   "pct": "19.74"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "4.03",
+   "pct": "19.38"
+  },
+  {
+   "company": "Axis Bank Ltd.",
+   "sector": "Financial",
+   "value": "13.37",
+   "pct": "17.74"
+  },
+  {
+   "company": "The Federal Bank Ltd.",
+   "sector": "Financial",
+   "value": "3.89",
+   "pct": "5.17"
+  },
+  {
+   "company": "Indusind Bank Ltd.",
+   "sector": "Financial",
+   "value": "2.61",
+   "pct": "3.47"
+  },
+  {
+   "company": "IDFC First Bank Ltd.",
+   "sector": "Financial",
+   "value": "2.47",
+   "pct": "3.27"
+  },
+  {
+   "company": "Yes Bank Ltd.",
+   "sector": "Financial",
+   "value": "1.31",
+   "pct": "1.74"
+  },
+  {
+   "company": "RBL Bank Ltd.",
+   "sector": "Financial",
+   "value": "1.02",
+   "pct": "1.35"
+  }
+ ],
+ "similar": [
+  {
+   "name": "ICICI Prudential Strategic Metal and Energy Equity FoF",
+   "cat": "Equity International",
+   "r3": "26.21%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "ICICI Prudential Gold ETF FoF",
+   "cat": "Commodities Gold",
+   "r3": "24.43%",
+   "rating": "2 /5"
+  },
+  {
+   "name": "ICICI Prudential Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.11%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of ICICI Prudential Nifty Private Bank Index Fund?",
+   "The latest Net Asset Value (NAV) of ICICI Prudential Nifty Private Bank Index Fund is ₹11.26 as of 2026-12-16."
+  ],
+  [
+   "Which category does ICICI Prudential Nifty Private Bank Index Fund belong to?",
+   "ICICI Prudential Nifty Private Bank Index Fund is classified as a Sectoral-Banking & Financial Services fund."
+  ],
+  [
+   "Which fund house manages ICICI Prudential Nifty Private Bank Index Fund?",
+   "ICICI Prudential Nifty Private Bank Index Fund is managed by ICICI Prudential Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of ICICI Prudential Nifty Private Bank Index Fund?",
+   "The Assets Under Management (AUM) of ICICI Prudential Nifty Private Bank Index Fund is ₹75.37 Cr."
+  ],
+  [
+   "What is the expense ratio of ICICI Prudential Nifty Private Bank Index Fund?",
+   "The expense ratio of ICICI Prudential Nifty Private Bank Index Fund is 1.15%."
+  ],
+  [
+   "Who is the fund manager of ICICI Prudential Nifty Private Bank Index Fund?",
+   "ICICI Prudential Nifty Private Bank Index Fund is managed by Venus Ahuja."
+  ],
+  [
+   "What is the minimum SIP amount for ICICI Prudential Nifty Private Bank Index Fund?",
+   "The minimum SIP investment for ICICI Prudential Nifty Private Bank Index Fund is ₹1,000."
+  ],
+  [
+   "What is the risk level of ICICI Prudential Nifty Private Bank Index Fund?",
+   "As per the SEBI Riskometer, ICICI Prudential Nifty Private Bank Index Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of ICICI Prudential Nifty Private Bank Index Fund?",
+   "ICICI Prudential Nifty Private Bank Index Fund has delivered 10.54% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was ICICI Prudential Nifty Private Bank Index Fund launched?",
+   "ICICI Prudential Nifty Private Bank Index Fund was launched on 1993-10-12."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

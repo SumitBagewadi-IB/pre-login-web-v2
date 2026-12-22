@@ -1,60 +1,209 @@
 {
  "slug": "icici-prudential-nifty-it-index-fund",
- "name": "Icici Prudential Nifty It Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "ICICI Prudential Nifty IT Index Fund",
+ "category": "Sectoral-Technology",
+ "rank": "23",
+ "rating": "2/5",
+ "nav_date": "2026-12-16",
+ "nav": "11.47",
+ "aum": "498.64 Cr",
+ "expense": "0.94",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": -12.72,
+   "vs": -3.4,
+   "rank": "23"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": -1.6,
+   "vs": -3.95,
+   "rank": "15"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 3.22,
+   "vs": -16.49,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "1Y category rank outside top 15 (#23)",
+  "Overall rank #23 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF109KC10E8",
+  "NAV": "₹11.47",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹498.64 Cr",
+  "Expense Ratio": "0.94%",
+  "Risk": "Very High",
+  "Rating": "2 / 5",
+  "Min SIP Amount": "₹1000",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1993-10-12"
+ },
+ "objective": "The scheme seeks to invest in companies whose securities are included in Nifty IT Index and subject to tracking errors, to endeavor to achieve the returns of the above index.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Venus Ahuja",
+  "bio": "Chartered Accountant and B.Com Mr. Venus Ahuja, who was previously part of the Investment Monitoring Team at ICICI AMC, has now been appointed as a Fund Manager and Dealer in the Investments Department of ICICI AMC"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Infosys Ltd.",
+   "sector": "Technology",
+   "value": "155.47",
+   "pct": "31.18"
+  },
+  {
+   "company": "Tata Consultancy Services Ltd.",
+   "sector": "Technology",
+   "value": "100.85",
+   "pct": "20.23"
+  },
+  {
+   "company": "HCL Technologies Ltd.",
+   "sector": "Technology",
+   "value": "57.43",
+   "pct": "11.52"
+  },
+  {
+   "company": "Tech Mahindra Ltd.",
+   "sector": "Technology",
+   "value": "54.47",
+   "pct": "10.92"
+  },
+  {
+   "company": "Persistent Systems Ltd.",
+   "sector": "Technology",
+   "value": "33.96",
+   "pct": "6.81"
+  },
+  {
+   "company": "Coforge Ltd.",
+   "sector": "Technology",
+   "value": "32.99",
+   "pct": "6.62"
+  },
+  {
+   "company": "Coforge Ltd.",
+   "sector": "Technology",
+   "value": "30.61",
+   "pct": "5.86"
+  },
+  {
+   "company": "Wipro Ltd.",
+   "sector": "Technology",
+   "value": "23.65",
+   "pct": "4.74"
+  },
+  {
+   "company": "LTM Limited",
+   "sector": "Technology",
+   "value": "18.34",
+   "pct": "3.68"
+  },
+  {
+   "company": "Mphasis Ltd.",
+   "sector": "Technology",
+   "value": "14.60",
+   "pct": "2.93"
+  }
+ ],
+ "similar": [
+  {
+   "name": "ICICI Prudential Strategic Metal and Energy Equity FoF",
+   "cat": "Equity International",
+   "r3": "26.21%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "ICICI Prudential Gold ETF FoF",
+   "cat": "Commodities Gold",
+   "r3": "24.43%",
+   "rating": "2 /5"
+  },
+  {
+   "name": "ICICI Prudential Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.11%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of ICICI Prudential Nifty IT Index Fund?",
+   "The latest Net Asset Value (NAV) of ICICI Prudential Nifty IT Index Fund is ₹11.47 as of 2026-12-16."
+  ],
+  [
+   "Which category does ICICI Prudential Nifty IT Index Fund belong to?",
+   "ICICI Prudential Nifty IT Index Fund is classified as a Sectoral-Technology fund."
+  ],
+  [
+   "Which fund house manages ICICI Prudential Nifty IT Index Fund?",
+   "ICICI Prudential Nifty IT Index Fund is managed by ICICI Prudential Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of ICICI Prudential Nifty IT Index Fund?",
+   "The Assets Under Management (AUM) of ICICI Prudential Nifty IT Index Fund is ₹498.64 Cr."
+  ],
+  [
+   "What is the expense ratio of ICICI Prudential Nifty IT Index Fund?",
+   "The expense ratio of ICICI Prudential Nifty IT Index Fund is 0.94%."
+  ],
+  [
+   "Who is the fund manager of ICICI Prudential Nifty IT Index Fund?",
+   "ICICI Prudential Nifty IT Index Fund is managed by Venus Ahuja."
+  ],
+  [
+   "What is the minimum SIP amount for ICICI Prudential Nifty IT Index Fund?",
+   "The minimum SIP investment for ICICI Prudential Nifty IT Index Fund is ₹1,000."
+  ],
+  [
+   "What is the risk level of ICICI Prudential Nifty IT Index Fund?",
+   "As per the SEBI Riskometer, ICICI Prudential Nifty IT Index Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of ICICI Prudential Nifty IT Index Fund?",
+   "ICICI Prudential Nifty IT Index Fund has delivered -12.72% (1Y), -1.6% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was ICICI Prudential Nifty IT Index Fund launched?",
+   "ICICI Prudential Nifty IT Index Fund was launched on 1993-10-12."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

@@ -1,60 +1,208 @@
 {
  "slug": "edelweiss-consumption-fund",
  "name": "Edelweiss Consumption Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Thematic-Consumption",
+ "rank": "22",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "11.57",
+ "aum": "462.45 Cr",
+ "expense": "2.6",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 1.63,
+   "vs": -1.79,
+   "rank": "17"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 8.36,
+   "vs": -5.1,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Higher expense ratio (2.6%)",
+  "1Y category rank outside top 15 (#17)",
+  "Overall rank #22 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF754K01UC6",
+  "NAV": "₹11.57",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹462.45 Cr",
+  "Expense Ratio": "2.6%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2008-04-30"
+ },
+ "objective": "The scheme seeks to generate long-term capital appreciation by investing predominantly in equity and equity related securities with a focus on companies engaged in consumption and consumption related sectors or allied sectors.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Raj Koradia",
+  "bio": "Mr. Koradia has done B.Com and CA Prior to joining Edelweiss Mutual Fund, he has worked with First Voyager Advisors, Optimum Infosystem Private Limited, Morgan Stanley and Edelweiss Securities"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Eternal Ltd.",
+   "sector": "Services",
+   "value": "40.62",
+   "pct": "8.78"
+  },
+  {
+   "company": "Mahindra & Mahindra Ltd.",
+   "sector": "Automobile",
+   "value": "36.32",
+   "pct": "7.85"
+  },
+  {
+   "company": "Bharti Airtel Ltd.",
+   "sector": "Communication",
+   "value": "32.80",
+   "pct": "7.09"
+  },
+  {
+   "company": "Titan Company Ltd.",
+   "sector": "Consumer Discretionary",
+   "value": "26.08",
+   "pct": "5.64"
+  },
+  {
+   "company": "Hindustan Unilever Ltd.",
+   "sector": "Consumer Staples",
+   "value": "20.32",
+   "pct": "4.39"
+  },
+  {
+   "company": "ITC Ltd.",
+   "sector": "Consumer Staples",
+   "value": "19.04",
+   "pct": "4.12"
+  },
+  {
+   "company": "Maruti Suzuki India Ltd.",
+   "sector": "Automobile",
+   "value": "18.46",
+   "pct": "3.99"
+  },
+  {
+   "company": "LG Electronics India Ltd.",
+   "sector": "Consumer Discretionary",
+   "value": "17.15",
+   "pct": "3.71"
+  },
+  {
+   "company": "Bajaj Finance Ltd.",
+   "sector": "Financial",
+   "value": "12.36",
+   "pct": "3.40"
+  },
+  {
+   "company": "Eicher Motors Ltd.",
+   "sector": "Automobile",
+   "value": "13.37",
+   "pct": "2.89"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Edelweiss Gold and Silver ETF FoF",
+   "cat": "Commodities Gold & Silver",
+   "r3": "24.79%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "20.8%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Edelweiss Emerging Markets Opportunities Equity Offshore Fund",
+   "cat": "Equity International",
+   "r3": "17.92%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Edelweiss Consumption Fund?",
+   "The latest Net Asset Value (NAV) of Edelweiss Consumption Fund is ₹11.57 as of 2026-12-16."
+  ],
+  [
+   "Which category does Edelweiss Consumption Fund belong to?",
+   "Edelweiss Consumption Fund is classified as a Thematic-Consumption fund."
+  ],
+  [
+   "Which fund house manages Edelweiss Consumption Fund?",
+   "Edelweiss Consumption Fund is managed by Edelweiss Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Edelweiss Consumption Fund?",
+   "The Assets Under Management (AUM) of Edelweiss Consumption Fund is ₹462.45 Cr."
+  ],
+  [
+   "What is the expense ratio of Edelweiss Consumption Fund?",
+   "The expense ratio of Edelweiss Consumption Fund is 2.6%."
+  ],
+  [
+   "Who is the fund manager of Edelweiss Consumption Fund?",
+   "Edelweiss Consumption Fund is managed by Raj Koradia."
+  ],
+  [
+   "What is the minimum SIP amount for Edelweiss Consumption Fund?",
+   "The minimum SIP investment for Edelweiss Consumption Fund is ₹100."
+  ],
+  [
+   "What is the exit load for Edelweiss Consumption Fund?",
+   "The exit load for Edelweiss Consumption Fund is 1%."
+  ],
+  [
+   "What is the risk level of Edelweiss Consumption Fund?",
+   "As per the SEBI Riskometer, Edelweiss Consumption Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Edelweiss Consumption Fund?",
+   "Edelweiss Consumption Fund has delivered 1.63% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Edelweiss Consumption Fund launched?",
+   "Edelweiss Consumption Fund was launched on 2008-04-30."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

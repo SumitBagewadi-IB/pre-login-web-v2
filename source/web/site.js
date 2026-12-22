@@ -53,62 +53,117 @@
   });
   if (hdr) hdr.addEventListener('focusout', function (e) { if (e.relatedTarget && !hdr.contains(e.relatedTarget)) { closeDD(); } });
 
-  /* ---------- search ---------- */
-  var sq = $('#q'), sm = $('#sm'), sp = $('#sp'), sbtn = $('#sbtn'), sel = -1, shown = [];
-  var ORDER = ['Stocks', 'Indices', 'IPOs', 'Mutual funds', 'Calculators', 'Tools', 'Pages', 'Company', 'Investors', 'Articles'];
-  var POPULAR = ['Nifty 50', 'SIP calculator', 'IPO', 'Brokerage calculator', 'Market movers', 'Pricing'];
+  /* ---------- search: chips (All, Stocks, F&O, Mutual funds, Commodity, Currency), ranked and grouped results ---------- */
+  var sq = $('#q'), sm = $('#sm'), sl = $('#sl'), sp = $('#sp'), sbtn = $('#sbtn'), sel = -1, shown = [];
+  var ORDER = ['Stocks', 'F&O', 'Indices', 'IPOs', 'Mutual funds', 'Commodity', 'Currency', 'Calculators', 'Tools', 'Pages', 'Company', 'Investors', 'Articles'];
+  var CATS = { all: ['Search all', 'All'], stocks: ['Search stocks', 'Stocks'], fno: ['Search F&O', 'F&O'], mf: ['Search mutual funds', 'Mutual funds'], commodity: ['Search commodity', 'Commodity'], currency: ['Search currency', 'Currency'] };
+  var POPC = {
+    all: ['Nifty 50', 'SIP calculator', 'IPO', 'Brokerage calculator', 'Market movers', 'Pricing'],
+    stocks: ['Reliance Industries', 'Tata Consultancy Services', 'HDFC Bank', 'Infosys', 'ICICI Bank', 'State Bank of India'],
+    fno: ['Nifty 50', 'Futures and options (F&O)', 'Option chain', 'F&O analytics', 'Greeks calculator', 'IB Algo'],
+    mf: ['HDFC Aggressive Hybrid Fund', 'Mutual funds', 'Mutual fund screener', 'Scheme comparison', 'NFOs', 'SIP calculator'],
+    commodity: ['Commodity trading', 'Gold (MCX)', 'Silver (MCX)', 'Crude oil (MCX)', 'Natural gas (MCX)', 'F&O margin calculator'],
+    currency: ['Currency trading', 'USD-INR', 'EUR-INR', 'GBP-INR', 'JPY-INR', 'Currency trading guide']
+  };
+  var cat = 'all', PRE = window.IB_URLBASE || '', baseU = null, lazy = [], lazyState = 0; /* lazyState: 0 not started, 1 loading, 2 ready */
   var mac = /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent);
   var kbd = $('#kbd'); if (kbd && !mac) kbd.textContent = 'Ctrl K';
   var norm = function (s) { return String(s || '').toLowerCase(); };
+  var href = function (u) { return /^(https?:)?\/\//.test(u) ? u : PRE + u; };
+  var inCat = function (it) { return cat === 'all' || (!!it.c && (' ' + it.c + ' ').indexOf(' ' + cat + ' ') > -1); };
   function score(it, toks) {
-    var t = norm(it.t), k = norm(it.k), s = norm(it.s), total = 0;
+    var t = it._t || (it._t = norm(it.t)), k = it._k || (it._k = norm(it.k)), s = it._s || (it._s = norm(it.s)), total = 0;
     for (var i = 0; i < toks.length; i++) {
       var q = toks[i], v = 0;
-      if (t === q) v = 100; else if (t.indexOf(q) === 0) v = 80; else if (t.indexOf(' ' + q) > -1) v = 60; else if (t.indexOf(q) > -1) v = 40; else if (k.indexOf(q) > -1) v = 30; else if (s.indexOf(q) > -1) v = 15;
+      if (it.x === q) v = 110; else if (t === q) v = 100; else if (t.indexOf(q) === 0) v = 80; else if ((' ' + k + ' ').indexOf(' ' + q + ' ') > -1) v = 70; else if (t.indexOf(' ' + q) > -1) v = 60; else if (t.indexOf(q) > -1) v = 40; else if (k.indexOf(q) > -1) v = 30; else if (s.indexOf(q) > -1) v = 15;
       if (!v) return 0; total += v;
     }
     return total;
   }
   function esc(x) { return String(x).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  function render(q) {
-    var idx = window.IB_INDEX || [], toks = norm(q).split(/\s+/).filter(Boolean), groups = {}, out = '', n = 0;
-    shown = [];
-    if (toks.length) {
-      idx.forEach(function (it) { var s = score(it, toks); if (s) (groups[it.g] = groups[it.g] || []).push({ it: it, s: s }); });
-      ORDER.forEach(function (g) {
-        var l = (groups[g] || []).sort(function (a, b) { return b.s - a.s; }).slice(0, g === 'Articles' ? 3 : 4); if (!l.length || n >= 12) return;
-        out += '<div class="ds-sg" role="presentation">' + g + '</div>';
-        l.forEach(function (x) { out += opt(x.it); n++; });
+  /* the big sets (every stock, F&O option-chain pages, every mutual fund) load the first time the search opens */
+  var PRE_ASSETS = (function () { var sc = document.currentScript || $('script[src*="site.js"]'); return sc && sc.src ? sc.src.replace(/site\.js.*$/, '') : 'assets/'; })();
+  function loadScript(file, done) {
+    var el = document.createElement('script'); el.src = PRE_ASSETS + file; el.async = true; el.onload = function () { done(); }; el.onerror = function () { done(); }; document.head.appendChild(el);
+  }
+  function ensureData() {
+    if (lazyState) return; lazyState = 1; var left = 2;
+    function fin() {
+      if (--left) return;
+      baseU = {}; (window.IB_INDEX || []).forEach(function (i) { baseU[i.u] = 1; });
+      var SX = window.IB_SX, MX = window.IB_MFX;
+      if (SX) {
+        SX.rows.forEach(function (r) {
+          var u = r[5] || ('stock-' + r[1] + '.html'); if (baseU[u]) return;
+          lazy.push({ t: r[0], s: r[2] ? r[2] + ' · NSE' + (r[3] ? ' · ' + r[3] : '') : 'Price, charts and fundamentals', u: u, g: 'Stocks', k: (r[2] || '') + ' ' + r[1].replace(/[-_]/g, ' '), x: norm(r[2]), c: r[4] ? 'stocks fno' : 'stocks' });
+        });
+        SX.oc.forEach(function (r) { lazy.push({ t: r[0] + ' option chain', s: 'F&O · option chain, OI and premiums', u: r[1], g: 'F&O', k: 'option chain oi f&o derivatives ' + r[0], c: 'fno' }); });
+      }
+      if (MX) MX.rows.forEach(function (r) {
+        var u = r[4] || ('mf-' + r[1] + '.html'); if (baseU[u]) return;
+        lazy.push({ t: r[0], s: r[2] + (r[3] ? ' · ' + r[3] : ''), u: u, g: 'Mutual funds', k: r[3] + ' ' + r[2] + ' mutual fund sip', c: 'mf' });
       });
-      if (!n) out = '<p class="ds-sn">No results for “' + esc(q) + '”. Try a stock name, an IPO, a calculator or a topic.</p>';
+      lazyState = 2; if (sp && sp.classList.contains('on')) render(sq.value);
     }
-    if (!n) {
-      var pop = POPULAR.map(function (p) { return idx.filter(function (it) { return it.t === p; })[0]; }).filter(Boolean);
-      out += '<div class="ds-sg" role="presentation">Popular</div>' + pop.map(opt).join('');
+    loadScript('search-stocks.js', fin); loadScript('search-funds.js', fin);
+  }
+  function pool() { return lazy.length ? (window.IB_INDEX || []).concat(lazy) : (window.IB_INDEX || []); }
+  function render(q) {
+    var idx = pool(), toks = norm(q).split(/\s+/).filter(Boolean), groups = {}, out = '', n = 0, one = cat !== 'all', per = one ? 8 : 3, cap = one ? 20 : 15;
+    shown = [];
+    function opt(it) { var i = shown.length; shown.push(it); return '<a class="ds-so" role="option" id="so' + i + '" aria-selected="false" href="' + esc(href(it.u)) + '"><b>' + esc(it.t) + '</b><small>' + esc(it.s || it.g) + '</small></a>'; }
+    if (toks.length) {
+      idx.forEach(function (it) { if (!inCat(it)) return; var s = score(it, toks); if (s) (groups[it.g] = groups[it.g] || []).push({ it: it, s: s }); });
+      /* groups with the best match come first; ties keep the fixed order */
+      var gl = Object.keys(groups).map(function (g) { groups[g].sort(function (x, y) { return y.s - x.s || x.it.t.length - y.it.t.length; }); var o = ORDER.indexOf(g); return { g: g, top: groups[g][0].s, o: o < 0 ? 99 : o }; });
+      gl.sort(function (x, y) { return y.top - x.top || x.o - y.o; });
+      gl.forEach(function (x) {
+        var l = groups[x.g].slice(0, x.g === 'Articles' ? 2 : per); if (n >= cap) return;
+        out += '<div class="ds-sg" role="presentation">' + x.g + '</div>';
+        l.forEach(function (y) { out += opt(y.it); n++; });
+      });
+      if (!n) {
+        var scope = one ? ' in ' + CATS[cat][1] : '';
+        out = lazyState === 1 ? '<p class="ds-sn" role="status">Searching' + esc(scope) + '…</p>' :
+          '<p class="ds-sn" role="status">No results for “' + esc(q) + '”' + esc(scope) + '. ' + (one ? '<button type="button" class="ds-sa" data-c="all">Search all</button>' : 'Try a stock name, a fund, an IPO, a calculator or a topic.') + '</p>';
+      }
+    } else {
+      var pop = POPC[cat].map(function (p) { return idx.filter(function (it) { return it.t === p && inCat(it); })[0]; }).filter(Boolean);
+      out += '<div class="ds-sg" role="presentation">' + (one ? 'Popular in ' + CATS[cat][1] : 'Popular') + '</div>' + pop.map(opt).join('');
+      if (cat === 'stocks' || cat === 'fno' || cat === 'mf') out += '<p class="ds-sn">Type a name' + (cat === 'mf' ? '' : ' or symbol') + ' to search ' + (cat === 'mf' ? 'all mutual fund schemes' : cat === 'fno' ? 'F&amp;O stocks, option chains and indices' : 'every listed stock') + '.</p>';
     }
-    sm.innerHTML = out; sel = -1;
-    function opt(it) { var i = shown.length; shown.push(it); return '<a class="ds-so" role="option" id="so' + i + '" aria-selected="false" href="' + esc(it.u) + '"><b>' + esc(it.t) + '</b><small>' + esc(it.s || it.g) + '</small></a>'; }
+    sl.innerHTML = out; sel = -1;
   }
   function setSel(i) {
-    var os = $$('.ds-so', sm); if (!os.length) return;
+    var os = $$('.ds-so', sl); if (!os.length) return;
     sel = (i + os.length) % os.length; os.forEach(function (o, k) { o.setAttribute('aria-selected', k === sel); });
     sq.setAttribute('aria-activedescendant', os[sel].id); os[sel].scrollIntoView({ block: 'nearest' });
   }
+  function setCat(c, focus) {
+    if (!CATS[c]) c = 'all'; cat = c; chipSet('search-cat', c);
+    sq.placeholder = CATS[c][0]; render(sq.value); if (focus) sq.focus();
+  }
   function openSearch(focus) {
     closeDD(); if (mn && !mn.hidden) { mn.hidden = true; mb.setAttribute('aria-expanded', 'false'); }
-    sp.classList.add('on'); sbtn.setAttribute('aria-expanded', 'true'); sm.hidden = false; sq.setAttribute('aria-expanded', 'true'); render(sq.value); if (focus) sq.focus();
+    sp.classList.add('on'); sbtn.setAttribute('aria-expanded', 'true'); sm.hidden = false; sq.setAttribute('aria-expanded', 'true'); ensureData(); render(sq.value); if (focus) sq.focus();
   }
   function closeSearch() { if (!sq) return; sm.hidden = true; sq.setAttribute('aria-expanded', 'false'); sq.removeAttribute('aria-activedescendant'); sp.classList.remove('on'); sbtn.setAttribute('aria-expanded', 'false'); }
   if (sq) {
+    sq.placeholder = CATS.all[0];
     sbtn.addEventListener('click', function () { sp.classList.contains('on') ? closeSearch() : openSearch(true); });
     sq.addEventListener('focus', function () { if (sm.hidden) openSearch(false); });
-    sq.addEventListener('input', function () { sm.hidden = false; sq.setAttribute('aria-expanded', 'true'); render(sq.value); });
+    sq.addEventListener('input', function () { sm.hidden = false; sq.setAttribute('aria-expanded', 'true'); ensureData(); render(sq.value); });
     sq.addEventListener('keydown', function (e) {
       if (e.key === 'ArrowDown') { e.preventDefault(); setSel(sel + 1); }
       else if (e.key === 'ArrowUp') { e.preventDefault(); setSel(sel - 1); }
-      else if (e.key === 'Enter') { var os = $$('.ds-so', sm), t = os[sel < 0 ? 0 : sel]; if (t) { e.preventDefault(); location.href = t.href; } }
+      else if (e.key === 'Enter') { var os = $$('.ds-so', sl), t = os[sel < 0 ? 0 : sel]; if (t) { e.preventDefault(); location.href = t.href; } }
       else if (e.key === 'Escape') { if (sq.value) { sq.value = ''; render(''); } else { closeSearch(); sq.blur(); if (sbtn.offsetParent) sbtn.focus(); } }
     });
+    /* chips: the generic handler sets the pressed state and fires chipchange; a mouse or touch tap puts the cursor back in the box, a key press keeps focus on the chip */
+    document.addEventListener('chipchange', function (e) { if (e.detail.group === 'search-cat') setCat(e.detail.value, false); });
+    $('[data-chips="search-cat"]').addEventListener('click', function (e) { if (e.detail > 0 && e.target.closest('button')) sq.focus(); });
+    sm.addEventListener('click', function (e) { var b = e.target.closest('.ds-sa'); if (b) setCat(b.dataset.c, true); });
+    sp.addEventListener('keydown', function (e) { if (e.key === 'Escape' && e.target !== sq) { closeSearch(); if (sbtn.offsetParent) sbtn.focus(); else if (document.activeElement) document.activeElement.blur(); } });
     document.addEventListener('keydown', function (e) { if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); openSearch(true); sq.select(); } });
   }
 

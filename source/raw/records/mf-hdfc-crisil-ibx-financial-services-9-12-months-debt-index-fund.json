@@ -1,60 +1,191 @@
 {
  "slug": "hdfc-crisil-ibx-financial-services-9-12-months-debt-index-fund",
- "name": "Hdfc Crisil Ibx Financial Services 9 12 Months Debt Index Fund",
- "category": "Mutual fund",
+ "name": "HDFC CRISIL-IBX Financial Services 9-12 Months Debt Index Fund",
+ "category": "Ultra Short to Short Term",
  "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "10.49",
+ "aum": "1,075.97 Cr",
+ "expense": "0.31",
+ "risk": "Low To Moderate",
  "returns": [
   {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 4.86,
+   "vs": -1.72,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period",
+  "Low expense ratio (0.31%)"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF179KC1KH9",
+  "NAV": "₹10.49",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹1,075.97 Cr",
+  "Expense Ratio": "0.31%",
+  "Risk": "Low To Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No"
+ },
+ "objective": "",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Praveen Jain",
+  "bio": "Mr. Jain has done CA and CFA Prior to joining HDFC Mutual Fund, he has worked with Larsen & Toubro Ltd and Tata Motors"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "REC Ltd. 7.71 26/02/2027",
+   "sector": "Financial",
+   "value": "75.15",
+   "pct": "7.84"
+  },
+  {
+   "company": "LIC Housing Finance Ltd. 7.83 11/05/2027",
+   "sector": "Financial",
+   "value": "54.79",
+   "pct": "5.09"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd. 29/01/2027",
+   "sector": "Financial",
+   "value": "48.66",
+   "pct": "5.08"
+  },
+  {
+   "company": "Mahindra & Mahindra Financial Services Ltd. 25/03/2027",
+   "sector": "Financial",
+   "value": "49.94",
+   "pct": "4.64"
+  },
+  {
+   "company": "Bajaj Finance Ltd. 8.12 10/05/2027",
+   "sector": "Financial",
+   "value": "49.80",
+   "pct": "4.63"
+  },
+  {
+   "company": "LIC Housing Finance Ltd. 7.74 22/10/2027",
+   "sector": "Financial",
+   "value": "49.67",
+   "pct": "4.62"
+  },
+  {
+   "company": "REC Ltd. 6.6 30/06/2027",
+   "sector": "Financial",
+   "value": "49.48",
+   "pct": "4.60"
+  },
+  {
+   "company": "Bajaj Housing Finance Ltd. 7.66 20/03/2028",
+   "sector": "Financial",
+   "value": "49.40",
+   "pct": "4.59"
+  },
+  {
+   "company": "Bajaj Finance Ltd. 365-D 03/06/2027",
+   "sector": "Financial",
+   "value": "47.92",
+   "pct": "4.45"
+  },
+  {
+   "company": "Tata Capital Ltd. 09/09/2027",
+   "sector": "Financial",
+   "value": "46.82",
+   "pct": "4.35"
+  }
+ ],
+ "similar": [
+  {
+   "name": "HDFC Pharma And Healthcare Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "30.81%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "HDFC Defence Fund",
+   "cat": "Equity Thematic-Other",
+   "r3": "28.8%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "HDFC Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.26%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of HDFC CRISIL-IBX Financial Services 9-12 Months Debt Index Fund?",
+   "The latest Net Asset Value (NAV) of HDFC CRISIL-IBX Financial Services 9-12 Months Debt Index Fund is ₹10.49 as of 2026-12-16."
+  ],
+  [
+   "Which category does HDFC CRISIL-IBX Financial Services 9-12 Months Debt Index Fund belong to?",
+   "HDFC CRISIL-IBX Financial Services 9-12 Months Debt Index Fund is classified as a Ultra Short to Short Term fund."
+  ],
+  [
+   "Which fund house manages HDFC CRISIL-IBX Financial Services 9-12 Months Debt Index Fund?",
+   "HDFC CRISIL-IBX Financial Services 9-12 Months Debt Index Fund is managed by HDFC Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of HDFC CRISIL-IBX Financial Services 9-12 Months Debt Index Fund?",
+   "The Assets Under Management (AUM) of HDFC CRISIL-IBX Financial Services 9-12 Months Debt Index Fund is ₹1,075.97 Cr."
+  ],
+  [
+   "What is the expense ratio of HDFC CRISIL-IBX Financial Services 9-12 Months Debt Index Fund?",
+   "The expense ratio of HDFC CRISIL-IBX Financial Services 9-12 Months Debt Index Fund is 0.31%."
+  ],
+  [
+   "Who is the fund manager of HDFC CRISIL-IBX Financial Services 9-12 Months Debt Index Fund?",
+   "HDFC CRISIL-IBX Financial Services 9-12 Months Debt Index Fund is managed by Praveen Jain."
+  ],
+  [
+   "What is the minimum SIP amount for HDFC CRISIL-IBX Financial Services 9-12 Months Debt Index Fund?",
+   "The minimum SIP investment for HDFC CRISIL-IBX Financial Services 9-12 Months Debt Index Fund is ₹100."
+  ],
+  [
+   "What is the risk level of HDFC CRISIL-IBX Financial Services 9-12 Months Debt Index Fund?",
+   "As per the SEBI Riskometer, HDFC CRISIL-IBX Financial Services 9-12 Months Debt Index Fund carries a Low To Moderate risk level."
+  ],
+  [
+   "What are the historical returns of HDFC CRISIL-IBX Financial Services 9-12 Months Debt Index Fund?",
+   "HDFC CRISIL-IBX Financial Services 9-12 Months Debt Index Fund has delivered 0% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

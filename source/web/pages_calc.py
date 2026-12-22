@@ -583,7 +583,7 @@ def calc_card(t, extra_cfg=None, cta_slug=None):
         chart = ''
     btn2 = ''
     if cta[1]: btn2 = f'<a class="ds-btn ds-btn-s" href="{E(L("/" + cta[1].replace(".html", "")) if False else cta[1])}">{cta[2]}</a>'
-    note = t.get('note') or DISC_INV
+    note = t.get('note') or t.get('disc') or DISC_INV
     table = ''
     tb = t.get('table')
     if tb:

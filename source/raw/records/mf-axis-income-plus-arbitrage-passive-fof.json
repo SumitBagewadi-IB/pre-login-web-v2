@@ -1,60 +1,143 @@
 {
  "slug": "axis-income-plus-arbitrage-passive-fof",
- "name": "Axis Income Plus Arbitrage Passive Fof",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "Axis Income Plus Arbitrage Passive FoF",
+ "category": "Income plus Arbitrage",
+ "rank": "1",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-15",
+ "nav": "10.65",
+ "aum": "120.01 Cr",
+ "expense": "0.41",
+ "risk": "Low To Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.01,
+   "vs": 0.99,
+   "rank": "1"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.9,
+   "vs": -0.27,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Low expense ratio (0.41%)",
+  "Top-5 ranked in category for 1Y (#1)",
+  "Overall top-10 rank in category (#1)"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF846KA1275",
+  "NAV": "₹10.65",
+  "NAV Date": "2026-12-15",
+  "AUM": "₹120.01 Cr",
+  "Expense Ratio": "0.41%",
+  "Risk": "Low To Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2009-09-04"
+ },
+ "objective": "The scheme seeeks to generate optimal returns over medium term by investing in passive debt oriented mutual fund schemes and arbitrage funds.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Hardik Satra",
+  "bio": "Mr. Satra is a MBA (Financial Planning and Services) Mr. Satra has been working as a Fixed Income Analyst for Axis Mutual Fund for more than 9 years."
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "Axis Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.03%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "Axis Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "23.87%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Axis Silver FoF",
+   "cat": "Commodities Silver",
+   "r3": "23.19%",
+   "rating": "4 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Axis Income Plus Arbitrage Passive FoF?",
+   "The latest Net Asset Value (NAV) of Axis Income Plus Arbitrage Passive FoF is ₹10.65 as of 2026-12-15."
+  ],
+  [
+   "Which category does Axis Income Plus Arbitrage Passive FoF belong to?",
+   "Axis Income Plus Arbitrage Passive FoF is classified as a Income plus Arbitrage fund."
+  ],
+  [
+   "Which fund house manages Axis Income Plus Arbitrage Passive FoF?",
+   "Axis Income Plus Arbitrage Passive FoF is managed by Axis Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Axis Income Plus Arbitrage Passive FoF?",
+   "The Assets Under Management (AUM) of Axis Income Plus Arbitrage Passive FoF is ₹120.01 Cr."
+  ],
+  [
+   "What is the expense ratio of Axis Income Plus Arbitrage Passive FoF?",
+   "The expense ratio of Axis Income Plus Arbitrage Passive FoF is 0.41%."
+  ],
+  [
+   "Who is the fund manager of Axis Income Plus Arbitrage Passive FoF?",
+   "Axis Income Plus Arbitrage Passive FoF is managed by Hardik Satra."
+  ],
+  [
+   "What is the minimum SIP amount for Axis Income Plus Arbitrage Passive FoF?",
+   "The minimum SIP investment for Axis Income Plus Arbitrage Passive FoF is ₹100."
+  ],
+  [
+   "What is the risk level of Axis Income Plus Arbitrage Passive FoF?",
+   "As per the SEBI Riskometer, Axis Income Plus Arbitrage Passive FoF carries a Low To Moderate risk level."
+  ],
+  [
+   "What are the historical returns of Axis Income Plus Arbitrage Passive FoF?",
+   "Axis Income Plus Arbitrage Passive FoF has delivered 6.01% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-15."
+  ],
+  [
+   "When was Axis Income Plus Arbitrage Passive FoF launched?",
+   "Axis Income Plus Arbitrage Passive FoF was launched on 2009-09-04."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

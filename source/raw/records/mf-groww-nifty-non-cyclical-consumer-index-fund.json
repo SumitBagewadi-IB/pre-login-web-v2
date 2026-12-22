@@ -1,60 +1,201 @@
 {
  "slug": "groww-nifty-non-cyclical-consumer-index-fund",
- "name": "Groww Nifty Non Cyclical Consumer Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "Groww Nifty Non-Cyclical Consumer Index Fund",
+ "category": "Thematic-Consumption",
+ "rank": "32",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "10.68",
+ "aum": "42.17 Cr",
+ "expense": "1.11",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": -0.8,
+   "vs": -4.22,
+   "rank": "30"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 2.6,
+   "vs": -10.86,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "1Y category rank outside top 15 (#30)",
+  "Overall rank #32 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF666M01IB5",
+  "NAV": "₹10.68",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹42.17 Cr",
+  "Expense Ratio": "1.11%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹500",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2008-04-10"
+ },
+ "objective": "The Scheme seeks to generate long term capital growth by investing in securities of the Nifty Non-Cyclical Consumer Index (TRI) in the same proportion / weightage with an aim to provide returns before expenses that track the total return of Nifty Non-Cyclical Consumer Index, subject to tracking errors.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Shashi Kumar",
+  "bio": "BBA, PGDBM Prior to joining Groww MF, he was associated with Bharti Axa Life Co. Ltd. & Canara HSBC Life Insurance Co. Ltd."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Bharti Airtel Ltd.",
+   "sector": "Communication",
+   "value": "4.71",
+   "pct": "11.18"
+  },
+  {
+   "company": "ITC Ltd.",
+   "sector": "Consumer Staples",
+   "value": "4.53",
+   "pct": "10.74"
+  },
+  {
+   "company": "Eternal Ltd.",
+   "sector": "Services",
+   "value": "4.47",
+   "pct": "10.60"
+  },
+  {
+   "company": "Titan Company Ltd.",
+   "sector": "Consumer Discretionary",
+   "value": "3.22",
+   "pct": "7.63"
+  },
+  {
+   "company": "Hindustan Unilever Ltd.",
+   "sector": "Consumer Staples",
+   "value": "3.14",
+   "pct": "7.46"
+  },
+  {
+   "company": "Interglobe Aviation Ltd.",
+   "sector": "Services",
+   "value": "2.11",
+   "pct": "5.00"
+  },
+  {
+   "company": "Trent Ltd.",
+   "sector": "Services",
+   "value": "1.82",
+   "pct": "4.31"
+  },
+  {
+   "company": "Nestle India Ltd.",
+   "sector": "Consumer Staples",
+   "value": "1.57",
+   "pct": "3.72"
+  },
+  {
+   "company": "The Indian Hotels Company Ltd.",
+   "sector": "Services",
+   "value": "1.30",
+   "pct": "3.07"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Groww Large Cap Fund",
+   "cat": "Equity Large Cap",
+   "r3": "8.14%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Groww Nifty Total Market Index Fund",
+   "cat": "Equity Flexi Cap",
+   "r3": "7.64%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Groww Value Fund",
+   "cat": "Equity Value Oriented",
+   "r3": "7.14%",
+   "rating": "2 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Groww Nifty Non-Cyclical Consumer Index Fund?",
+   "The latest Net Asset Value (NAV) of Groww Nifty Non-Cyclical Consumer Index Fund is ₹10.68 as of 2026-12-16."
+  ],
+  [
+   "Which category does Groww Nifty Non-Cyclical Consumer Index Fund belong to?",
+   "Groww Nifty Non-Cyclical Consumer Index Fund is classified as a Thematic-Consumption fund."
+  ],
+  [
+   "Which fund house manages Groww Nifty Non-Cyclical Consumer Index Fund?",
+   "Groww Nifty Non-Cyclical Consumer Index Fund is managed by Groww Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Groww Nifty Non-Cyclical Consumer Index Fund?",
+   "The Assets Under Management (AUM) of Groww Nifty Non-Cyclical Consumer Index Fund is ₹42.17 Cr."
+  ],
+  [
+   "What is the expense ratio of Groww Nifty Non-Cyclical Consumer Index Fund?",
+   "The expense ratio of Groww Nifty Non-Cyclical Consumer Index Fund is 1.11%."
+  ],
+  [
+   "Who is the fund manager of Groww Nifty Non-Cyclical Consumer Index Fund?",
+   "Groww Nifty Non-Cyclical Consumer Index Fund is managed by Shashi Kumar."
+  ],
+  [
+   "What is the minimum SIP amount for Groww Nifty Non-Cyclical Consumer Index Fund?",
+   "The minimum SIP investment for Groww Nifty Non-Cyclical Consumer Index Fund is ₹500."
+  ],
+  [
+   "What is the exit load for Groww Nifty Non-Cyclical Consumer Index Fund?",
+   "The exit load for Groww Nifty Non-Cyclical Consumer Index Fund is 1%."
+  ],
+  [
+   "What is the risk level of Groww Nifty Non-Cyclical Consumer Index Fund?",
+   "As per the SEBI Riskometer, Groww Nifty Non-Cyclical Consumer Index Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Groww Nifty Non-Cyclical Consumer Index Fund?",
+   "Groww Nifty Non-Cyclical Consumer Index Fund has delivered -0.8% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Groww Nifty Non-Cyclical Consumer Index Fund launched?",
+   "Groww Nifty Non-Cyclical Consumer Index Fund was launched on 2008-04-10."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

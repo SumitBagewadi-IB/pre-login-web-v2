@@ -1,60 +1,195 @@
 {
  "slug": "bandhan-nifty-500-value-50-index-fund",
  "name": "Bandhan Nifty 500 Value 50 Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Value Oriented",
+ "rank": "20",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "10.68",
+ "aum": "44.21 Cr",
+ "expense": "1.29",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 2.55,
+   "vs": 1.0,
+   "rank": "13"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 3.12,
+   "vs": -12.95,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Decent 1Y category rank (#13)"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Overall rank #20 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF194KB1IV6",
+  "NAV": "₹10.68",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹44.21 Cr",
+  "Expense Ratio": "1.29%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1999-12-20"
+ },
+ "objective": "The scheme seeks to replicate the Nifty 500 Value 50 Index by investing in securities of the Nifty 500 Value 50 Index in the same proportion / weightage with an aim to provide returns before expenses that track the total return of Nifty 500 Value 50 Index, subject to tracking errors.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.25%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Mayuresh Nagvekar",
+  "bio": "B.Com in Financial Management Prior to joining the Bandhan AMC, he was associated with Colour Arts,"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "State Bank of India",
+   "sector": "Financial",
+   "value": "2.59",
+   "pct": "5.87"
+  },
+  {
+   "company": "Tata Steel Ltd.",
+   "sector": "Metals & Mining",
+   "value": "2.08",
+   "pct": "5.69"
+  },
+  {
+   "company": "Power Grid Corporation Of India Ltd.",
+   "sector": "Energy",
+   "value": "2.22",
+   "pct": "5.01"
+  },
+  {
+   "company": "Hindalco Industries Ltd.",
+   "sector": "Metals & Mining",
+   "value": "2.19",
+   "pct": "4.95"
+  },
+  {
+   "company": "NTPC Ltd.",
+   "sector": "Energy",
+   "value": "2.16",
+   "pct": "4.89"
+  },
+  {
+   "company": "Oil And Natural Gas Corporation Ltd.",
+   "sector": "Energy",
+   "value": "2.14",
+   "pct": "4.85"
+  },
+  {
+   "company": "Vedanta Ltd.",
+   "sector": "Metals & Mining",
+   "value": "1.98",
+   "pct": "4.48"
+  },
+  {
+   "company": "Bharat Petroleum Corporation Ltd.",
+   "sector": "Energy",
+   "value": "1.87",
+   "pct": "4.23"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Bandhan Small Cap Fund",
+   "cat": "Equity Small Cap",
+   "r3": "16.48%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "Bandhan Transportation and Logistics Fund",
+   "cat": "Equity Sectoral-Auto & Transportation",
+   "r3": "15.28%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Bandhan US specific Equity Active FoF",
+   "cat": "Equity International",
+   "r3": "13.41%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Bandhan Nifty 500 Value 50 Index Fund?",
+   "The latest Net Asset Value (NAV) of Bandhan Nifty 500 Value 50 Index Fund is ₹10.68 as of 2026-12-16."
+  ],
+  [
+   "Which category does Bandhan Nifty 500 Value 50 Index Fund belong to?",
+   "Bandhan Nifty 500 Value 50 Index Fund is classified as a Value Oriented fund."
+  ],
+  [
+   "Which fund house manages Bandhan Nifty 500 Value 50 Index Fund?",
+   "Bandhan Nifty 500 Value 50 Index Fund is managed by Bandhan Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Bandhan Nifty 500 Value 50 Index Fund?",
+   "The Assets Under Management (AUM) of Bandhan Nifty 500 Value 50 Index Fund is ₹44.21 Cr."
+  ],
+  [
+   "What is the expense ratio of Bandhan Nifty 500 Value 50 Index Fund?",
+   "The expense ratio of Bandhan Nifty 500 Value 50 Index Fund is 1.29%."
+  ],
+  [
+   "Who is the fund manager of Bandhan Nifty 500 Value 50 Index Fund?",
+   "Bandhan Nifty 500 Value 50 Index Fund is managed by Mayuresh Nagvekar."
+  ],
+  [
+   "What is the minimum SIP amount for Bandhan Nifty 500 Value 50 Index Fund?",
+   "The minimum SIP investment for Bandhan Nifty 500 Value 50 Index Fund is ₹100."
+  ],
+  [
+   "What is the exit load for Bandhan Nifty 500 Value 50 Index Fund?",
+   "The exit load for Bandhan Nifty 500 Value 50 Index Fund is 0.25%."
+  ],
+  [
+   "What is the risk level of Bandhan Nifty 500 Value 50 Index Fund?",
+   "As per the SEBI Riskometer, Bandhan Nifty 500 Value 50 Index Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Bandhan Nifty 500 Value 50 Index Fund?",
+   "Bandhan Nifty 500 Value 50 Index Fund has delivered 2.55% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Bandhan Nifty 500 Value 50 Index Fund launched?",
+   "Bandhan Nifty 500 Value 50 Index Fund was launched on 1999-12-20."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

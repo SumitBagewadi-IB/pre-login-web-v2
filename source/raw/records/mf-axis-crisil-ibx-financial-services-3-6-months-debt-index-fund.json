@@ -1,60 +1,204 @@
 {
  "slug": "axis-crisil-ibx-financial-services-3-6-months-debt-index-fund",
- "name": "Axis Crisil Ibx Financial Services 3 6 Months Debt Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "Axis CRISIL-IBX Financial Services 3-6 Months Debt Index Fund",
+ "category": "Ultra Short Term",
+ "rank": "4",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "10.81",
+ "aum": "157.11 Cr",
+ "expense": "0.27",
+ "risk": "Low To Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.59,
+   "vs": 0.52,
+   "rank": "4"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.54,
+   "vs": 0.04,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Low expense ratio (0.27%)",
+  "Top-5 ranked in category for 1Y (#4)",
+  "Overall top-10 rank in category (#4)",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "3Y returns below category average"
+ ],
+ "details": {
+  "ISIN": "INF846KA1218",
+  "NAV": "₹10.81",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹157.11 Cr",
+  "Expense Ratio": "0.27%",
+  "Risk": "Low To Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹1000",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2009-09-04"
+ },
+ "objective": "The Scheme seeks to provide returns corresponding to the total returns of the securities as represented by the CRISIL-IBX Financial Services 3-6 Months Debt Index before expenses, subject to tracking errors/tracking difference.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Aditya Pagaria",
+  "bio": "Mr. Pagaria is a Bachelor in Management Studies and holds a Post Graduate Diploma in Business Management from Institute Of Technology And Management, SK Somaiya College.  Prior to joining Axis AMC he was associated with ICICI Prudential AMC (Nov 2011-Jul 2016) as Fund Manager - Fixed Income Operations."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Sundaram Finance Ltd. 364-D 20/02/2026",
+   "sector": "Financial",
+   "value": "34.51",
+   "pct": "10.91"
+  },
+  {
+   "company": "Indian Railway Finance Corporation Ltd. 7.23 15/10/2026",
+   "sector": "Financial",
+   "value": "25.02",
+   "pct": "10.89"
+  },
+  {
+   "company": "ICICI Securities Ltd. 365-D 04/03/2026",
+   "sector": "Financial",
+   "value": "34.42",
+   "pct": "10.88"
+  },
+  {
+   "company": "Aditya Birla Capital Ltd. 315-D 18/03/2026",
+   "sector": "Financial",
+   "value": "34.34",
+   "pct": "10.85"
+  },
+  {
+   "company": "Bank Of Baroda 06/11/2026",
+   "sector": "Financial",
+   "value": "24.71",
+   "pct": "10.76"
+  },
+  {
+   "company": "Indian Bank 04/12/2026",
+   "sector": "Financial",
+   "value": "24.59",
+   "pct": "10.70"
+  },
+  {
+   "company": "HDFC Bank Ltd. 14/12/2026",
+   "sector": "Financial",
+   "value": "24.55",
+   "pct": "10.68"
+  },
+  {
+   "company": "Bajaj Housing Finance Ltd. 7.78 26/05/2026",
+   "sector": "Financial",
+   "value": "25.00",
+   "pct": "10.50"
+  },
+  {
+   "company": "Power Finance Corporation Ltd. 7.37 22/05/2026",
+   "sector": "Financial",
+   "value": "24.97",
+   "pct": "10.49"
+  },
+  {
+   "company": "Tata Capital Ltd. 365-D 21/05/2026",
+   "sector": "Financial",
+   "value": "24.59",
+   "pct": "10.33"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Axis Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.03%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "Axis Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "23.87%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Axis Silver FoF",
+   "cat": "Commodities Silver",
+   "r3": "23.19%",
+   "rating": "4 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Axis CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "The latest Net Asset Value (NAV) of Axis CRISIL-IBX Financial Services 3-6 Months Debt Index Fund is ₹10.81 as of 2026-12-16."
+  ],
+  [
+   "Which category does Axis CRISIL-IBX Financial Services 3-6 Months Debt Index Fund belong to?",
+   "Axis CRISIL-IBX Financial Services 3-6 Months Debt Index Fund is classified as a Ultra Short Term fund."
+  ],
+  [
+   "Which fund house manages Axis CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "Axis CRISIL-IBX Financial Services 3-6 Months Debt Index Fund is managed by Axis Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Axis CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "The Assets Under Management (AUM) of Axis CRISIL-IBX Financial Services 3-6 Months Debt Index Fund is ₹157.11 Cr."
+  ],
+  [
+   "What is the expense ratio of Axis CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "The expense ratio of Axis CRISIL-IBX Financial Services 3-6 Months Debt Index Fund is 0.27%."
+  ],
+  [
+   "Who is the fund manager of Axis CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "Axis CRISIL-IBX Financial Services 3-6 Months Debt Index Fund is managed by Aditya Pagaria."
+  ],
+  [
+   "What is the minimum SIP amount for Axis CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "The minimum SIP investment for Axis CRISIL-IBX Financial Services 3-6 Months Debt Index Fund is ₹1,000."
+  ],
+  [
+   "What is the risk level of Axis CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "As per the SEBI Riskometer, Axis CRISIL-IBX Financial Services 3-6 Months Debt Index Fund carries a Low To Moderate risk level."
+  ],
+  [
+   "What are the historical returns of Axis CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "Axis CRISIL-IBX Financial Services 3-6 Months Debt Index Fund has delivered 6.59% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Axis CRISIL-IBX Financial Services 3-6 Months Debt Index Fund launched?",
+   "Axis CRISIL-IBX Financial Services 3-6 Months Debt Index Fund was launched on 2009-09-04."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

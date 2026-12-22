@@ -1,60 +1,191 @@
 {
  "slug": "nippon-india-crisil-ibx-financial-services-3-6-months-debt-index-fund",
- "name": "Nippon India Crisil Ibx Financial Services 3 6 Months Debt Index Fund",
- "category": "Mutual fund",
+ "name": "Nippon India CRISIL-IBX Financial Services 3-6 Months Debt Index Fund",
+ "category": "Ultra Short Term",
  "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "10.54",
+ "aum": "122.27 Cr",
+ "expense": "0.22",
+ "risk": "Low To Moderate",
  "returns": [
   {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.38,
+   "vs": -1.12,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period",
+  "Low expense ratio (0.22%)"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF204KC1GU9",
+  "NAV": "₹10.54",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹122.27 Cr",
+  "Expense Ratio": "0.22%",
+  "Risk": "Low To Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No"
+ },
+ "objective": "",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Vikash Agarwal",
+  "bio": "Mr. Agarwal is a B.Com., CA, CFA Prior to joining Nippon AMC, he has worked with HDFC AMC, Larsen & Toubro Ltd."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Aditya Birla Capital Ltd. 363-D 09/02/2027",
+   "sector": "Financial",
+   "value": "34.11",
+   "pct": "13.13"
+  },
+  {
+   "company": "Union Bank of India 12/03/2027",
+   "sector": "Financial",
+   "value": "14.69",
+   "pct": "12.01"
+  },
+  {
+   "company": "Bajaj Housing Finance Ltd. 8.04 18/01/2027",
+   "sector": "Financial",
+   "value": "14.99",
+   "pct": "11.34"
+  },
+  {
+   "company": "HDFC Bank Ltd. 11/09/2026",
+   "sector": "Financial",
+   "value": "34.27",
+   "pct": "9.88"
+  },
+  {
+   "company": "LIC Housing Finance Ltd. 7.73 18/03/2027",
+   "sector": "Financial",
+   "value": "25.02",
+   "pct": "9.63"
+  },
+  {
+   "company": "Punjab National Bank 15/12/2026",
+   "sector": "Financial",
+   "value": "34.36",
+   "pct": "9.44"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd. 31/08/2026",
+   "sector": "Financial",
+   "value": "24.26",
+   "pct": "8.55"
+  },
+  {
+   "company": "ICICI Bank Ltd. 12/02/2027",
+   "sector": "Financial",
+   "value": "9.85",
+   "pct": "8.05"
+  },
+  {
+   "company": "LIC Housing Finance Ltd. 328-D 11/02/2027",
+   "sector": "Financial",
+   "value": "9.85",
+   "pct": "8.05"
+  },
+  {
+   "company": "Axis Bank Ltd. 12/02/2027",
+   "sector": "Financial",
+   "value": "9.85",
+   "pct": "8.05"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Nippon India Taiwan Equity Fund",
+   "cat": "Equity International",
+   "r3": "32.75%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Nippon India Nifty Pharma ETF",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "24.4%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Nippon India Gold Savings Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.2%",
+   "rating": "2 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Nippon India CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "The latest Net Asset Value (NAV) of Nippon India CRISIL-IBX Financial Services 3-6 Months Debt Index Fund is ₹10.54 as of 2026-12-16."
+  ],
+  [
+   "Which category does Nippon India CRISIL-IBX Financial Services 3-6 Months Debt Index Fund belong to?",
+   "Nippon India CRISIL-IBX Financial Services 3-6 Months Debt Index Fund is classified as a Ultra Short Term fund."
+  ],
+  [
+   "Which fund house manages Nippon India CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "Nippon India CRISIL-IBX Financial Services 3-6 Months Debt Index Fund is managed by Nippon India Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Nippon India CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "The Assets Under Management (AUM) of Nippon India CRISIL-IBX Financial Services 3-6 Months Debt Index Fund is ₹122.27 Cr."
+  ],
+  [
+   "What is the expense ratio of Nippon India CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "The expense ratio of Nippon India CRISIL-IBX Financial Services 3-6 Months Debt Index Fund is 0.22%."
+  ],
+  [
+   "Who is the fund manager of Nippon India CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "Nippon India CRISIL-IBX Financial Services 3-6 Months Debt Index Fund is managed by Vikash Agarwal."
+  ],
+  [
+   "What is the minimum SIP amount for Nippon India CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "The minimum SIP investment for Nippon India CRISIL-IBX Financial Services 3-6 Months Debt Index Fund is ₹100."
+  ],
+  [
+   "What is the risk level of Nippon India CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "As per the SEBI Riskometer, Nippon India CRISIL-IBX Financial Services 3-6 Months Debt Index Fund carries a Low To Moderate risk level."
+  ],
+  [
+   "What are the historical returns of Nippon India CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "Nippon India CRISIL-IBX Financial Services 3-6 Months Debt Index Fund has delivered 0% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

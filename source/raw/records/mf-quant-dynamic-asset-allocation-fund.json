@@ -1,60 +1,214 @@
 {
  "slug": "quant-dynamic-asset-allocation-fund",
  "name": "Quant Dynamic Asset Allocation Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Dynamic Asset Allocation",
+ "rank": "37",
+ "rating": "2/5",
+ "nav_date": "2026-12-16",
+ "nav": "15.71",
+ "aum": "809.78 Cr",
+ "expense": "2.82",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": -5.0,
+   "vs": -8.52,
+   "rank": "37"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.69,
+   "vs": -0.63,
+   "rank": "22"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 13.05,
+   "vs": 1.67,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Higher expense ratio (2.82%)",
+  "1Y category rank outside top 15 (#37)",
+  "Overall rank #37 in category"
+ ],
+ "details": {
+  "ISIN": "INF966L01BO9",
+  "NAV": "₹15.71",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹809.78 Cr",
+  "Expense Ratio": "2.82%",
+  "Risk": "Very High",
+  "Rating": "2 / 5",
+  "Min SIP Amount": "₹1000",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1996-04-15"
+ },
+ "objective": "The scheme seeks to provide capital appreciation by investing in equity and equity related instruments including derivatives and debt and money market instruments.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "NA"
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Yug Tibrewal",
+  "bio": "B.M.S, CFA L1 Yug is an investment professional with over 2 years of experience in dealing related activities"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "State Bank of India",
+   "sector": "Financial",
+   "value": "120.04",
+   "pct": "10.56"
+  },
+  {
+   "company": "ITC Ltd.",
+   "sector": "Consumer Staples",
+   "value": "79.03",
+   "pct": "9.76"
+  },
+  {
+   "company": "JIO Financial Services Ltd.",
+   "sector": "Financial",
+   "value": "121.26",
+   "pct": "9.62"
+  },
+  {
+   "company": "Bajaj Finserv Ltd.",
+   "sector": "Financial",
+   "value": "112.51",
+   "pct": "9.38"
+  },
+  {
+   "company": "Indus Towers Ltd.",
+   "sector": "Communication",
+   "value": "75.86",
+   "pct": "9.37"
+  },
+  {
+   "company": "ICICI Prudential Asset Management Company Ltd.",
+   "sector": "Financial",
+   "value": "86.39",
+   "pct": "9.37"
+  },
+  {
+   "company": "Bharti Airtel Ltd.",
+   "sector": "Communication",
+   "value": "73.81",
+   "pct": "9.11"
+  },
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "71.73",
+   "pct": "8.60"
+  },
+  {
+   "company": "Adani Enterprises Ltd.",
+   "sector": "Services",
+   "value": "69.61",
+   "pct": "8.60"
+  },
+  {
+   "company": "Adani Green Energy Ltd.",
+   "sector": "Capital Goods",
+   "value": "69.08",
+   "pct": "8.53"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Quant Multi Asset Allocation Fund",
+   "cat": "Hybrid Multi Asset Allocation",
+   "r3": "14.29%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "Quant BFSI Fund",
+   "cat": "Equity Sectoral-Banking & Financial Services",
+   "r3": "11.33%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "Quant ESG Integration Strategy Fund",
+   "cat": "Equity Thematic-ESG",
+   "r3": "11.29%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Quant Dynamic Asset Allocation Fund?",
+   "The latest Net Asset Value (NAV) of Quant Dynamic Asset Allocation Fund is ₹15.71 as of 2026-12-16."
+  ],
+  [
+   "Which category does Quant Dynamic Asset Allocation Fund belong to?",
+   "Quant Dynamic Asset Allocation Fund is classified as a Dynamic Asset Allocation fund."
+  ],
+  [
+   "Which fund house manages Quant Dynamic Asset Allocation Fund?",
+   "Quant Dynamic Asset Allocation Fund is managed by Quant Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Quant Dynamic Asset Allocation Fund?",
+   "The Assets Under Management (AUM) of Quant Dynamic Asset Allocation Fund is ₹809.78 Cr."
+  ],
+  [
+   "What is the expense ratio of Quant Dynamic Asset Allocation Fund?",
+   "The expense ratio of Quant Dynamic Asset Allocation Fund is 2.82%."
+  ],
+  [
+   "Who is the fund manager of Quant Dynamic Asset Allocation Fund?",
+   "Quant Dynamic Asset Allocation Fund is managed by Yug Tibrewal."
+  ],
+  [
+   "What is the minimum SIP amount for Quant Dynamic Asset Allocation Fund?",
+   "The minimum SIP investment for Quant Dynamic Asset Allocation Fund is ₹1,000."
+  ],
+  [
+   "What is the exit load for Quant Dynamic Asset Allocation Fund?",
+   "The exit load for Quant Dynamic Asset Allocation Fund is 1%."
+  ],
+  [
+   "What is the risk level of Quant Dynamic Asset Allocation Fund?",
+   "As per the SEBI Riskometer, Quant Dynamic Asset Allocation Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Quant Dynamic Asset Allocation Fund?",
+   "Quant Dynamic Asset Allocation Fund has delivered -5% (1Y), 6.69% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Quant Dynamic Asset Allocation Fund launched?",
+   "Quant Dynamic Asset Allocation Fund was launched on 1996-04-15."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

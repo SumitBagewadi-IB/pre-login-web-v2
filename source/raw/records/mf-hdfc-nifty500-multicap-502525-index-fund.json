@@ -1,60 +1,203 @@
 {
  "slug": "hdfc-nifty500-multicap-502525-index-fund",
- "name": "Hdfc Nifty500 Multicap 502525 Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "HDFC Nifty500 Multicap 50:25:25 Index Fund",
+ "category": "Multi Cap",
+ "rank": "28",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "10.24",
+ "aum": "561.07 Cr",
+ "expense": "0.77",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 3.56,
+   "vs": -4.58,
+   "rank": "28"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 1.04,
+   "vs": -16.64,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "1Y category rank outside top 15 (#28)",
+  "Overall rank #28 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF179KC1IN1",
+  "NAV": "₹10.24",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹561.07 Cr",
+  "Expense Ratio": "0.77%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1999-12-10"
+ },
+ "objective": "The scheme seeks to generate returns that are commensurate (before fees and expenses) with the performance of the Nifty500 Multicap 50:25:25 Index, subject to tracking error.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Nandita Menezes",
+  "bio": "CA (ICAI, INDIA), B.Com (University of Mumbai) Prior to joining HDFC AMC, she was associated with S.V. Ghatalia & Associates LLP."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "26.79",
+   "pct": "4.78"
+  },
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "24.15",
+   "pct": "4.30"
+  },
+  {
+   "company": "Reliance Industries Ltd.",
+   "sector": "Energy",
+   "value": "18.49",
+   "pct": "3.30"
+  },
+  {
+   "company": "Bharti Airtel Ltd.",
+   "sector": "Communication",
+   "value": "13.05",
+   "pct": "2.33"
+  },
+  {
+   "company": "Larsen & Toubro Ltd.",
+   "sector": "Construction",
+   "value": "9.83",
+   "pct": "1.75"
+  },
+  {
+   "company": "State Bank of India",
+   "sector": "Financial",
+   "value": "9.62",
+   "pct": "1.71"
+  },
+  {
+   "company": "Infosys Ltd.",
+   "sector": "Technology",
+   "value": "8.36",
+   "pct": "1.49"
+  },
+  {
+   "company": "Axis Bank Ltd.",
+   "sector": "Financial",
+   "value": "8.00",
+   "pct": "1.42"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "7.53",
+   "pct": "1.34"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "4.98",
+   "pct": "1.14"
+  }
+ ],
+ "similar": [
+  {
+   "name": "HDFC Pharma And Healthcare Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "30.81%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "HDFC Defence Fund",
+   "cat": "Equity Thematic-Other",
+   "r3": "28.8%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "HDFC Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.26%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of HDFC Nifty500 Multicap 50:25:25 Index Fund?",
+   "The latest Net Asset Value (NAV) of HDFC Nifty500 Multicap 50:25:25 Index Fund is ₹10.24 as of 2026-12-16."
+  ],
+  [
+   "Which category does HDFC Nifty500 Multicap 50:25:25 Index Fund belong to?",
+   "HDFC Nifty500 Multicap 50:25:25 Index Fund is classified as a Multi Cap fund."
+  ],
+  [
+   "Which fund house manages HDFC Nifty500 Multicap 50:25:25 Index Fund?",
+   "HDFC Nifty500 Multicap 50:25:25 Index Fund is managed by HDFC Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of HDFC Nifty500 Multicap 50:25:25 Index Fund?",
+   "The Assets Under Management (AUM) of HDFC Nifty500 Multicap 50:25:25 Index Fund is ₹561.07 Cr."
+  ],
+  [
+   "What is the expense ratio of HDFC Nifty500 Multicap 50:25:25 Index Fund?",
+   "The expense ratio of HDFC Nifty500 Multicap 50:25:25 Index Fund is 0.77%."
+  ],
+  [
+   "Who is the fund manager of HDFC Nifty500 Multicap 50:25:25 Index Fund?",
+   "HDFC Nifty500 Multicap 50:25:25 Index Fund is managed by Nandita Menezes."
+  ],
+  [
+   "What is the minimum SIP amount for HDFC Nifty500 Multicap 50:25:25 Index Fund?",
+   "The minimum SIP investment for HDFC Nifty500 Multicap 50:25:25 Index Fund is ₹100."
+  ],
+  [
+   "What is the risk level of HDFC Nifty500 Multicap 50:25:25 Index Fund?",
+   "As per the SEBI Riskometer, HDFC Nifty500 Multicap 50:25:25 Index Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of HDFC Nifty500 Multicap 50:25:25 Index Fund?",
+   "HDFC Nifty500 Multicap 50:25:25 Index Fund has delivered 3.56% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was HDFC Nifty500 Multicap 50:25:25 Index Fund launched?",
+   "HDFC Nifty500 Multicap 50:25:25 Index Fund was launched on 1999-12-10."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

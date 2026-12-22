@@ -1,60 +1,208 @@
 {
  "slug": "bandhan-transportation-and-logistics-fund",
- "name": "Bandhan Transportation And Logistics Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "Bandhan Transportation and Logistics Fund",
+ "category": "Sectoral-Auto & Transportation",
+ "rank": "6",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "20.9",
+ "aum": "2,024 Cr",
+ "expense": "2.5",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.48,
+   "vs": -2.53,
+   "rank": "6"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 15.28,
+   "vs": -0.71,
+   "rank": "7"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 19.49,
+   "vs": 3.67,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period",
+  "Decent 1Y category rank (#6)",
+  "Overall top-10 rank in category (#6)",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Higher expense ratio (2.5%)"
+ ],
+ "details": {
+  "ISIN": "INF194KB1EE1",
+  "NAV": "₹20.9",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹2,024 Cr",
+  "Expense Ratio": "2.5%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1999-12-20"
+ },
+ "objective": "The Scheme seeks to generate long-term capital growth by investing predominantly in equity and equity related securities of companies engaged in the transportation and logistics sector.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.50%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Gaurav Satra",
+  "bio": "Mr. Satra has done B.Com and CA Prior to joining Bandhan Mutual Fund, he has worked with various Consultancy Firms as a CA"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Maruti Suzuki India Ltd.",
+   "sector": "Automobile",
+   "value": "76.34",
+   "pct": "9.85"
+  },
+  {
+   "company": "Mahindra & Mahindra Ltd.",
+   "sector": "Automobile",
+   "value": "61.25",
+   "pct": "7.90"
+  },
+  {
+   "company": "Hero Motocorp Ltd.",
+   "sector": "Automobile",
+   "value": "54.45",
+   "pct": "7.03"
+  },
+  {
+   "company": "Eternal Ltd.",
+   "sector": "Services",
+   "value": "51.54",
+   "pct": "6.65"
+  },
+  {
+   "company": "Tata Motors Ltd.",
+   "sector": "Automobile",
+   "value": "38.61",
+   "pct": "4.98"
+  },
+  {
+   "company": "Bosch Ltd.",
+   "sector": "Automobile",
+   "value": "35.88",
+   "pct": "4.63"
+  },
+  {
+   "company": "Bajaj Auto Ltd.",
+   "sector": "Automobile",
+   "value": "31.65",
+   "pct": "4.08"
+  },
+  {
+   "company": "Eicher Motors Ltd.",
+   "sector": "Automobile",
+   "value": "28.25",
+   "pct": "3.64"
+  },
+  {
+   "company": "Samvardhana Motherson International Ltd.",
+   "sector": "Automobile",
+   "value": "25.94",
+   "pct": "3.35"
+  },
+  {
+   "company": "Hyundai Motor India Ltd.",
+   "sector": "Automobile",
+   "value": "25.82",
+   "pct": "3.33"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Bandhan Small Cap Fund",
+   "cat": "Equity Small Cap",
+   "r3": "16.48%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "Bandhan US specific Equity Active FoF",
+   "cat": "Equity International",
+   "r3": "13.41%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Bandhan Transportation and Logistics Fund?",
+   "The latest Net Asset Value (NAV) of Bandhan Transportation and Logistics Fund is ₹20.9 as of 2026-12-16."
+  ],
+  [
+   "Which category does Bandhan Transportation and Logistics Fund belong to?",
+   "Bandhan Transportation and Logistics Fund is classified as a Sectoral-Auto & Transportation fund."
+  ],
+  [
+   "Which fund house manages Bandhan Transportation and Logistics Fund?",
+   "Bandhan Transportation and Logistics Fund is managed by Bandhan Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Bandhan Transportation and Logistics Fund?",
+   "The Assets Under Management (AUM) of Bandhan Transportation and Logistics Fund is ₹2,024 Cr."
+  ],
+  [
+   "What is the expense ratio of Bandhan Transportation and Logistics Fund?",
+   "The expense ratio of Bandhan Transportation and Logistics Fund is 2.5%."
+  ],
+  [
+   "Who is the fund manager of Bandhan Transportation and Logistics Fund?",
+   "Bandhan Transportation and Logistics Fund is managed by Gaurav Satra."
+  ],
+  [
+   "What is the minimum SIP amount for Bandhan Transportation and Logistics Fund?",
+   "The minimum SIP investment for Bandhan Transportation and Logistics Fund is ₹100."
+  ],
+  [
+   "What is the exit load for Bandhan Transportation and Logistics Fund?",
+   "The exit load for Bandhan Transportation and Logistics Fund is 0.5%."
+  ],
+  [
+   "What is the risk level of Bandhan Transportation and Logistics Fund?",
+   "As per the SEBI Riskometer, Bandhan Transportation and Logistics Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Bandhan Transportation and Logistics Fund?",
+   "Bandhan Transportation and Logistics Fund has delivered 6.48% (1Y), 15.28% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Bandhan Transportation and Logistics Fund launched?",
+   "Bandhan Transportation and Logistics Fund was launched on 1999-12-20."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

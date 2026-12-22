@@ -279,7 +279,7 @@ if (mini && 'IntersectionObserver' in window) new IntersectionObserver(function 
 function syncMini(v) { var d = v - PREV, p = d / PREV * 100; miniv.textContent = '₹' + fmt(v) + '  ' + (d >= 0 ? '+' : '-') + fmt(Math.abs(p)) + '%'; miniv.className = 'num ' + (d >= 0 ? 'pos' : 'neg'); var sp = $('secpx'); if (sp) { sp.textContent = miniv.textContent; sp.className = 'secpx num ' + (d >= 0 ? 'pos' : 'neg'); } }
 var ftb = [].slice.call(document.querySelectorAll('#ft button')), ftp = ftb.map(function (b) { return $(b.getAttribute('aria-controls')); });
 ftb.forEach(function (b, i) { b.addEventListener('click', function () { ftb.forEach(function (x, k) { x.setAttribute('aria-selected', String(k === i)); ftp[k].hidden = k !== i; }); }); });
-var LEGACY_SEARCH = !!$('sw'); 
+var LEGACY_SEARCH = !!document.getElementById('sw');    
 var q = $('q'), sm = $('sm');
 function results() {
 var v = q.value.trim().toLowerCase(); if (!v) { sm.hidden = true; q.setAttribute('aria-expanded', 'false'); return []; }

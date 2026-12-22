@@ -1,60 +1,208 @@
 {
  "slug": "kotak-crisil-ibx-aaa-financial-services-index-sep-2027-fund",
- "name": "Kotak Crisil Ibx Aaa Financial Services Index Sep 2027 Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "Kotak CRISIL IBX AAA Financial Services Index - Sep 2027 Fund",
+ "category": "Target Maturity",
+ "rank": "12",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "11.69",
+ "aum": "830.06 Cr",
+ "expense": "0.39",
+ "risk": "Low To Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.66,
+   "vs": 1.0,
+   "rank": "9"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.16,
+   "vs": 0.5,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Low expense ratio (0.39%)",
+  "Decent 1Y category rank (#9)",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Overall rank #12 in category"
+ ],
+ "details": {
+  "ISIN": "INF174KA1SW8",
+  "NAV": "₹11.69",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹830.06 Cr",
+  "Expense Ratio": "0.39%",
+  "Risk": "Low To Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1994-08-05"
+ },
+ "objective": "The scheme seeks to generate returns that are commensurate (before fees and expenses) with the performance of CRISIL IBX AAA Financial Services Index - Sep 2027 which seeks to track the performance of AAA issuers from the financial services sector maturing near target date of the index.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.25%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Abhishek Bisen",
+  "bio": "Mr. Bisen is a BA and MBA in Finance. Prior to joining Kotak AMC, he was working with Securities Trading Corporation Of India Ltd where he was looking at Sales & Trading of Fixed Income Products apart from doing Portfolio Advisory. His earlier assignments also include 2 years of merchant banking experience with a leading merchant banking firm."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Bajaj Finance Ltd. 8.12 10/09/2027",
+   "sector": "Financial",
+   "value": "69.84",
+   "pct": "8.41"
+  },
+  {
+   "company": "LIC Housing Finance Ltd. 7.93 14/07/2027",
+   "sector": "Financial",
+   "value": "30.10",
+   "pct": "6.58"
+  },
+  {
+   "company": "REC Ltd. 7.56 31/08/2027",
+   "sector": "Financial",
+   "value": "54.61",
+   "pct": "6.58"
+  },
+  {
+   "company": "Bajaj Housing Finance Ltd. 8.1 08/07/2027",
+   "sector": "Financial",
+   "value": "50.01",
+   "pct": "6.02"
+  },
+  {
+   "company": "LIC Housing Finance Ltd. 6.9 17/09/2027",
+   "sector": "Financial",
+   "value": "49.38",
+   "pct": "5.95"
+  },
+  {
+   "company": "HDB Financial Services Ltd. 7.65 10/09/2027",
+   "sector": "Financial",
+   "value": "47.05",
+   "pct": "5.67"
+  },
+  {
+   "company": "REC Ltd. 7.51 31/07/2026",
+   "sector": "Financial",
+   "value": "25.02",
+   "pct": "4.66"
+  },
+  {
+   "company": "Mahindra & Mahindra Financial Services Ltd. 7.9 30/08/2027",
+   "sector": "Financial",
+   "value": "28.48",
+   "pct": "3.43"
+  },
+  {
+   "company": "LIC Housing Finance Ltd. 7.83 11/05/2027",
+   "sector": "Financial",
+   "value": "15.05",
+   "pct": "3.07"
+  },
+  {
+   "company": "REC Ltd. 7.95 12/03/2027",
+   "sector": "Financial",
+   "value": "24.98",
+   "pct": "3.01"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Kotak Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.17%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Kotak Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.1%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Kotak Silver ETF FoF",
+   "cat": "Commodities Silver",
+   "r3": "23.15%",
+   "rating": "3 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Kotak CRISIL IBX AAA Financial Services Index - Sep 2027 Fund?",
+   "The latest Net Asset Value (NAV) of Kotak CRISIL IBX AAA Financial Services Index - Sep 2027 Fund is ₹11.69 as of 2026-12-16."
+  ],
+  [
+   "Which category does Kotak CRISIL IBX AAA Financial Services Index - Sep 2027 Fund belong to?",
+   "Kotak CRISIL IBX AAA Financial Services Index - Sep 2027 Fund is classified as a Target Maturity fund."
+  ],
+  [
+   "Which fund house manages Kotak CRISIL IBX AAA Financial Services Index - Sep 2027 Fund?",
+   "Kotak CRISIL IBX AAA Financial Services Index - Sep 2027 Fund is managed by Kotak Mahindra Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Kotak CRISIL IBX AAA Financial Services Index - Sep 2027 Fund?",
+   "The Assets Under Management (AUM) of Kotak CRISIL IBX AAA Financial Services Index - Sep 2027 Fund is ₹830.06 Cr."
+  ],
+  [
+   "What is the expense ratio of Kotak CRISIL IBX AAA Financial Services Index - Sep 2027 Fund?",
+   "The expense ratio of Kotak CRISIL IBX AAA Financial Services Index - Sep 2027 Fund is 0.39%."
+  ],
+  [
+   "Who is the fund manager of Kotak CRISIL IBX AAA Financial Services Index - Sep 2027 Fund?",
+   "Kotak CRISIL IBX AAA Financial Services Index - Sep 2027 Fund is managed by Abhishek Bisen."
+  ],
+  [
+   "What is the minimum SIP amount for Kotak CRISIL IBX AAA Financial Services Index - Sep 2027 Fund?",
+   "The minimum SIP investment for Kotak CRISIL IBX AAA Financial Services Index - Sep 2027 Fund is ₹100."
+  ],
+  [
+   "What is the exit load for Kotak CRISIL IBX AAA Financial Services Index - Sep 2027 Fund?",
+   "The exit load for Kotak CRISIL IBX AAA Financial Services Index - Sep 2027 Fund is 0.25%."
+  ],
+  [
+   "What is the risk level of Kotak CRISIL IBX AAA Financial Services Index - Sep 2027 Fund?",
+   "As per the SEBI Riskometer, Kotak CRISIL IBX AAA Financial Services Index - Sep 2027 Fund carries a Low To Moderate risk level."
+  ],
+  [
+   "What are the historical returns of Kotak CRISIL IBX AAA Financial Services Index - Sep 2027 Fund?",
+   "Kotak CRISIL IBX AAA Financial Services Index - Sep 2027 Fund has delivered 5.66% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Kotak CRISIL IBX AAA Financial Services Index - Sep 2027 Fund launched?",
+   "Kotak CRISIL IBX AAA Financial Services Index - Sep 2027 Fund was launched on 1994-08-05."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

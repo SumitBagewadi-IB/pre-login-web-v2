@@ -1,60 +1,208 @@
 {
  "slug": "bajaj-finserv-liquid-fund",
  "name": "Bajaj Finserv Liquid Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Liquid",
+ "rank": "29",
+ "rating": "2/5",
+ "nav_date": "2026-12-16",
+ "nav": "1252.59",
+ "aum": "6,811.03 Cr",
+ "expense": "0.28",
+ "risk": "Low To Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.43,
+   "vs": 0.3,
+   "rank": "29"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.72,
+   "vs": 0.26,
+   "rank": "26"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.74,
+   "vs": -0.15,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "Strong 3Y track record vs category",
+  "No lock-in period",
+  "Low expense ratio (0.28%)"
+ ],
+ "cons": [
+  "1Y category rank outside top 15 (#29)",
+  "Overall rank #29 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF0QA701094",
+  "NAV": "₹1252.59",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹6,811.03 Cr",
+  "Expense Ratio": "0.28%",
+  "Risk": "Low To Moderate",
+  "Rating": "2 / 5",
+  "Min SIP Amount": "₹1000",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2021-10-18"
+ },
+ "objective": "The scheme seeks to provide a level of income consistent with the objectives of preservation of capital, lower risk and high liquidity through investments made primarily in money market and debt securities with maturity of up to 91 days only.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Chirag Shah",
+  "bio": "Post Graduation Degree in Management (Finance), B.Com in banking & Insurance. Prior to joining the Bajaj Finserv AMC, he was associated with Edelweiss Securities Ltd NVS Brokerage."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Axis Bank Ltd. 19/05/2025",
+   "sector": "Financial",
+   "value": "222.94",
+   "pct": "5.31"
+  },
+  {
+   "company": "Axis Bank Ltd. 07/12/2026",
+   "sector": "Financial",
+   "value": "299.67",
+   "pct": "4.40"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd. 08/01/2027",
+   "sector": "Financial",
+   "value": "297.67",
+   "pct": "4.37"
+  },
+  {
+   "company": "Punjab National Bank 20/02/2025",
+   "sector": "Financial",
+   "value": "123.76",
+   "pct": "4.17"
+  },
+  {
+   "company": "HDFC Bank Ltd. 20/02/2025",
+   "sector": "Financial",
+   "value": "123.77",
+   "pct": "4.17"
+  },
+  {
+   "company": "Bank Of Baroda 20/02/2025",
+   "sector": "Financial",
+   "value": "123.77",
+   "pct": "4.17"
+  },
+  {
+   "company": "Larsen & Toubro Ltd. 7.33 09/12/2024",
+   "sector": "Construction",
+   "value": "174.99",
+   "pct": "4.04"
+  },
+  {
+   "company": "Union Bank of India 27/03/2026",
+   "sector": "Financial",
+   "value": "173.29",
+   "pct": "3.97"
+  },
+  {
+   "company": "Canara Bank 13/03/2026",
+   "sector": "Financial",
+   "value": "224.59",
+   "pct": "3.95"
+  },
+  {
+   "company": "Punjab National Bank 11/03/2025",
+   "sector": "Financial",
+   "value": "174.67",
+   "pct": "3.77"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Bajaj Finserv Flexi Cap Fund",
+   "cat": "Equity Flexi Cap",
+   "r3": "14.51%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "Bajaj Finserv Money Market Fund",
+   "cat": "Debt Money Market",
+   "r3": "6.64%",
+   "rating": "1 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Bajaj Finserv Liquid Fund?",
+   "The latest Net Asset Value (NAV) of Bajaj Finserv Liquid Fund is ₹1,252.59 as of 2026-12-16."
+  ],
+  [
+   "Which category does Bajaj Finserv Liquid Fund belong to?",
+   "Bajaj Finserv Liquid Fund is classified as a Liquid fund."
+  ],
+  [
+   "Which fund house manages Bajaj Finserv Liquid Fund?",
+   "Bajaj Finserv Liquid Fund is managed by Bajaj Finserv Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Bajaj Finserv Liquid Fund?",
+   "The Assets Under Management (AUM) of Bajaj Finserv Liquid Fund is ₹6,811.03 Cr."
+  ],
+  [
+   "What is the expense ratio of Bajaj Finserv Liquid Fund?",
+   "The expense ratio of Bajaj Finserv Liquid Fund is 0.28%."
+  ],
+  [
+   "Who is the fund manager of Bajaj Finserv Liquid Fund?",
+   "Bajaj Finserv Liquid Fund is managed by Chirag Shah."
+  ],
+  [
+   "What is the minimum SIP amount for Bajaj Finserv Liquid Fund?",
+   "The minimum SIP investment for Bajaj Finserv Liquid Fund is ₹1,000."
+  ],
+  [
+   "What is the exit load for Bajaj Finserv Liquid Fund?",
+   "The exit load for Bajaj Finserv Liquid Fund is Nil."
+  ],
+  [
+   "What is the risk level of Bajaj Finserv Liquid Fund?",
+   "As per the SEBI Riskometer, Bajaj Finserv Liquid Fund carries a Low To Moderate risk level."
+  ],
+  [
+   "What are the historical returns of Bajaj Finserv Liquid Fund?",
+   "Bajaj Finserv Liquid Fund has delivered 6.43% (1Y), 6.72% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Bajaj Finserv Liquid Fund launched?",
+   "Bajaj Finserv Liquid Fund was launched on 2021-10-18."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

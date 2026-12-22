@@ -1,60 +1,152 @@
 {
  "slug": "kotak-income-plus-arbitrage-omni-fof",
- "name": "Kotak Income Plus Arbitrage Omni Fof",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "Kotak Income Plus Arbitrage Omni FoF",
+ "category": "Income plus Arbitrage",
+ "rank": "7",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "13.29",
+ "aum": "2,024 Cr",
+ "expense": "0.32",
+ "risk": "Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.05,
+   "vs": 0.03,
+   "rank": "7"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.15,
+   "vs": 7.15,
+   "rank": "0"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.22,
+   "vs": 1.05,
+   "rank": null
   }
  ],
- "pros": [],
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "Strong 3Y track record vs category",
+  "No lock-in period",
+  "Low expense ratio (0.32%)",
+  "Decent 1Y category rank (#7)",
+  "Overall top-10 rank in category (#7)",
+  "Outperforms category avg since launch"
+ ],
  "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "details": {
+  "ISIN": "INF174KA1KG8",
+  "NAV": "₹13.29",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹2,024 Cr",
+  "Expense Ratio": "0.32%",
+  "Risk": "Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1994-08-05"
+ },
+ "objective": "The scheme seeks to generate long-term capital appreciation from a portfolio created by investing in active and passive debt oriented mutual fund schemes and equity arbitrage mutual fund scheme of Kotak Mahindra Mutual Fund.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Abhishek Bisen",
+  "bio": "Mr. Bisen is a BA and MBA in Finance. Prior to joining Kotak AMC, he was working with Securities Trading Corporation Of India Ltd where he was looking at Sales & Trading of Fixed Income Products apart from doing Portfolio Advisory. His earlier assignments also include 2 years of merchant banking experience with a leading merchant banking firm."
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "Kotak Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.17%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Kotak Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.1%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Kotak Silver ETF FoF",
+   "cat": "Commodities Silver",
+   "r3": "23.15%",
+   "rating": "3 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Kotak Income Plus Arbitrage Omni FoF?",
+   "The latest Net Asset Value (NAV) of Kotak Income Plus Arbitrage Omni FoF is ₹13.29 as of 2026-12-16."
+  ],
+  [
+   "Which category does Kotak Income Plus Arbitrage Omni FoF belong to?",
+   "Kotak Income Plus Arbitrage Omni FoF is classified as a Income plus Arbitrage fund."
+  ],
+  [
+   "Which fund house manages Kotak Income Plus Arbitrage Omni FoF?",
+   "Kotak Income Plus Arbitrage Omni FoF is managed by Kotak Mahindra Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Kotak Income Plus Arbitrage Omni FoF?",
+   "The Assets Under Management (AUM) of Kotak Income Plus Arbitrage Omni FoF is ₹2,024 Cr."
+  ],
+  [
+   "What is the expense ratio of Kotak Income Plus Arbitrage Omni FoF?",
+   "The expense ratio of Kotak Income Plus Arbitrage Omni FoF is 0.32%."
+  ],
+  [
+   "Who is the fund manager of Kotak Income Plus Arbitrage Omni FoF?",
+   "Kotak Income Plus Arbitrage Omni FoF is managed by Abhishek Bisen."
+  ],
+  [
+   "What is the minimum SIP amount for Kotak Income Plus Arbitrage Omni FoF?",
+   "The minimum SIP investment for Kotak Income Plus Arbitrage Omni FoF is ₹100."
+  ],
+  [
+   "What is the exit load for Kotak Income Plus Arbitrage Omni FoF?",
+   "The exit load for Kotak Income Plus Arbitrage Omni FoF is 1%."
+  ],
+  [
+   "What is the risk level of Kotak Income Plus Arbitrage Omni FoF?",
+   "As per the SEBI Riskometer, Kotak Income Plus Arbitrage Omni FoF carries a Moderate risk level."
+  ],
+  [
+   "What are the historical returns of Kotak Income Plus Arbitrage Omni FoF?",
+   "Kotak Income Plus Arbitrage Omni FoF has delivered 5.05% (1Y), 7.15% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Kotak Income Plus Arbitrage Omni FoF launched?",
+   "Kotak Income Plus Arbitrage Omni FoF was launched on 1994-08-05."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

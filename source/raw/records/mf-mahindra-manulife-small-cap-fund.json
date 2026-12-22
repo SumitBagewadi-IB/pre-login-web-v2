@@ -1,60 +1,202 @@
 {
  "slug": "mahindra-manulife-small-cap-fund",
  "name": "Mahindra Manulife Small Cap Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Small Cap",
+ "rank": "15",
+ "rating": "4/5",
+ "nav_date": "2026-12-16",
+ "nav": "22.49",
+ "aum": "5,620.45 Cr",
+ "expense": "2.15",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 17.36,
+   "vs": 4.6,
+   "rank": "16"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 13.63,
+   "vs": 3.18,
+   "rank": "6"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 22.38,
+   "vs": 6.03,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "Strong 3Y track record vs category",
+  "No lock-in period",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "Higher expense ratio (2.15%)",
+  "1Y category rank outside top 15 (#16)",
+  "Overall rank #15 in category"
+ ],
+ "details": {
+  "ISIN": "INF174V01BH3",
+  "NAV": "₹22.49",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹5,620.45 Cr",
+  "Expense Ratio": "2.15%",
+  "Risk": "Very High",
+  "Rating": "4 / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2016-02-04"
+ },
+ "objective": "The Scheme seeks to generate long term capital appreciation by investing in a diversified portfolio of equity & equity related securities of small cap companies.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Neelesh Dhamnaskar",
+  "bio": "Mr. Dhamnaskar is a B.Com (H)and MMS (Finance). Prior to joining Mahindra Manulife Mutual Fund, he has worked with Invesco MF, ENAM Securities Direct Pvt. Ltd. and KR Choksey Shares and Securities Pvt. Ltd. He has also worked with Anand Rathi Ltd., as Commodity Research Analyst."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Divi's Laboratories Ltd.",
+   "sector": "Healthcare",
+   "value": "305.45",
+   "pct": "5.43"
+  },
+  {
+   "company": "Multi Commodity Exchange Of India Ltd.",
+   "sector": "Services",
+   "value": "226.59",
+   "pct": "4.03"
+  },
+  {
+   "company": "Reliance Industries Ltd.",
+   "sector": "Energy",
+   "value": "126.51",
+   "pct": "3.57"
+  },
+  {
+   "company": "Multi Commodity Exchange Of India Ltd.",
+   "sector": "Services",
+   "value": "150.34",
+   "pct": "3.56"
+  },
+  {
+   "company": "APL Apollo Tubes Ltd.",
+   "sector": "Metals & Mining",
+   "value": "112.42",
+   "pct": "2.81"
+  },
+  {
+   "company": "Jindal Saw Ltd.",
+   "sector": "Metals & Mining",
+   "value": "148.76",
+   "pct": "2.65"
+  },
+  {
+   "company": "Neuland Laboratories Ltd.",
+   "sector": "Healthcare",
+   "value": "139.99",
+   "pct": "2.49"
+  },
+  {
+   "company": "GAIL (India) Ltd.",
+   "sector": "Energy",
+   "value": "99.73",
+   "pct": "2.34"
+  },
+  {
+   "company": "Oil India Ltd.",
+   "sector": "Energy",
+   "value": "130.48",
+   "pct": "2.32"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Mahindra Manulife Multi Cap Fund",
+   "cat": "Equity Multi Cap",
+   "r3": "12.26%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "Mahindra Manulife Mid Cap Fund",
+   "cat": "Equity Mid Cap",
+   "r3": "11.52%",
+   "rating": "4 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Mahindra Manulife Small Cap Fund?",
+   "The latest Net Asset Value (NAV) of Mahindra Manulife Small Cap Fund is ₹22.49 as of 2026-12-16."
+  ],
+  [
+   "Which category does Mahindra Manulife Small Cap Fund belong to?",
+   "Mahindra Manulife Small Cap Fund is classified as a Small Cap fund."
+  ],
+  [
+   "Which fund house manages Mahindra Manulife Small Cap Fund?",
+   "Mahindra Manulife Small Cap Fund is managed by Mahindra Manulife Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Mahindra Manulife Small Cap Fund?",
+   "The Assets Under Management (AUM) of Mahindra Manulife Small Cap Fund is ₹5,620.45 Cr."
+  ],
+  [
+   "What is the expense ratio of Mahindra Manulife Small Cap Fund?",
+   "The expense ratio of Mahindra Manulife Small Cap Fund is 2.15%."
+  ],
+  [
+   "Who is the fund manager of Mahindra Manulife Small Cap Fund?",
+   "Mahindra Manulife Small Cap Fund is managed by Neelesh Dhamnaskar."
+  ],
+  [
+   "What is the minimum SIP amount for Mahindra Manulife Small Cap Fund?",
+   "The minimum SIP investment for Mahindra Manulife Small Cap Fund is ₹500."
+  ],
+  [
+   "What is the exit load for Mahindra Manulife Small Cap Fund?",
+   "The exit load for Mahindra Manulife Small Cap Fund is 1%."
+  ],
+  [
+   "What is the risk level of Mahindra Manulife Small Cap Fund?",
+   "As per the SEBI Riskometer, Mahindra Manulife Small Cap Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Mahindra Manulife Small Cap Fund?",
+   "Mahindra Manulife Small Cap Fund has delivered 17.36% (1Y), 13.63% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Mahindra Manulife Small Cap Fund launched?",
+   "Mahindra Manulife Small Cap Fund was launched on 2016-02-04."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

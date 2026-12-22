@@ -1,60 +1,214 @@
 {
  "slug": "360-one-balanced-hybrid-fund",
- "name": "360 One Balanced Hybrid Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "360 ONE Balanced Hybrid Fund",
+ "category": "Balanced Hybrid",
+ "rank": "1",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "13.34",
+ "aum": "665.91 Cr",
+ "expense": "2.19",
+ "risk": "High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 4.59,
+   "vs": 1.92,
+   "rank": "1"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 8.11,
+   "vs": 0.44,
+   "rank": "2"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 9.35,
+   "vs": -0.71,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "Strong 3Y track record vs category",
+  "No lock-in period",
+  "Top-5 ranked in category for 1Y (#1)",
+  "Overall top-10 rank in category (#1)"
+ ],
+ "cons": [
+  "Higher expense ratio (2.19%)",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF579M01AV5",
+  "NAV": "₹13.34",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹665.91 Cr",
+  "Expense Ratio": "2.19%",
+  "Risk": "High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹1000",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2010-03-22"
+ },
+ "objective": "The scheme seeks to generate long term capital appreciation/income by investing in equity and debt instruments.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "NA"
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Viral Mehta",
+  "bio": "B.COM, Chartered Accountant, CFA Prior joining the 360 One AMC, he was associated with Aditya Birla Capital, Axis Bank, PPFAS Mutual Fund and Edelweiss Global Wealth."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "REC Ltd. 7.46 30/06/2028",
+   "sector": "Financial",
+   "value": "34.51",
+   "pct": "5.18"
+  },
+  {
+   "company": "Mindspace Business Parks REIT 7.96 11/05/2029",
+   "sector": "Construction",
+   "value": "24.71",
+   "pct": "3.71"
+  },
+  {
+   "company": "Embassy Office Parks REIT 7.73 14/12/2029",
+   "sector": "Construction",
+   "value": "24.58",
+   "pct": "3.69"
+  },
+  {
+   "company": "Power Finance Corporation Ltd. 7.45",
+   "sector": "Financial",
+   "value": "25.01",
+   "pct": "3.50"
+  },
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "20.26",
+   "pct": "3.04"
+  },
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "19.85",
+   "pct": "2.98"
+  },
+  {
+   "company": "Power Finance Corporation Ltd. 6.09 27/08/2026",
+   "sector": "Financial",
+   "value": "24.75",
+   "pct": "2.96"
+  },
+  {
+   "company": "Axis Bank Ltd. 10/01/2025",
+   "sector": "Financial",
+   "value": "24.66",
+   "pct": "2.92"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd. 29/01/2025",
+   "sector": "Financial",
+   "value": "24.86",
+   "pct": "2.88"
+  },
+  {
+   "company": "LIC Housing Finance Ltd. 7.9 23/06/2027",
+   "sector": "Financial",
+   "value": "20.18",
+   "pct": "2.59"
+  }
+ ],
+ "similar": [
+  {
+   "name": "360 ONE Flexicap Fund",
+   "cat": "Equity Flexi Cap",
+   "r3": "12.75%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "360 ONE Focused Fund",
+   "cat": "Equity Focused",
+   "r3": "9.19%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "360 ONE Quant Fund",
+   "cat": "Equity Thematic-Quant",
+   "r3": "8.12%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of 360 ONE Balanced Hybrid Fund?",
+   "The latest Net Asset Value (NAV) of 360 ONE Balanced Hybrid Fund is ₹13.34 as of 2026-12-16."
+  ],
+  [
+   "Which category does 360 ONE Balanced Hybrid Fund belong to?",
+   "360 ONE Balanced Hybrid Fund is classified as a Balanced Hybrid fund."
+  ],
+  [
+   "Which fund house manages 360 ONE Balanced Hybrid Fund?",
+   "360 ONE Balanced Hybrid Fund is managed by 360 ONE Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of 360 ONE Balanced Hybrid Fund?",
+   "The Assets Under Management (AUM) of 360 ONE Balanced Hybrid Fund is ₹665.91 Cr."
+  ],
+  [
+   "What is the expense ratio of 360 ONE Balanced Hybrid Fund?",
+   "The expense ratio of 360 ONE Balanced Hybrid Fund is 2.19%."
+  ],
+  [
+   "Who is the fund manager of 360 ONE Balanced Hybrid Fund?",
+   "360 ONE Balanced Hybrid Fund is managed by Viral Mehta."
+  ],
+  [
+   "What is the minimum SIP amount for 360 ONE Balanced Hybrid Fund?",
+   "The minimum SIP investment for 360 ONE Balanced Hybrid Fund is ₹1,000."
+  ],
+  [
+   "What is the exit load for 360 ONE Balanced Hybrid Fund?",
+   "The exit load for 360 ONE Balanced Hybrid Fund is 1%."
+  ],
+  [
+   "What is the risk level of 360 ONE Balanced Hybrid Fund?",
+   "As per the SEBI Riskometer, 360 ONE Balanced Hybrid Fund carries a High risk level."
+  ],
+  [
+   "What are the historical returns of 360 ONE Balanced Hybrid Fund?",
+   "360 ONE Balanced Hybrid Fund has delivered 4.59% (1Y), 8.11% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was 360 ONE Balanced Hybrid Fund launched?",
+   "360 ONE Balanced Hybrid Fund was launched on 2010-03-22."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

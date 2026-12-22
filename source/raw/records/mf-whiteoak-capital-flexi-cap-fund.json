@@ -1,60 +1,214 @@
 {
  "slug": "whiteoak-capital-flexi-cap-fund",
- "name": "Whiteoak Capital Flexi Cap Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "WhiteOak Capital Flexi Cap Fund",
+ "category": "Flexi Cap",
+ "rank": "23",
+ "rating": "4/5",
+ "nav_date": "2026-12-16",
+ "nav": "18.95",
+ "aum": "10,762.46 Cr",
+ "expense": "2.06",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.05,
+   "vs": 1.72,
+   "rank": "23"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 11.72,
+   "vs": 2.53,
+   "rank": "15"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 15.73,
+   "vs": 0.42,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "Strong 3Y track record vs category",
+  "No lock-in period",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "Higher expense ratio (2.06%)",
+  "1Y category rank outside top 15 (#23)",
+  "Overall rank #23 in category"
+ ],
+ "details": {
+  "ISIN": "INF03VN01506",
+  "NAV": "₹18.95",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹10,762.46 Cr",
+  "Expense Ratio": "2.06%",
+  "Risk": "Very High",
+  "Rating": "4 / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹500",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2018-07-03"
+ },
+ "objective": "The scheme seeks to generate long-term capital appreciation by investing predominately in equity & equity related instruments across the spectrum of various market capitalization. There is no assurance that the investment objective of the Scheme will be achieved.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Ashish Agrawal",
+  "bio": "PGDBM in Finance from Institute of Management Technology, Ghaziabad and Bachelor of Commerce from University of Lucknow Prior to joining Whiteoak Capital AMC, he was working with Motilal Owal Asset Management Co. Ltd from 2016 till date. Citigroup Global Markets Ltd from 2010 to 2016"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "918.51",
+   "pct": "8.53"
+  },
+  {
+   "company": "Bharti Airtel Ltd.",
+   "sector": "Communication",
+   "value": "467.18",
+   "pct": "4.34"
+  },
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "467.14",
+   "pct": "4.34"
+  },
+  {
+   "company": "ICICI Securities Ltd.",
+   "sector": "Financial",
+   "value": "132.94",
+   "pct": "3.32"
+  },
+  {
+   "company": "Nestle India Ltd.",
+   "sector": "Consumer Staples",
+   "value": "357.13",
+   "pct": "3.32"
+  },
+  {
+   "company": "Mahindra & Mahindra Ltd.",
+   "sector": "Automobile",
+   "value": "305.32",
+   "pct": "2.84"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "179.89",
+   "pct": "2.54"
+  },
+  {
+   "company": "Reliance Industries Ltd.",
+   "sector": "Energy",
+   "value": "242.17",
+   "pct": "2.25"
+  },
+  {
+   "company": "State Bank of India",
+   "sector": "Financial",
+   "value": "236.88",
+   "pct": "2.20"
+  },
+  {
+   "company": "Eternal Ltd.",
+   "sector": "Services",
+   "value": "231.57",
+   "pct": "2.15"
+  }
+ ],
+ "similar": [
+  {
+   "name": "WhiteOak Capital Mid Cap Fund",
+   "cat": "Equity Mid Cap",
+   "r3": "15.86%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "WhiteOak Capital Multi Cap Fund",
+   "cat": "Equity Multi Cap",
+   "r3": "14.03%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "WhiteOak Capital Multi Asset Allocation Fund",
+   "cat": "Hybrid Multi Asset Allocation",
+   "r3": "13.68%",
+   "rating": "5 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of WhiteOak Capital Flexi Cap Fund?",
+   "The latest Net Asset Value (NAV) of WhiteOak Capital Flexi Cap Fund is ₹18.95 as of 2026-12-16."
+  ],
+  [
+   "Which category does WhiteOak Capital Flexi Cap Fund belong to?",
+   "WhiteOak Capital Flexi Cap Fund is classified as a Flexi Cap fund."
+  ],
+  [
+   "Which fund house manages WhiteOak Capital Flexi Cap Fund?",
+   "WhiteOak Capital Flexi Cap Fund is managed by WhiteOak Capital Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of WhiteOak Capital Flexi Cap Fund?",
+   "The Assets Under Management (AUM) of WhiteOak Capital Flexi Cap Fund is ₹10,762.46 Cr."
+  ],
+  [
+   "What is the expense ratio of WhiteOak Capital Flexi Cap Fund?",
+   "The expense ratio of WhiteOak Capital Flexi Cap Fund is 2.06%."
+  ],
+  [
+   "Who is the fund manager of WhiteOak Capital Flexi Cap Fund?",
+   "WhiteOak Capital Flexi Cap Fund is managed by Ashish Agrawal."
+  ],
+  [
+   "What is the minimum SIP amount for WhiteOak Capital Flexi Cap Fund?",
+   "The minimum SIP investment for WhiteOak Capital Flexi Cap Fund is ₹100."
+  ],
+  [
+   "What is the exit load for WhiteOak Capital Flexi Cap Fund?",
+   "The exit load for WhiteOak Capital Flexi Cap Fund is 1%."
+  ],
+  [
+   "What is the risk level of WhiteOak Capital Flexi Cap Fund?",
+   "As per the SEBI Riskometer, WhiteOak Capital Flexi Cap Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of WhiteOak Capital Flexi Cap Fund?",
+   "WhiteOak Capital Flexi Cap Fund has delivered 7.05% (1Y), 11.72% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was WhiteOak Capital Flexi Cap Fund launched?",
+   "WhiteOak Capital Flexi Cap Fund was launched on 2018-07-03."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

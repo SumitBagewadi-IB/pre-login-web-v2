@@ -1,60 +1,99 @@
 {
  "slug": "hdfc-floating-interest-rates-fund",
- "name": "Hdfc Floating Interest Rates Fund",
- "category": "Mutual fund",
+ "name": "HDFC Floating Rate Debt Fund - Retail Plan",
+ "category": "Floating Interest Rate",
  "rank": "",
- "rating": "",
+ "rating": "Not Rated",
  "nav_date": "",
  "nav": "",
  "aum": "",
  "expense": "",
- "risk": "",
+ "risk": "Moderate",
+ "returns": [],
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [],
  "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
+  "ISIN": "INF179K01632",
+  "Risk": "Moderate",
+  "Rating": "Not Rated / 5",
   "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
   "Min Additional Inv.": "₹100",
   "SIP Allowed": "Yes",
-  "ISIN": ""
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1999-12-10"
  },
- "returns": [
-  {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  }
- ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "objective": "The scheme seeks to generate income / capital appreciation through investment in a portfolio comprising substantially of floating rate debt, fixed rate debt instruments swapped for floating rate returns and money market instruments.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "",
+  "bio": ""
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "HDFC Pharma And Healthcare Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "30.81%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "HDFC Defence Fund",
+   "cat": "Equity Thematic-Other",
+   "r3": "28.8%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "HDFC Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.26%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "Which category does HDFC Floating Rate Debt Fund - Retail Plan belong to?",
+   "HDFC Floating Rate Debt Fund - Retail Plan is classified as a Floating Interest Rate fund."
+  ],
+  [
+   "Which fund house manages HDFC Floating Rate Debt Fund - Retail Plan?",
+   "HDFC Floating Rate Debt Fund - Retail Plan is managed by HDFC Mutual Fund."
+  ],
+  [
+   "What is the minimum SIP amount for HDFC Floating Rate Debt Fund - Retail Plan?",
+   "The minimum SIP investment for HDFC Floating Rate Debt Fund - Retail Plan is ₹100."
+  ],
+  [
+   "What is the risk level of HDFC Floating Rate Debt Fund - Retail Plan?",
+   "As per the SEBI Riskometer, HDFC Floating Rate Debt Fund - Retail Plan carries a Moderate risk level."
+  ],
+  [
+   "When was HDFC Floating Rate Debt Fund - Retail Plan launched?",
+   "HDFC Floating Rate Debt Fund - Retail Plan was launched on 1999-12-10."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

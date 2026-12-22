@@ -1,60 +1,209 @@
 {
  "slug": "edelweiss-nifty-smallcap-250-index-fund",
  "name": "Edelweiss Nifty Smallcap 250 Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Small Cap",
+ "rank": "35",
+ "rating": "3/5",
+ "nav_date": "2026-12-16",
+ "nav": "18.22",
+ "aum": "288.16 Cr",
+ "expense": "1",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 9.58,
+   "vs": -3.18,
+   "rank": "32"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 8.65,
+   "vs": -1.8,
+   "rank": "24"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 15.98,
+   "vs": -0.37,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "1Y category rank outside top 15 (#32)",
+  "Overall rank #35 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF754K01QP6",
+  "NAV": "₹18.22",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹288.16 Cr",
+  "Expense Ratio": "1%",
+  "Risk": "Very High",
+  "Rating": "3 / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2008-04-30"
+ },
+ "objective": "The scheme seeks to provide returns before expenses that closely correspond to the total returns of the Nifty Smallcap 250 Index subject to tracking errors.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Bharat Lahoti",
+  "bio": "Mr. Lahoti is a B.E. (Electronics & Communication) from Mumbai University and MMS (Finance) from N L Dalmia Institute of Management Studies  Prior to joining Edelweiss Asset Management Limited as a Fund Manager - Equity and a Key Person , he was associated with D.E. Shaw India Software Pvt. Ltd. as a Senior Manager - Fundamental Research and has an overall work experience of 9 years in the research function of organizations in the financial services sector."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Multi Commodity Exchange Of India Ltd.",
+   "sector": "Services",
+   "value": "6.33",
+   "pct": "3.26"
+  },
+  {
+   "company": "Multi Commodity Exchange Of India Ltd.",
+   "sector": "Services",
+   "value": "5.35",
+   "pct": "2.83"
+  },
+  {
+   "company": "Laurus Labs Ltd.",
+   "sector": "Healthcare",
+   "value": "4.24",
+   "pct": "2.18"
+  },
+  {
+   "company": "Sona BLW Precision Forgings Ltd.",
+   "sector": "Automobile",
+   "value": "5.26",
+   "pct": "1.82"
+  },
+  {
+   "company": "Navin Fluorine International Ltd.",
+   "sector": "Chemicals",
+   "value": "4.87",
+   "pct": "1.69"
+  },
+  {
+   "company": "Ather Energy Ltd.",
+   "sector": "Automobile",
+   "value": "4.84",
+   "pct": "1.68"
+  },
+  {
+   "company": "Blue Star Ltd.",
+   "sector": "Consumer Discretionary",
+   "value": "1.50",
+   "pct": "1.62"
+  },
+  {
+   "company": "Karur Vysya Bank Ltd.",
+   "sector": "Financial",
+   "value": "4.23",
+   "pct": "1.47"
+  },
+  {
+   "company": "Welspun Corp Ltd.",
+   "sector": "Metals & Mining",
+   "value": "3.87",
+   "pct": "1.34"
+  },
+  {
+   "company": "360 One Wam Ltd.",
+   "sector": "Financial",
+   "value": "1.17",
+   "pct": "1.27"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Edelweiss Gold and Silver ETF FoF",
+   "cat": "Commodities Gold & Silver",
+   "r3": "24.79%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "20.8%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Edelweiss Emerging Markets Opportunities Equity Offshore Fund",
+   "cat": "Equity International",
+   "r3": "17.92%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Edelweiss Nifty Smallcap 250 Index Fund?",
+   "The latest Net Asset Value (NAV) of Edelweiss Nifty Smallcap 250 Index Fund is ₹18.22 as of 2026-12-16."
+  ],
+  [
+   "Which category does Edelweiss Nifty Smallcap 250 Index Fund belong to?",
+   "Edelweiss Nifty Smallcap 250 Index Fund is classified as a Small Cap fund."
+  ],
+  [
+   "Which fund house manages Edelweiss Nifty Smallcap 250 Index Fund?",
+   "Edelweiss Nifty Smallcap 250 Index Fund is managed by Edelweiss Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Edelweiss Nifty Smallcap 250 Index Fund?",
+   "The Assets Under Management (AUM) of Edelweiss Nifty Smallcap 250 Index Fund is ₹288.16 Cr."
+  ],
+  [
+   "What is the expense ratio of Edelweiss Nifty Smallcap 250 Index Fund?",
+   "The expense ratio of Edelweiss Nifty Smallcap 250 Index Fund is 1%."
+  ],
+  [
+   "Who is the fund manager of Edelweiss Nifty Smallcap 250 Index Fund?",
+   "Edelweiss Nifty Smallcap 250 Index Fund is managed by Bharat Lahoti."
+  ],
+  [
+   "What is the minimum SIP amount for Edelweiss Nifty Smallcap 250 Index Fund?",
+   "The minimum SIP investment for Edelweiss Nifty Smallcap 250 Index Fund is ₹100."
+  ],
+  [
+   "What is the risk level of Edelweiss Nifty Smallcap 250 Index Fund?",
+   "As per the SEBI Riskometer, Edelweiss Nifty Smallcap 250 Index Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Edelweiss Nifty Smallcap 250 Index Fund?",
+   "Edelweiss Nifty Smallcap 250 Index Fund has delivered 9.58% (1Y), 8.65% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Edelweiss Nifty Smallcap 250 Index Fund launched?",
+   "Edelweiss Nifty Smallcap 250 Index Fund was launched on 2008-04-30."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

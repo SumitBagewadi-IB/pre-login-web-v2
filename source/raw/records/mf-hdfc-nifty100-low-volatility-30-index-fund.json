@@ -1,60 +1,203 @@
 {
  "slug": "hdfc-nifty100-low-volatility-30-index-fund",
- "name": "Hdfc Nifty100 Low Volatility 30 Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "HDFC NIFTY100 Low Volatility 30 Index Fund",
+ "category": "Thematic-Factor-based",
+ "rank": "61",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "10.67",
+ "aum": "211.05 Cr",
+ "expense": "0.95",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": -0.88,
+   "vs": -3.39,
+   "rank": "62"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 2.69,
+   "vs": -8.28,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "1Y category rank outside top 15 (#62)",
+  "Overall rank #61 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF179KC1IL5",
+  "NAV": "₹10.67",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹211.05 Cr",
+  "Expense Ratio": "0.95%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1999-12-10"
+ },
+ "objective": "The scheme seeks to generate returns that are commensurate (before fees and expenses) with the performance of the NIFTY100 Low Volatility 30 Index (TRI), subject to tracking error.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Nandita Menezes",
+  "bio": "CA (ICAI, INDIA), B.Com (University of Mumbai) Prior to joining HDFC AMC, she was associated with S.V. Ghatalia & Associates LLP."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "9.23",
+   "pct": "4.37"
+  },
+  {
+   "company": "Bharti Airtel Ltd.",
+   "sector": "Communication",
+   "value": "8.40",
+   "pct": "3.98"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "8.39",
+   "pct": "3.97"
+  },
+  {
+   "company": "Apollo Hospitals Enterprise Ltd.",
+   "sector": "Healthcare",
+   "value": "7.99",
+   "pct": "3.78"
+  },
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "7.88",
+   "pct": "3.73"
+  },
+  {
+   "company": "Sun Pharmaceutical Industries Ltd.",
+   "sector": "Healthcare",
+   "value": "7.80",
+   "pct": "3.70"
+  },
+  {
+   "company": "ITC Ltd.",
+   "sector": "Consumer Staples",
+   "value": "7.79",
+   "pct": "3.69"
+  },
+  {
+   "company": "Reliance Industries Ltd.",
+   "sector": "Energy",
+   "value": "7.61",
+   "pct": "3.61"
+  },
+  {
+   "company": "SBI Life Insurance Company Ltd.",
+   "sector": "Insurance",
+   "value": "7.58",
+   "pct": "3.59"
+  },
+  {
+   "company": "Dr. Reddy's Laboratories Ltd.",
+   "sector": "Healthcare",
+   "value": "12.70",
+   "pct": "3.58"
+  }
+ ],
+ "similar": [
+  {
+   "name": "HDFC Pharma And Healthcare Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "30.81%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "HDFC Defence Fund",
+   "cat": "Equity Thematic-Other",
+   "r3": "28.8%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "HDFC Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.26%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of HDFC NIFTY100 Low Volatility 30 Index Fund?",
+   "The latest Net Asset Value (NAV) of HDFC NIFTY100 Low Volatility 30 Index Fund is ₹10.67 as of 2026-12-16."
+  ],
+  [
+   "Which category does HDFC NIFTY100 Low Volatility 30 Index Fund belong to?",
+   "HDFC NIFTY100 Low Volatility 30 Index Fund is classified as a Thematic-Factor-based fund."
+  ],
+  [
+   "Which fund house manages HDFC NIFTY100 Low Volatility 30 Index Fund?",
+   "HDFC NIFTY100 Low Volatility 30 Index Fund is managed by HDFC Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of HDFC NIFTY100 Low Volatility 30 Index Fund?",
+   "The Assets Under Management (AUM) of HDFC NIFTY100 Low Volatility 30 Index Fund is ₹211.05 Cr."
+  ],
+  [
+   "What is the expense ratio of HDFC NIFTY100 Low Volatility 30 Index Fund?",
+   "The expense ratio of HDFC NIFTY100 Low Volatility 30 Index Fund is 0.95%."
+  ],
+  [
+   "Who is the fund manager of HDFC NIFTY100 Low Volatility 30 Index Fund?",
+   "HDFC NIFTY100 Low Volatility 30 Index Fund is managed by Nandita Menezes."
+  ],
+  [
+   "What is the minimum SIP amount for HDFC NIFTY100 Low Volatility 30 Index Fund?",
+   "The minimum SIP investment for HDFC NIFTY100 Low Volatility 30 Index Fund is ₹100."
+  ],
+  [
+   "What is the risk level of HDFC NIFTY100 Low Volatility 30 Index Fund?",
+   "As per the SEBI Riskometer, HDFC NIFTY100 Low Volatility 30 Index Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of HDFC NIFTY100 Low Volatility 30 Index Fund?",
+   "HDFC NIFTY100 Low Volatility 30 Index Fund has delivered -0.88% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was HDFC NIFTY100 Low Volatility 30 Index Fund launched?",
+   "HDFC NIFTY100 Low Volatility 30 Index Fund was launched on 1999-12-10."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

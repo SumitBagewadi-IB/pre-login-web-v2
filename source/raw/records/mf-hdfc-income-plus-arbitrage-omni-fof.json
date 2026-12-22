@@ -1,60 +1,134 @@
 {
  "slug": "hdfc-income-plus-arbitrage-omni-fof",
- "name": "Hdfc Income Plus Arbitrage Omni Fof",
- "category": "Mutual fund",
+ "name": "HDFC Income Plus Arbitrage Omni FoF",
+ "category": "Income plus Arbitrage",
  "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "rating": "Not Rated",
+ "nav_date": "2026-12-15",
+ "nav": "10.5",
+ "aum": "37.84 Cr",
+ "expense": "0.41",
+ "risk": "Moderately High",
  "returns": [
   {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.09,
+   "vs": -1.08,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period",
+  "Low expense ratio (0.41%)"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF179KC1KB2",
+  "NAV": "₹10.5",
+  "NAV Date": "2026-12-15",
+  "AUM": "₹37.84 Cr",
+  "Expense Ratio": "0.41%",
+  "Risk": "Moderately High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No"
+ },
+ "objective": "",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Praveen Jain",
+  "bio": "Mr. Jain has done CA and CFA Prior to joining HDFC Mutual Fund, he has worked with Larsen & Toubro Ltd and Tata Motors"
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "HDFC Pharma And Healthcare Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "30.81%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "HDFC Defence Fund",
+   "cat": "Equity Thematic-Other",
+   "r3": "28.8%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "HDFC Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.26%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of HDFC Income Plus Arbitrage Omni FoF?",
+   "The latest Net Asset Value (NAV) of HDFC Income Plus Arbitrage Omni FoF is ₹10.5 as of 2026-12-15."
+  ],
+  [
+   "Which category does HDFC Income Plus Arbitrage Omni FoF belong to?",
+   "HDFC Income Plus Arbitrage Omni FoF is classified as a Income plus Arbitrage fund."
+  ],
+  [
+   "Which fund house manages HDFC Income Plus Arbitrage Omni FoF?",
+   "HDFC Income Plus Arbitrage Omni FoF is managed by HDFC Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of HDFC Income Plus Arbitrage Omni FoF?",
+   "The Assets Under Management (AUM) of HDFC Income Plus Arbitrage Omni FoF is ₹37.84 Cr."
+  ],
+  [
+   "What is the expense ratio of HDFC Income Plus Arbitrage Omni FoF?",
+   "The expense ratio of HDFC Income Plus Arbitrage Omni FoF is 0.41%."
+  ],
+  [
+   "Who is the fund manager of HDFC Income Plus Arbitrage Omni FoF?",
+   "HDFC Income Plus Arbitrage Omni FoF is managed by Praveen Jain."
+  ],
+  [
+   "What is the minimum SIP amount for HDFC Income Plus Arbitrage Omni FoF?",
+   "The minimum SIP investment for HDFC Income Plus Arbitrage Omni FoF is ₹100."
+  ],
+  [
+   "What is the exit load for HDFC Income Plus Arbitrage Omni FoF?",
+   "The exit load for HDFC Income Plus Arbitrage Omni FoF is 1%."
+  ],
+  [
+   "What is the risk level of HDFC Income Plus Arbitrage Omni FoF?",
+   "As per the SEBI Riskometer, HDFC Income Plus Arbitrage Omni FoF carries a Moderately High risk level."
+  ],
+  [
+   "What are the historical returns of HDFC Income Plus Arbitrage Omni FoF?",
+   "HDFC Income Plus Arbitrage Omni FoF has delivered 0% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-15."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

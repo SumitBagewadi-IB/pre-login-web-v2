@@ -1,60 +1,202 @@
 {
  "slug": "motilal-oswal-multi-cap-fund",
  "name": "Motilal Oswal Multi Cap Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Multi Cap",
+ "rank": "1",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "16.24",
+ "aum": "5,186.01 Cr",
+ "expense": "2.32",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 20.66,
+   "vs": 12.52,
+   "rank": "1"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 21.43,
+   "vs": 3.75,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Top-5 ranked in category for 1Y (#1)",
+  "Overall top-10 rank in category (#1)",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Higher expense ratio (2.32%)"
+ ],
+ "details": {
+  "ISIN": "INF247L01CO2",
+  "NAV": "₹16.24",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹5,186.01 Cr",
+  "Expense Ratio": "2.32%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹500",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2009-12-29"
+ },
+ "objective": "The scheme seeks to achieve long term capital appreciation by predominantly investing in equity and equity related instruments of large, mid and small cap companies.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Bhalchandra Shinde",
+  "bio": "Mr. Shinde has done M.M.S Finance & B.E. Mechanical Prior to joining Motilal Oswal Mutual Fund, he was working with Kotak Mahindra Life Insurance and Max Life Insurance and Centrum Broking"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Coforge Ltd.",
+   "sector": "Technology",
+   "value": "384.77",
+   "pct": "10.01"
+  },
+  {
+   "company": "Divi's Laboratories Ltd.",
+   "sector": "Healthcare",
+   "value": "301.96",
+   "pct": "5.82"
+  },
+  {
+   "company": "Eternal Ltd.",
+   "sector": "Services",
+   "value": "240.53",
+   "pct": "4.64"
+  },
+  {
+   "company": "Lenskart Solutions Ltd.",
+   "sector": "Consumer Discretionary",
+   "value": "226.71",
+   "pct": "4.37"
+  },
+  {
+   "company": "Trent Ltd.",
+   "sector": "Services",
+   "value": "199.51",
+   "pct": "4.33"
+  },
+  {
+   "company": "Dixon Technologies (India) Ltd.",
+   "sector": "Capital Goods",
+   "value": "188.86",
+   "pct": "4.00"
+  },
+  {
+   "company": "Oracle Financial Services Software Ltd.",
+   "sector": "Technology",
+   "value": "127.29",
+   "pct": "3.90"
+  },
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "157.89",
+   "pct": "3.52"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "181.60",
+   "pct": "3.50"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Motilal Oswal Nasdaq 100 FOF",
+   "cat": "Equity International",
+   "r3": "28.43%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Motilal Oswal Nasdaq Q50 ETF",
+   "cat": "Equity International",
+   "r3": "23.92%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Motilal Oswal Gold and Silver Passive FoF",
+   "cat": "Commodities Gold & Silver",
+   "r3": "23.5%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Motilal Oswal Multi Cap Fund?",
+   "The latest Net Asset Value (NAV) of Motilal Oswal Multi Cap Fund is ₹16.24 as of 2026-12-16."
+  ],
+  [
+   "Which category does Motilal Oswal Multi Cap Fund belong to?",
+   "Motilal Oswal Multi Cap Fund is classified as a Multi Cap fund."
+  ],
+  [
+   "Which fund house manages Motilal Oswal Multi Cap Fund?",
+   "Motilal Oswal Multi Cap Fund is managed by Motilal Oswal Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Motilal Oswal Multi Cap Fund?",
+   "The Assets Under Management (AUM) of Motilal Oswal Multi Cap Fund is ₹5,186.01 Cr."
+  ],
+  [
+   "What is the expense ratio of Motilal Oswal Multi Cap Fund?",
+   "The expense ratio of Motilal Oswal Multi Cap Fund is 2.32%."
+  ],
+  [
+   "Who is the fund manager of Motilal Oswal Multi Cap Fund?",
+   "Motilal Oswal Multi Cap Fund is managed by Bhalchandra Shinde."
+  ],
+  [
+   "What is the minimum SIP amount for Motilal Oswal Multi Cap Fund?",
+   "The minimum SIP investment for Motilal Oswal Multi Cap Fund is ₹500."
+  ],
+  [
+   "What is the exit load for Motilal Oswal Multi Cap Fund?",
+   "The exit load for Motilal Oswal Multi Cap Fund is 1%."
+  ],
+  [
+   "What is the risk level of Motilal Oswal Multi Cap Fund?",
+   "As per the SEBI Riskometer, Motilal Oswal Multi Cap Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Motilal Oswal Multi Cap Fund?",
+   "Motilal Oswal Multi Cap Fund has delivered 20.66% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Motilal Oswal Multi Cap Fund launched?",
+   "Motilal Oswal Multi Cap Fund was launched on 2009-12-29."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

@@ -1,60 +1,195 @@
 {
  "slug": "groww-small-cap-fund",
  "name": "Groww Small Cap Fund",
- "category": "Mutual fund",
+ "category": "Small Cap",
  "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "12.69",
+ "aum": "1,153.81 Cr",
+ "expense": "2.57",
+ "risk": "Very High",
  "returns": [
   {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 26.95,
+   "vs": 10.6,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Higher expense ratio (2.57%)"
+ ],
+ "details": {
+  "ISIN": "INF666M01NM2",
+  "NAV": "₹12.69",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹1,153.81 Cr",
+  "Expense Ratio": "2.57%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹500",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No"
+ },
+ "objective": "",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Hitesh Das",
+  "bio": "Mr. Das is a PGDM, M.Tech, B.Tech Prior to joining Groww Mutual Fund. He has worked with Axis Mutual Fund, Barclays Securities India Pvt. Ltd., Credit Suisse Securities (India) Pvt. Ltd., Ebusinessware (India) Pvt. Ltd., Yes Bank."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Ather Energy Ltd.",
+   "sector": "Automobile",
+   "value": "48.64",
+   "pct": "4.22"
+  },
+  {
+   "company": "TD Power Systems Ltd.",
+   "sector": "Capital Goods",
+   "value": "20.09",
+   "pct": "3.50"
+  },
+  {
+   "company": "OnEMI Technology Solutions Ltd.",
+   "sector": "Financial",
+   "value": "26.58",
+   "pct": "2.75"
+  },
+  {
+   "company": "Ujjivan Small Finance Bank Ltd.",
+   "sector": "Financial",
+   "value": "30.46",
+   "pct": "2.64"
+  },
+  {
+   "company": "TD Power Systems Ltd.",
+   "sector": "Capital Goods",
+   "value": "28.42",
+   "pct": "2.46"
+  },
+  {
+   "company": "Tenneco Clean Air India Ltd",
+   "sector": "Automobile",
+   "value": "28.35",
+   "pct": "2.46"
+  },
+  {
+   "company": "Escorts Kubota Ltd.",
+   "sector": "Automobile",
+   "value": "26.94",
+   "pct": "2.33"
+  },
+  {
+   "company": "SKF India (Industrial) Ltd.",
+   "sector": "Capital Goods",
+   "value": "25.98",
+   "pct": "2.25"
+  },
+  {
+   "company": "Indegene Ltd.",
+   "sector": "Healthcare",
+   "value": "25.70",
+   "pct": "2.23"
+  },
+  {
+   "company": "Action Construction Equipment Ltd.",
+   "sector": "Capital Goods",
+   "value": "24.33",
+   "pct": "2.11"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Groww Large Cap Fund",
+   "cat": "Equity Large Cap",
+   "r3": "8.14%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Groww Nifty Total Market Index Fund",
+   "cat": "Equity Flexi Cap",
+   "r3": "7.64%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Groww Value Fund",
+   "cat": "Equity Value Oriented",
+   "r3": "7.14%",
+   "rating": "2 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Groww Small Cap Fund?",
+   "The latest Net Asset Value (NAV) of Groww Small Cap Fund is ₹12.69 as of 2026-12-16."
+  ],
+  [
+   "Which category does Groww Small Cap Fund belong to?",
+   "Groww Small Cap Fund is classified as a Small Cap fund."
+  ],
+  [
+   "Which fund house manages Groww Small Cap Fund?",
+   "Groww Small Cap Fund is managed by Groww Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Groww Small Cap Fund?",
+   "The Assets Under Management (AUM) of Groww Small Cap Fund is ₹1,153.81 Cr."
+  ],
+  [
+   "What is the expense ratio of Groww Small Cap Fund?",
+   "The expense ratio of Groww Small Cap Fund is 2.57%."
+  ],
+  [
+   "Who is the fund manager of Groww Small Cap Fund?",
+   "Groww Small Cap Fund is managed by Hitesh Das."
+  ],
+  [
+   "What is the minimum SIP amount for Groww Small Cap Fund?",
+   "The minimum SIP investment for Groww Small Cap Fund is ₹500."
+  ],
+  [
+   "What is the exit load for Groww Small Cap Fund?",
+   "The exit load for Groww Small Cap Fund is 1%."
+  ],
+  [
+   "What is the risk level of Groww Small Cap Fund?",
+   "As per the SEBI Riskometer, Groww Small Cap Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Groww Small Cap Fund?",
+   "Groww Small Cap Fund has delivered 0% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

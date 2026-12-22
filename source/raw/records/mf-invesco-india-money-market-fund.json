@@ -1,60 +1,203 @@
 {
  "slug": "invesco-india-money-market-fund",
  "name": "Invesco India Money Market Fund",
- "category": "Mutual fund",
+ "category": "Money Market",
  "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "2911.8",
+ "aum": "2,023 Cr",
  "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "risk": "Low To Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.44,
+   "vs": -0.75,
+   "rank": null
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.14,
+   "vs": -0.73,
+   "rank": null
   },
   {
    "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.54,
+   "vs": -0.84,
+   "rank": null
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.37,
+   "vs": 0.17,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "5Y returns below category average"
+ ],
+ "details": {
+  "ISIN": "INF205K01SG4",
+  "NAV": "₹2911.8",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹2,023 Cr",
+  "Risk": "Low To Moderate",
+  "Rating": "Not Rated / 5",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "No",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2006-07-24"
+ },
+ "objective": "The scheme seeks to generate superior risk-adjusted returns by investing in Money Market Instruments",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Vikas Garg",
+  "bio": "Mr. Garg is CFA MBA Finance, B-Tech and M- Tech Prior to joining Invesco India Mutual Fund, he has worked with L&T Mutual Fund as Fund Manager, Fidelity International as Credit analyst and Research Associate- Credit, ICRA as Sr Analyst and Indian Oil Corporation Ltd as Project manager."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Axis Bank Ltd. 05/03/2025",
+   "sector": "Financial",
+   "value": "191.55",
+   "pct": "4.15"
+  },
+  {
+   "company": "Bharti Airtel Ltd. 91-D 03/12/2025",
+   "sector": "Communication",
+   "value": "199.94",
+   "pct": "3.75"
+  },
+  {
+   "company": "HDFC Bank Ltd. 15/09/2025",
+   "sector": "Financial",
+   "value": "189.89",
+   "pct": "3.41"
+  },
+  {
+   "company": "Bank Of Baroda 06/03/2026",
+   "sector": "Financial",
+   "value": "198.81",
+   "pct": "3.39"
+  },
+  {
+   "company": "Indian Bank 04/02/2026",
+   "sector": "Financial",
+   "value": "191.65",
+   "pct": "3.25"
+  },
+  {
+   "company": "Canara Bank 04/03/2027",
+   "sector": "Financial",
+   "value": "191.25",
+   "pct": "3.07"
+  },
+  {
+   "company": "ICICI Bank Ltd. 12/02/2027",
+   "sector": "Financial",
+   "value": "172.35",
+   "pct": "2.77"
+  },
+  {
+   "company": "ICICI Bank Ltd. 08/03/2027",
+   "sector": "Financial",
+   "value": "171.49",
+   "pct": "2.76"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd. 12/02/2027",
+   "sector": "Financial",
+   "value": "168.77",
+   "pct": "2.66"
+  },
+  {
+   "company": "NTPC Ltd. 323-D 10/03/2026",
+   "sector": "Energy",
+   "value": "121.78",
+   "pct": "2.55"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Invesco India Gold ETF FoF",
+   "cat": "Commodities Gold",
+   "r3": "24.37%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "Invesco India Mid Cap Fund",
+   "cat": "Equity Mid Cap",
+   "r3": "21.38%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "Invesco India Large & Mid Cap Fund",
+   "cat": "Equity Large & MidCap",
+   "r3": "20.61%",
+   "rating": "5 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Invesco India Money Market Fund?",
+   "The latest Net Asset Value (NAV) of Invesco India Money Market Fund is ₹2,911.8 as of 2026-12-16."
+  ],
+  [
+   "Which category does Invesco India Money Market Fund belong to?",
+   "Invesco India Money Market Fund is classified as a Money Market fund."
+  ],
+  [
+   "Which fund house manages Invesco India Money Market Fund?",
+   "Invesco India Money Market Fund is managed by Invesco Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Invesco India Money Market Fund?",
+   "The Assets Under Management (AUM) of Invesco India Money Market Fund is ₹2,023 Cr."
+  ],
+  [
+   "Who is the fund manager of Invesco India Money Market Fund?",
+   "Invesco India Money Market Fund is managed by Vikas Garg."
+  ],
+  [
+   "What is the risk level of Invesco India Money Market Fund?",
+   "As per the SEBI Riskometer, Invesco India Money Market Fund carries a Low To Moderate risk level."
+  ],
+  [
+   "What are the historical returns of Invesco India Money Market Fund?",
+   "Invesco India Money Market Fund has delivered 5.44% (1Y), 6.14% (3Y) and 5.54% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Invesco India Money Market Fund launched?",
+   "Invesco India Money Market Fund was launched on 2006-07-24."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

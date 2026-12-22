@@ -1,60 +1,208 @@
 {
  "slug": "franklin-india-arbitrage-fund",
  "name": "Franklin India Arbitrage Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Arbitrage",
+ "rank": "3",
+ "rating": "3/5",
+ "nav_date": "2026-12-16",
+ "nav": "11.34",
+ "aum": "2,503.12 Cr",
+ "expense": "2.09",
+ "risk": "Low",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.25,
+   "vs": 0.47,
+   "rank": "3"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.24,
+   "vs": -0.34,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Top-5 ranked in category for 1Y (#3)",
+  "Overall top-10 rank in category (#3)"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Higher expense ratio (2.09%)",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF090I01XP5",
+  "NAV": "₹11.34",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹2,503.12 Cr",
+  "Expense Ratio": "2.09%",
+  "Risk": "Low",
+  "Rating": "3 / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹5000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1996-02-19"
+ },
+ "objective": "The scheme is to generate capital appreciation and income by predominantly investing in arbitrage opportunities in the cash and derivative segments of the equity markets and the arbitrage opportunities available within the derivative segment and by investing the balance in debt and money market instruments.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.25%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Anuj Tagra",
+  "bio": "Mr. Anuj Tagra is a graduate of Guru Gobind Singh Indraprastha University and an MBA from Narsee Monjee Institute of Management Studies Prior to joining Franklin India Mutual Fund, he has worked with ICICI Prudential AMC, Union Bank of India and Fidelity Investments."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Reliance Industries Ltd.",
+   "sector": "Energy",
+   "value": "146.92",
+   "pct": "5.87"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd. 20/02/2025",
+   "sector": "Financial",
+   "value": "9.90",
+   "pct": "5.75"
+  },
+  {
+   "company": "Bank Of Baroda 27/01/2026",
+   "sector": "Financial",
+   "value": "24.39",
+   "pct": "5.14"
+  },
+  {
+   "company": "Punjab National Bank 05/02/2027",
+   "sector": "Financial",
+   "value": "98.63",
+   "pct": "3.94"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd. 05/03/2027",
+   "sector": "Financial",
+   "value": "47.19",
+   "pct": "3.42"
+  },
+  {
+   "company": "Axis Bank Ltd.",
+   "sector": "Financial",
+   "value": "81.11",
+   "pct": "3.24"
+  },
+  {
+   "company": "Avenue Supermarts Ltd.",
+   "sector": "Services",
+   "value": "72.55",
+   "pct": "3.11"
+  },
+  {
+   "company": "Canara Bank 30/01/2026",
+   "sector": "Financial",
+   "value": "9.59",
+   "pct": "3.06"
+  },
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "72.07",
+   "pct": "2.88"
+  },
+  {
+   "company": "Bank Of Baroda 04/12/2026",
+   "sector": "Financial",
+   "value": "49.18",
+   "pct": "2.58"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Franklin Asian Equity Fund",
+   "cat": "Equity International",
+   "r3": "18.05%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Franklin India Opportunities Fund",
+   "cat": "Equity Thematic-Other",
+   "r3": "12.91%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Franklin U.S. Opportunities Equity Active FoF",
+   "cat": "Equity International",
+   "r3": "12.04%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Franklin India Arbitrage Fund?",
+   "The latest Net Asset Value (NAV) of Franklin India Arbitrage Fund is ₹11.34 as of 2026-12-16."
+  ],
+  [
+   "Which category does Franklin India Arbitrage Fund belong to?",
+   "Franklin India Arbitrage Fund is classified as a Arbitrage fund."
+  ],
+  [
+   "Which fund house manages Franklin India Arbitrage Fund?",
+   "Franklin India Arbitrage Fund is managed by Franklin Templeton Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Franklin India Arbitrage Fund?",
+   "The Assets Under Management (AUM) of Franklin India Arbitrage Fund is ₹2,503.12 Cr."
+  ],
+  [
+   "What is the expense ratio of Franklin India Arbitrage Fund?",
+   "The expense ratio of Franklin India Arbitrage Fund is 2.09%."
+  ],
+  [
+   "Who is the fund manager of Franklin India Arbitrage Fund?",
+   "Franklin India Arbitrage Fund is managed by Anuj Tagra."
+  ],
+  [
+   "What is the minimum SIP amount for Franklin India Arbitrage Fund?",
+   "The minimum SIP investment for Franklin India Arbitrage Fund is ₹500."
+  ],
+  [
+   "What is the exit load for Franklin India Arbitrage Fund?",
+   "The exit load for Franklin India Arbitrage Fund is 0.25%."
+  ],
+  [
+   "What is the risk level of Franklin India Arbitrage Fund?",
+   "As per the SEBI Riskometer, Franklin India Arbitrage Fund carries a Low risk level."
+  ],
+  [
+   "What are the historical returns of Franklin India Arbitrage Fund?",
+   "Franklin India Arbitrage Fund has delivered 6.25% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Franklin India Arbitrage Fund launched?",
+   "Franklin India Arbitrage Fund was launched on 1996-02-19."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

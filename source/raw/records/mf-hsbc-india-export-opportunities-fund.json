@@ -1,60 +1,198 @@
 {
  "slug": "hsbc-india-export-opportunities-fund",
- "name": "Hsbc India Export Opportunities Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "HSBC India Export Opportunities Fund",
+ "category": "Thematic-Other",
+ "rank": "8",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "12.38",
+ "aum": "1,376.34 Cr",
+ "expense": "2.34",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 24.15,
+   "vs": 15.64,
+   "rank": "8"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 10.07,
+   "vs": -4.65,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Decent 1Y category rank (#8)",
+  "Overall top-10 rank in category (#8)"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Higher expense ratio (2.34%)",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF336L01RL7",
+  "NAV": "₹12.38",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹1,376.34 Cr",
+  "Expense Ratio": "2.34%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2002-05-27"
+ },
+ "objective": "The scheme seeks to generate long-term capital growth from an actively managed portfolio of equity and equity related securities of companies engaged in or expected to benefit from export of goods or services. There is no assurance that the objective of the scheme will be realised and the scheme does not assure or guarantee any returns.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Dipan S. Parikh",
+  "bio": "Mr. Parikh has done B.Com He has been working with HSBC Mutual Fund since 2006"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Avalon Technologies Ltd.",
+   "sector": "Capital Goods",
+   "value": "74.67",
+   "pct": "5.43"
+  },
+  {
+   "company": "Pearl Global Industries Ltd.",
+   "sector": "Textiles",
+   "value": "72.44",
+   "pct": "5.26"
+  },
+  {
+   "company": "Divi's Laboratories Ltd.",
+   "sector": "Healthcare",
+   "value": "65.85",
+   "pct": "4.78"
+  },
+  {
+   "company": "Reliance Industries Ltd.",
+   "sector": "Energy",
+   "value": "49.63",
+   "pct": "3.61"
+  },
+  {
+   "company": "Larsen & Toubro Ltd.",
+   "sector": "Construction",
+   "value": "47.72",
+   "pct": "3.47"
+  },
+  {
+   "company": "Indo Count Industries Ltd.",
+   "sector": "Textiles",
+   "value": "47.45",
+   "pct": "3.45"
+  },
+  {
+   "company": "TVS Motor Company Ltd.",
+   "sector": "Automobile",
+   "value": "41.14",
+   "pct": "2.99"
+  },
+  {
+   "company": "Hindalco Industries Ltd.",
+   "sector": "Metals & Mining",
+   "value": "40.56",
+   "pct": "2.95"
+  },
+  {
+   "company": "Lenskart Solutions Ltd.",
+   "sector": "Consumer Discretionary",
+   "value": "38.39",
+   "pct": "2.79"
+  }
+ ],
+ "similar": [
+  {
+   "name": "HSBC Midcap Fund",
+   "cat": "Equity Mid Cap",
+   "r3": "17.93%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "HSBC Asia Pacific (Ex Japan) Dividend Yield Fund",
+   "cat": "Equity International",
+   "r3": "17.64%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "HSBC Global Emerging Markets Fund",
+   "cat": "Equity International",
+   "r3": "16.85%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of HSBC India Export Opportunities Fund?",
+   "The latest Net Asset Value (NAV) of HSBC India Export Opportunities Fund is ₹12.38 as of 2026-12-16."
+  ],
+  [
+   "Which category does HSBC India Export Opportunities Fund belong to?",
+   "HSBC India Export Opportunities Fund is classified as a Thematic-Other fund."
+  ],
+  [
+   "Which fund house manages HSBC India Export Opportunities Fund?",
+   "HSBC India Export Opportunities Fund is managed by HSBC Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of HSBC India Export Opportunities Fund?",
+   "The Assets Under Management (AUM) of HSBC India Export Opportunities Fund is ₹1,376.34 Cr."
+  ],
+  [
+   "What is the expense ratio of HSBC India Export Opportunities Fund?",
+   "The expense ratio of HSBC India Export Opportunities Fund is 2.34%."
+  ],
+  [
+   "Who is the fund manager of HSBC India Export Opportunities Fund?",
+   "HSBC India Export Opportunities Fund is managed by Dipan S. Parikh."
+  ],
+  [
+   "What is the minimum SIP amount for HSBC India Export Opportunities Fund?",
+   "The minimum SIP investment for HSBC India Export Opportunities Fund is ₹500."
+  ],
+  [
+   "What is the risk level of HSBC India Export Opportunities Fund?",
+   "As per the SEBI Riskometer, HSBC India Export Opportunities Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of HSBC India Export Opportunities Fund?",
+   "HSBC India Export Opportunities Fund has delivered 24.15% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was HSBC India Export Opportunities Fund launched?",
+   "HSBC India Export Opportunities Fund was launched on 2002-05-27."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

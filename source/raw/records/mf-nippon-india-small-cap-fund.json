@@ -1,0 +1,220 @@
+{
+ "slug": "nippon-india-small-cap-fund",
+ "name": "Nippon India Small Cap Fund",
+ "category": "Small Cap",
+ "rank": "25",
+ "rating": "4/5",
+ "nav_date": "2026-12-16",
+ "nav": "181.2",
+ "aum": "2,024 Cr",
+ "expense": "1.38",
+ "risk": "Very High",
+ "returns": [
+  {
+   "period": "1 Year",
+   "ret": 9.92,
+   "vs": -2.84,
+   "rank": "30"
+  },
+  {
+   "period": "3 Year",
+   "ret": 9.96,
+   "vs": -0.49,
+   "rank": "18"
+  },
+  {
+   "period": "5 Year",
+   "ret": 16.26,
+   "vs": 2.33,
+   "rank": "4"
+  },
+  {
+   "period": "Since Launch",
+   "ret": 19.5,
+   "vs": 3.15,
+   "rank": null
+  }
+ ],
+ "pros": [
+  "Above category avg 5Y returns",
+  "No lock-in period",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "1Y category rank outside top 15 (#30)",
+  "Overall rank #25 in category"
+ ],
+ "details": {
+  "ISIN": "INF204K01HY3",
+  "NAV": "₹181.2",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹2,024 Cr",
+  "Expense Ratio": "1.38%",
+  "Risk": "Very High",
+  "Rating": "4 / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹50000",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1995-06-30"
+ },
+ "objective": "The scheme seeks to generate long term capital appreciation by investing predominantly in equity and equity related instruments of small cap companies.",
+ "exit": {
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
+ },
+ "manager": {
+  "name": "Amber Singhania",
+  "bio": "MMS Finance (Mumbai University) Prior to joining the Nippon India AMC, he was associated with Asian Markets Securities Pvt. Ltd."
+ },
+ "holdings": [
+  {
+   "company": "Multi Commodity Exchange Of India Ltd.",
+   "sector": "Services",
+   "value": "2061.28",
+   "pct": "3.02"
+  },
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "1963.23",
+   "pct": "2.38"
+  },
+  {
+   "company": "Bharat Heavy Electricals Ltd.",
+   "sector": "Capital Goods",
+   "value": "1499.40",
+   "pct": "1.82"
+  },
+  {
+   "company": "Sai Life Sciences Ltd.",
+   "sector": "Healthcare",
+   "value": "1199.61",
+   "pct": "1.45"
+  },
+  {
+   "company": "Multi Commodity Exchange Of India Ltd.",
+   "sector": "Services",
+   "value": "1148.20",
+   "pct": "1.39"
+  },
+  {
+   "company": "TD Power Systems Ltd.",
+   "sector": "Capital Goods",
+   "value": "1091.85",
+   "pct": "1.38"
+  },
+  {
+   "company": "TD Power Systems Ltd.",
+   "sector": "Capital Goods",
+   "value": "1128.03",
+   "pct": "1.37"
+  },
+  {
+   "company": "Karur Vysya Bank Ltd.",
+   "sector": "Financial",
+   "value": "1121.54",
+   "pct": "1.36"
+  },
+  {
+   "company": "Apar Industries Ltd.",
+   "sector": "Consumer Staples",
+   "value": "1117.73",
+   "pct": "1.35"
+  },
+  {
+   "company": "ACME Solar Holdings Ltd.",
+   "sector": "Energy",
+   "value": "1062.26",
+   "pct": "1.29"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Nippon India Taiwan Equity Fund",
+   "cat": "Equity International",
+   "r3": "32.75%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Nippon India Nifty Pharma ETF",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "24.4%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Nippon India Gold Savings Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.2%",
+   "rating": "2 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Nippon India Small Cap Fund?",
+   "The latest Net Asset Value (NAV) of Nippon India Small Cap Fund is ₹181.2 as of 2026-12-16."
+  ],
+  [
+   "Which category does Nippon India Small Cap Fund belong to?",
+   "Nippon India Small Cap Fund is classified as a Small Cap fund."
+  ],
+  [
+   "Which fund house manages Nippon India Small Cap Fund?",
+   "Nippon India Small Cap Fund is managed by Nippon India Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Nippon India Small Cap Fund?",
+   "The Assets Under Management (AUM) of Nippon India Small Cap Fund is ₹2,024 Cr."
+  ],
+  [
+   "What is the expense ratio of Nippon India Small Cap Fund?",
+   "The expense ratio of Nippon India Small Cap Fund is 1.38%."
+  ],
+  [
+   "Who is the fund manager of Nippon India Small Cap Fund?",
+   "Nippon India Small Cap Fund is managed by Amber Singhania."
+  ],
+  [
+   "What is the minimum SIP amount for Nippon India Small Cap Fund?",
+   "The minimum SIP investment for Nippon India Small Cap Fund is ₹100."
+  ],
+  [
+   "What is the exit load for Nippon India Small Cap Fund?",
+   "The exit load for Nippon India Small Cap Fund is 1%."
+  ],
+  [
+   "What is the risk level of Nippon India Small Cap Fund?",
+   "As per the SEBI Riskometer, Nippon India Small Cap Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Nippon India Small Cap Fund?",
+   "Nippon India Small Cap Fund has delivered 9.92% (1Y), 9.96% (3Y) and 16.26% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Nippon India Small Cap Fund launched?",
+   "Nippon India Small Cap Fund was launched on 1995-06-30."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
+}

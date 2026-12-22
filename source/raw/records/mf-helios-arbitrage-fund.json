@@ -1,60 +1,195 @@
 {
  "slug": "helios-arbitrage-fund",
  "name": "Helios Arbitrage Fund",
- "category": "Mutual fund",
+ "category": "Arbitrage",
  "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "10.38",
+ "aum": "142.47 Cr",
+ "expense": "2.2",
+ "risk": "Low",
  "returns": [
   {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 3.8,
+   "vs": -2.78,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Higher expense ratio (2.2%)",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF0R8701418",
+  "NAV": "₹10.38",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹142.47 Cr",
+  "Expense Ratio": "2.2%",
+  "Risk": "Low",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹1000",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No"
+ },
+ "objective": "",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.25%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Alok Bahl",
+  "bio": "Mr. Bahl has done B.Com, PG Diploma in Financial Management and PG Certificate in Business Management from XLRI Jamshedpur He has over 32 years of work experience in the areas of investment. He has been a part of Helios Group since its inception in 2005. Prior to joining Helios Group, he has worked in India with various sell side firms in sales for over 14 years."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "9.92",
+   "pct": "6.79"
+  },
+  {
+   "company": "NTPC Ltd.",
+   "sector": "Energy",
+   "value": "7.06",
+   "pct": "4.83"
+  },
+  {
+   "company": "State Bank of India",
+   "sector": "Financial",
+   "value": "6.93",
+   "pct": "4.74"
+  },
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "6.69",
+   "pct": "4.58"
+  },
+  {
+   "company": "Eternal Ltd.",
+   "sector": "Services",
+   "value": "6.48",
+   "pct": "4.44"
+  },
+  {
+   "company": "HDFC Asset Management Company Ltd.",
+   "sector": "Financial",
+   "value": "6.37",
+   "pct": "4.36"
+  },
+  {
+   "company": "Mahindra & Mahindra Ltd.",
+   "sector": "Automobile",
+   "value": "6.20",
+   "pct": "4.24"
+  },
+  {
+   "company": "Sun Pharmaceutical Industries Ltd.",
+   "sector": "Healthcare",
+   "value": "6.00",
+   "pct": "4.10"
+  },
+  {
+   "company": "Maruti Suzuki India Ltd.",
+   "sector": "Automobile",
+   "value": "5.86",
+   "pct": "4.01"
+  },
+  {
+   "company": "Eicher Motors Ltd.",
+   "sector": "Automobile",
+   "value": "5.73",
+   "pct": "3.92"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Helios Flexi Cap Fund",
+   "cat": "Equity Flexi Cap",
+   "r3": "14.43%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "Helios Overnight Fund",
+   "cat": "Debt Overnight",
+   "r3": "5.79%",
+   "rating": "2 /5"
+  },
+  {
+   "name": "Helios Small Cap Fund",
+   "cat": "Equity Small Cap",
+   "r3": "",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Helios Arbitrage Fund?",
+   "The latest Net Asset Value (NAV) of Helios Arbitrage Fund is ₹10.38 as of 2026-12-16."
+  ],
+  [
+   "Which category does Helios Arbitrage Fund belong to?",
+   "Helios Arbitrage Fund is classified as a Arbitrage fund."
+  ],
+  [
+   "Which fund house manages Helios Arbitrage Fund?",
+   "Helios Arbitrage Fund is managed by Helios Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Helios Arbitrage Fund?",
+   "The Assets Under Management (AUM) of Helios Arbitrage Fund is ₹142.47 Cr."
+  ],
+  [
+   "What is the expense ratio of Helios Arbitrage Fund?",
+   "The expense ratio of Helios Arbitrage Fund is 2.2%."
+  ],
+  [
+   "Who is the fund manager of Helios Arbitrage Fund?",
+   "Helios Arbitrage Fund is managed by Alok Bahl."
+  ],
+  [
+   "What is the minimum SIP amount for Helios Arbitrage Fund?",
+   "The minimum SIP investment for Helios Arbitrage Fund is ₹1,000."
+  ],
+  [
+   "What is the exit load for Helios Arbitrage Fund?",
+   "The exit load for Helios Arbitrage Fund is 0.25%."
+  ],
+  [
+   "What is the risk level of Helios Arbitrage Fund?",
+   "As per the SEBI Riskometer, Helios Arbitrage Fund carries a Low risk level."
+  ],
+  [
+   "What are the historical returns of Helios Arbitrage Fund?",
+   "Helios Arbitrage Fund has delivered 0% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

@@ -657,7 +657,7 @@
   });
   $('#c2-reset').addEventListener('click', function () { resetState(); ERR = {}; amortView = 'year'; syncAll(); update(); setMsg('Reset to the default numbers.', true); });
   window.addEventListener('resize', function () { if (lastRes && lastRes.chart) drawChart(lastRes.chart); });
-  if (window.ResizeObserver) new ResizeObserver(function () { if (lastRes && lastRes.chart) drawChart(lastRes.chart); }).observe($('#c2-chartw'));
+  if (window.ResizeObserver && $('#c2-chartw')) new ResizeObserver(function () { if (lastRes && lastRes.chart) drawChart(lastRes.chart); }).observe($('#c2-chartw'));
 
   // default expiry for the Greeks calculator: seven days out
   if (CFG.type === 'greeks' && !location.hash) { var d = new Date(); d.setDate(d.getDate() + 7); var iso = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); DEF.expiry = iso; S.expiry = iso; syncAll(); }

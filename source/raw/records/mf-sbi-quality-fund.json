@@ -1,60 +1,195 @@
 {
  "slug": "sbi-quality-fund",
- "name": "Sbi Quality Fund",
- "category": "Mutual fund",
+ "name": "SBI Quality Fund",
+ "category": "Thematic-Factor-based",
  "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "rating": "Not Rated",
+ "nav_date": "2026-12-15",
+ "nav": "10.99",
+ "aum": "2,840.63 Cr",
+ "expense": "2.41",
+ "risk": "Very High",
  "returns": [
   {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 9.89,
+   "vs": -1.08,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Higher expense ratio (2.41%)",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF200KB1AD3",
+  "NAV": "₹10.99",
+  "NAV Date": "2026-12-15",
+  "AUM": "₹2,840.63 Cr",
+  "Expense Ratio": "2.41%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No"
+ },
+ "objective": "",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Anup Upadhyay",
+  "bio": "Mr. Upadhyay has done B.Tech, PGDM and CFA Prior to joining SBI Mutual Fund, he has worked with TCS"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Hindustan Aeronautics Ltd.",
+   "sector": "Capital Goods",
+   "value": "157.17",
+   "pct": "5.53"
+  },
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "151.69",
+   "pct": "5.34"
+  },
+  {
+   "company": "Solar Industries India Ltd.",
+   "sector": "Chemicals",
+   "value": "135.27",
+   "pct": "4.76"
+  },
+  {
+   "company": "Tech Mahindra Ltd.",
+   "sector": "Technology",
+   "value": "118.11",
+   "pct": "4.16"
+  },
+  {
+   "company": "City Union Bank Ltd.",
+   "sector": "Financial",
+   "value": "106.35",
+   "pct": "3.74"
+  },
+  {
+   "company": "Bosch Ltd.",
+   "sector": "Automobile",
+   "value": "91.33",
+   "pct": "3.22"
+  },
+  {
+   "company": "Pearl Global Industries Ltd.",
+   "sector": "Textiles",
+   "value": "89.93",
+   "pct": "3.17"
+  },
+  {
+   "company": "Multi Commodity Exchange Of India Ltd.",
+   "sector": "Services",
+   "value": "84.68",
+   "pct": "2.98"
+  },
+  {
+   "company": "Dr. Lal Pathlabs Ltd.",
+   "sector": "Healthcare",
+   "value": "82.45",
+   "pct": "2.90"
+  },
+  {
+   "company": "TVS Motor Company Ltd.",
+   "sector": "Automobile",
+   "value": "80.40",
+   "pct": "2.83"
+  }
+ ],
+ "similar": [
+  {
+   "name": "SBI Healthcare Opportunities Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "25.3%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "SBI Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.37%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "SBI Children's Fund - Investment Plan",
+   "cat": "Equity Flexi Cap",
+   "r3": "17.55%",
+   "rating": "5 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of SBI Quality Fund?",
+   "The latest Net Asset Value (NAV) of SBI Quality Fund is ₹10.99 as of 2026-12-15."
+  ],
+  [
+   "Which category does SBI Quality Fund belong to?",
+   "SBI Quality Fund is classified as a Thematic-Factor-based fund."
+  ],
+  [
+   "Which fund house manages SBI Quality Fund?",
+   "SBI Quality Fund is managed by SBI Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of SBI Quality Fund?",
+   "The Assets Under Management (AUM) of SBI Quality Fund is ₹2,840.63 Cr."
+  ],
+  [
+   "What is the expense ratio of SBI Quality Fund?",
+   "The expense ratio of SBI Quality Fund is 2.41%."
+  ],
+  [
+   "Who is the fund manager of SBI Quality Fund?",
+   "SBI Quality Fund is managed by Anup Upadhyay."
+  ],
+  [
+   "What is the minimum SIP amount for SBI Quality Fund?",
+   "The minimum SIP investment for SBI Quality Fund is ₹500."
+  ],
+  [
+   "What is the exit load for SBI Quality Fund?",
+   "The exit load for SBI Quality Fund is 1%."
+  ],
+  [
+   "What is the risk level of SBI Quality Fund?",
+   "As per the SEBI Riskometer, SBI Quality Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of SBI Quality Fund?",
+   "SBI Quality Fund has delivered 0% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-15."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

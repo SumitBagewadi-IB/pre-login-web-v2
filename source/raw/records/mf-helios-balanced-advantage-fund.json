@@ -1,60 +1,208 @@
 {
  "slug": "helios-balanced-advantage-fund",
  "name": "Helios Balanced Advantage Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Dynamic Asset Allocation",
+ "rank": "15",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "12.23",
+ "aum": "287.09 Cr",
+ "expense": "2.8",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.7,
+   "vs": 2.18,
+   "rank": "13"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.67,
+   "vs": -3.71,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Decent 1Y category rank (#13)"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Higher expense ratio (2.8%)",
+  "Overall rank #15 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF0R8701111",
+  "NAV": "₹12.23",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹287.09 Cr",
+  "Expense Ratio": "2.8%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹1000",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2021-05-21"
+ },
+ "objective": "The scheme seeks to capitalize on the potential upside of equities while attempting to limit the downside by dynamically managing the portfolio through investment in equity & equity related instruments and active use of debt, money market instru ments and derivatives.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "NA"
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Devesh Kumar Bhatt",
+  "bio": "CFA Level III Cleared (August 2023), Master of Commerce (Accountancy), Bachelor of Management Studies (Finance) Prior to joining the Helios AMC, he was associated with Acko Life Insurance Limited, SBI DHFL Limited, Lalit Mohan Bhatt & Associates and Kotak Mahindra Bank Limited."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "18.19",
+   "pct": "6.34"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "19.52",
+   "pct": "6.04"
+  },
+  {
+   "company": "Adani Ports and Special Economic Zone Ltd.",
+   "sector": "Services",
+   "value": "12.45",
+   "pct": "4.34"
+  },
+  {
+   "company": "Eternal Ltd.",
+   "sector": "Services",
+   "value": "11.75",
+   "pct": "4.09"
+  },
+  {
+   "company": "Divi's Laboratories Ltd.",
+   "sector": "Healthcare",
+   "value": "10.21",
+   "pct": "3.56"
+  },
+  {
+   "company": "Bank Of Baroda 23/05/2025",
+   "sector": "Financial",
+   "value": "9.96",
+   "pct": "3.31"
+  },
+  {
+   "company": "Bajaj Finance Ltd.",
+   "sector": "Financial",
+   "value": "8.95",
+   "pct": "3.12"
+  },
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "8.73",
+   "pct": "3.04"
+  },
+  {
+   "company": "State Bank of India",
+   "sector": "Financial",
+   "value": "8.23",
+   "pct": "2.87"
+  },
+  {
+   "company": "Punjab National Bank",
+   "sector": "Financial",
+   "value": "7.77",
+   "pct": "2.71"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Helios Flexi Cap Fund",
+   "cat": "Equity Flexi Cap",
+   "r3": "14.43%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "Helios Overnight Fund",
+   "cat": "Debt Overnight",
+   "r3": "5.79%",
+   "rating": "2 /5"
+  },
+  {
+   "name": "Helios Small Cap Fund",
+   "cat": "Equity Small Cap",
+   "r3": "",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Helios Balanced Advantage Fund?",
+   "The latest Net Asset Value (NAV) of Helios Balanced Advantage Fund is ₹12.23 as of 2026-12-16."
+  ],
+  [
+   "Which category does Helios Balanced Advantage Fund belong to?",
+   "Helios Balanced Advantage Fund is classified as a Dynamic Asset Allocation fund."
+  ],
+  [
+   "Which fund house manages Helios Balanced Advantage Fund?",
+   "Helios Balanced Advantage Fund is managed by Helios Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Helios Balanced Advantage Fund?",
+   "The Assets Under Management (AUM) of Helios Balanced Advantage Fund is ₹287.09 Cr."
+  ],
+  [
+   "What is the expense ratio of Helios Balanced Advantage Fund?",
+   "The expense ratio of Helios Balanced Advantage Fund is 2.8%."
+  ],
+  [
+   "Who is the fund manager of Helios Balanced Advantage Fund?",
+   "Helios Balanced Advantage Fund is managed by Devesh Kumar Bhatt."
+  ],
+  [
+   "What is the minimum SIP amount for Helios Balanced Advantage Fund?",
+   "The minimum SIP investment for Helios Balanced Advantage Fund is ₹1,000."
+  ],
+  [
+   "What is the exit load for Helios Balanced Advantage Fund?",
+   "The exit load for Helios Balanced Advantage Fund is 1%."
+  ],
+  [
+   "What is the risk level of Helios Balanced Advantage Fund?",
+   "As per the SEBI Riskometer, Helios Balanced Advantage Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Helios Balanced Advantage Fund?",
+   "Helios Balanced Advantage Fund has delivered 5.7% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Helios Balanced Advantage Fund launched?",
+   "Helios Balanced Advantage Fund was launched on 2021-05-21."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

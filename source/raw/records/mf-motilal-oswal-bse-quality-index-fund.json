@@ -1,60 +1,207 @@
 {
  "slug": "motilal-oswal-bse-quality-index-fund",
- "name": "Motilal Oswal Bse Quality Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "Motilal Oswal BSE Quality Index Fund",
+ "category": "Thematic-Factor-based",
+ "rank": "62",
+ "rating": "3/5",
+ "nav_date": "2026-12-16",
+ "nav": "16.86",
+ "aum": "57.36 Cr",
+ "expense": "1.18",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": -0.4,
+   "vs": -2.91,
+   "rank": "56"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.85,
+   "vs": 1.04,
+   "rank": "11"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 12.85,
+   "vs": 1.88,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Strong 3Y track record vs category",
+  "No lock-in period",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "1Y category rank outside top 15 (#56)",
+  "Overall rank #62 in category"
+ ],
+ "details": {
+  "ISIN": "INF247L01BJ4",
+  "NAV": "₹16.86",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹57.36 Cr",
+  "Expense Ratio": "1.18%",
+  "Risk": "Very High",
+  "Rating": "3 / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹500",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2009-12-29"
+ },
+ "objective": "The scheme seeks to provide returns that, correspond to the total returns of the securities as represented by the S&P BSE Quality Total Return Index, subject to tracking error.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Dishant Mehta",
+  "bio": "Bachelors of Science (B.SC) Mr. Dishant Mehta has more than 11 years of experience and expertise in Financial markets across different segment -Equities, Derivatives, Commodities and Currencies"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Bharat Electronics Ltd.",
+   "sector": "Capital Goods",
+   "value": "3.98",
+   "pct": "7.13"
+  },
+  {
+   "company": "Bajaj Auto Ltd.",
+   "sector": "Automobile",
+   "value": "3.42",
+   "pct": "6.13"
+  },
+  {
+   "company": "Multi Commodity Exchange Of India Ltd.",
+   "sector": "Services",
+   "value": "3.41",
+   "pct": "5.94"
+  },
+  {
+   "company": "HCL Technologies Ltd.",
+   "sector": "Technology",
+   "value": "3.44",
+   "pct": "5.89"
+  },
+  {
+   "company": "Cummins India Ltd.",
+   "sector": "Capital Goods",
+   "value": "3.42",
+   "pct": "5.85"
+  },
+  {
+   "company": "ITC Ltd.",
+   "sector": "Consumer Staples",
+   "value": "3.34",
+   "pct": "5.82"
+  },
+  {
+   "company": "Tata Consultancy Services Ltd.",
+   "sector": "Technology",
+   "value": "3.31",
+   "pct": "5.77"
+  },
+  {
+   "company": "Trent Ltd.",
+   "sector": "Services",
+   "value": "3.15",
+   "pct": "5.65"
+  },
+  {
+   "company": "Infosys Ltd.",
+   "sector": "Technology",
+   "value": "3.21",
+   "pct": "5.60"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Motilal Oswal Nasdaq 100 FOF",
+   "cat": "Equity International",
+   "r3": "28.43%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Motilal Oswal Nasdaq Q50 ETF",
+   "cat": "Equity International",
+   "r3": "23.92%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Motilal Oswal Gold and Silver Passive FoF",
+   "cat": "Commodities Gold & Silver",
+   "r3": "23.5%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Motilal Oswal BSE Quality Index Fund?",
+   "The latest Net Asset Value (NAV) of Motilal Oswal BSE Quality Index Fund is ₹16.86 as of 2026-12-16."
+  ],
+  [
+   "Which category does Motilal Oswal BSE Quality Index Fund belong to?",
+   "Motilal Oswal BSE Quality Index Fund is classified as a Thematic-Factor-based fund."
+  ],
+  [
+   "Which fund house manages Motilal Oswal BSE Quality Index Fund?",
+   "Motilal Oswal BSE Quality Index Fund is managed by Motilal Oswal Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Motilal Oswal BSE Quality Index Fund?",
+   "The Assets Under Management (AUM) of Motilal Oswal BSE Quality Index Fund is ₹57.36 Cr."
+  ],
+  [
+   "What is the expense ratio of Motilal Oswal BSE Quality Index Fund?",
+   "The expense ratio of Motilal Oswal BSE Quality Index Fund is 1.18%."
+  ],
+  [
+   "Who is the fund manager of Motilal Oswal BSE Quality Index Fund?",
+   "Motilal Oswal BSE Quality Index Fund is managed by Dishant Mehta."
+  ],
+  [
+   "What is the minimum SIP amount for Motilal Oswal BSE Quality Index Fund?",
+   "The minimum SIP investment for Motilal Oswal BSE Quality Index Fund is ₹500."
+  ],
+  [
+   "What is the exit load for Motilal Oswal BSE Quality Index Fund?",
+   "The exit load for Motilal Oswal BSE Quality Index Fund is 1%."
+  ],
+  [
+   "What is the risk level of Motilal Oswal BSE Quality Index Fund?",
+   "As per the SEBI Riskometer, Motilal Oswal BSE Quality Index Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Motilal Oswal BSE Quality Index Fund?",
+   "Motilal Oswal BSE Quality Index Fund has delivered -0.4% (1Y), 7.85% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Motilal Oswal BSE Quality Index Fund launched?",
+   "Motilal Oswal BSE Quality Index Fund was launched on 2009-12-29."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

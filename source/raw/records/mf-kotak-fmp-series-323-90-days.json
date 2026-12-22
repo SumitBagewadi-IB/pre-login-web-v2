@@ -1,60 +1,110 @@
 {
  "slug": "kotak-fmp-series-323-90-days",
- "name": "Kotak Fmp Series 323 90 Days",
- "category": "Mutual fund",
+ "name": "Kotak FMP Series 323 - 90 Days",
+ "category": "Fixed Maturity",
  "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
- "returns": [
-  {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  }
+ "rating": "Not Rated",
+ "nav_date": "2024-02-01",
+ "nav": "10.18",
+ "aum": "2,023 Cr",
+ "expense": "0.25",
+ "risk": "Low",
+ "returns": [],
+ "pros": [
+  "No lock-in period",
+  "Low expense ratio (0.25%)"
  ],
- "pros": [],
  "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "details": {
+  "ISIN": "INF174KA1PS2",
+  "NAV": "₹10.18",
+  "NAV Date": "2024-02-01",
+  "AUM": "₹2,023 Cr",
+  "Expense Ratio": "0.25%",
+  "Risk": "Low",
+  "Rating": "Not Rated / 5",
+  "Min Additional Inv.": "₹1",
+  "SIP Allowed": "No",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1994-08-05"
+ },
+ "objective": "The scheme seeks to generate returns through investments in debt and money market instruments with a view to reduce the interest rate risk.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "",
+  "bio": ""
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "Kotak Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.17%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Kotak Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.1%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Kotak Silver ETF FoF",
+   "cat": "Commodities Silver",
+   "r3": "23.15%",
+   "rating": "3 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Kotak FMP Series 323 - 90 Days?",
+   "The latest Net Asset Value (NAV) of Kotak FMP Series 323 - 90 Days is ₹10.18 as of 2024-02-01."
+  ],
+  [
+   "Which category does Kotak FMP Series 323 - 90 Days belong to?",
+   "Kotak FMP Series 323 - 90 Days is classified as a Fixed Maturity fund."
+  ],
+  [
+   "Which fund house manages Kotak FMP Series 323 - 90 Days?",
+   "Kotak FMP Series 323 - 90 Days is managed by Kotak Mahindra Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Kotak FMP Series 323 - 90 Days?",
+   "The Assets Under Management (AUM) of Kotak FMP Series 323 - 90 Days is ₹2,023 Cr."
+  ],
+  [
+   "What is the expense ratio of Kotak FMP Series 323 - 90 Days?",
+   "The expense ratio of Kotak FMP Series 323 - 90 Days is 0.25%."
+  ],
+  [
+   "What is the risk level of Kotak FMP Series 323 - 90 Days?",
+   "As per the SEBI Riskometer, Kotak FMP Series 323 - 90 Days carries a Low risk level."
+  ],
+  [
+   "When was Kotak FMP Series 323 - 90 Days launched?",
+   "Kotak FMP Series 323 - 90 Days was launched on 1994-08-05."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

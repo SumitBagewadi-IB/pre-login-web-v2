@@ -1,60 +1,213 @@
 {
  "slug": "motilal-oswal-bse-financials-ex-bank-30-index-fund",
- "name": "Motilal Oswal Bse Financials Ex Bank 30 Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "Motilal Oswal BSE Financials ex Bank 30 Index Fund",
+ "category": "Sectoral-Banking & Financial Services",
+ "rank": "67",
+ "rating": "3/5",
+ "nav_date": "2026-12-16",
+ "nav": "16.97",
+ "aum": "30.8 Cr",
+ "expense": "1.18",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": -2.97,
+   "vs": -11.59,
+   "rank": "66"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 8.35,
+   "vs": -3.19,
+   "rank": "40"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 12.82,
+   "vs": -6.09,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "1Y category rank outside top 15 (#66)",
+  "Overall rank #67 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF247L01BD7",
+  "NAV": "₹16.97",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹30.8 Cr",
+  "Expense Ratio": "1.18%",
+  "Risk": "Very High",
+  "Rating": "3 / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹500",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2009-12-29"
+ },
+ "objective": "The scheme seeks to provide returns that, correspond to the total returns of the securities as represented by S&P BSE Financials ex Bank 30 Index, subject to tracking error.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Dishant Mehta",
+  "bio": "Bachelors of Science (B.SC) Mr. Dishant Mehta has more than 11 years of experience and expertise in Financial markets across different segment -Equities, Derivatives, Commodities and Currencies"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Bajaj Finance Ltd.",
+   "sector": "Financial",
+   "value": "3.50",
+   "pct": "16.91"
+  },
+  {
+   "company": "Bajaj Finance Ltd.",
+   "sector": "Financial",
+   "value": "5.10",
+   "pct": "16.54"
+  },
+  {
+   "company": "Shriram Finance Ltd",
+   "sector": "Financial",
+   "value": "2.40",
+   "pct": "7.78"
+  },
+  {
+   "company": "Bajaj Finserv Ltd.",
+   "sector": "Financial",
+   "value": "1.94",
+   "pct": "6.31"
+  },
+  {
+   "company": "Shriram Finance Ltd",
+   "sector": "Financial",
+   "value": "1.10",
+   "pct": "6.30"
+  },
+  {
+   "company": "Multi Commodity Exchange Of India Ltd.",
+   "sector": "Services",
+   "value": "1.90",
+   "pct": "6.17"
+  },
+  {
+   "company": "SBI Life Insurance Company Ltd.",
+   "sector": "Insurance",
+   "value": "1.57",
+   "pct": "5.08"
+  },
+  {
+   "company": "Cholamandalam Investment and Finance Company Ltd.",
+   "sector": "Financial",
+   "value": "1.45",
+   "pct": "4.71"
+  },
+  {
+   "company": "One 97 Communications Ltd.",
+   "sector": "Services",
+   "value": "1.44",
+   "pct": "4.68"
+  },
+  {
+   "company": "JIO Financial Services Ltd.",
+   "sector": "Financial",
+   "value": "1.36",
+   "pct": "4.42"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Motilal Oswal Nasdaq 100 FOF",
+   "cat": "Equity International",
+   "r3": "28.43%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Motilal Oswal Nasdaq Q50 ETF",
+   "cat": "Equity International",
+   "r3": "23.92%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Motilal Oswal Gold and Silver Passive FoF",
+   "cat": "Commodities Gold & Silver",
+   "r3": "23.5%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Motilal Oswal BSE Financials ex Bank 30 Index Fund?",
+   "The latest Net Asset Value (NAV) of Motilal Oswal BSE Financials ex Bank 30 Index Fund is ₹16.97 as of 2026-12-16."
+  ],
+  [
+   "Which category does Motilal Oswal BSE Financials ex Bank 30 Index Fund belong to?",
+   "Motilal Oswal BSE Financials ex Bank 30 Index Fund is classified as a Sectoral-Banking & Financial Services fund."
+  ],
+  [
+   "Which fund house manages Motilal Oswal BSE Financials ex Bank 30 Index Fund?",
+   "Motilal Oswal BSE Financials ex Bank 30 Index Fund is managed by Motilal Oswal Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Motilal Oswal BSE Financials ex Bank 30 Index Fund?",
+   "The Assets Under Management (AUM) of Motilal Oswal BSE Financials ex Bank 30 Index Fund is ₹30.8 Cr."
+  ],
+  [
+   "What is the expense ratio of Motilal Oswal BSE Financials ex Bank 30 Index Fund?",
+   "The expense ratio of Motilal Oswal BSE Financials ex Bank 30 Index Fund is 1.18%."
+  ],
+  [
+   "Who is the fund manager of Motilal Oswal BSE Financials ex Bank 30 Index Fund?",
+   "Motilal Oswal BSE Financials ex Bank 30 Index Fund is managed by Dishant Mehta."
+  ],
+  [
+   "What is the minimum SIP amount for Motilal Oswal BSE Financials ex Bank 30 Index Fund?",
+   "The minimum SIP investment for Motilal Oswal BSE Financials ex Bank 30 Index Fund is ₹500."
+  ],
+  [
+   "What is the exit load for Motilal Oswal BSE Financials ex Bank 30 Index Fund?",
+   "The exit load for Motilal Oswal BSE Financials ex Bank 30 Index Fund is 1%."
+  ],
+  [
+   "What is the risk level of Motilal Oswal BSE Financials ex Bank 30 Index Fund?",
+   "As per the SEBI Riskometer, Motilal Oswal BSE Financials ex Bank 30 Index Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Motilal Oswal BSE Financials ex Bank 30 Index Fund?",
+   "Motilal Oswal BSE Financials ex Bank 30 Index Fund has delivered -2.97% (1Y), 8.35% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Motilal Oswal BSE Financials ex Bank 30 Index Fund launched?",
+   "Motilal Oswal BSE Financials ex Bank 30 Index Fund was launched on 2009-12-29."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

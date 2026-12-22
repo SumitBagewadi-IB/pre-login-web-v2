@@ -1,60 +1,202 @@
 {
  "slug": "helios-small-cap-fund",
  "name": "Helios Small Cap Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Small Cap",
+ "rank": "9",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "11.74",
+ "aum": "2,150.41 Cr",
+ "expense": "2.32",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 20.29,
+   "vs": 7.53,
+   "rank": "9"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 16.47,
+   "vs": 0.12,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Decent 1Y category rank (#9)",
+  "Overall top-10 rank in category (#9)",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Higher expense ratio (2.32%)"
+ ],
+ "details": {
+  "ISIN": "INF0R8701350",
+  "NAV": "₹11.74",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹2,150.41 Cr",
+  "Expense Ratio": "2.32%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹1000",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2021-05-21"
+ },
+ "objective": "The scheme seeks to generate long-term capital appreciation from a portfolio that is invested predominantly in equity and equity related securities of small cap companies",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Pratik Singh ",
+  "bio": "Mr. Singh has done B.E and MBA in Finance Prior to joining Helios Mutual Fund, he has worked with Motilal Oswal Institutional Equities, Haitong Securities India, Nirmal Bang Institutional Equities and Minda Valeo Security Systems Pvt Ltd."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Multi Commodity Exchange Of India Ltd.",
+   "sector": "Services",
+   "value": "50.51",
+   "pct": "2.35"
+  },
+  {
+   "company": "Ather Energy Ltd.",
+   "sector": "Automobile",
+   "value": "46.99",
+   "pct": "2.19"
+  },
+  {
+   "company": "Shadowfax Technologies Ltd.",
+   "sector": "Services",
+   "value": "46.46",
+   "pct": "2.16"
+  },
+  {
+   "company": "Multi Commodity Exchange Of India Ltd.",
+   "sector": "Services",
+   "value": "12.79",
+   "pct": "2.06"
+  },
+  {
+   "company": "PVR Inox Ltd.",
+   "sector": "Services",
+   "value": "42.84",
+   "pct": "1.99"
+  },
+  {
+   "company": "Honasa Consumer Ltd.",
+   "sector": "Consumer Staples",
+   "value": "42.83",
+   "pct": "1.99"
+  },
+  {
+   "company": "Gokaldas Exports Ltd.",
+   "sector": "Textiles",
+   "value": "41.56",
+   "pct": "1.93"
+  },
+  {
+   "company": "Delhivery Ltd.",
+   "sector": "Services",
+   "value": "40.56",
+   "pct": "1.89"
+  },
+  {
+   "company": "Alivus Life Sciences Ltd",
+   "sector": "Healthcare",
+   "value": "40.11",
+   "pct": "1.87"
+  },
+  {
+   "company": "One 97 Communications Ltd.",
+   "sector": "Services",
+   "value": "38.96",
+   "pct": "1.81"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Helios Flexi Cap Fund",
+   "cat": "Equity Flexi Cap",
+   "r3": "14.43%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "Helios Overnight Fund",
+   "cat": "Debt Overnight",
+   "r3": "5.79%",
+   "rating": "2 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Helios Small Cap Fund?",
+   "The latest Net Asset Value (NAV) of Helios Small Cap Fund is ₹11.74 as of 2026-12-16."
+  ],
+  [
+   "Which category does Helios Small Cap Fund belong to?",
+   "Helios Small Cap Fund is classified as a Small Cap fund."
+  ],
+  [
+   "Which fund house manages Helios Small Cap Fund?",
+   "Helios Small Cap Fund is managed by Helios Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Helios Small Cap Fund?",
+   "The Assets Under Management (AUM) of Helios Small Cap Fund is ₹2,150.41 Cr."
+  ],
+  [
+   "What is the expense ratio of Helios Small Cap Fund?",
+   "The expense ratio of Helios Small Cap Fund is 2.32%."
+  ],
+  [
+   "Who is the fund manager of Helios Small Cap Fund?",
+   "Helios Small Cap Fund is managed by Pratik Singh."
+  ],
+  [
+   "What is the minimum SIP amount for Helios Small Cap Fund?",
+   "The minimum SIP investment for Helios Small Cap Fund is ₹1,000."
+  ],
+  [
+   "What is the exit load for Helios Small Cap Fund?",
+   "The exit load for Helios Small Cap Fund is 1%."
+  ],
+  [
+   "What is the risk level of Helios Small Cap Fund?",
+   "As per the SEBI Riskometer, Helios Small Cap Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Helios Small Cap Fund?",
+   "Helios Small Cap Fund has delivered 20.29% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Helios Small Cap Fund launched?",
+   "Helios Small Cap Fund was launched on 2021-05-21."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

@@ -1,60 +1,214 @@
 {
  "slug": "bajaj-finserv-arbitrage-fund",
  "name": "Bajaj Finserv Arbitrage Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Arbitrage",
+ "rank": "25",
+ "rating": "2/5",
+ "nav_date": "2026-12-16",
+ "nav": "12.16",
+ "aum": "2,024 Cr",
+ "expense": "1.98",
+ "risk": "Low",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.71,
+   "vs": -0.07,
+   "rank": "25"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.22,
+   "vs": -0.22,
+   "rank": "24"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.2,
+   "vs": -0.38,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Higher expense ratio (1.98%)",
+  "1Y category rank outside top 15 (#25)",
+  "Overall rank #25 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF0QA701490",
+  "NAV": "₹12.16",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹2,024 Cr",
+  "Expense Ratio": "1.98%",
+  "Risk": "Low",
+  "Rating": "2 / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹500",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2021-10-18"
+ },
+ "objective": "The Scheme seek to generate returns by investing in arbitrage opportunities in the cash and derivatives segments of the equity markets and by investing balance in debt and money market instruments.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.25%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Ilesh Savla",
+  "bio": "Mr. Savla has done B.Com and MBA, Finance Prior to joining Bajaj Finserv Mutual Fund, he has worked with Reliance Nippon Life Insurance, Equirus Securities and Maybank KimEng Securities, SBI Capital Markets, Emkay Global Financial Services Ltd, Citi and ENAM"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Reliance Industries Ltd.",
+   "sector": "Energy",
+   "value": "84.25",
+   "pct": "5.79"
+  },
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "77.85",
+   "pct": "5.35"
+  },
+  {
+   "company": "Muthoot Finance Ltd. 355-D 10/02/2026",
+   "sector": "Financial",
+   "value": "49.62",
+   "pct": "4.12"
+  },
+  {
+   "company": "Canara Bank",
+   "sector": "Financial",
+   "value": "39.07",
+   "pct": "2.69"
+  },
+  {
+   "company": "L&T Finance Ltd. 91-D 27/05/2026",
+   "sector": "Financial",
+   "value": "24.89",
+   "pct": "2.61"
+  },
+  {
+   "company": "Steel Authority Of India Ltd.",
+   "sector": "Metals & Mining",
+   "value": "37.83",
+   "pct": "2.60"
+  },
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "35.29",
+   "pct": "2.43"
+  },
+  {
+   "company": "ICICI Securities Ltd. 94-D 24/04/2026",
+   "sector": "Financial",
+   "value": "24.56",
+   "pct": "2.06"
+  },
+  {
+   "company": "Indian Bank 31/08/2026",
+   "sector": "Financial",
+   "value": "24.74",
+   "pct": "2.05"
+  },
+  {
+   "company": "HDFC Bank Ltd. 05/03/2027",
+   "sector": "Financial",
+   "value": "23.59",
+   "pct": "2.04"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Bajaj Finserv Flexi Cap Fund",
+   "cat": "Equity Flexi Cap",
+   "r3": "14.51%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "Bajaj Finserv Liquid Fund",
+   "cat": "Debt Liquid",
+   "r3": "6.72%",
+   "rating": "2 /5"
+  },
+  {
+   "name": "Bajaj Finserv Money Market Fund",
+   "cat": "Debt Money Market",
+   "r3": "6.64%",
+   "rating": "1 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Bajaj Finserv Arbitrage Fund?",
+   "The latest Net Asset Value (NAV) of Bajaj Finserv Arbitrage Fund is ₹12.16 as of 2026-12-16."
+  ],
+  [
+   "Which category does Bajaj Finserv Arbitrage Fund belong to?",
+   "Bajaj Finserv Arbitrage Fund is classified as a Arbitrage fund."
+  ],
+  [
+   "Which fund house manages Bajaj Finserv Arbitrage Fund?",
+   "Bajaj Finserv Arbitrage Fund is managed by Bajaj Finserv Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Bajaj Finserv Arbitrage Fund?",
+   "The Assets Under Management (AUM) of Bajaj Finserv Arbitrage Fund is ₹2,024 Cr."
+  ],
+  [
+   "What is the expense ratio of Bajaj Finserv Arbitrage Fund?",
+   "The expense ratio of Bajaj Finserv Arbitrage Fund is 1.98%."
+  ],
+  [
+   "Who is the fund manager of Bajaj Finserv Arbitrage Fund?",
+   "Bajaj Finserv Arbitrage Fund is managed by Ilesh Savla."
+  ],
+  [
+   "What is the minimum SIP amount for Bajaj Finserv Arbitrage Fund?",
+   "The minimum SIP investment for Bajaj Finserv Arbitrage Fund is ₹500."
+  ],
+  [
+   "What is the exit load for Bajaj Finserv Arbitrage Fund?",
+   "The exit load for Bajaj Finserv Arbitrage Fund is 0.25%."
+  ],
+  [
+   "What is the risk level of Bajaj Finserv Arbitrage Fund?",
+   "As per the SEBI Riskometer, Bajaj Finserv Arbitrage Fund carries a Low risk level."
+  ],
+  [
+   "What are the historical returns of Bajaj Finserv Arbitrage Fund?",
+   "Bajaj Finserv Arbitrage Fund has delivered 5.71% (1Y), 6.22% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Bajaj Finserv Arbitrage Fund launched?",
+   "Bajaj Finserv Arbitrage Fund was launched on 2021-10-18."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

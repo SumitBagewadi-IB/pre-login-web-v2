@@ -1,60 +1,208 @@
 {
  "slug": "tata-housing-opportunities-fund",
  "name": "Tata Housing Opportunities Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Thematic-Other",
+ "rank": "28",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "15.22",
+ "aum": "2,023 Cr",
+ "expense": "2.57",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 1.54,
+   "vs": -6.97,
+   "rank": "32"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 3.64,
+   "vs": -8.18,
+   "rank": "15"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 10.29,
+   "vs": -4.43,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Higher expense ratio (2.57%)",
+  "1Y category rank outside top 15 (#32)",
+  "Overall rank #28 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF277KA1521",
+  "NAV": "₹15.22",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹2,023 Cr",
+  "Expense Ratio": "2.57%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1995-06-30"
+ },
+ "objective": "The scheme seeks to generate long-term capital appreciation by investing predominantly in equity and equity related instruments of entities engaged in and/or expected to benefit from the growth in housing theme.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Hasmukh Vishariya",
+  "bio": "Chartered Accountant Prior to joining Tata MF he was associated with Star Union Dai-Ichi Life Insurance Ltd,"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "52.19",
+   "pct": "10.67"
+  },
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "40.44",
+   "pct": "8.27"
+  },
+  {
+   "company": "Prestige Estates Projects Ltd.",
+   "sector": "Construction",
+   "value": "29.32",
+   "pct": "6.00"
+  },
+  {
+   "company": "Larsen & Toubro Ltd.",
+   "sector": "Construction",
+   "value": "28.07",
+   "pct": "5.74"
+  },
+  {
+   "company": "NTPC Ltd.",
+   "sector": "Energy",
+   "value": "25.50",
+   "pct": "5.21"
+  },
+  {
+   "company": "JSW Steel Ltd.",
+   "sector": "Metals & Mining",
+   "value": "23.29",
+   "pct": "4.76"
+  },
+  {
+   "company": "DLF Ltd.",
+   "sector": "Construction",
+   "value": "23.92",
+   "pct": "4.38"
+  },
+  {
+   "company": "Venus Pipes & Tubes Ltd.",
+   "sector": "Metals & Mining",
+   "value": "17.12",
+   "pct": "3.50"
+  },
+  {
+   "company": "Brigade Enterprises Ltd.",
+   "sector": "Construction",
+   "value": "18.87",
+   "pct": "3.40"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Tata India Pharma & Healthcare Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "17.4%",
+   "rating": "2 /5"
+  },
+  {
+   "name": "Tata Quant Fund",
+   "cat": "Equity Thematic-Other",
+   "r3": "12.21%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Tata India Consumer Fund",
+   "cat": "Equity Thematic-Consumption",
+   "r3": "11.22%",
+   "rating": "5 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Tata Housing Opportunities Fund?",
+   "The latest Net Asset Value (NAV) of Tata Housing Opportunities Fund is ₹15.22 as of 2026-12-16."
+  ],
+  [
+   "Which category does Tata Housing Opportunities Fund belong to?",
+   "Tata Housing Opportunities Fund is classified as a Thematic-Other fund."
+  ],
+  [
+   "Which fund house manages Tata Housing Opportunities Fund?",
+   "Tata Housing Opportunities Fund is managed by Tata Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Tata Housing Opportunities Fund?",
+   "The Assets Under Management (AUM) of Tata Housing Opportunities Fund is ₹2,023 Cr."
+  ],
+  [
+   "What is the expense ratio of Tata Housing Opportunities Fund?",
+   "The expense ratio of Tata Housing Opportunities Fund is 2.57%."
+  ],
+  [
+   "Who is the fund manager of Tata Housing Opportunities Fund?",
+   "Tata Housing Opportunities Fund is managed by Hasmukh Vishariya."
+  ],
+  [
+   "What is the minimum SIP amount for Tata Housing Opportunities Fund?",
+   "The minimum SIP investment for Tata Housing Opportunities Fund is ₹100."
+  ],
+  [
+   "What is the exit load for Tata Housing Opportunities Fund?",
+   "The exit load for Tata Housing Opportunities Fund is 1%."
+  ],
+  [
+   "What is the risk level of Tata Housing Opportunities Fund?",
+   "As per the SEBI Riskometer, Tata Housing Opportunities Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Tata Housing Opportunities Fund?",
+   "Tata Housing Opportunities Fund has delivered 1.54% (1Y), 3.64% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Tata Housing Opportunities Fund launched?",
+   "Tata Housing Opportunities Fund was launched on 1995-06-30."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

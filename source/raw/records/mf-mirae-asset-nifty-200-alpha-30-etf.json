@@ -1,60 +1,191 @@
 {
  "slug": "mirae-asset-nifty-200-alpha-30-etf",
- "name": "Mirae Asset Nifty 200 Alpha 30 Etf",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "Mirae Asset Nifty 200 Alpha 30 ETF",
+ "category": "Thematic-Factor-based",
+ "rank": "19",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-15",
+ "nav": "26.49",
+ "aum": "416.29 Cr",
+ "expense": "0.71",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 4.88,
+   "vs": 2.37,
+   "rank": "19"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 8.14,
+   "vs": 1.33,
+   "rank": "9"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 15.31,
+   "vs": 4.34,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "Strong 3Y track record vs category",
+  "No lock-in period",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "1Y category rank outside top 15 (#19)",
+  "Overall rank #19 in category"
+ ],
+ "details": {
+  "ISIN": "INF769K01KU7",
+  "NAV": "₹26.49",
+  "NAV Date": "2026-12-15",
+  "AUM": "₹416.29 Cr",
+  "Expense Ratio": "0.71%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min Additional Inv.": "₹5000",
+  "SIP Allowed": "No",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2007-11-30"
+ },
+ "objective": "The scheme seeks to generate returns, before expenses, that are commensurate with the performance of the Nifty 200 Alpha 30 Total Return Index, subject to tracking error. There is no assurance or guarantee that the investment objective of the scheme would be achieved.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Ritesh Patel",
+  "bio": "Mr. Ghosh is a Commerce Graduate and holds a Degree in CS and LLB. Prior to joining Mirae Asset MF, he was Assistant Company Secretary with JM Financial Asset Management Pvt. Ltd. He has also been associated with organizations like Hindustan Composites Ltd, Tower Capital & Securities Pvt. Ltd and Multi-Arc India Ltd."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Laurus Labs Ltd.",
+   "sector": "Healthcare",
+   "value": "25.80",
+   "pct": "6.20"
+  },
+  {
+   "company": "Multi Commodity Exchange Of India Ltd.",
+   "sector": "Services",
+   "value": "24.82",
+   "pct": "5.96"
+  },
+  {
+   "company": "Coforge Ltd.",
+   "sector": "Technology",
+   "value": "24.51",
+   "pct": "5.64"
+  },
+  {
+   "company": "Bharat Heavy Electricals Ltd.",
+   "sector": "Capital Goods",
+   "value": "20.87",
+   "pct": "5.01"
+  },
+  {
+   "company": "Oil India Ltd.",
+   "sector": "Energy",
+   "value": "16.44",
+   "pct": "4.84"
+  },
+  {
+   "company": "The Federal Bank Ltd.",
+   "sector": "Financial",
+   "value": "19.32",
+   "pct": "4.64"
+  },
+  {
+   "company": "Bajaj Finance Ltd.",
+   "sector": "Financial",
+   "value": "18.73",
+   "pct": "4.64"
+  },
+  {
+   "company": "Persistent Systems Ltd.",
+   "sector": "Technology",
+   "value": "19.28",
+   "pct": "4.54"
+  },
+  {
+   "company": "Max Healthcare Institute Ltd.",
+   "sector": "Healthcare",
+   "value": "19.44",
+   "pct": "4.48"
+  },
+  {
+   "company": "Samvardhana Motherson International Ltd.",
+   "sector": "Automobile",
+   "value": "18.05",
+   "pct": "4.34"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Mirae Asset NYSE FANG+ ETF FoF",
+   "cat": "Equity International",
+   "r3": "49.7%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Mirae Asset S&P 500 Top 50 ETF FoF",
+   "cat": "Equity International",
+   "r3": "36.46%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Mirae Asset Global X Artificial Intelligence & Technology ETF FoF",
+   "cat": "Equity International",
+   "r3": "25.21%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Mirae Asset Nifty 200 Alpha 30 ETF?",
+   "The latest Net Asset Value (NAV) of Mirae Asset Nifty 200 Alpha 30 ETF is ₹26.49 as of 2026-12-15."
+  ],
+  [
+   "What is the expense ratio of Mirae Asset Nifty 200 Alpha 30 ETF?",
+   "The expense ratio of Mirae Asset Nifty 200 Alpha 30 ETF is 0.71%."
+  ],
+  [
+   "What is the AUM of Mirae Asset Nifty 200 Alpha 30 ETF?",
+   "The Assets Under Management (AUM) of Mirae Asset Nifty 200 Alpha 30 ETF is ₹416.29 Cr."
+  ],
+  [
+   "Which fund house manages Mirae Asset Nifty 200 Alpha 30 ETF?",
+   "Mirae Asset Nifty 200 Alpha 30 ETF is managed by Mirae Asset Mutual Fund."
+  ],
+  [
+   "What type of ETF is Mirae Asset Nifty 200 Alpha 30 ETF?",
+   "Mirae Asset Nifty 200 Alpha 30 ETF is a Thematic-Factor-based ETF."
+  ],
+  [
+   "What is the ISIN for Mirae Asset Nifty 200 Alpha 30 ETF?",
+   "The ISIN for Mirae Asset Nifty 200 Alpha 30 ETF is INF769K01KU7."
+  ],
+  [
+   "How can I buy units of this ETF?",
+   "Open a Demat & Trading account with Indiabulls Securities, complete your KYC, and place a buy order on the exchange during market hours."
+  ],
+  [
+   "What charges apply when trading ETFs?",
+   "A flat brokerage of ₹11 per executed order applies (ETFs are exchange-traded), along with statutory charges (STT, Exchange Transaction Charges, GST) as per SEBI guidelines. The fund's expense ratio is charged by the AMC and is already reflected in the NAV."
+  ],
+  [
+   "Why can an ETF's market price differ from its NAV?",
+   "An ETF's market price is set by demand and supply on the exchange, so it may trade at a small premium or discount to its NAV."
+  ],
+  [
+   "When can I trade this ETF?",
+   "ETFs trade on NSE/BSE from 9:15 AM to 3:30 PM, Monday to Friday, excluding exchange-declared holidays."
+  ]
+ ]
 }

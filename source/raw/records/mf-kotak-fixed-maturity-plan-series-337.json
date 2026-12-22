@@ -1,60 +1,113 @@
 {
  "slug": "kotak-fixed-maturity-plan-series-337",
  "name": "Kotak Fixed Maturity Plan Series 337",
- "category": "Mutual fund",
+ "category": "Fixed Maturity",
  "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-15",
+ "nav": "10",
  "aum": "",
  "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "risk": "Moderate",
  "returns": [
   {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 0.16,
+   "vs": -6.62,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF174KA1J04",
+  "NAV": "₹10",
+  "NAV Date": "2026-12-15",
+  "Risk": "Moderate",
+  "Rating": "Not Rated / 5",
+  "Min Additional Inv.": "₹5000",
+  "SIP Allowed": "No",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "Yes"
+ },
+ "objective": "",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Deepak Agrawal",
+  "bio": "Mr. Agrawal is Post Graduate in Commerce from Mumbai University, Chartered Accountant, Company Secretary and CFA. He has been associated with Kotak AMC since 2002."
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "Kotak Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.17%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Kotak Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.1%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Kotak Silver ETF FoF",
+   "cat": "Commodities Silver",
+   "r3": "23.15%",
+   "rating": "3 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Kotak Fixed Maturity Plan Series 337?",
+   "The latest Net Asset Value (NAV) of Kotak Fixed Maturity Plan Series 337 is ₹10 as of 2026-12-15."
+  ],
+  [
+   "Which category does Kotak Fixed Maturity Plan Series 337 belong to?",
+   "Kotak Fixed Maturity Plan Series 337 is classified as a Fixed Maturity fund."
+  ],
+  [
+   "Which fund house manages Kotak Fixed Maturity Plan Series 337?",
+   "Kotak Fixed Maturity Plan Series 337 is managed by Kotak Mahindra Mutual Fund."
+  ],
+  [
+   "Who is the fund manager of Kotak Fixed Maturity Plan Series 337?",
+   "Kotak Fixed Maturity Plan Series 337 is managed by Deepak Agrawal."
+  ],
+  [
+   "What is the risk level of Kotak Fixed Maturity Plan Series 337?",
+   "As per the SEBI Riskometer, Kotak Fixed Maturity Plan Series 337 carries a Moderate risk level."
+  ],
+  [
+   "What are the historical returns of Kotak Fixed Maturity Plan Series 337?",
+   "Kotak Fixed Maturity Plan Series 337 has delivered 0% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-15."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

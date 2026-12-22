@@ -1,6 +1,6 @@
 """Shared page shell and section builders for the v8 marketing pages.
 Everything here emits markup that uses design-system.css (ds- classes) only."""
-import html, json
+import html, json, re
 E = html.escape
 
 SITE = 'https://www.indiabullssecurities.com'
@@ -28,11 +28,22 @@ def reg(path, file, fn, label=None, desc='', group='Pages', k=''):
     assert file not in LOCAL.values(), 'file registered twice: ' + file
     LOCAL[path] = file; REG[path] = dict(file=file, fn=fn, label=label, desc=desc, group=group, k=k)
 
+_ABS = re.compile(r'(<a\b[^>]*?\bhref=")https://(?:www\.)?indiabullssecurities\.com(/[^"#?]*)?(?:\?[^"#]*)?(#[^"]*)?(")')
+def relink(h):
+    """Every <a> that points at a live-site path we have a local page for goes to the local file instead (canonical, og:url and JSON-LD are not <a> tags and stay absolute)."""
+    def f(m):
+        p = html.unescape(m.group(2) or '/').rstrip('/') or '/'
+        fn = LOCAL.get(p) or (LOCAL.get('/blog/' + p[7:]) if p.startswith('/blogs/') else None)   # /blogs/<slug> is the old path of /blog/<slug>
+        return m.group(0) if not fn else m.group(1) + fn + (m.group(3) or '') + m.group(4)
+    h = re.sub(r'<a\b[^>]*href="https://[^"]*smartbasket[^"]*"[^>]*>(.*?)</a>', r'\1', h, flags=re.S)   # Smart Basket is not offered: keep the words, drop the link
+    return _ABS.sub(f, h)
+
 def L(p):
-    if p.startswith('http'): return p
+    if p.startswith('http') or (p.endswith('.html') and not p.startswith('/')): return p   # full URL or an already-local file
     base, sep, rest = p.partition('#')
-    f = LOCAL.get(base)
-    return (f + sep + rest) if f else SITE + p
+    path, qs, query = base.partition('?')
+    f = LOCAL.get(path)
+    return (f + qs + query + sep + rest) if f else SITE + p
 
 NAV = [('Stocks', '/stock'), ('Mutual funds', '/mutual-fund'), ('IPO', '/ipo'), ('F&O', '/derivative-trading'),
        ('Markets', '/stock/market-movers'), ('Calculators', '/calculators'), ('Pricing', '/pricing')]
@@ -234,7 +245,9 @@ SOC = [('yt', 'YouTube', 'https://www.youtube.com/@Indiabullssec'), ('ig', 'Inst
        ('x', 'X', 'https://x.com/Indiabullssec'), ('in', 'LinkedIn', 'https://www.linkedin.com/company/indiabullssec'),
        ('fb', 'Facebook', 'https://www.facebook.com/indiabullssec'), ('wa', 'WhatsApp channel', 'https://www.whatsapp.com/channel/0029Vao60mKK5cDGCf3zJz0m')]
 
-def footer():
+def footer(): return relink(_footer())
+
+def _footer():
     cols = ''.join(f'<div><h3>{h}</h3><ul>' + ''.join(f'<li><a href="{E(L(p))}">{t}</a></li>' for t, p in ls) + '</ul></div>' for h, ls in FOOT_COLS)
     soc = ''.join(f'<a class="ds-icon-btn" href="{u}" rel="noopener" aria-label="{n}">{ico(i)}</a>' for i, n, u in SOC)
     az = ''.join(f'<a href="{SITE}/stock/stocks-list/{c}">{c.upper()}</a>' for c in 'abcdefghijklmnopqrstuvwxyz')
@@ -264,8 +277,8 @@ def header(active):
 <a class="ds-logo" href="index.html" aria-label="Indiabulls Securities home"><img class="l" src="{LOGO % 'light'}" alt="Indiabulls Securities" width="150" height="26"><img class="d" src="{LOGO % 'dark'}" alt="" width="150" height="26"></a>
 <nav class="ds-nav" aria-label="Main">{nav}</nav><span class="ds-sp"></span>
 <div class="ds-sh" id="sh"><button type="button" class="ds-icon-btn ds-sbtn" id="sbtn" aria-label="Search" aria-expanded="false" aria-controls="sp">{ico('search')}</button>
-<div class="ds-spanel" id="sp"><div class="ds-search ds-sbox">{ico('search')}<input id="q" type="search" placeholder="Search stocks" aria-label="Search stocks, IPOs, calculators and pages" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sm" aria-autocomplete="list"><kbd id="kbd">⌘K</kbd></div>
-<div class="ds-smenu" id="sm" role="listbox" aria-label="Search results" hidden></div></div></div>
+<div class="ds-spanel" id="sp"><div class="ds-search ds-sbox">{ico('search')}<input id="q" type="search" placeholder="Search all" aria-label="Search stocks, funds, IPOs, calculators and pages" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sl" aria-autocomplete="list"><kbd id="kbd">⌘K</kbd></div>
+<div class="ds-smenu" id="sm" hidden><div class="ds-sf"><div class="ds-chips ds-filter" role="group" aria-label="Search in" data-chips="search-cat"><button type="button" data-v="all" aria-pressed="true" class=on>All</button><button type="button" data-v="stocks" aria-pressed="false">Stocks</button><button type="button" data-v="fno" aria-pressed="false">F&amp;O</button><button type="button" data-v="mf" aria-pressed="false">Mutual funds</button><button type="button" data-v="commodity" aria-pressed="false">Commodity</button><button type="button" data-v="currency" aria-pressed="false">Currency</button></div></div><div id="sl" role="listbox" aria-label="Search results"></div></div></div></div>
 <button type="button" class="ds-icon-btn ds-themebtn" data-theme-toggle aria-label="Switch theme">{ico('moon')}</button>
 <a class="ds-btn ds-btn-s ds-btn-sm ds-login" href="{LOGIN}" rel="noopener">Login</a>
 <a class="ds-btn ds-btn-p ds-btn-sm" href="{ONBOARD}" data-cta="header">Open account</a>
@@ -278,7 +291,7 @@ def page(slug, title, desc, body, active, jsonld=None, og_title=None, mob=('Free
         ld += f'<script type="application/ld+json">{json.dumps(j, ensure_ascii=False)}</script>\n'
     canon = SITE + ('/' if slug == 'index' else '/' + (path or {v: k for k, v in LOCAL.items()}[slug + '.html']).lstrip('/'))
     extra = ''.join(f'<script src="{E(x)}" defer></script>\n' for x in scripts)
-    return f'''<!DOCTYPE html>
+    return relink(f'''<!DOCTYPE html>
 <html lang="en-IN" data-theme="light">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -303,4 +316,4 @@ def page(slug, title, desc, body, active, jsonld=None, og_title=None, mob=('Free
 <div class="ds-mob" id="mob" aria-hidden="true"><p><b>{mob[0]}</b>₹11 flat per executed order*</p><a class="ds-btn ds-btn-p" href="{ONBOARD}" data-cta="sticky" tabindex="-1">{mob[1]}</a></div>
 <script src="assets/search-index.js" defer></script>
 <script src="assets/site.js" defer></script>
-{extra}</body></html>'''
+{extra}</body></html>''')

@@ -1,60 +1,102 @@
 {
  "slug": "axis-nifty-largemidcap-250-index-fund",
- "name": "Axis Nifty Largemidcap 250 Index Fund",
- "category": "Mutual fund",
+ "name": "Axis Nifty LargeMidcap 250 Index Fund",
+ "category": "Large & MidCap",
  "rank": "",
- "rating": "",
+ "rating": "Not Rated",
  "nav_date": "",
- "nav": "",
+ "nav": "10",
  "aum": "",
  "expense": "",
- "risk": "",
+ "risk": "Very High",
+ "returns": [],
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [],
  "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
+  "ISIN": "INF846KA1648",
+  "NAV": "₹10",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
   "Min Additional Inv.": "₹100",
   "SIP Allowed": "Yes",
-  "ISIN": ""
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "Yes",
+  "Fund House Incorp.": "2009-09-04"
  },
- "returns": [
-  {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  }
- ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "objective": "The scheme seeks to provide returns before expenses that correspond to the performance of Nifty LargeMidcap 250 TRI subject to tracking error.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.25%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Nandik Mallik",
+  "bio": "Mr. Mallik holds B.Tech degree and has also done PGDM (IIM Calcutta) and MS- Finance (London Business School). Prior to joining the Axis MF, he was working with Avendus Capital Public Markets Alternate Strategies LLP, ICICI Prudential Asset Management Company Ltd, Edelweiss AMC, DC India Capital, Credit-Suisse (London), BNP Paribas (London), NM Rothschild (Mumbai) and Fair Isaac (Bangalore)."
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "Axis Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.03%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "Axis Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "23.87%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Axis Silver FoF",
+   "cat": "Commodities Silver",
+   "r3": "23.19%",
+   "rating": "4 /5"
+  }
+ ],
+ "faq": [
+  [
+   "Which category does Axis Nifty LargeMidcap 250 Index Fund belong to?",
+   "Axis Nifty LargeMidcap 250 Index Fund is classified as a Large & MidCap fund."
+  ],
+  [
+   "Which fund house manages Axis Nifty LargeMidcap 250 Index Fund?",
+   "Axis Nifty LargeMidcap 250 Index Fund is managed by Axis Mutual Fund."
+  ],
+  [
+   "Who is the fund manager of Axis Nifty LargeMidcap 250 Index Fund?",
+   "Axis Nifty LargeMidcap 250 Index Fund is managed by Nandik Mallik."
+  ],
+  [
+   "What is the exit load for Axis Nifty LargeMidcap 250 Index Fund?",
+   "The exit load for Axis Nifty LargeMidcap 250 Index Fund is 0.25%."
+  ],
+  [
+   "What is the risk level of Axis Nifty LargeMidcap 250 Index Fund?",
+   "As per the SEBI Riskometer, Axis Nifty LargeMidcap 250 Index Fund carries a Very High risk level."
+  ],
+  [
+   "When was Axis Nifty LargeMidcap 250 Index Fund launched?",
+   "Axis Nifty LargeMidcap 250 Index Fund was launched on 2009-09-04."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

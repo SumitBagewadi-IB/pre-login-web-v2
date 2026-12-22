@@ -1,60 +1,208 @@
 {
  "slug": "mahindra-manulife-multi-asset-allocation-fund",
  "name": "Mahindra Manulife Multi Asset Allocation Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Multi Asset Allocation",
+ "rank": "5",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "13.92",
+ "aum": "1,272.4 Cr",
+ "expense": "1.91",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.5,
+   "vs": 3.32,
+   "rank": "5"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 12.73,
+   "vs": -0.36,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Top-5 ranked in category for 1Y (#5)",
+  "Overall top-10 rank in category (#5)"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Higher expense ratio (1.91%)",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF174V01BT8",
+  "NAV": "₹13.92",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹1,272.4 Cr",
+  "Expense Ratio": "1.91%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2016-02-04"
+ },
+ "objective": "The Scheme seek to generate long-term capital appreciation and income by investing in equity and equity related securities, debt & money market instruments, Gold/Silver ETFs and Exchange Traded Commodity Derivatives (ETCDs) as permitted by SEBI from time to time.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.50%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "NA"
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Kush Sonigara",
+  "bio": "Mr. Sonigara is a B.Com (FM), FRM Prior to joining Mahindra Manulife Mutual Fund, he has worked with Taurus Asset Management Co. Ltd., My Capital Solutions Pvt. Ltd. and TBNG Financial Consultants."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "ICICI Securities Ltd. 180-D 23/12/2025",
+   "sector": "Financial",
+   "value": "54.78",
+   "pct": "6.57"
+  },
+  {
+   "company": "ICICI Securities Ltd. 337-D 23/06/2026",
+   "sector": "Financial",
+   "value": "49.78",
+   "pct": "4.45"
+  },
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "54.80",
+   "pct": "4.31"
+  },
+  {
+   "company": "Brookfield India Real Estate Trust REIT",
+   "sector": "Construction",
+   "value": "53.19",
+   "pct": "4.18"
+  },
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "52.38",
+   "pct": "4.12"
+  },
+  {
+   "company": "Bank Of Baroda 21/12/2026",
+   "sector": "Financial",
+   "value": "49.81",
+   "pct": "3.91"
+  },
+  {
+   "company": "Muthoot Finance Ltd. 26/07/2029",
+   "sector": "Financial",
+   "value": "37.44",
+   "pct": "2.94"
+  },
+  {
+   "company": "Divi's Laboratories Ltd.",
+   "sector": "Healthcare",
+   "value": "33.34",
+   "pct": "2.62"
+  },
+  {
+   "company": "HDFC Bank Ltd. 05/08/2026",
+   "sector": "Financial",
+   "value": "24.38",
+   "pct": "2.39"
+  },
+  {
+   "company": "Reliance Industries Ltd.",
+   "sector": "Energy",
+   "value": "29.72",
+   "pct": "2.34"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Mahindra Manulife Small Cap Fund",
+   "cat": "Equity Small Cap",
+   "r3": "13.63%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "Mahindra Manulife Multi Cap Fund",
+   "cat": "Equity Multi Cap",
+   "r3": "12.26%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "Mahindra Manulife Mid Cap Fund",
+   "cat": "Equity Mid Cap",
+   "r3": "11.52%",
+   "rating": "4 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Mahindra Manulife Multi Asset Allocation Fund?",
+   "The latest Net Asset Value (NAV) of Mahindra Manulife Multi Asset Allocation Fund is ₹13.92 as of 2026-12-16."
+  ],
+  [
+   "Which category does Mahindra Manulife Multi Asset Allocation Fund belong to?",
+   "Mahindra Manulife Multi Asset Allocation Fund is classified as a Multi Asset Allocation fund."
+  ],
+  [
+   "Which fund house manages Mahindra Manulife Multi Asset Allocation Fund?",
+   "Mahindra Manulife Multi Asset Allocation Fund is managed by Mahindra Manulife Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Mahindra Manulife Multi Asset Allocation Fund?",
+   "The Assets Under Management (AUM) of Mahindra Manulife Multi Asset Allocation Fund is ₹1,272.4 Cr."
+  ],
+  [
+   "What is the expense ratio of Mahindra Manulife Multi Asset Allocation Fund?",
+   "The expense ratio of Mahindra Manulife Multi Asset Allocation Fund is 1.91%."
+  ],
+  [
+   "Who is the fund manager of Mahindra Manulife Multi Asset Allocation Fund?",
+   "Mahindra Manulife Multi Asset Allocation Fund is managed by Kush Sonigara."
+  ],
+  [
+   "What is the minimum SIP amount for Mahindra Manulife Multi Asset Allocation Fund?",
+   "The minimum SIP investment for Mahindra Manulife Multi Asset Allocation Fund is ₹500."
+  ],
+  [
+   "What is the exit load for Mahindra Manulife Multi Asset Allocation Fund?",
+   "The exit load for Mahindra Manulife Multi Asset Allocation Fund is 0.5%."
+  ],
+  [
+   "What is the risk level of Mahindra Manulife Multi Asset Allocation Fund?",
+   "As per the SEBI Riskometer, Mahindra Manulife Multi Asset Allocation Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Mahindra Manulife Multi Asset Allocation Fund?",
+   "Mahindra Manulife Multi Asset Allocation Fund has delivered 5.5% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Mahindra Manulife Multi Asset Allocation Fund launched?",
+   "Mahindra Manulife Multi Asset Allocation Fund was launched on 2016-02-04."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

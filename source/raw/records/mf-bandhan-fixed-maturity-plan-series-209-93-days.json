@@ -1,60 +1,161 @@
 {
  "slug": "bandhan-fixed-maturity-plan-series-209-93-days",
- "name": "Bandhan Fixed Maturity Plan Series 209 93 Days",
- "category": "Mutual fund",
+ "name": "Bandhan Fixed Maturity Plan - Series 209 (93 Days)",
+ "category": "Fixed Maturity",
  "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
+ "rating": "Not Rated",
+ "nav_date": "2025-05-15",
+ "nav": "10.19",
+ "aum": "72.95 Cr",
  "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "risk": "Low To Moderate",
  "returns": [
   {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 1.88,
+   "vs": -4.9,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF194KB1JG5",
+  "NAV": "₹10.19",
+  "NAV Date": "2025-05-15",
+  "AUM": "₹72.95 Cr",
+  "Risk": "Low To Moderate",
+  "Rating": "Not Rated / 5",
+  "Min Additional Inv.": "₹5000",
+  "SIP Allowed": "No",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No"
+ },
+ "objective": "",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Harshal Joshi",
+  "bio": "Mr. Joshi is PGDBM from N.L. Dalmia Institute of Management Studies and Research, Mumbai Prior to joining Bandhan Mutual Fund (formerly IDFC Mutual Fund) in 2008 he has worked with ICAP India Pvt. Ltd."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Kotak Mahindra Bank Ltd. 09/05/2025",
+   "sector": "Financial",
+   "value": "8.49",
+   "pct": "11.64"
+  },
+  {
+   "company": "Canara Bank 15/05/2025",
+   "sector": "Financial",
+   "value": "8.48",
+   "pct": "11.62"
+  },
+  {
+   "company": "Bank Of Baroda 15/05/2025",
+   "sector": "Financial",
+   "value": "8.48",
+   "pct": "11.62"
+  },
+  {
+   "company": "Punjab National Bank 15/05/2025",
+   "sector": "Financial",
+   "value": "7.08",
+   "pct": "9.71"
+  },
+  {
+   "company": "LIC Housing Finance Ltd. 327-D 14/05/2025",
+   "sector": "Financial",
+   "value": "7.08",
+   "pct": "9.71"
+  },
+  {
+   "company": "The Federal Bank Ltd. 15/05/2025",
+   "sector": "Financial",
+   "value": "5.79",
+   "pct": "7.93"
+  },
+  {
+   "company": "Power Finance Corporation Ltd. 8.7 14/05/2025",
+   "sector": "Financial",
+   "value": "5.60",
+   "pct": "7.68"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Bandhan Small Cap Fund",
+   "cat": "Equity Small Cap",
+   "r3": "16.48%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "Bandhan Transportation and Logistics Fund",
+   "cat": "Equity Sectoral-Auto & Transportation",
+   "r3": "15.28%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Bandhan US specific Equity Active FoF",
+   "cat": "Equity International",
+   "r3": "13.41%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Bandhan Fixed Maturity Plan - Series 209 (93 Days)?",
+   "The latest Net Asset Value (NAV) of Bandhan Fixed Maturity Plan - Series 209 (93 Days) is ₹10.19 as of 2025-05-15."
+  ],
+  [
+   "Which category does Bandhan Fixed Maturity Plan - Series 209 (93 Days) belong to?",
+   "Bandhan Fixed Maturity Plan - Series 209 (93 Days) is classified as a Fixed Maturity fund."
+  ],
+  [
+   "Which fund house manages Bandhan Fixed Maturity Plan - Series 209 (93 Days)?",
+   "Bandhan Fixed Maturity Plan - Series 209 (93 Days) is managed by Bandhan Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Bandhan Fixed Maturity Plan - Series 209 (93 Days)?",
+   "The Assets Under Management (AUM) of Bandhan Fixed Maturity Plan - Series 209 (93 Days) is ₹72.95 Cr."
+  ],
+  [
+   "Who is the fund manager of Bandhan Fixed Maturity Plan - Series 209 (93 Days)?",
+   "Bandhan Fixed Maturity Plan - Series 209 (93 Days) is managed by Harshal Joshi."
+  ],
+  [
+   "What is the risk level of Bandhan Fixed Maturity Plan - Series 209 (93 Days)?",
+   "As per the SEBI Riskometer, Bandhan Fixed Maturity Plan - Series 209 (93 Days) carries a Low To Moderate risk level."
+  ],
+  [
+   "What are the historical returns of Bandhan Fixed Maturity Plan - Series 209 (93 Days)?",
+   "Bandhan Fixed Maturity Plan - Series 209 (93 Days) has delivered 0% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2025-05-15."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

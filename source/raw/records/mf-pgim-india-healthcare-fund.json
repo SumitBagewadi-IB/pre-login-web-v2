@@ -1,60 +1,208 @@
 {
  "slug": "pgim-india-healthcare-fund",
- "name": "Pgim India Healthcare Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "PGIM India Healthcare Fund",
+ "category": "Sectoral-Pharma",
+ "rank": "4",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "13.54",
+ "aum": "163.11 Cr",
+ "expense": "2.63",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 38.16,
+   "vs": 8.38,
+   "rank": "4"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 16.12,
+   "vs": -1.26,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Top-5 ranked in category for 1Y (#4)",
+  "Overall top-10 rank in category (#4)"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Higher expense ratio (2.63%)",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF663L01Z52",
+  "NAV": "₹13.54",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹163.11 Cr",
+  "Expense Ratio": "2.63%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹1000",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2010-05-13"
+ },
+ "objective": "The scheme seek to generate consistent returns by predominantly investing in equity and equity related securities of pharmaceutical and healthcare companies.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.50%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Utsav Mehta",
+  "bio": "Mr. Mehta has done B.Com and CFA Prior to joining PGIM Mutual Fund, he has worked with Edelweiss Asset Management Ltd and Ambit Capital"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Divi's Laboratories Ltd.",
+   "sector": "Healthcare",
+   "value": "19.57",
+   "pct": "12.00"
+  },
+  {
+   "company": "Sun Pharmaceutical Industries Ltd.",
+   "sector": "Healthcare",
+   "value": "16.73",
+   "pct": "10.26"
+  },
+  {
+   "company": "Torrent Pharmaceuticals Ltd.",
+   "sector": "Healthcare",
+   "value": "13.55",
+   "pct": "8.30"
+  },
+  {
+   "company": "JB Chemicals & Pharmaceuticals Ltd.",
+   "sector": "Healthcare",
+   "value": "6.61",
+   "pct": "6.40"
+  },
+  {
+   "company": "Ajanta Pharma Ltd.",
+   "sector": "Healthcare",
+   "value": "7.22",
+   "pct": "4.43"
+  },
+  {
+   "company": "Max Healthcare Institute Ltd.",
+   "sector": "Healthcare",
+   "value": "7.20",
+   "pct": "4.42"
+  },
+  {
+   "company": "Dr. Lal Pathlabs Ltd.",
+   "sector": "Healthcare",
+   "value": "6.71",
+   "pct": "4.11"
+  },
+  {
+   "company": "Mankind Pharma Ltd.",
+   "sector": "Healthcare",
+   "value": "6.15",
+   "pct": "3.77"
+  },
+  {
+   "company": "Navin Fluorine International Ltd.",
+   "sector": "Chemicals",
+   "value": "5.55",
+   "pct": "3.40"
+  },
+  {
+   "company": "Abbott India Ltd.",
+   "sector": "Healthcare",
+   "value": "4.96",
+   "pct": "3.04"
+  }
+ ],
+ "similar": [
+  {
+   "name": "PGIM India Small Cap Fund",
+   "cat": "Equity Small Cap",
+   "r3": "11.92%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "PGIM India Emerging Markets Equity FoF",
+   "cat": "Equity International",
+   "r3": "11.48%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "PGIM India Flexi Cap Fund",
+   "cat": "Equity Flexi Cap",
+   "r3": "9.44%",
+   "rating": "2 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of PGIM India Healthcare Fund?",
+   "The latest Net Asset Value (NAV) of PGIM India Healthcare Fund is ₹13.54 as of 2026-12-16."
+  ],
+  [
+   "Which category does PGIM India Healthcare Fund belong to?",
+   "PGIM India Healthcare Fund is classified as a Sectoral-Pharma fund."
+  ],
+  [
+   "Which fund house manages PGIM India Healthcare Fund?",
+   "PGIM India Healthcare Fund is managed by PGIM India Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of PGIM India Healthcare Fund?",
+   "The Assets Under Management (AUM) of PGIM India Healthcare Fund is ₹163.11 Cr."
+  ],
+  [
+   "What is the expense ratio of PGIM India Healthcare Fund?",
+   "The expense ratio of PGIM India Healthcare Fund is 2.63%."
+  ],
+  [
+   "Who is the fund manager of PGIM India Healthcare Fund?",
+   "PGIM India Healthcare Fund is managed by Utsav Mehta."
+  ],
+  [
+   "What is the minimum SIP amount for PGIM India Healthcare Fund?",
+   "The minimum SIP investment for PGIM India Healthcare Fund is ₹1,000."
+  ],
+  [
+   "What is the exit load for PGIM India Healthcare Fund?",
+   "The exit load for PGIM India Healthcare Fund is 0.5%."
+  ],
+  [
+   "What is the risk level of PGIM India Healthcare Fund?",
+   "As per the SEBI Riskometer, PGIM India Healthcare Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of PGIM India Healthcare Fund?",
+   "PGIM India Healthcare Fund has delivered 38.16% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was PGIM India Healthcare Fund launched?",
+   "PGIM India Healthcare Fund was launched on 2010-05-13."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

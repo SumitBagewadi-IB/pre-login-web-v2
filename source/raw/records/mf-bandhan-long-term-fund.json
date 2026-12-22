@@ -1,60 +1,142 @@
 {
  "slug": "bandhan-long-term-fund",
  "name": "Bandhan Long Term Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Long Term",
+ "rank": "1",
+ "rating": "4/5",
+ "nav_date": "2026-12-16",
+ "nav": "11.43",
+ "aum": "34.93 Cr",
+ "expense": "0.7",
+ "risk": "Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 4.02,
+   "vs": 1.16,
+   "rank": "1"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 4.99,
+   "vs": -3.18,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Top-5 ranked in category for 1Y (#1)",
+  "Overall top-10 rank in category (#1)"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF194KB1HV8",
+  "NAV": "₹11.43",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹34.93 Cr",
+  "Expense Ratio": "0.7%",
+  "Risk": "Moderate",
+  "Rating": "4 / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1999-12-20"
+ },
+ "objective": "The scheme seeks to invest in a diversified set of debt and money market securities, such that the Macaulay duration of the Portfolio is greater than 7 years, with the aim of generating optimal returns over long term.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Brijesh Shah",
+  "bio": "Mr. Shah is a Post Graduate Diploma in Finance. Prior to joining Bandhan Mutual Fund (formerly IDFC Mutual Fund) he has worked with IDBI Mutual Fund, IndiaBulls Mutual Fund, Mata Securities & Twenty First Century."
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "Bandhan Small Cap Fund",
+   "cat": "Equity Small Cap",
+   "r3": "16.48%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "Bandhan Transportation and Logistics Fund",
+   "cat": "Equity Sectoral-Auto & Transportation",
+   "r3": "15.28%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Bandhan US specific Equity Active FoF",
+   "cat": "Equity International",
+   "r3": "13.41%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Bandhan Long Term Fund?",
+   "The latest Net Asset Value (NAV) of Bandhan Long Term Fund is ₹11.43 as of 2026-12-16."
+  ],
+  [
+   "Which category does Bandhan Long Term Fund belong to?",
+   "Bandhan Long Term Fund is classified as a Long Term fund."
+  ],
+  [
+   "Which fund house manages Bandhan Long Term Fund?",
+   "Bandhan Long Term Fund is managed by Bandhan Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Bandhan Long Term Fund?",
+   "The Assets Under Management (AUM) of Bandhan Long Term Fund is ₹34.93 Cr."
+  ],
+  [
+   "What is the expense ratio of Bandhan Long Term Fund?",
+   "The expense ratio of Bandhan Long Term Fund is 0.7%."
+  ],
+  [
+   "Who is the fund manager of Bandhan Long Term Fund?",
+   "Bandhan Long Term Fund is managed by Brijesh Shah."
+  ],
+  [
+   "What is the minimum SIP amount for Bandhan Long Term Fund?",
+   "The minimum SIP investment for Bandhan Long Term Fund is ₹100."
+  ],
+  [
+   "What is the risk level of Bandhan Long Term Fund?",
+   "As per the SEBI Riskometer, Bandhan Long Term Fund carries a Moderate risk level."
+  ],
+  [
+   "What are the historical returns of Bandhan Long Term Fund?",
+   "Bandhan Long Term Fund has delivered 4.02% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Bandhan Long Term Fund launched?",
+   "Bandhan Long Term Fund was launched on 1999-12-20."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

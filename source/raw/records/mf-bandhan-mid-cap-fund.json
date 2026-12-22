@@ -1,60 +1,214 @@
 {
  "slug": "bandhan-mid-cap-fund",
  "name": "Bandhan Mid Cap Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Mid Cap",
+ "rank": "3",
+ "rating": "3/5",
+ "nav_date": "2026-12-16",
+ "nav": "19.51",
+ "aum": "2,805.56 Cr",
+ "expense": "2.09",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 12.93,
+   "vs": 7.08,
+   "rank": "4"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 13.27,
+   "vs": 2.05,
+   "rank": "9"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 16.68,
+   "vs": -0.56,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "Strong 3Y track record vs category",
+  "No lock-in period",
+  "Top-5 ranked in category for 1Y (#4)",
+  "Overall top-10 rank in category (#3)"
+ ],
+ "cons": [
+  "Higher expense ratio (2.09%)",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF194KB1DM6",
+  "NAV": "₹19.51",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹2,805.56 Cr",
+  "Expense Ratio": "2.09%",
+  "Risk": "Very High",
+  "Rating": "3 / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1999-12-20"
+ },
+ "objective": "The scheme seeks to generate long term capital appreciation by investing predominantly in equities and equity linked securities of mid cap segment.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Harsh Bhatia",
+  "bio": "Mr. Bhatia has done CFA and Bachelors in Accounting and Finance (B.A.F) Prior to joining Bandhan Mutual Fund, he has worked with Emkay Global and Takaful Emarat."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "The Federal Bank Ltd.",
+   "sector": "Financial",
+   "value": "92.56",
+   "pct": "3.30"
+  },
+  {
+   "company": "Apar Industries Ltd.",
+   "sector": "Consumer Staples",
+   "value": "80.97",
+   "pct": "2.89"
+  },
+  {
+   "company": "GE Vernova T&D India Ltd",
+   "sector": "Capital Goods",
+   "value": "75.73",
+   "pct": "2.70"
+  },
+  {
+   "company": "Persistent Systems Ltd.",
+   "sector": "Technology",
+   "value": "67.20",
+   "pct": "2.40"
+  },
+  {
+   "company": "Multi Commodity Exchange Of India Ltd.",
+   "sector": "Services",
+   "value": "66.66",
+   "pct": "2.38"
+  },
+  {
+   "company": "Fortis Healthcare Ltd.",
+   "sector": "Healthcare",
+   "value": "66.08",
+   "pct": "2.36"
+  },
+  {
+   "company": "Aditya Infotech Ltd.",
+   "sector": "Communication",
+   "value": "65.36",
+   "pct": "2.33"
+  },
+  {
+   "company": "Sai Life Sciences Ltd.",
+   "sector": "Healthcare",
+   "value": "63.37",
+   "pct": "2.26"
+  },
+  {
+   "company": "Ipca Laboratories Ltd.",
+   "sector": "Healthcare",
+   "value": "62.19",
+   "pct": "2.22"
+  },
+  {
+   "company": "The Indian Hotels Company Ltd.",
+   "sector": "Services",
+   "value": "61.79",
+   "pct": "2.20"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Bandhan Small Cap Fund",
+   "cat": "Equity Small Cap",
+   "r3": "16.48%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "Bandhan Transportation and Logistics Fund",
+   "cat": "Equity Sectoral-Auto & Transportation",
+   "r3": "15.28%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Bandhan US specific Equity Active FoF",
+   "cat": "Equity International",
+   "r3": "13.41%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Bandhan Mid Cap Fund?",
+   "The latest Net Asset Value (NAV) of Bandhan Mid Cap Fund is ₹19.51 as of 2026-12-16."
+  ],
+  [
+   "Which category does Bandhan Mid Cap Fund belong to?",
+   "Bandhan Mid Cap Fund is classified as a Mid Cap fund."
+  ],
+  [
+   "Which fund house manages Bandhan Mid Cap Fund?",
+   "Bandhan Mid Cap Fund is managed by Bandhan Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Bandhan Mid Cap Fund?",
+   "The Assets Under Management (AUM) of Bandhan Mid Cap Fund is ₹2,805.56 Cr."
+  ],
+  [
+   "What is the expense ratio of Bandhan Mid Cap Fund?",
+   "The expense ratio of Bandhan Mid Cap Fund is 2.09%."
+  ],
+  [
+   "Who is the fund manager of Bandhan Mid Cap Fund?",
+   "Bandhan Mid Cap Fund is managed by Harsh Bhatia."
+  ],
+  [
+   "What is the minimum SIP amount for Bandhan Mid Cap Fund?",
+   "The minimum SIP investment for Bandhan Mid Cap Fund is ₹100."
+  ],
+  [
+   "What is the exit load for Bandhan Mid Cap Fund?",
+   "The exit load for Bandhan Mid Cap Fund is 1%."
+  ],
+  [
+   "What is the risk level of Bandhan Mid Cap Fund?",
+   "As per the SEBI Riskometer, Bandhan Mid Cap Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Bandhan Mid Cap Fund?",
+   "Bandhan Mid Cap Fund has delivered 12.93% (1Y), 13.27% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Bandhan Mid Cap Fund launched?",
+   "Bandhan Mid Cap Fund was launched on 1999-12-20."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

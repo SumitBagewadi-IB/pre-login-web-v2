@@ -377,7 +377,7 @@ def etf():
                 f'<div class="ds-tw"><table><caption class="ds-sr">Well-known ETFs on NSE by category</caption><thead><tr><th scope="col">ETF</th><th scope="col" class="l">Category</th><th scope="col" class="l hm">Tracks</th></tr></thead><tbody data-pf-list>{rows}</tbody></table>'
                 f'<div class="ds-empty" data-pf-empty hidden>No ETF matches. Clear the search or choose another category.</div></div>'
                 f'<p class="ds-note"><span data-pf-n>{len(ETFS)}</span> of {len(ETFS)} ETFs. {tag("Sample")} A short list of well-known ETFs to browse by category. It is not a recommendation and not the full list. Prices, expense ratios and AUM are not shown. Browse every ETF in the A to Z lists below.</p></div>')
-    az = ''.join(f'<a href="{SITE}/etf/etf-list/{c}">{c.upper()}</a>' for c in 'abcdefghijklmnopqrstuvwxyz') + f'<a href="{SITE}/etf/etf-list/others">Others</a>'
+    az = ''.join(f'<a href="{SITE}/etf/etf-list/{c}">{c.upper()}</a>' for c in 'abcdefghijklmnopqrstuvwxyz' if f'/etf/etf-list/{c}' in LOCAL) + f'<a href="{SITE}/etf/etf-list/others">Others</a>'
     body = seg_hero('etf', 'Invest smart, diversify better with <span style="color:var(--accent)">ETFs</span>',
                     'ETFs (exchange traded funds) combine the best of stocks and mutual funds: diversified, low-cost and easy to trade.',
                     ['Diversify across sectors in one trade', 'Trade like a stock during market hours', 'Start with as little as ₹100 to ₹500', 'Equity, sectoral, bond, commodity and international ETFs'], 'ETFs')

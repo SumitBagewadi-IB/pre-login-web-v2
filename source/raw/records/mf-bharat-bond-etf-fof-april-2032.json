@@ -1,60 +1,153 @@
 {
  "slug": "bharat-bond-etf-fof-april-2032",
- "name": "Bharat Bond Etf Fof April 2032",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "BHARAT Bond ETF FOF - April 2032",
+ "category": "Target Maturity",
+ "rank": "78",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-15",
+ "nav": "13.42",
+ "aum": "2,024 Cr",
+ "expense": "0.04",
+ "risk": "Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 2.79,
+   "vs": -1.87,
+   "rank": "79"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.84,
+   "vs": 0.02,
+   "rank": "52"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.06,
+   "vs": -0.6,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Strong 3Y track record vs category",
+  "No lock-in period",
+  "Low expense ratio (0.04%)"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "1Y category rank outside top 15 (#79)",
+  "Overall rank #78 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF754K01NV1",
+  "NAV": "₹13.42",
+  "NAV Date": "2026-12-15",
+  "AUM": "₹2,024 Cr",
+  "Expense Ratio": "0.04%",
+  "Risk": "Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2008-04-30"
+ },
+ "objective": "The scheme seeks to generate returns by investing in units of BHARAT Bond ETF - April 2032.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.10%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Rahul Dedhia",
+  "bio": "Mr. Dedhia is a B.E. (Electronics) and also holds a PGeMBA - Finance. Prior to joining Edelweiss Mutual Fund, he has worked with PGIM India Mutual Fund as Assistant Fund Manager."
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "Edelweiss Gold and Silver ETF FoF",
+   "cat": "Commodities Gold & Silver",
+   "r3": "24.79%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "20.8%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Edelweiss Emerging Markets Opportunities Equity Offshore Fund",
+   "cat": "Equity International",
+   "r3": "17.92%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of BHARAT Bond ETF FOF - April 2032?",
+   "The latest Net Asset Value (NAV) of BHARAT Bond ETF FOF - April 2032 is ₹13.42 as of 2026-12-15."
+  ],
+  [
+   "Which category does BHARAT Bond ETF FOF - April 2032 belong to?",
+   "BHARAT Bond ETF FOF - April 2032 is classified as a Target Maturity fund."
+  ],
+  [
+   "Which fund house manages BHARAT Bond ETF FOF - April 2032?",
+   "BHARAT Bond ETF FOF - April 2032 is managed by Edelweiss Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of BHARAT Bond ETF FOF - April 2032?",
+   "The Assets Under Management (AUM) of BHARAT Bond ETF FOF - April 2032 is ₹2,024 Cr."
+  ],
+  [
+   "What is the expense ratio of BHARAT Bond ETF FOF - April 2032?",
+   "The expense ratio of BHARAT Bond ETF FOF - April 2032 is 0.04%."
+  ],
+  [
+   "Who is the fund manager of BHARAT Bond ETF FOF - April 2032?",
+   "BHARAT Bond ETF FOF - April 2032 is managed by Rahul Dedhia."
+  ],
+  [
+   "What is the minimum SIP amount for BHARAT Bond ETF FOF - April 2032?",
+   "The minimum SIP investment for BHARAT Bond ETF FOF - April 2032 is ₹100."
+  ],
+  [
+   "What is the exit load for BHARAT Bond ETF FOF - April 2032?",
+   "The exit load for BHARAT Bond ETF FOF - April 2032 is 0.1%."
+  ],
+  [
+   "What is the risk level of BHARAT Bond ETF FOF - April 2032?",
+   "As per the SEBI Riskometer, BHARAT Bond ETF FOF - April 2032 carries a Moderate risk level."
+  ],
+  [
+   "What are the historical returns of BHARAT Bond ETF FOF - April 2032?",
+   "BHARAT Bond ETF FOF - April 2032 has delivered 2.79% (1Y), 6.84% (3Y) and 0% (5Y) annualised returns as of 2026-12-15."
+  ],
+  [
+   "When was BHARAT Bond ETF FOF - April 2032 launched?",
+   "BHARAT Bond ETF FOF - April 2032 was launched on 2008-04-30."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

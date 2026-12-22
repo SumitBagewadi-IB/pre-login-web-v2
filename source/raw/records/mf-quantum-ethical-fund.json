@@ -1,60 +1,204 @@
 {
  "slug": "quantum-ethical-fund",
  "name": "Quantum Ethical Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Thematic-Other",
+ "rank": "25",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-15",
+ "nav": "10.2",
+ "aum": "144.47 Cr",
+ "expense": "2.32",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 3.38,
+   "vs": -5.13,
+   "rank": "27"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 0.45,
+   "vs": -14.27,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Higher expense ratio (2.32%)",
+  "1Y category rank outside top 15 (#27)",
+  "Overall rank #25 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF082J01481",
+  "NAV": "₹10.2",
+  "NAV Date": "2026-12-15",
+  "AUM": "₹144.47 Cr",
+  "Expense Ratio": "2.32%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹500",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2005-09-19"
+ },
+ "objective": "The scheme seeks to achieve long-term capital appreciation by investing in Equity & Equity Related Instruments of companies following an Ethical Set of Principles.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Chirag Mehta",
+  "bio": "He has pursued M.Com from Mumbai University and CAIA. Prior to joining Quantum Asset Management Company Private Limited. He has worked as Assistant Analyst - Commodities (Quantum Advisors Pvt. Ltd). He has more than 19 years of experience in the research and investments functions in the field of commodities and alternative investment strategies. He has interned at Kotak & Co. Ltd and has also attended the Federation of Indian Commodities Exchanges as part of his internship."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Marico Ltd.",
+   "sector": "Consumer Staples",
+   "value": "7.34",
+   "pct": "5.08"
+  },
+  {
+   "company": "TVS Motor Company Ltd.",
+   "sector": "Automobile",
+   "value": "5.04",
+   "pct": "3.49"
+  },
+  {
+   "company": "VA Tech Wabag Ltd.",
+   "sector": "Capital Goods",
+   "value": "4.94",
+   "pct": "3.42"
+  },
+  {
+   "company": "Persistent Systems Ltd.",
+   "sector": "Technology",
+   "value": "4.93",
+   "pct": "3.42"
+  },
+  {
+   "company": "Maruti Suzuki India Ltd.",
+   "sector": "Automobile",
+   "value": "4.88",
+   "pct": "3.38"
+  },
+  {
+   "company": "Infosys Ltd.",
+   "sector": "Technology",
+   "value": "4.86",
+   "pct": "3.36"
+  },
+  {
+   "company": "Eicher Motors Ltd.",
+   "sector": "Automobile",
+   "value": "4.82",
+   "pct": "3.33"
+  },
+  {
+   "company": "Castrol India Ltd.",
+   "sector": "Chemicals",
+   "value": "4.71",
+   "pct": "3.26"
+  },
+  {
+   "company": "Dr. Lal Pathlabs Ltd.",
+   "sector": "Healthcare",
+   "value": "4.61",
+   "pct": "3.19"
+  },
+  {
+   "company": "Hitachi Energy India Ltd.",
+   "sector": "Capital Goods",
+   "value": "4.54",
+   "pct": "3.14"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Quantum Gold ETF FoF",
+   "cat": "Commodities Gold",
+   "r3": "24.46%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "Quantum Diversified Equity All Cap Active FoF",
+   "cat": "Equity Flexi Cap",
+   "r3": "10.26%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Quantum Multi Asset Active FoF",
+   "cat": "Hybrid Multi Asset Allocation",
+   "r3": "9.04%",
+   "rating": "3 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Quantum Ethical Fund?",
+   "The latest Net Asset Value (NAV) of Quantum Ethical Fund is ₹10.2 as of 2026-12-15."
+  ],
+  [
+   "Which category does Quantum Ethical Fund belong to?",
+   "Quantum Ethical Fund is classified as a Thematic-Other fund."
+  ],
+  [
+   "Which fund house manages Quantum Ethical Fund?",
+   "Quantum Ethical Fund is managed by Quantum Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Quantum Ethical Fund?",
+   "The Assets Under Management (AUM) of Quantum Ethical Fund is ₹144.47 Cr."
+  ],
+  [
+   "What is the expense ratio of Quantum Ethical Fund?",
+   "The expense ratio of Quantum Ethical Fund is 2.32%."
+  ],
+  [
+   "Who is the fund manager of Quantum Ethical Fund?",
+   "Quantum Ethical Fund is managed by Chirag Mehta."
+  ],
+  [
+   "What is the minimum SIP amount for Quantum Ethical Fund?",
+   "The minimum SIP investment for Quantum Ethical Fund is ₹500."
+  ],
+  [
+   "What is the risk level of Quantum Ethical Fund?",
+   "As per the SEBI Riskometer, Quantum Ethical Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Quantum Ethical Fund?",
+   "Quantum Ethical Fund has delivered 3.38% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-15."
+  ],
+  [
+   "When was Quantum Ethical Fund launched?",
+   "Quantum Ethical Fund was launched on 2005-09-19."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

@@ -1,60 +1,204 @@
 {
  "slug": "sundaram-multi-factor-fund",
- "name": "Sundaram Multi Factor Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "Sundaram Multi-Factor Fund",
+ "category": "Thematic-Factor-based",
+ "rank": "97",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-15",
+ "nav": "9.99",
+ "aum": "820.92 Cr",
+ "expense": "3.36",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": -4.22,
+   "vs": -6.73,
+   "rank": "91"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": -0.76,
+   "vs": -11.73,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Higher expense ratio (3.36%)",
+  "1Y category rank outside top 15 (#91)",
+  "Overall rank #97 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF903JA1LY0",
+  "NAV": "₹9.99",
+  "NAV Date": "2026-12-15",
+  "AUM": "₹820.92 Cr",
+  "Expense Ratio": "3.36%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1996-02-26"
+ },
+ "objective": "The scheme seeks to provide long-term capital growth to its Unitholders by following a multi factor based investment strategy.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Sandeep Agarwal",
+  "bio": "Mr. Agarwal is a B.Com (H) from University of Kota, Chartered Accountant and CS. Prior to joining Sundaram Mutual Fund he has worked with Deutsche AMC."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "39.63",
+   "pct": "4.83"
+  },
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "31.42",
+   "pct": "3.83"
+  },
+  {
+   "company": "Infosys Ltd.",
+   "sector": "Technology",
+   "value": "29.24",
+   "pct": "3.56"
+  },
+  {
+   "company": "Tata Consultancy Services Ltd.",
+   "sector": "Technology",
+   "value": "26.20",
+   "pct": "3.19"
+  },
+  {
+   "company": "TVS Motor Company Ltd.",
+   "sector": "Automobile",
+   "value": "23.52",
+   "pct": "3.06"
+  },
+  {
+   "company": "Ipca Laboratories Ltd.",
+   "sector": "Healthcare",
+   "value": "22.91",
+   "pct": "2.98"
+  },
+  {
+   "company": "Housing & Urban Development Corporation Ltd.",
+   "sector": "Financial",
+   "value": "21.50",
+   "pct": "2.62"
+  },
+  {
+   "company": "Escorts Kubota Ltd.",
+   "sector": "Automobile",
+   "value": "20.72",
+   "pct": "2.52"
+  },
+  {
+   "company": "Bosch Ltd.",
+   "sector": "Automobile",
+   "value": "20.65",
+   "pct": "2.52"
+  },
+  {
+   "company": "Bharat Electronics Ltd.",
+   "sector": "Capital Goods",
+   "value": "23.68",
+   "pct": "2.48"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Sundaram Financial Services Opportunities Fund - Institutional Plan",
+   "cat": "Equity Sectoral-Banking & Financial Services",
+   "r3": "16.58%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Sundaram Long Term Tax Advantage Fund Series II",
+   "cat": "Equity ELSS - Tax Saver",
+   "r3": "13.85%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Sundaram Mid Cap Fund",
+   "cat": "Equity Mid Cap",
+   "r3": "12.6%",
+   "rating": "4 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Sundaram Multi-Factor Fund?",
+   "The latest Net Asset Value (NAV) of Sundaram Multi-Factor Fund is ₹9.99 as of 2026-12-15."
+  ],
+  [
+   "Which category does Sundaram Multi-Factor Fund belong to?",
+   "Sundaram Multi-Factor Fund is classified as a Thematic-Factor-based fund."
+  ],
+  [
+   "Which fund house manages Sundaram Multi-Factor Fund?",
+   "Sundaram Multi-Factor Fund is managed by Sundaram Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Sundaram Multi-Factor Fund?",
+   "The Assets Under Management (AUM) of Sundaram Multi-Factor Fund is ₹820.92 Cr."
+  ],
+  [
+   "What is the expense ratio of Sundaram Multi-Factor Fund?",
+   "The expense ratio of Sundaram Multi-Factor Fund is 3.36%."
+  ],
+  [
+   "Who is the fund manager of Sundaram Multi-Factor Fund?",
+   "Sundaram Multi-Factor Fund is managed by Sandeep Agarwal."
+  ],
+  [
+   "What is the minimum SIP amount for Sundaram Multi-Factor Fund?",
+   "The minimum SIP investment for Sundaram Multi-Factor Fund is ₹100."
+  ],
+  [
+   "What is the risk level of Sundaram Multi-Factor Fund?",
+   "As per the SEBI Riskometer, Sundaram Multi-Factor Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Sundaram Multi-Factor Fund?",
+   "Sundaram Multi-Factor Fund has delivered -4.22% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-15."
+  ],
+  [
+   "When was Sundaram Multi-Factor Fund launched?",
+   "Sundaram Multi-Factor Fund was launched on 1996-02-26."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

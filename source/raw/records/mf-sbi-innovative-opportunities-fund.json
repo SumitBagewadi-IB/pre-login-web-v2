@@ -1,60 +1,208 @@
 {
  "slug": "sbi-innovative-opportunities-fund",
- "name": "Sbi Innovative Opportunities Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "SBI Innovative Opportunities Fund",
+ "category": "Thematic-Innovation",
+ "rank": "5",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-15",
+ "nav": "11.49",
+ "aum": "5,377.36 Cr",
+ "expense": "1.98",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 16.8,
+   "vs": 3.64,
+   "rank": "4"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.98,
+   "vs": -12.0,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Top-5 ranked in category for 1Y (#4)",
+  "Overall top-10 rank in category (#5)"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Higher expense ratio (1.98%)",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF200KB1290",
+  "NAV": "₹11.49",
+  "NAV Date": "2026-12-15",
+  "AUM": "₹5,377.36 Cr",
+  "Expense Ratio": "1.98%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1987-06-29"
+ },
+ "objective": "The scheme seeks to provide investors with opportunities for long term capital appreciation by investing in equity and equity related instruments of companies that seeks to benefit from adoption of innovative strategies & theme.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Vivek Gedda",
+  "bio": "Mr. Gedda has done B.Tech, M.Sc and MBA Prior to joining SBI Mutual Fund, he has worked with HSBC Securities and Capital Markets India Ltd. and HSBC Electronic Data Processsing India Pvt. Ltd."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Eternal Ltd.",
+   "sector": "Services",
+   "value": "458.16",
+   "pct": "8.52"
+  },
+  {
+   "company": "Divi's Laboratories Ltd.",
+   "sector": "Healthcare",
+   "value": "364.75",
+   "pct": "6.78"
+  },
+  {
+   "company": "Meesho Ltd.",
+   "sector": "Services",
+   "value": "311.77",
+   "pct": "5.80"
+  },
+  {
+   "company": "TBO Tek Ltd.",
+   "sector": "Services",
+   "value": "309.19",
+   "pct": "5.75"
+  },
+  {
+   "company": "FSN E-Commerce Ventures Ltd.",
+   "sector": "Services",
+   "value": "289.56",
+   "pct": "5.38"
+  },
+  {
+   "company": "Bajaj Finance Ltd.",
+   "sector": "Financial",
+   "value": "274.36",
+   "pct": "5.10"
+  },
+  {
+   "company": "Ather Energy Ltd.",
+   "sector": "Automobile",
+   "value": "260.36",
+   "pct": "4.84"
+  },
+  {
+   "company": "Nazara Technologies Ltd.",
+   "sector": "Technology",
+   "value": "309.75",
+   "pct": "4.28"
+  },
+  {
+   "company": "Urban Company Ltd.",
+   "sector": "Consumer Staples",
+   "value": "215.60",
+   "pct": "4.01"
+  },
+  {
+   "company": "Info Edge (India) Ltd.",
+   "sector": "Services",
+   "value": "262.26",
+   "pct": "3.76"
+  }
+ ],
+ "similar": [
+  {
+   "name": "SBI Healthcare Opportunities Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "25.3%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "SBI Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.37%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "SBI Children's Fund - Investment Plan",
+   "cat": "Equity Flexi Cap",
+   "r3": "17.55%",
+   "rating": "5 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of SBI Innovative Opportunities Fund?",
+   "The latest Net Asset Value (NAV) of SBI Innovative Opportunities Fund is ₹11.49 as of 2026-12-15."
+  ],
+  [
+   "Which category does SBI Innovative Opportunities Fund belong to?",
+   "SBI Innovative Opportunities Fund is classified as a Thematic-Innovation fund."
+  ],
+  [
+   "Which fund house manages SBI Innovative Opportunities Fund?",
+   "SBI Innovative Opportunities Fund is managed by SBI Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of SBI Innovative Opportunities Fund?",
+   "The Assets Under Management (AUM) of SBI Innovative Opportunities Fund is ₹5,377.36 Cr."
+  ],
+  [
+   "What is the expense ratio of SBI Innovative Opportunities Fund?",
+   "The expense ratio of SBI Innovative Opportunities Fund is 1.98%."
+  ],
+  [
+   "Who is the fund manager of SBI Innovative Opportunities Fund?",
+   "SBI Innovative Opportunities Fund is managed by Vivek Gedda."
+  ],
+  [
+   "What is the minimum SIP amount for SBI Innovative Opportunities Fund?",
+   "The minimum SIP investment for SBI Innovative Opportunities Fund is ₹500."
+  ],
+  [
+   "What is the exit load for SBI Innovative Opportunities Fund?",
+   "The exit load for SBI Innovative Opportunities Fund is 1%."
+  ],
+  [
+   "What is the risk level of SBI Innovative Opportunities Fund?",
+   "As per the SEBI Riskometer, SBI Innovative Opportunities Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of SBI Innovative Opportunities Fund?",
+   "SBI Innovative Opportunities Fund has delivered 16.8% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-15."
+  ],
+  [
+   "When was SBI Innovative Opportunities Fund launched?",
+   "SBI Innovative Opportunities Fund was launched on 1987-06-29."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

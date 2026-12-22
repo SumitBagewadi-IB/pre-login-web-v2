@@ -1,60 +1,148 @@
 {
  "slug": "pgim-india-crisil-ibx-gilt-index-apr-2028-fund",
- "name": "Pgim India Crisil Ibx Gilt Index Apr 2028 Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "PGIM India CRISIL IBX Gilt Index - Apr 2028 Fund",
+ "category": "Target Maturity",
+ "rank": "51",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-15",
+ "nav": "12.92",
+ "aum": "20.42 Cr",
+ "expense": "0.72",
+ "risk": "Low To Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 4.19,
+   "vs": -0.47,
+   "rank": "48"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.62,
+   "vs": -0.2,
+   "rank": "64"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.95,
+   "vs": 0.29,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "1Y category rank outside top 15 (#48)",
+  "Overall rank #51 in category"
+ ],
+ "details": {
+  "ISIN": "INF663L01X54",
+  "NAV": "₹12.92",
+  "NAV Date": "2026-12-15",
+  "AUM": "₹20.42 Cr",
+  "Expense Ratio": "0.72%",
+  "Risk": "Low To Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹1000",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2010-05-13"
+ },
+ "objective": "The scheme seeks to generate returns that corresponds to the total returns of the securities as represented by the CRISIL-IBX Gilt Index-April 2028 (before fees and expenses), subject to tracking errors.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Sandeep Devan",
+  "bio": "B.com Prior to joining the PGIM MF, he was associated with Kotak Asset Management India Private Ltd, DWS Asset Management India Private Ltd and EFG Wealth Management India Private Ltd."
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "PGIM India Small Cap Fund",
+   "cat": "Equity Small Cap",
+   "r3": "11.92%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "PGIM India Emerging Markets Equity FoF",
+   "cat": "Equity International",
+   "r3": "11.48%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "PGIM India Flexi Cap Fund",
+   "cat": "Equity Flexi Cap",
+   "r3": "9.44%",
+   "rating": "2 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of PGIM India CRISIL IBX Gilt Index - Apr 2028 Fund?",
+   "The latest Net Asset Value (NAV) of PGIM India CRISIL IBX Gilt Index - Apr 2028 Fund is ₹12.92 as of 2026-12-15."
+  ],
+  [
+   "Which category does PGIM India CRISIL IBX Gilt Index - Apr 2028 Fund belong to?",
+   "PGIM India CRISIL IBX Gilt Index - Apr 2028 Fund is classified as a Target Maturity fund."
+  ],
+  [
+   "Which fund house manages PGIM India CRISIL IBX Gilt Index - Apr 2028 Fund?",
+   "PGIM India CRISIL IBX Gilt Index - Apr 2028 Fund is managed by PGIM India Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of PGIM India CRISIL IBX Gilt Index - Apr 2028 Fund?",
+   "The Assets Under Management (AUM) of PGIM India CRISIL IBX Gilt Index - Apr 2028 Fund is ₹20.42 Cr."
+  ],
+  [
+   "What is the expense ratio of PGIM India CRISIL IBX Gilt Index - Apr 2028 Fund?",
+   "The expense ratio of PGIM India CRISIL IBX Gilt Index - Apr 2028 Fund is 0.72%."
+  ],
+  [
+   "Who is the fund manager of PGIM India CRISIL IBX Gilt Index - Apr 2028 Fund?",
+   "PGIM India CRISIL IBX Gilt Index - Apr 2028 Fund is managed by Sandeep Devan."
+  ],
+  [
+   "What is the minimum SIP amount for PGIM India CRISIL IBX Gilt Index - Apr 2028 Fund?",
+   "The minimum SIP investment for PGIM India CRISIL IBX Gilt Index - Apr 2028 Fund is ₹1,000."
+  ],
+  [
+   "What is the risk level of PGIM India CRISIL IBX Gilt Index - Apr 2028 Fund?",
+   "As per the SEBI Riskometer, PGIM India CRISIL IBX Gilt Index - Apr 2028 Fund carries a Low To Moderate risk level."
+  ],
+  [
+   "What are the historical returns of PGIM India CRISIL IBX Gilt Index - Apr 2028 Fund?",
+   "PGIM India CRISIL IBX Gilt Index - Apr 2028 Fund has delivered 4.19% (1Y), 6.62% (3Y) and 0% (5Y) annualised returns as of 2026-12-15."
+  ],
+  [
+   "When was PGIM India CRISIL IBX Gilt Index - Apr 2028 Fund launched?",
+   "PGIM India CRISIL IBX Gilt Index - Apr 2028 Fund was launched on 2010-05-13."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

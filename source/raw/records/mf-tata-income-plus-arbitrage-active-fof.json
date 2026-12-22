@@ -1,60 +1,146 @@
 {
  "slug": "tata-income-plus-arbitrage-active-fof",
- "name": "Tata Income Plus Arbitrage Active Fof",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "Tata Income Plus Arbitrage Active FoF",
+ "category": "Income plus Arbitrage",
+ "rank": "12",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "10.73",
+ "aum": "274.26 Cr",
+ "expense": "0.58",
+ "risk": "Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 4.62,
+   "vs": -0.4,
+   "rank": "12"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 4.57,
+   "vs": -1.6,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period",
+  "Decent 1Y category rank (#12)"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Overall rank #12 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF277KA1DQ8",
+  "NAV": "₹10.73",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹274.26 Cr",
+  "Expense Ratio": "0.58%",
+  "Risk": "Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1995-06-30"
+ },
+ "objective": "The scheme seeks to provide long-term capital appreciation by investing in domestic mutual funds including debt oriented mutual fund schemes & arbitrage-based equity mutual fund schemes.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.25%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Amit Somani",
+  "bio": "Mr.Somani is a B.Com, PGDBM and CFA. Prior to joining Tata Asset Management Ltd in 2010 he has worked with Fidelity Investments Netscribes Pvt. ltd, SPA Capital and Khandwala Securities."
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "Tata India Pharma & Healthcare Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "17.4%",
+   "rating": "2 /5"
+  },
+  {
+   "name": "Tata Quant Fund",
+   "cat": "Equity Thematic-Other",
+   "r3": "12.21%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Tata India Consumer Fund",
+   "cat": "Equity Thematic-Consumption",
+   "r3": "11.22%",
+   "rating": "5 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Tata Income Plus Arbitrage Active FoF?",
+   "The latest Net Asset Value (NAV) of Tata Income Plus Arbitrage Active FoF is ₹10.73 as of 2026-12-16."
+  ],
+  [
+   "Which category does Tata Income Plus Arbitrage Active FoF belong to?",
+   "Tata Income Plus Arbitrage Active FoF is classified as a Income plus Arbitrage fund."
+  ],
+  [
+   "Which fund house manages Tata Income Plus Arbitrage Active FoF?",
+   "Tata Income Plus Arbitrage Active FoF is managed by Tata Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Tata Income Plus Arbitrage Active FoF?",
+   "The Assets Under Management (AUM) of Tata Income Plus Arbitrage Active FoF is ₹274.26 Cr."
+  ],
+  [
+   "What is the expense ratio of Tata Income Plus Arbitrage Active FoF?",
+   "The expense ratio of Tata Income Plus Arbitrage Active FoF is 0.58%."
+  ],
+  [
+   "Who is the fund manager of Tata Income Plus Arbitrage Active FoF?",
+   "Tata Income Plus Arbitrage Active FoF is managed by Amit Somani."
+  ],
+  [
+   "What is the minimum SIP amount for Tata Income Plus Arbitrage Active FoF?",
+   "The minimum SIP investment for Tata Income Plus Arbitrage Active FoF is ₹500."
+  ],
+  [
+   "What is the exit load for Tata Income Plus Arbitrage Active FoF?",
+   "The exit load for Tata Income Plus Arbitrage Active FoF is 0.25%."
+  ],
+  [
+   "What is the risk level of Tata Income Plus Arbitrage Active FoF?",
+   "As per the SEBI Riskometer, Tata Income Plus Arbitrage Active FoF carries a Moderate risk level."
+  ],
+  [
+   "What are the historical returns of Tata Income Plus Arbitrage Active FoF?",
+   "Tata Income Plus Arbitrage Active FoF has delivered 4.62% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Tata Income Plus Arbitrage Active FoF launched?",
+   "Tata Income Plus Arbitrage Active FoF was launched on 1995-06-30."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

@@ -1,60 +1,207 @@
 {
  "slug": "motilal-oswal-nifty-midsmall-it-and-telecom-index-fund",
- "name": "Motilal Oswal Nifty Midsmall It And Telecom Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "Motilal Oswal Nifty MidSmall IT and Telecom Index Fund",
+ "category": "Sectoral-Technology",
+ "rank": "3",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-15",
+ "nav": "10.01",
+ "aum": "56.17 Cr",
+ "expense": "1.31",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": -0.09,
+   "vs": 9.23,
+   "rank": "3"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": -0.53,
+   "vs": -20.24,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Top-5 ranked in category for 1Y (#3)",
+  "Overall top-10 rank in category (#3)"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF247L01DZ6",
+  "NAV": "₹10.01",
+  "NAV Date": "2026-12-15",
+  "AUM": "₹56.17 Cr",
+  "Expense Ratio": "1.31%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹500",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2009-12-29"
+ },
+ "objective": "The scheme seeks to provide returns that, before expenses, correspond to the total returns of the securities as represented by Nifty MidSmall IT and Telecom Total Return Index, subject to tracking error.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Dishant Mehta",
+  "bio": "Bachelors of Science (B.SC) Mr. Dishant Mehta has more than 11 years of experience and expertise in Financial markets across different segment -Equities, Derivatives, Commodities and Currencies"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Persistent Systems Ltd.",
+   "sector": "Technology",
+   "value": "10.19",
+   "pct": "18.14"
+  },
+  {
+   "company": "Coforge Ltd.",
+   "sector": "Technology",
+   "value": "9.90",
+   "pct": "17.62"
+  },
+  {
+   "company": "Coforge Ltd.",
+   "sector": "Technology",
+   "value": "4.97",
+   "pct": "13.89"
+  },
+  {
+   "company": "Indus Towers Ltd.",
+   "sector": "Communication",
+   "value": "6.61",
+   "pct": "11.76"
+  },
+  {
+   "company": "Vodafone Idea Ltd.",
+   "sector": "Communication",
+   "value": "4.85",
+   "pct": "9.04"
+  },
+  {
+   "company": "Mphasis Ltd.",
+   "sector": "Technology",
+   "value": "4.38",
+   "pct": "7.80"
+  },
+  {
+   "company": "Oracle Financial Services Software Ltd.",
+   "sector": "Technology",
+   "value": "3.11",
+   "pct": "5.54"
+  },
+  {
+   "company": "Tata Communications Ltd.",
+   "sector": "Communication",
+   "value": "2.78",
+   "pct": "4.95"
+  },
+  {
+   "company": "HFCL Ltd.",
+   "sector": "Communication",
+   "value": "2.51",
+   "pct": "4.46"
+  },
+  {
+   "company": "Tata Elxsi Ltd.",
+   "sector": "Technology",
+   "value": "1.82",
+   "pct": "3.24"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Motilal Oswal Nasdaq 100 FOF",
+   "cat": "Equity International",
+   "r3": "28.43%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Motilal Oswal Nasdaq Q50 ETF",
+   "cat": "Equity International",
+   "r3": "23.92%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Motilal Oswal Gold and Silver Passive FoF",
+   "cat": "Commodities Gold & Silver",
+   "r3": "23.5%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Motilal Oswal Nifty MidSmall IT and Telecom Index Fund?",
+   "The latest Net Asset Value (NAV) of Motilal Oswal Nifty MidSmall IT and Telecom Index Fund is ₹10.01 as of 2026-12-15."
+  ],
+  [
+   "Which category does Motilal Oswal Nifty MidSmall IT and Telecom Index Fund belong to?",
+   "Motilal Oswal Nifty MidSmall IT and Telecom Index Fund is classified as a Sectoral-Technology fund."
+  ],
+  [
+   "Which fund house manages Motilal Oswal Nifty MidSmall IT and Telecom Index Fund?",
+   "Motilal Oswal Nifty MidSmall IT and Telecom Index Fund is managed by Motilal Oswal Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Motilal Oswal Nifty MidSmall IT and Telecom Index Fund?",
+   "The Assets Under Management (AUM) of Motilal Oswal Nifty MidSmall IT and Telecom Index Fund is ₹56.17 Cr."
+  ],
+  [
+   "What is the expense ratio of Motilal Oswal Nifty MidSmall IT and Telecom Index Fund?",
+   "The expense ratio of Motilal Oswal Nifty MidSmall IT and Telecom Index Fund is 1.31%."
+  ],
+  [
+   "Who is the fund manager of Motilal Oswal Nifty MidSmall IT and Telecom Index Fund?",
+   "Motilal Oswal Nifty MidSmall IT and Telecom Index Fund is managed by Dishant Mehta."
+  ],
+  [
+   "What is the minimum SIP amount for Motilal Oswal Nifty MidSmall IT and Telecom Index Fund?",
+   "The minimum SIP investment for Motilal Oswal Nifty MidSmall IT and Telecom Index Fund is ₹500."
+  ],
+  [
+   "What is the exit load for Motilal Oswal Nifty MidSmall IT and Telecom Index Fund?",
+   "The exit load for Motilal Oswal Nifty MidSmall IT and Telecom Index Fund is 1%."
+  ],
+  [
+   "What is the risk level of Motilal Oswal Nifty MidSmall IT and Telecom Index Fund?",
+   "As per the SEBI Riskometer, Motilal Oswal Nifty MidSmall IT and Telecom Index Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Motilal Oswal Nifty MidSmall IT and Telecom Index Fund?",
+   "Motilal Oswal Nifty MidSmall IT and Telecom Index Fund has delivered -0.09% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-15."
+  ],
+  [
+   "When was Motilal Oswal Nifty MidSmall IT and Telecom Index Fund launched?",
+   "Motilal Oswal Nifty MidSmall IT and Telecom Index Fund was launched on 2009-12-29."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

@@ -1,60 +1,147 @@
 {
  "slug": "mirae-asset-income-plus-arbitrage-active-fof",
- "name": "Mirae Asset Income Plus Arbitrage Active Fof",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "Mirae Asset Income Plus Arbitrage Active FoF",
+ "category": "Income plus Arbitrage",
+ "rank": "10",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "10.74",
+ "aum": "19.01 Cr",
+ "expense": "0.33",
+ "risk": "Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 4.75,
+   "vs": -0.27,
+   "rank": "10"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.07,
+   "vs": -1.1,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period",
+  "Low expense ratio (0.33%)",
+  "Decent 1Y category rank (#10)",
+  "Overall top-10 rank in category (#10)"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF769K01OV7",
+  "NAV": "₹10.74",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹19.01 Cr",
+  "Expense Ratio": "0.33%",
+  "Risk": "Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹99",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2007-11-30"
+ },
+ "objective": "The scheme seeks to provide long-term capital appreciation from a portfolio investing in a units of actively managed debt oriented and Arbitrage mutual fund schemes. The Scheme does not guarantee or assure any returns.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.25%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Basant Bafna",
+  "bio": "Mr. Bafna has done B.Com, MBA, CS, CA, FRM and CFA Prior to joining Mirae Asset Mutual Fund, he has worked with India Exim Bank and Union Bank of India"
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "Mirae Asset NYSE FANG+ ETF FoF",
+   "cat": "Equity International",
+   "r3": "49.7%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Mirae Asset S&P 500 Top 50 ETF FoF",
+   "cat": "Equity International",
+   "r3": "36.46%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Mirae Asset Global X Artificial Intelligence & Technology ETF FoF",
+   "cat": "Equity International",
+   "r3": "25.21%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Mirae Asset Income Plus Arbitrage Active FoF?",
+   "The latest Net Asset Value (NAV) of Mirae Asset Income Plus Arbitrage Active FoF is ₹10.74 as of 2026-12-16."
+  ],
+  [
+   "Which category does Mirae Asset Income Plus Arbitrage Active FoF belong to?",
+   "Mirae Asset Income Plus Arbitrage Active FoF is classified as a Income plus Arbitrage fund."
+  ],
+  [
+   "Which fund house manages Mirae Asset Income Plus Arbitrage Active FoF?",
+   "Mirae Asset Income Plus Arbitrage Active FoF is managed by Mirae Asset Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Mirae Asset Income Plus Arbitrage Active FoF?",
+   "The Assets Under Management (AUM) of Mirae Asset Income Plus Arbitrage Active FoF is ₹19.01 Cr."
+  ],
+  [
+   "What is the expense ratio of Mirae Asset Income Plus Arbitrage Active FoF?",
+   "The expense ratio of Mirae Asset Income Plus Arbitrage Active FoF is 0.33%."
+  ],
+  [
+   "Who is the fund manager of Mirae Asset Income Plus Arbitrage Active FoF?",
+   "Mirae Asset Income Plus Arbitrage Active FoF is managed by Basant Bafna."
+  ],
+  [
+   "What is the minimum SIP amount for Mirae Asset Income Plus Arbitrage Active FoF?",
+   "The minimum SIP investment for Mirae Asset Income Plus Arbitrage Active FoF is ₹99."
+  ],
+  [
+   "What is the exit load for Mirae Asset Income Plus Arbitrage Active FoF?",
+   "The exit load for Mirae Asset Income Plus Arbitrage Active FoF is 0.25%."
+  ],
+  [
+   "What is the risk level of Mirae Asset Income Plus Arbitrage Active FoF?",
+   "As per the SEBI Riskometer, Mirae Asset Income Plus Arbitrage Active FoF carries a Moderate risk level."
+  ],
+  [
+   "What are the historical returns of Mirae Asset Income Plus Arbitrage Active FoF?",
+   "Mirae Asset Income Plus Arbitrage Active FoF has delivered 4.75% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Mirae Asset Income Plus Arbitrage Active FoF launched?",
+   "Mirae Asset Income Plus Arbitrage Active FoF was launched on 2007-11-30."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

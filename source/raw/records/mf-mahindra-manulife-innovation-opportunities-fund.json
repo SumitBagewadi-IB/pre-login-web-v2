@@ -1,60 +1,191 @@
 {
  "slug": "mahindra-manulife-innovation-opportunities-fund",
  "name": "Mahindra Manulife Innovation Opportunities Fund",
- "category": "Mutual fund",
+ "category": "Thematic-Innovation",
  "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "11.16",
+ "aum": "284.5 Cr",
+ "expense": "2.62",
+ "risk": "Very High",
  "returns": [
   {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 11.63,
+   "vs": -6.35,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Higher expense ratio (2.62%)",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF174V01CX8",
+  "NAV": "₹11.16",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹284.5 Cr",
+  "Expense Ratio": "2.62%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No"
+ },
+ "objective": "",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Renjith Sivaram Radhakrishnan",
+  "bio": "Mr. Sivaram is an MBA in Finance and holds a Bachelor’s degree in Mechanical engineering Prior to joining Mahindra Manulife Mutual Fund, he was associated with ICCI Securities, Antique Stock Broking, B&K Securities and Indian Seamless Steels and Alloys Ltd"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Eternal Ltd.",
+   "sector": "Services",
+   "value": "11.61",
+   "pct": "4.08"
+  },
+  {
+   "company": "Reliance Industries Ltd.",
+   "sector": "Energy",
+   "value": "10.40",
+   "pct": "3.66"
+  },
+  {
+   "company": "Acutaas Chemicals Ltd.",
+   "sector": "Healthcare",
+   "value": "8.28",
+   "pct": "2.91"
+  },
+  {
+   "company": "Bajaj Finance Ltd.",
+   "sector": "Financial",
+   "value": "8.01",
+   "pct": "2.82"
+  },
+  {
+   "company": "Aditya Birla Capital Ltd.",
+   "sector": "Financial",
+   "value": "7.51",
+   "pct": "2.64"
+  },
+  {
+   "company": "One 97 Communications Ltd.",
+   "sector": "Services",
+   "value": "7.43",
+   "pct": "2.61"
+  },
+  {
+   "company": "Ather Energy Ltd.",
+   "sector": "Automobile",
+   "value": "7.21",
+   "pct": "2.53"
+  },
+  {
+   "company": "Torrent Pharmaceuticals Ltd.",
+   "sector": "Healthcare",
+   "value": "7.12",
+   "pct": "2.50"
+  },
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "7.04",
+   "pct": "2.47"
+  },
+  {
+   "company": "Aster DM Quality Care Ltd.",
+   "sector": "Healthcare",
+   "value": "5.87",
+   "pct": "2.29"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Mahindra Manulife Small Cap Fund",
+   "cat": "Equity Small Cap",
+   "r3": "13.63%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "Mahindra Manulife Multi Cap Fund",
+   "cat": "Equity Multi Cap",
+   "r3": "12.26%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "Mahindra Manulife Mid Cap Fund",
+   "cat": "Equity Mid Cap",
+   "r3": "11.52%",
+   "rating": "4 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Mahindra Manulife Innovation Opportunities Fund?",
+   "The latest Net Asset Value (NAV) of Mahindra Manulife Innovation Opportunities Fund is ₹11.16 as of 2026-12-16."
+  ],
+  [
+   "Which category does Mahindra Manulife Innovation Opportunities Fund belong to?",
+   "Mahindra Manulife Innovation Opportunities Fund is classified as a Thematic-Innovation fund."
+  ],
+  [
+   "Which fund house manages Mahindra Manulife Innovation Opportunities Fund?",
+   "Mahindra Manulife Innovation Opportunities Fund is managed by Mahindra Manulife Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Mahindra Manulife Innovation Opportunities Fund?",
+   "The Assets Under Management (AUM) of Mahindra Manulife Innovation Opportunities Fund is ₹284.5 Cr."
+  ],
+  [
+   "What is the expense ratio of Mahindra Manulife Innovation Opportunities Fund?",
+   "The expense ratio of Mahindra Manulife Innovation Opportunities Fund is 2.62%."
+  ],
+  [
+   "Who is the fund manager of Mahindra Manulife Innovation Opportunities Fund?",
+   "Mahindra Manulife Innovation Opportunities Fund is managed by Renjith Sivaram Radhakrishnan."
+  ],
+  [
+   "What is the minimum SIP amount for Mahindra Manulife Innovation Opportunities Fund?",
+   "The minimum SIP investment for Mahindra Manulife Innovation Opportunities Fund is ₹500."
+  ],
+  [
+   "What is the risk level of Mahindra Manulife Innovation Opportunities Fund?",
+   "As per the SEBI Riskometer, Mahindra Manulife Innovation Opportunities Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Mahindra Manulife Innovation Opportunities Fund?",
+   "Mahindra Manulife Innovation Opportunities Fund has delivered 0% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

@@ -1,60 +1,149 @@
 {
  "slug": "nippon-india-nifty-sdl-plus-g-sec-jun-2028-maturity-7030-index-fund",
- "name": "Nippon India Nifty Sdl Plus G Sec Jun 2028 Maturity 7030 Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "Nippon India Nifty SDL Plus G-Sec - Jun 2028 Maturity 70:30 Index Fund",
+ "category": "Target Maturity",
+ "rank": "36",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-15",
+ "nav": "13.2",
+ "aum": "321.04 Cr",
+ "expense": "0.4",
+ "risk": "Low To Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 4.67,
+   "vs": 0.01,
+   "rank": "37"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.04,
+   "vs": 0.22,
+   "rank": "16"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.06,
+   "vs": 0.4,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "Strong 3Y track record vs category",
+  "No lock-in period",
+  "Low expense ratio (0.4%)",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "1Y category rank outside top 15 (#37)",
+  "Overall rank #36 in category"
+ ],
+ "details": {
+  "ISIN": "INF204KC1717",
+  "NAV": "₹13.2",
+  "NAV Date": "2026-12-15",
+  "AUM": "₹321.04 Cr",
+  "Expense Ratio": "0.4%",
+  "Risk": "Low To Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1995-06-30"
+ },
+ "objective": "The scheme seeks to provide investment returns corresponding to the total returns of the securities as represented by the Nifty SDL Plus G-Sec Jun 2028 70:30 Index before expenses, subject to tracking errors.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Siddharth Deb",
+  "bio": "Mr. Deb is a B.Sc and MMS (Finance). Prior to joining JioBlackRock Mutual Fund he has worked with Nippon India MF, Benchmark Asset Management Co. Pvt. Ltd. and Fullerton India Credit Company Ltd."
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "Nippon India Taiwan Equity Fund",
+   "cat": "Equity International",
+   "r3": "32.75%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Nippon India Nifty Pharma ETF",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "24.4%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Nippon India Gold Savings Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.2%",
+   "rating": "2 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Nippon India Nifty SDL Plus G-Sec - Jun 2028 Maturity 70:30 Index Fund?",
+   "The latest Net Asset Value (NAV) of Nippon India Nifty SDL Plus G-Sec - Jun 2028 Maturity 70:30 Index Fund is ₹13.2 as of 2026-12-15."
+  ],
+  [
+   "Which category does Nippon India Nifty SDL Plus G-Sec - Jun 2028 Maturity 70:30 Index Fund belong to?",
+   "Nippon India Nifty SDL Plus G-Sec - Jun 2028 Maturity 70:30 Index Fund is classified as a Target Maturity fund."
+  ],
+  [
+   "Which fund house manages Nippon India Nifty SDL Plus G-Sec - Jun 2028 Maturity 70:30 Index Fund?",
+   "Nippon India Nifty SDL Plus G-Sec - Jun 2028 Maturity 70:30 Index Fund is managed by Nippon India Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Nippon India Nifty SDL Plus G-Sec - Jun 2028 Maturity 70:30 Index Fund?",
+   "The Assets Under Management (AUM) of Nippon India Nifty SDL Plus G-Sec - Jun 2028 Maturity 70:30 Index Fund is ₹321.04 Cr."
+  ],
+  [
+   "What is the expense ratio of Nippon India Nifty SDL Plus G-Sec - Jun 2028 Maturity 70:30 Index Fund?",
+   "The expense ratio of Nippon India Nifty SDL Plus G-Sec - Jun 2028 Maturity 70:30 Index Fund is 0.4%."
+  ],
+  [
+   "Who is the fund manager of Nippon India Nifty SDL Plus G-Sec - Jun 2028 Maturity 70:30 Index Fund?",
+   "Nippon India Nifty SDL Plus G-Sec - Jun 2028 Maturity 70:30 Index Fund is managed by Siddharth Deb."
+  ],
+  [
+   "What is the minimum SIP amount for Nippon India Nifty SDL Plus G-Sec - Jun 2028 Maturity 70:30 Index Fund?",
+   "The minimum SIP investment for Nippon India Nifty SDL Plus G-Sec - Jun 2028 Maturity 70:30 Index Fund is ₹100."
+  ],
+  [
+   "What is the risk level of Nippon India Nifty SDL Plus G-Sec - Jun 2028 Maturity 70:30 Index Fund?",
+   "As per the SEBI Riskometer, Nippon India Nifty SDL Plus G-Sec - Jun 2028 Maturity 70:30 Index Fund carries a Low To Moderate risk level."
+  ],
+  [
+   "What are the historical returns of Nippon India Nifty SDL Plus G-Sec - Jun 2028 Maturity 70:30 Index Fund?",
+   "Nippon India Nifty SDL Plus G-Sec - Jun 2028 Maturity 70:30 Index Fund has delivered 4.67% (1Y), 7.04% (3Y) and 0% (5Y) annualised returns as of 2026-12-15."
+  ],
+  [
+   "When was Nippon India Nifty SDL Plus G-Sec - Jun 2028 Maturity 70:30 Index Fund launched?",
+   "Nippon India Nifty SDL Plus G-Sec - Jun 2028 Maturity 70:30 Index Fund was launched on 1995-06-30."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

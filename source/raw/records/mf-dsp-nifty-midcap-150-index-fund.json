@@ -1,60 +1,203 @@
 {
  "slug": "dsp-nifty-midcap-150-index-fund",
- "name": "Dsp Nifty Midcap 150 Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "DSP Nifty Midcap 150 Index Fund",
+ "category": "Mid Cap",
+ "rank": "57",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "10.28",
+ "aum": "19.67 Cr",
+ "expense": "1.14",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 2.47,
+   "vs": -3.38,
+   "rank": "56"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 2.72,
+   "vs": -14.52,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "1Y category rank outside top 15 (#56)",
+  "Overall rank #57 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF740KA1WY1",
+  "NAV": "₹10.28",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹19.67 Cr",
+  "Expense Ratio": "1.14%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1996-12-16"
+ },
+ "objective": "The scheme seeks to generate returns that are commensurate with the performance of the Nifty Midcap 150 Index, subject to tracking error.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Ravi Gehani",
+  "bio": "Mr. Gehani has done B.Com and MMS- Finance. Prior to joining DSP Mutual Fund, he has worked with Muthoot Exim Pvt Ltd., Bullion Price Risk, Products and Operations, S-Ancial Global Solutions Pvt Ltd. and Latin Manharlal Commodities Pvt Ltd."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "BSE Ltd.",
+   "sector": "Services",
+   "value": "0.56",
+   "pct": "3.13"
+  },
+  {
+   "company": "Multi Commodity Exchange Of India Ltd.",
+   "sector": "Services",
+   "value": "0.48",
+   "pct": "2.44"
+  },
+  {
+   "company": "Laurus Labs Ltd.",
+   "sector": "Healthcare",
+   "value": "0.46",
+   "pct": "2.34"
+  },
+  {
+   "company": "The Federal Bank Ltd.",
+   "sector": "Financial",
+   "value": "0.43",
+   "pct": "2.18"
+  },
+  {
+   "company": "One 97 Communications Ltd.",
+   "sector": "Services",
+   "value": "0.36",
+   "pct": "1.85"
+  },
+  {
+   "company": "The Indian Hotels Company Ltd.",
+   "sector": "Services",
+   "value": "0.36",
+   "pct": "1.83"
+  },
+  {
+   "company": "Persistent Systems Ltd.",
+   "sector": "Technology",
+   "value": "0.35",
+   "pct": "1.76"
+  },
+  {
+   "company": "Hero Motocorp Ltd.",
+   "sector": "Automobile",
+   "value": "0.34",
+   "pct": "1.74"
+  },
+  {
+   "company": "Cummins India Ltd.",
+   "sector": "Capital Goods",
+   "value": "0.17",
+   "pct": "1.74"
+  },
+  {
+   "company": "Coforge Ltd.",
+   "sector": "Technology",
+   "value": "0.34",
+   "pct": "1.71"
+  }
+ ],
+ "similar": [
+  {
+   "name": "DSP World Gold Mining Overseas Equity Omni FoF",
+   "cat": "Equity International",
+   "r3": "42.22%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "DSP Gold ETF",
+   "cat": "Commodities Gold",
+   "r3": "24.77%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "DSP Gold ETF FoF",
+   "cat": "Commodities Gold",
+   "r3": "23.79%",
+   "rating": "3 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of DSP Nifty Midcap 150 Index Fund?",
+   "The latest Net Asset Value (NAV) of DSP Nifty Midcap 150 Index Fund is ₹10.28 as of 2026-12-16."
+  ],
+  [
+   "Which category does DSP Nifty Midcap 150 Index Fund belong to?",
+   "DSP Nifty Midcap 150 Index Fund is classified as a Mid Cap fund."
+  ],
+  [
+   "Which fund house manages DSP Nifty Midcap 150 Index Fund?",
+   "DSP Nifty Midcap 150 Index Fund is managed by DSP Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of DSP Nifty Midcap 150 Index Fund?",
+   "The Assets Under Management (AUM) of DSP Nifty Midcap 150 Index Fund is ₹19.67 Cr."
+  ],
+  [
+   "What is the expense ratio of DSP Nifty Midcap 150 Index Fund?",
+   "The expense ratio of DSP Nifty Midcap 150 Index Fund is 1.14%."
+  ],
+  [
+   "Who is the fund manager of DSP Nifty Midcap 150 Index Fund?",
+   "DSP Nifty Midcap 150 Index Fund is managed by Ravi Gehani."
+  ],
+  [
+   "What is the minimum SIP amount for DSP Nifty Midcap 150 Index Fund?",
+   "The minimum SIP investment for DSP Nifty Midcap 150 Index Fund is ₹100."
+  ],
+  [
+   "What is the risk level of DSP Nifty Midcap 150 Index Fund?",
+   "As per the SEBI Riskometer, DSP Nifty Midcap 150 Index Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of DSP Nifty Midcap 150 Index Fund?",
+   "DSP Nifty Midcap 150 Index Fund has delivered 2.47% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was DSP Nifty Midcap 150 Index Fund launched?",
+   "DSP Nifty Midcap 150 Index Fund was launched on 1996-12-16."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

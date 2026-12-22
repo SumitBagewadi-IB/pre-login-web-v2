@@ -1,60 +1,195 @@
 {
  "slug": "motilal-oswal-nifty-reits-realty-index-fund",
- "name": "Motilal Oswal Nifty Reits Realty Index Fund",
- "category": "Mutual fund",
+ "name": "Motilal Oswal Nifty REITs & Realty Index Fund",
+ "category": "Sectoral-Other",
  "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "10.59",
+ "aum": "18.2 Cr",
+ "expense": "2.53",
+ "risk": "Very High",
  "returns": [
   {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.88,
+   "vs": -9.88,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Higher expense ratio (2.53%)",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF247L01HP8",
+  "NAV": "₹10.59",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹18.2 Cr",
+  "Expense Ratio": "2.53%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹500",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No"
+ },
+ "objective": "",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Dishant Mehta",
+  "bio": "Bachelors of Science (B.SC) Mr. Dishant Mehta has more than 11 years of experience and expertise in Financial markets across different segment -Equities, Derivatives, Commodities and Currencies"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Embassy Office Parks REIT",
+   "sector": "Construction",
+   "value": "2.55",
+   "pct": "14.02"
+  },
+  {
+   "company": "Knowledge Realty Trust",
+   "sector": "Construction",
+   "value": "2.20",
+   "pct": "12.06"
+  },
+  {
+   "company": "Brookfield India Real Estate Trust REIT",
+   "sector": "Construction",
+   "value": "2.05",
+   "pct": "11.28"
+  },
+  {
+   "company": "Nexus Select Trust",
+   "sector": "Construction",
+   "value": "1.80",
+   "pct": "9.91"
+  },
+  {
+   "company": "DLF Ltd.",
+   "sector": "Construction",
+   "value": "1.74",
+   "pct": "9.54"
+  },
+  {
+   "company": "The Phoenix Mills Ltd.",
+   "sector": "Construction",
+   "value": "1.46",
+   "pct": "8.00"
+  },
+  {
+   "company": "Lodha Developers Ltd.",
+   "sector": "Construction",
+   "value": "1.28",
+   "pct": "7.05"
+  },
+  {
+   "company": "Prestige Estates Projects Ltd.",
+   "sector": "Construction",
+   "value": "1.07",
+   "pct": "5.86"
+  },
+  {
+   "company": "Mindspace Business Parks REIT",
+   "sector": "Construction",
+   "value": "1.03",
+   "pct": "5.63"
+  },
+  {
+   "company": "Godrej Properties Ltd.",
+   "sector": "Construction",
+   "value": "0.87",
+   "pct": "4.79"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Motilal Oswal Nasdaq 100 FOF",
+   "cat": "Equity International",
+   "r3": "28.43%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Motilal Oswal Nasdaq Q50 ETF",
+   "cat": "Equity International",
+   "r3": "23.92%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Motilal Oswal Gold and Silver Passive FoF",
+   "cat": "Commodities Gold & Silver",
+   "r3": "23.5%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Motilal Oswal Nifty REITs & Realty Index Fund?",
+   "The latest Net Asset Value (NAV) of Motilal Oswal Nifty REITs & Realty Index Fund is ₹10.59 as of 2026-12-16."
+  ],
+  [
+   "Which category does Motilal Oswal Nifty REITs & Realty Index Fund belong to?",
+   "Motilal Oswal Nifty REITs & Realty Index Fund is classified as a Sectoral-Other fund."
+  ],
+  [
+   "Which fund house manages Motilal Oswal Nifty REITs & Realty Index Fund?",
+   "Motilal Oswal Nifty REITs & Realty Index Fund is managed by Motilal Oswal Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Motilal Oswal Nifty REITs & Realty Index Fund?",
+   "The Assets Under Management (AUM) of Motilal Oswal Nifty REITs & Realty Index Fund is ₹18.2 Cr."
+  ],
+  [
+   "What is the expense ratio of Motilal Oswal Nifty REITs & Realty Index Fund?",
+   "The expense ratio of Motilal Oswal Nifty REITs & Realty Index Fund is 2.53%."
+  ],
+  [
+   "Who is the fund manager of Motilal Oswal Nifty REITs & Realty Index Fund?",
+   "Motilal Oswal Nifty REITs & Realty Index Fund is managed by Dishant Mehta."
+  ],
+  [
+   "What is the minimum SIP amount for Motilal Oswal Nifty REITs & Realty Index Fund?",
+   "The minimum SIP investment for Motilal Oswal Nifty REITs & Realty Index Fund is ₹500."
+  ],
+  [
+   "What is the exit load for Motilal Oswal Nifty REITs & Realty Index Fund?",
+   "The exit load for Motilal Oswal Nifty REITs & Realty Index Fund is 1%."
+  ],
+  [
+   "What is the risk level of Motilal Oswal Nifty REITs & Realty Index Fund?",
+   "As per the SEBI Riskometer, Motilal Oswal Nifty REITs & Realty Index Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Motilal Oswal Nifty REITs & Realty Index Fund?",
+   "Motilal Oswal Nifty REITs & Realty Index Fund has delivered 0% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

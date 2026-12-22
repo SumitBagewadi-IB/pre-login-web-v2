@@ -1,60 +1,208 @@
 {
  "slug": "quant-equity-savings-fund",
  "name": "Quant Equity Savings Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Equity Savings",
+ "rank": "2",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "10.88",
+ "aum": "61.27 Cr",
+ "expense": "3.46",
+ "risk": "Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.79,
+   "vs": 3.29,
+   "rank": "2"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.22,
+   "vs": -1.71,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Top-5 ranked in category for 1Y (#2)",
+  "Overall top-10 rank in category (#2)"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Higher expense ratio (3.46%)",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF966L01EF1",
+  "NAV": "₹10.88",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹61.27 Cr",
+  "Expense Ratio": "3.46%",
+  "Risk": "Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹1000",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1996-04-15"
+ },
+ "objective": "The scheme seeks to generate regular income by predominantly investing in arbitrage opportunities in the cash and derivatives segments of the equity markets and debt and money market instruments and to generate long-term capital appreciation through unhedged exposure to equity and equity related instruments. There is no assurance that the investment objective of the scheme will be achieved.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Sameer Kate",
+  "bio": "Bachelor of Computer Science, MBA from IME Pune. Prior to joining Quant Mutual Fund, he was working with Investec Capital and Kotak Securities,"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "2.64",
+   "pct": "18.55"
+  },
+  {
+   "company": "Bajaj Auto Ltd.",
+   "sector": "Automobile",
+   "value": "1.29",
+   "pct": "9.05"
+  },
+  {
+   "company": "ITC Ltd.",
+   "sector": "Consumer Staples",
+   "value": "5.52",
+   "pct": "9.01"
+  },
+  {
+   "company": "Adani Green Energy Ltd.",
+   "sector": "Capital Goods",
+   "value": "4.14",
+   "pct": "8.45"
+  },
+  {
+   "company": "Bharti Airtel Ltd.",
+   "sector": "Communication",
+   "value": "5.16",
+   "pct": "8.42"
+  },
+  {
+   "company": "Piramal Finance Ltd.",
+   "sector": "Financial",
+   "value": "4.63",
+   "pct": "7.79"
+  },
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "3.78",
+   "pct": "7.73"
+  },
+  {
+   "company": "Indus Towers Ltd.",
+   "sector": "Communication",
+   "value": "4.71",
+   "pct": "7.68"
+  },
+  {
+   "company": "Bandhan Bank Ltd.",
+   "sector": "Financial",
+   "value": "4.57",
+   "pct": "7.46"
+  },
+  {
+   "company": "Larsen & Toubro Ltd.",
+   "sector": "Construction",
+   "value": "3.54",
+   "pct": "6.83"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Quant Multi Asset Allocation Fund",
+   "cat": "Hybrid Multi Asset Allocation",
+   "r3": "14.29%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "Quant BFSI Fund",
+   "cat": "Equity Sectoral-Banking & Financial Services",
+   "r3": "11.33%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "Quant ESG Integration Strategy Fund",
+   "cat": "Equity Thematic-ESG",
+   "r3": "11.29%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Quant Equity Savings Fund?",
+   "The latest Net Asset Value (NAV) of Quant Equity Savings Fund is ₹10.88 as of 2026-12-16."
+  ],
+  [
+   "Which category does Quant Equity Savings Fund belong to?",
+   "Quant Equity Savings Fund is classified as a Equity Savings fund."
+  ],
+  [
+   "Which fund house manages Quant Equity Savings Fund?",
+   "Quant Equity Savings Fund is managed by Quant Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Quant Equity Savings Fund?",
+   "The Assets Under Management (AUM) of Quant Equity Savings Fund is ₹61.27 Cr."
+  ],
+  [
+   "What is the expense ratio of Quant Equity Savings Fund?",
+   "The expense ratio of Quant Equity Savings Fund is 3.46%."
+  ],
+  [
+   "Who is the fund manager of Quant Equity Savings Fund?",
+   "Quant Equity Savings Fund is managed by Sameer Kate."
+  ],
+  [
+   "What is the minimum SIP amount for Quant Equity Savings Fund?",
+   "The minimum SIP investment for Quant Equity Savings Fund is ₹1,000."
+  ],
+  [
+   "What is the exit load for Quant Equity Savings Fund?",
+   "The exit load for Quant Equity Savings Fund is 1%."
+  ],
+  [
+   "What is the risk level of Quant Equity Savings Fund?",
+   "As per the SEBI Riskometer, Quant Equity Savings Fund carries a Moderate risk level."
+  ],
+  [
+   "What are the historical returns of Quant Equity Savings Fund?",
+   "Quant Equity Savings Fund has delivered 7.79% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Quant Equity Savings Fund launched?",
+   "Quant Equity Savings Fund was launched on 1996-04-15."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

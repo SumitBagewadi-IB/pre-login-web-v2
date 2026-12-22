@@ -1,60 +1,204 @@
 {
  "slug": "bajaj-finserv-small-cap-fund",
  "name": "Bajaj Finserv Small Cap Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Small Cap",
+ "rank": "14",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "11.12",
+ "aum": "2,965.99 Cr",
+ "expense": "2.36",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 18.08,
+   "vs": 5.32,
+   "rank": "12"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.81,
+   "vs": -8.54,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Decent 1Y category rank (#12)"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Higher expense ratio (2.36%)",
+  "Overall rank #14 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF0QA701BK8",
+  "NAV": "₹11.12",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹2,965.99 Cr",
+  "Expense Ratio": "2.36%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹500",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2021-10-18"
+ },
+ "objective": "The scheme seeks to generate long term capital appreciation by investing in equity and equity related securities of small cap companies.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Nimesh Chandan",
+  "bio": "Mr. Chandan is an MBA in Finance. He has good years of experience in capital markets. Prior to joining Bajaj Finserv Mutual Fund, he had been with Canara Robeco MF, ICICI Prudential MF, SBI MF and Aditya Birla Sun Life AMC as fund manager and has also worked with Stratcap Securities and Darashaw and Company."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Rubicon Research Ltd.",
+   "sector": "Healthcare",
+   "value": "117.28",
+   "pct": "3.95"
+  },
+  {
+   "company": "Sona BLW Precision Forgings Ltd.",
+   "sector": "Automobile",
+   "value": "110.00",
+   "pct": "3.71"
+  },
+  {
+   "company": "Crisil Ltd.",
+   "sector": "Services",
+   "value": "104.72",
+   "pct": "3.53"
+  },
+  {
+   "company": "Timken India Ltd.",
+   "sector": "Capital Goods",
+   "value": "95.63",
+   "pct": "3.22"
+  },
+  {
+   "company": "Schaeffler India Ltd.",
+   "sector": "Capital Goods",
+   "value": "82.27",
+   "pct": "2.77"
+  },
+  {
+   "company": "Zydus Wellness Ltd.",
+   "sector": "Consumer Staples",
+   "value": "74.21",
+   "pct": "2.50"
+  },
+  {
+   "company": "Angel One Ltd.",
+   "sector": "Financial",
+   "value": "71.60",
+   "pct": "2.41"
+  },
+  {
+   "company": "Yes Bank Ltd.",
+   "sector": "Financial",
+   "value": "37.47",
+   "pct": "2.38"
+  },
+  {
+   "company": "The Great Eastern Shipping Company Ltd.",
+   "sector": "Energy",
+   "value": "67.69",
+   "pct": "2.28"
+  },
+  {
+   "company": "Welspun Corp Ltd.",
+   "sector": "Metals & Mining",
+   "value": "66.26",
+   "pct": "2.23"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Bajaj Finserv Flexi Cap Fund",
+   "cat": "Equity Flexi Cap",
+   "r3": "14.51%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "Bajaj Finserv Liquid Fund",
+   "cat": "Debt Liquid",
+   "r3": "6.72%",
+   "rating": "2 /5"
+  },
+  {
+   "name": "Bajaj Finserv Money Market Fund",
+   "cat": "Debt Money Market",
+   "r3": "6.64%",
+   "rating": "1 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Bajaj Finserv Small Cap Fund?",
+   "The latest Net Asset Value (NAV) of Bajaj Finserv Small Cap Fund is ₹11.12 as of 2026-12-16."
+  ],
+  [
+   "Which category does Bajaj Finserv Small Cap Fund belong to?",
+   "Bajaj Finserv Small Cap Fund is classified as a Small Cap fund."
+  ],
+  [
+   "Which fund house manages Bajaj Finserv Small Cap Fund?",
+   "Bajaj Finserv Small Cap Fund is managed by Bajaj Finserv Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Bajaj Finserv Small Cap Fund?",
+   "The Assets Under Management (AUM) of Bajaj Finserv Small Cap Fund is ₹2,965.99 Cr."
+  ],
+  [
+   "What is the expense ratio of Bajaj Finserv Small Cap Fund?",
+   "The expense ratio of Bajaj Finserv Small Cap Fund is 2.36%."
+  ],
+  [
+   "Who is the fund manager of Bajaj Finserv Small Cap Fund?",
+   "Bajaj Finserv Small Cap Fund is managed by Nimesh Chandan."
+  ],
+  [
+   "What is the minimum SIP amount for Bajaj Finserv Small Cap Fund?",
+   "The minimum SIP investment for Bajaj Finserv Small Cap Fund is ₹500."
+  ],
+  [
+   "What is the risk level of Bajaj Finserv Small Cap Fund?",
+   "As per the SEBI Riskometer, Bajaj Finserv Small Cap Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Bajaj Finserv Small Cap Fund?",
+   "Bajaj Finserv Small Cap Fund has delivered 18.08% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Bajaj Finserv Small Cap Fund launched?",
+   "Bajaj Finserv Small Cap Fund was launched on 2021-10-18."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

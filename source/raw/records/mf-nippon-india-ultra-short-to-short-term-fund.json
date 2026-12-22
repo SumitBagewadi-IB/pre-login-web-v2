@@ -1,60 +1,208 @@
 {
  "slug": "nippon-india-ultra-short-to-short-term-fund",
- "name": "Nippon India Ultra Short To Short Term Fund",
- "category": "Mutual fund",
+ "name": "Nippon India Ultra Short to Short Term Fund - Retail Plan",
+ "category": "Ultra Short to Short Term",
  "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "3872.02",
+ "aum": "7,118.18 Cr",
  "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "risk": "Low To Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.97,
+   "vs": 0.52,
+   "rank": null
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.74,
+   "vs": 0.11,
+   "rank": null
   },
   {
    "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.14,
+   "vs": 0.02,
+   "rank": null
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.09,
+   "vs": 0.51,
+   "rank": null
   }
  ],
- "pros": [],
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "Strong 3Y track record vs category",
+  "Above category avg 5Y returns",
+  "No lock-in period",
+  "Outperforms category avg since launch"
+ ],
  "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "details": {
+  "ISIN": "INF204K01EN3",
+  "NAV": "₹3872.02",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹7,118.18 Cr",
+  "Risk": "Low To Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1995-06-30"
+ },
+ "objective": "The scheme aims to generate optimal returns consistent with moderate levels of risk and liquidity by investing in debt securities and money market securities.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Amber Singhania",
+  "bio": "MMS Finance (Mumbai University) Prior to joining the Nippon India AMC, he was associated with Asian Markets Securities Pvt. Ltd."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "HDFC Bank Ltd. 05/03/2027",
+   "sector": "Financial",
+   "value": "416.73",
+   "pct": "5.85"
+  },
+  {
+   "company": "State Bank of India 27/03/2026",
+   "sector": "Financial",
+   "value": "498.03",
+   "pct": "4.54"
+  },
+  {
+   "company": "Punjab National Bank 11/03/2025",
+   "sector": "Financial",
+   "value": "248.11",
+   "pct": "3.06"
+  },
+  {
+   "company": "Poonawalla Fincorp Ltd. 7.55 25/03/2027",
+   "sector": "Financial",
+   "value": "199.08",
+   "pct": "2.80"
+  },
+  {
+   "company": "Punjab National Bank 18/06/2025",
+   "sector": "Financial",
+   "value": "198.30",
+   "pct": "2.64"
+  },
+  {
+   "company": "Bank Of Baroda 04/12/2026",
+   "sector": "Financial",
+   "value": "285.02",
+   "pct": "2.60"
+  },
+  {
+   "company": "REC Ltd. 6.6 30/06/2027",
+   "sector": "Financial",
+   "value": "183.07",
+   "pct": "2.57"
+  },
+  {
+   "company": "Muthoot Finance Ltd. 04/09/2029",
+   "sector": "Financial",
+   "value": "174.64",
+   "pct": "2.45"
+  },
+  {
+   "company": "HDFC Bank Ltd. 12/03/2025",
+   "sector": "Financial",
+   "value": "198.46",
+   "pct": "2.45"
+  },
+  {
+   "company": "Power Finance Corporation Ltd. 6.73 15/10/2027",
+   "sector": "Financial",
+   "value": "172.54",
+   "pct": "2.42"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Nippon India Taiwan Equity Fund",
+   "cat": "Equity International",
+   "r3": "32.75%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Nippon India Nifty Pharma ETF",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "24.4%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Nippon India Gold Savings Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.2%",
+   "rating": "2 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Nippon India Ultra Short to Short Term Fund - Retail Plan?",
+   "The latest Net Asset Value (NAV) of Nippon India Ultra Short to Short Term Fund - Retail Plan is ₹3,872.02 as of 2026-12-16."
+  ],
+  [
+   "Which category does Nippon India Ultra Short to Short Term Fund - Retail Plan belong to?",
+   "Nippon India Ultra Short to Short Term Fund - Retail Plan is classified as a Ultra Short to Short Term fund."
+  ],
+  [
+   "Which fund house manages Nippon India Ultra Short to Short Term Fund - Retail Plan?",
+   "Nippon India Ultra Short to Short Term Fund - Retail Plan is managed by Nippon India Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Nippon India Ultra Short to Short Term Fund - Retail Plan?",
+   "The Assets Under Management (AUM) of Nippon India Ultra Short to Short Term Fund - Retail Plan is ₹7,118.18 Cr."
+  ],
+  [
+   "Who is the fund manager of Nippon India Ultra Short to Short Term Fund - Retail Plan?",
+   "Nippon India Ultra Short to Short Term Fund - Retail Plan is managed by Amber Singhania."
+  ],
+  [
+   "What is the minimum SIP amount for Nippon India Ultra Short to Short Term Fund - Retail Plan?",
+   "The minimum SIP investment for Nippon India Ultra Short to Short Term Fund - Retail Plan is ₹100."
+  ],
+  [
+   "What is the risk level of Nippon India Ultra Short to Short Term Fund - Retail Plan?",
+   "As per the SEBI Riskometer, Nippon India Ultra Short to Short Term Fund - Retail Plan carries a Low To Moderate risk level."
+  ],
+  [
+   "What are the historical returns of Nippon India Ultra Short to Short Term Fund - Retail Plan?",
+   "Nippon India Ultra Short to Short Term Fund - Retail Plan has delivered 5.97% (1Y), 6.74% (3Y) and 6.14% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Nippon India Ultra Short to Short Term Fund - Retail Plan launched?",
+   "Nippon India Ultra Short to Short Term Fund - Retail Plan was launched on 1995-06-30."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

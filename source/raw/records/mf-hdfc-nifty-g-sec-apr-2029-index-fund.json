@@ -1,60 +1,149 @@
 {
  "slug": "hdfc-nifty-g-sec-apr-2029-index-fund",
- "name": "Hdfc Nifty G Sec Apr 2029 Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "HDFC Nifty G-Sec Apr 2029 Index Fund",
+ "category": "Target Maturity",
+ "rank": "59",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "13.05",
+ "aum": "155.45 Cr",
+ "expense": "0.37",
+ "risk": "Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 3.75,
+   "vs": -0.91,
+   "rank": "65"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.89,
+   "vs": 0.07,
+   "rank": "37"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.31,
+   "vs": 0.65,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Strong 3Y track record vs category",
+  "No lock-in period",
+  "Low expense ratio (0.37%)",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "1Y category rank outside top 15 (#65)",
+  "Overall rank #59 in category"
+ ],
+ "details": {
+  "ISIN": "INF179KC1FR8",
+  "NAV": "₹13.05",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹155.45 Cr",
+  "Expense Ratio": "0.37%",
+  "Risk": "Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1999-12-10"
+ },
+ "objective": "The scheme seeks to generate returns that are commensurate (before fees and expenses) with the performance of the NIFTY G- Sec Apr 2029 Index (Underlying Index), subject to tracking difference.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Sankalp Baid",
+  "bio": "Mr. Baid is a PG Diploma in Business Management from XLRI, Jamshedpur, Chartered Accountant, B.Com Hons. (University of Calcutta). Prior to joining HDFC Asset Management Company Limited, he has worked with BNP Paribas Bank, India Ratings & Research, Future First Info Services and BSR & Co (part of KPMG)."
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "HDFC Pharma And Healthcare Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "30.81%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "HDFC Defence Fund",
+   "cat": "Equity Thematic-Other",
+   "r3": "28.8%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "HDFC Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.26%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of HDFC Nifty G-Sec Apr 2029 Index Fund?",
+   "The latest Net Asset Value (NAV) of HDFC Nifty G-Sec Apr 2029 Index Fund is ₹13.05 as of 2026-12-16."
+  ],
+  [
+   "Which category does HDFC Nifty G-Sec Apr 2029 Index Fund belong to?",
+   "HDFC Nifty G-Sec Apr 2029 Index Fund is classified as a Target Maturity fund."
+  ],
+  [
+   "Which fund house manages HDFC Nifty G-Sec Apr 2029 Index Fund?",
+   "HDFC Nifty G-Sec Apr 2029 Index Fund is managed by HDFC Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of HDFC Nifty G-Sec Apr 2029 Index Fund?",
+   "The Assets Under Management (AUM) of HDFC Nifty G-Sec Apr 2029 Index Fund is ₹155.45 Cr."
+  ],
+  [
+   "What is the expense ratio of HDFC Nifty G-Sec Apr 2029 Index Fund?",
+   "The expense ratio of HDFC Nifty G-Sec Apr 2029 Index Fund is 0.37%."
+  ],
+  [
+   "Who is the fund manager of HDFC Nifty G-Sec Apr 2029 Index Fund?",
+   "HDFC Nifty G-Sec Apr 2029 Index Fund is managed by Sankalp Baid."
+  ],
+  [
+   "What is the minimum SIP amount for HDFC Nifty G-Sec Apr 2029 Index Fund?",
+   "The minimum SIP investment for HDFC Nifty G-Sec Apr 2029 Index Fund is ₹100."
+  ],
+  [
+   "What is the risk level of HDFC Nifty G-Sec Apr 2029 Index Fund?",
+   "As per the SEBI Riskometer, HDFC Nifty G-Sec Apr 2029 Index Fund carries a Moderate risk level."
+  ],
+  [
+   "What are the historical returns of HDFC Nifty G-Sec Apr 2029 Index Fund?",
+   "HDFC Nifty G-Sec Apr 2029 Index Fund has delivered 3.75% (1Y), 6.89% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was HDFC Nifty G-Sec Apr 2029 Index Fund launched?",
+   "HDFC Nifty G-Sec Apr 2029 Index Fund was launched on 1999-12-10."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

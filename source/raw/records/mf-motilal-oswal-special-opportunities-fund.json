@@ -1,60 +1,208 @@
 {
  "slug": "motilal-oswal-special-opportunities-fund",
  "name": "Motilal Oswal Special Opportunities Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Thematic-Other",
+ "rank": "9",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-15",
+ "nav": "12.9",
+ "aum": "139.93 Cr",
+ "expense": "2.89",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 22.84,
+   "vs": 14.33,
+   "rank": "9"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 20.54,
+   "vs": 5.82,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Decent 1Y category rank (#9)",
+  "Overall top-10 rank in category (#9)",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Higher expense ratio (2.89%)"
+ ],
+ "details": {
+  "ISIN": "INF247L01FV0",
+  "NAV": "₹12.9",
+  "NAV Date": "2026-12-15",
+  "AUM": "₹139.93 Cr",
+  "Expense Ratio": "2.89%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2009-12-29"
+ },
+ "objective": "The scheme seeks to generate long term capital appreciation by investing in opportunities presented by special situations such as corporate restructuring, mergers & acquisitions, government policy and/or regulatory changes, disruption, upcoming and new trends, new & emerging sectors, companies/sectors going through temporary unique challenges and other similar instances.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Ajay Khandelwal",
+  "bio": "Mr. Khandelwal is MBA & Bachelor of Engineering. Prior to joining Motilal Oswal Mutual Fund, he has worked with Canara Robeco Mutual Fund, BOI AXA Mutual Fund, B&K Securities and Infosys."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Bajaj Finance Ltd.",
+   "sector": "Financial",
+   "value": "10.71",
+   "pct": "7.65"
+  },
+  {
+   "company": "ITC Hotels Ltd.",
+   "sector": "Services",
+   "value": "9.81",
+   "pct": "7.01"
+  },
+  {
+   "company": "Multi Commodity Exchange Of India Ltd.",
+   "sector": "Services",
+   "value": "4.48",
+   "pct": "6.50"
+  },
+  {
+   "company": "Muthoot Finance Ltd.",
+   "sector": "Financial",
+   "value": "4.55",
+   "pct": "6.14"
+  },
+  {
+   "company": "Diamond Power Infrastructure Ltd.",
+   "sector": "Capital Goods",
+   "value": "8.17",
+   "pct": "5.84"
+  },
+  {
+   "company": "Billionbrains Garage Ventures Ltd.",
+   "sector": "Financial",
+   "value": "4.06",
+   "pct": "5.82"
+  },
+  {
+   "company": "Ather Energy Ltd.",
+   "sector": "Automobile",
+   "value": "4.05",
+   "pct": "5.46"
+  },
+  {
+   "company": "Adani Enterprises Ltd.",
+   "sector": "Services",
+   "value": "4.18",
+   "pct": "5.11"
+  },
+  {
+   "company": "Shriram Finance Ltd",
+   "sector": "Financial",
+   "value": "4.08",
+   "pct": "4.99"
+  },
+  {
+   "company": "Aditya Birla Capital Ltd.",
+   "sector": "Financial",
+   "value": "4.04",
+   "pct": "4.95"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Motilal Oswal Nasdaq 100 FOF",
+   "cat": "Equity International",
+   "r3": "28.43%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Motilal Oswal Nasdaq Q50 ETF",
+   "cat": "Equity International",
+   "r3": "23.92%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Motilal Oswal Gold and Silver Passive FoF",
+   "cat": "Commodities Gold & Silver",
+   "r3": "23.5%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Motilal Oswal Special Opportunities Fund?",
+   "The latest Net Asset Value (NAV) of Motilal Oswal Special Opportunities Fund is ₹12.9 as of 2026-12-15."
+  ],
+  [
+   "Which category does Motilal Oswal Special Opportunities Fund belong to?",
+   "Motilal Oswal Special Opportunities Fund is classified as a Thematic-Other fund."
+  ],
+  [
+   "Which fund house manages Motilal Oswal Special Opportunities Fund?",
+   "Motilal Oswal Special Opportunities Fund is managed by Motilal Oswal Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Motilal Oswal Special Opportunities Fund?",
+   "The Assets Under Management (AUM) of Motilal Oswal Special Opportunities Fund is ₹139.93 Cr."
+  ],
+  [
+   "What is the expense ratio of Motilal Oswal Special Opportunities Fund?",
+   "The expense ratio of Motilal Oswal Special Opportunities Fund is 2.89%."
+  ],
+  [
+   "Who is the fund manager of Motilal Oswal Special Opportunities Fund?",
+   "Motilal Oswal Special Opportunities Fund is managed by Ajay Khandelwal."
+  ],
+  [
+   "What is the minimum SIP amount for Motilal Oswal Special Opportunities Fund?",
+   "The minimum SIP investment for Motilal Oswal Special Opportunities Fund is ₹500."
+  ],
+  [
+   "What is the exit load for Motilal Oswal Special Opportunities Fund?",
+   "The exit load for Motilal Oswal Special Opportunities Fund is 1%."
+  ],
+  [
+   "What is the risk level of Motilal Oswal Special Opportunities Fund?",
+   "As per the SEBI Riskometer, Motilal Oswal Special Opportunities Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Motilal Oswal Special Opportunities Fund?",
+   "Motilal Oswal Special Opportunities Fund has delivered 22.84% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-15."
+  ],
+  [
+   "When was Motilal Oswal Special Opportunities Fund launched?",
+   "Motilal Oswal Special Opportunities Fund was launched on 2009-12-29."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

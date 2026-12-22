@@ -1,60 +1,214 @@
 {
  "slug": "sbi-dividend-yield-fund",
- "name": "Sbi Dividend Yield Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "SBI Dividend Yield Fund",
+ "category": "Thematic-Dividend Yield",
+ "rank": "3",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "16.17",
+ "aum": "8,334.38 Cr",
+ "expense": "2.04",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 4.69,
+   "vs": 2.88,
+   "rank": "3"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 8.6,
+   "vs": 0.0,
+   "rank": "5"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 13.63,
+   "vs": -3.95,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Top-5 ranked in category for 1Y (#3)",
+  "Overall top-10 rank in category (#3)"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Higher expense ratio (2.04%)",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF200KA11W9",
+  "NAV": "₹16.17",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹8,334.38 Cr",
+  "Expense Ratio": "2.04%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1987-06-29"
+ },
+ "objective": "The scheme seeks to provide investors with opportunities for capital appreciation and/or dividend distribution by investing predominantly in a well-diversified portfolio of equity and equity related instruments of dividend yielding companies.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Nidhi Chawla",
+  "bio": "Ms. Chawla holds BBS degree and has also done MBE and CFA. She joined SBI Mutual Fund in May 2007. She has been working as an equity research analyst covering various sectors including Real Estate, Infrastructure and Construction."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "488.68",
+   "pct": "5.86"
+  },
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "378.81",
+   "pct": "4.50"
+  },
+  {
+   "company": "Power Grid Corporation Of India Ltd.",
+   "sector": "Energy",
+   "value": "363.36",
+   "pct": "4.04"
+  },
+  {
+   "company": "Larsen & Toubro Ltd.",
+   "sector": "Construction",
+   "value": "311.41",
+   "pct": "3.74"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "286.47",
+   "pct": "3.44"
+  },
+  {
+   "company": "Life Insurance Corporation of India",
+   "sector": "Insurance",
+   "value": "280.99",
+   "pct": "3.37"
+  },
+  {
+   "company": "ACME Solar Holdings Ltd.",
+   "sector": "Energy",
+   "value": "265.42",
+   "pct": "3.18"
+  },
+  {
+   "company": "Tata Consultancy Services Ltd.",
+   "sector": "Technology",
+   "value": "266.45",
+   "pct": "3.08"
+  },
+  {
+   "company": "Bharti Airtel Ltd.",
+   "sector": "Communication",
+   "value": "251.12",
+   "pct": "3.01"
+  },
+  {
+   "company": "Interglobe Aviation Ltd.",
+   "sector": "Services",
+   "value": "237.05",
+   "pct": "2.84"
+  }
+ ],
+ "similar": [
+  {
+   "name": "SBI Healthcare Opportunities Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "25.3%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "SBI Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.37%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "SBI Children's Fund - Investment Plan",
+   "cat": "Equity Flexi Cap",
+   "r3": "17.55%",
+   "rating": "5 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of SBI Dividend Yield Fund?",
+   "The latest Net Asset Value (NAV) of SBI Dividend Yield Fund is ₹16.17 as of 2026-12-16."
+  ],
+  [
+   "Which category does SBI Dividend Yield Fund belong to?",
+   "SBI Dividend Yield Fund is classified as a Thematic-Dividend Yield fund."
+  ],
+  [
+   "Which fund house manages SBI Dividend Yield Fund?",
+   "SBI Dividend Yield Fund is managed by SBI Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of SBI Dividend Yield Fund?",
+   "The Assets Under Management (AUM) of SBI Dividend Yield Fund is ₹8,334.38 Cr."
+  ],
+  [
+   "What is the expense ratio of SBI Dividend Yield Fund?",
+   "The expense ratio of SBI Dividend Yield Fund is 2.04%."
+  ],
+  [
+   "Who is the fund manager of SBI Dividend Yield Fund?",
+   "SBI Dividend Yield Fund is managed by Nidhi Chawla."
+  ],
+  [
+   "What is the minimum SIP amount for SBI Dividend Yield Fund?",
+   "The minimum SIP investment for SBI Dividend Yield Fund is ₹500."
+  ],
+  [
+   "What is the exit load for SBI Dividend Yield Fund?",
+   "The exit load for SBI Dividend Yield Fund is 1%."
+  ],
+  [
+   "What is the risk level of SBI Dividend Yield Fund?",
+   "As per the SEBI Riskometer, SBI Dividend Yield Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of SBI Dividend Yield Fund?",
+   "SBI Dividend Yield Fund has delivered 4.69% (1Y), 8.6% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was SBI Dividend Yield Fund launched?",
+   "SBI Dividend Yield Fund was launched on 1987-06-29."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

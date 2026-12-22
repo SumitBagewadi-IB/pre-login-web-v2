@@ -1,60 +1,214 @@
 {
  "slug": "edelweiss-focused-fund",
  "name": "Edelweiss Focused Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Focused",
+ "rank": "23",
+ "rating": "3/5",
+ "nav_date": "2026-12-16",
+ "nav": "17.17",
+ "aum": "1,051.27 Cr",
+ "expense": "2.3",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 2.94,
+   "vs": -3.93,
+   "rank": "22"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 8.98,
+   "vs": -1.24,
+   "rank": "15"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 13.15,
+   "vs": -3.51,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Higher expense ratio (2.3%)",
+  "1Y category rank outside top 15 (#22)",
+  "Overall rank #23 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF754K01OL0",
+  "NAV": "₹17.17",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹1,051.27 Cr",
+  "Expense Ratio": "2.3%",
+  "Risk": "Very High",
+  "Rating": "3 / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2008-04-30"
+ },
+ "objective": "The scheme seeks to generate long term capital appreciation by investing in equity and equity related instruments of upto 30 companies across market capitalisation.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Nikhil Gada",
+  "bio": "CFA (USA), MBA- Finance, B.E (EXTC) Prior to joining the Edelweiss Mutual Fund, he was associated with Abakkus Asset Managers, Asian Market Securities, CLSA India and Morgan Stanley."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "95.85",
+   "pct": "9.12"
+  },
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "70.49",
+   "pct": "6.71"
+  },
+  {
+   "company": "Reliance Industries Ltd.",
+   "sector": "Energy",
+   "value": "59.77",
+   "pct": "5.69"
+  },
+  {
+   "company": "Larsen & Toubro Ltd.",
+   "sector": "Construction",
+   "value": "56.54",
+   "pct": "5.38"
+  },
+  {
+   "company": "Multi Commodity Exchange Of India Ltd.",
+   "sector": "Services",
+   "value": "56.48",
+   "pct": "5.37"
+  },
+  {
+   "company": "Marico Ltd.",
+   "sector": "Consumer Staples",
+   "value": "53.96",
+   "pct": "5.13"
+  },
+  {
+   "company": "Tata Steel Ltd.",
+   "sector": "Metals & Mining",
+   "value": "44.86",
+   "pct": "4.68"
+  },
+  {
+   "company": "Mankind Pharma Ltd.",
+   "sector": "Healthcare",
+   "value": "45.81",
+   "pct": "4.36"
+  },
+  {
+   "company": "Persistent Systems Ltd.",
+   "sector": "Technology",
+   "value": "41.31",
+   "pct": "4.31"
+  },
+  {
+   "company": "Shriram Finance Ltd",
+   "sector": "Financial",
+   "value": "42.10",
+   "pct": "4.00"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Edelweiss Gold and Silver ETF FoF",
+   "cat": "Commodities Gold & Silver",
+   "r3": "24.79%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "20.8%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Edelweiss Emerging Markets Opportunities Equity Offshore Fund",
+   "cat": "Equity International",
+   "r3": "17.92%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Edelweiss Focused Fund?",
+   "The latest Net Asset Value (NAV) of Edelweiss Focused Fund is ₹17.17 as of 2026-12-16."
+  ],
+  [
+   "Which category does Edelweiss Focused Fund belong to?",
+   "Edelweiss Focused Fund is classified as a Focused fund."
+  ],
+  [
+   "Which fund house manages Edelweiss Focused Fund?",
+   "Edelweiss Focused Fund is managed by Edelweiss Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Edelweiss Focused Fund?",
+   "The Assets Under Management (AUM) of Edelweiss Focused Fund is ₹1,051.27 Cr."
+  ],
+  [
+   "What is the expense ratio of Edelweiss Focused Fund?",
+   "The expense ratio of Edelweiss Focused Fund is 2.3%."
+  ],
+  [
+   "Who is the fund manager of Edelweiss Focused Fund?",
+   "Edelweiss Focused Fund is managed by Nikhil Gada."
+  ],
+  [
+   "What is the minimum SIP amount for Edelweiss Focused Fund?",
+   "The minimum SIP investment for Edelweiss Focused Fund is ₹100."
+  ],
+  [
+   "What is the exit load for Edelweiss Focused Fund?",
+   "The exit load for Edelweiss Focused Fund is 1%."
+  ],
+  [
+   "What is the risk level of Edelweiss Focused Fund?",
+   "As per the SEBI Riskometer, Edelweiss Focused Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Edelweiss Focused Fund?",
+   "Edelweiss Focused Fund has delivered 2.94% (1Y), 8.98% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Edelweiss Focused Fund launched?",
+   "Edelweiss Focused Fund was launched on 2008-04-30."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

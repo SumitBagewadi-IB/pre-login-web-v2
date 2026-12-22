@@ -1,60 +1,153 @@
 {
  "slug": "invesco-india-nifty-g-sec-jul-2027-index-fund",
- "name": "Invesco India Nifty G Sec Jul 2027 Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "Invesco India Nifty G-sec Jul 2027 Index Fund",
+ "category": "Target Maturity",
+ "rank": "28",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "1287.17",
+ "aum": "81.65 Cr",
+ "expense": "0.29",
+ "risk": "Low",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.06,
+   "vs": 0.4,
+   "rank": "28"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.86,
+   "vs": 0.04,
+   "rank": "42"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.97,
+   "vs": 0.31,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "Strong 3Y track record vs category",
+  "No lock-in period",
+  "Low expense ratio (0.29%)",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "1Y category rank outside top 15 (#28)",
+  "Overall rank #28 in category"
+ ],
+ "details": {
+  "ISIN": "INF205KA1759",
+  "NAV": "₹1287.17",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹81.65 Cr",
+  "Expense Ratio": "0.29%",
+  "Risk": "Low",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2006-07-24"
+ },
+ "objective": "The scheme seeks to generate returns which correspond (before fees and expenses) to the performance of Nifty G-sec Jul 2027 Index, subject to tracking difference.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.25%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Gaurav Jakhotia",
+  "bio": "B.E. (Computer Engineering Mumbai University), PGDM (Financial Services) Prior to joining Invesco AMC, he was associated with Reliance Nippon Life Insurance Company Ltd, HDFC Life Insurance Company Ltd, IndiaFirst Life Insurance Company Ltd, Trust Financial Consultancy Services Pvt. Ltd."
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "Invesco India Gold ETF FoF",
+   "cat": "Commodities Gold",
+   "r3": "24.37%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "Invesco India Mid Cap Fund",
+   "cat": "Equity Mid Cap",
+   "r3": "21.38%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "Invesco India Large & Mid Cap Fund",
+   "cat": "Equity Large & MidCap",
+   "r3": "20.61%",
+   "rating": "5 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Invesco India Nifty G-sec Jul 2027 Index Fund?",
+   "The latest Net Asset Value (NAV) of Invesco India Nifty G-sec Jul 2027 Index Fund is ₹1,287.17 as of 2026-12-16."
+  ],
+  [
+   "Which category does Invesco India Nifty G-sec Jul 2027 Index Fund belong to?",
+   "Invesco India Nifty G-sec Jul 2027 Index Fund is classified as a Target Maturity fund."
+  ],
+  [
+   "Which fund house manages Invesco India Nifty G-sec Jul 2027 Index Fund?",
+   "Invesco India Nifty G-sec Jul 2027 Index Fund is managed by Invesco Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Invesco India Nifty G-sec Jul 2027 Index Fund?",
+   "The Assets Under Management (AUM) of Invesco India Nifty G-sec Jul 2027 Index Fund is ₹81.65 Cr."
+  ],
+  [
+   "What is the expense ratio of Invesco India Nifty G-sec Jul 2027 Index Fund?",
+   "The expense ratio of Invesco India Nifty G-sec Jul 2027 Index Fund is 0.29%."
+  ],
+  [
+   "Who is the fund manager of Invesco India Nifty G-sec Jul 2027 Index Fund?",
+   "Invesco India Nifty G-sec Jul 2027 Index Fund is managed by Gaurav Jakhotia."
+  ],
+  [
+   "What is the minimum SIP amount for Invesco India Nifty G-sec Jul 2027 Index Fund?",
+   "The minimum SIP investment for Invesco India Nifty G-sec Jul 2027 Index Fund is ₹500."
+  ],
+  [
+   "What is the exit load for Invesco India Nifty G-sec Jul 2027 Index Fund?",
+   "The exit load for Invesco India Nifty G-sec Jul 2027 Index Fund is 0.25%."
+  ],
+  [
+   "What is the risk level of Invesco India Nifty G-sec Jul 2027 Index Fund?",
+   "As per the SEBI Riskometer, Invesco India Nifty G-sec Jul 2027 Index Fund carries a Low risk level."
+  ],
+  [
+   "What are the historical returns of Invesco India Nifty G-sec Jul 2027 Index Fund?",
+   "Invesco India Nifty G-sec Jul 2027 Index Fund has delivered 5.06% (1Y), 6.86% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Invesco India Nifty G-sec Jul 2027 Index Fund launched?",
+   "Invesco India Nifty G-sec Jul 2027 Index Fund was launched on 2006-07-24."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

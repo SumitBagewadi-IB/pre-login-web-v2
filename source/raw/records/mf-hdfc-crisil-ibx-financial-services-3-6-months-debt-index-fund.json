@@ -1,60 +1,204 @@
 {
  "slug": "hdfc-crisil-ibx-financial-services-3-6-months-debt-index-fund",
- "name": "Hdfc Crisil Ibx Financial Services 3 6 Months Debt Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "HDFC CRISIL-IBX Financial Services 3-6 Months Debt Index Fund",
+ "category": "Ultra Short Term",
+ "rank": "1",
+ "rating": "4/5",
+ "nav_date": "2026-12-16",
+ "nav": "11.12",
+ "aum": "2,081.81 Cr",
+ "expense": "0.25",
+ "risk": "Low To Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.86,
+   "vs": 0.79,
+   "rank": "1"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.81,
+   "vs": 0.31,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Low expense ratio (0.25%)",
+  "Top-5 ranked in category for 1Y (#1)",
+  "Overall top-10 rank in category (#1)",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "3Y returns below category average"
+ ],
+ "details": {
+  "ISIN": "INF179KC1JJ7",
+  "NAV": "₹11.12",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹2,081.81 Cr",
+  "Expense Ratio": "0.25%",
+  "Risk": "Low To Moderate",
+  "Rating": "4 / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1999-12-10"
+ },
+ "objective": "The scheme seeks to generate returns that are commensurate (before fees and expenses) with the performance of the CRISIL-IBX Financial Services 3-6 Months Debt Index, subject to tracking difference.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Anupam Joshi",
+  "bio": "Mr. Joshi is a PGDM in Business Management. Prior to joining HDFC Mutual Fund he has worked with IDFC AMC, Principal Asset Management Company and ICAP India Pvt. Ltd."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Bajaj Housing Finance Ltd. 7.65 21/07/2025",
+   "sector": "Financial",
+   "value": "35.04",
+   "pct": "11.13"
+  },
+  {
+   "company": "REC Ltd. 7.7 31/08/2026",
+   "sector": "Financial",
+   "value": "284.67",
+   "pct": "10.40"
+  },
+  {
+   "company": "Aditya Birla Capital Ltd. 7.88 12/02/2026",
+   "sector": "Financial",
+   "value": "60.14",
+   "pct": "9.59"
+  },
+  {
+   "company": "ICICI Securities Ltd. 333-D 20/02/2026",
+   "sector": "Financial",
+   "value": "59.14",
+   "pct": "9.43"
+  },
+  {
+   "company": "REC Ltd. 7.55 31/10/2026",
+   "sector": "Financial",
+   "value": "200.18",
+   "pct": "8.84"
+  },
+  {
+   "company": "Mahindra & Mahindra Financial Services Ltd. 7.96 26/09/2025",
+   "sector": "Financial",
+   "value": "25.06",
+   "pct": "7.96"
+  },
+  {
+   "company": "Sundaram Finance Ltd. 7.74 09/06/2025",
+   "sector": "Financial",
+   "value": "25.00",
+   "pct": "7.94"
+  },
+  {
+   "company": "Bajaj Finance Ltd. 91-D 11/06/2025",
+   "sector": "Financial",
+   "value": "24.95",
+   "pct": "7.92"
+  },
+  {
+   "company": "LIC Housing Finance Ltd. 5.78 11/09/2025",
+   "sector": "Financial",
+   "value": "24.92",
+   "pct": "7.91"
+  },
+  {
+   "company": "Bajaj Housing Finance Ltd. 7.78 26/05/2026",
+   "sector": "Financial",
+   "value": "125.02",
+   "pct": "7.75"
+  }
+ ],
+ "similar": [
+  {
+   "name": "HDFC Pharma And Healthcare Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "30.81%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "HDFC Defence Fund",
+   "cat": "Equity Thematic-Other",
+   "r3": "28.8%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "HDFC Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.26%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of HDFC CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "The latest Net Asset Value (NAV) of HDFC CRISIL-IBX Financial Services 3-6 Months Debt Index Fund is ₹11.12 as of 2026-12-16."
+  ],
+  [
+   "Which category does HDFC CRISIL-IBX Financial Services 3-6 Months Debt Index Fund belong to?",
+   "HDFC CRISIL-IBX Financial Services 3-6 Months Debt Index Fund is classified as a Ultra Short Term fund."
+  ],
+  [
+   "Which fund house manages HDFC CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "HDFC CRISIL-IBX Financial Services 3-6 Months Debt Index Fund is managed by HDFC Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of HDFC CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "The Assets Under Management (AUM) of HDFC CRISIL-IBX Financial Services 3-6 Months Debt Index Fund is ₹2,081.81 Cr."
+  ],
+  [
+   "What is the expense ratio of HDFC CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "The expense ratio of HDFC CRISIL-IBX Financial Services 3-6 Months Debt Index Fund is 0.25%."
+  ],
+  [
+   "Who is the fund manager of HDFC CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "HDFC CRISIL-IBX Financial Services 3-6 Months Debt Index Fund is managed by Anupam Joshi."
+  ],
+  [
+   "What is the minimum SIP amount for HDFC CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "The minimum SIP investment for HDFC CRISIL-IBX Financial Services 3-6 Months Debt Index Fund is ₹100."
+  ],
+  [
+   "What is the risk level of HDFC CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "As per the SEBI Riskometer, HDFC CRISIL-IBX Financial Services 3-6 Months Debt Index Fund carries a Low To Moderate risk level."
+  ],
+  [
+   "What are the historical returns of HDFC CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "HDFC CRISIL-IBX Financial Services 3-6 Months Debt Index Fund has delivered 6.86% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was HDFC CRISIL-IBX Financial Services 3-6 Months Debt Index Fund launched?",
+   "HDFC CRISIL-IBX Financial Services 3-6 Months Debt Index Fund was launched on 1999-12-10."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

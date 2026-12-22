@@ -1,60 +1,183 @@
 {
  "slug": "motilal-oswal-contra-fund",
  "name": "Motilal Oswal Contra Fund",
- "category": "Mutual fund",
+ "category": "Value Oriented",
  "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "11.28",
+ "aum": "469.63 Cr",
+ "expense": "3.62",
+ "risk": "Very High",
  "returns": [
   {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 12.83,
+   "vs": -3.24,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Higher expense ratio (3.62%)",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF247L01GZ9",
+  "NAV": "₹11.28",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹469.63 Cr",
+  "Expense Ratio": "3.62%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min Additional Inv.": "₹500",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No"
+ },
+ "objective": "",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Swapnil P Mayekar",
+  "bio": "Mr. Mayekar is an M.Com from Mumbai University and also holds an Advanced Diploma in Business Administration from Welingkar, Mumbai. Prior to joining Motilal Oswal AMC  he worked with Business Standard Limited from Aug 2005 to Feb 2010."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Divi's Laboratories Ltd.",
+   "sector": "Healthcare",
+   "value": "32.00",
+   "pct": "6.81"
+  },
+  {
+   "company": "Solar Industries India Ltd.",
+   "sector": "Chemicals",
+   "value": "29.37",
+   "pct": "6.25"
+  },
+  {
+   "company": "Axis Bank Ltd.",
+   "sector": "Financial",
+   "value": "27.51",
+   "pct": "5.86"
+  },
+  {
+   "company": "State Bank of India",
+   "sector": "Financial",
+   "value": "26.79",
+   "pct": "5.70"
+  },
+  {
+   "company": "ABB India Ltd.",
+   "sector": "Capital Goods",
+   "value": "25.44",
+   "pct": "5.42"
+  },
+  {
+   "company": "Sun Pharmaceutical Industries Ltd.",
+   "sector": "Healthcare",
+   "value": "20.01",
+   "pct": "5.35"
+  },
+  {
+   "company": "HDFC Asset Management Company Ltd.",
+   "sector": "Financial",
+   "value": "15.58",
+   "pct": "4.94"
+  },
+  {
+   "company": "Bosch Ltd.",
+   "sector": "Automobile",
+   "value": "22.43",
+   "pct": "4.78"
+  },
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "21.06",
+   "pct": "4.48"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Motilal Oswal Nasdaq 100 FOF",
+   "cat": "Equity International",
+   "r3": "28.43%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Motilal Oswal Nasdaq Q50 ETF",
+   "cat": "Equity International",
+   "r3": "23.92%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Motilal Oswal Gold and Silver Passive FoF",
+   "cat": "Commodities Gold & Silver",
+   "r3": "23.5%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Motilal Oswal Contra Fund?",
+   "The latest Net Asset Value (NAV) of Motilal Oswal Contra Fund is ₹11.28 as of 2026-12-16."
+  ],
+  [
+   "Which category does Motilal Oswal Contra Fund belong to?",
+   "Motilal Oswal Contra Fund is classified as a Value Oriented fund."
+  ],
+  [
+   "Which fund house manages Motilal Oswal Contra Fund?",
+   "Motilal Oswal Contra Fund is managed by Motilal Oswal Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Motilal Oswal Contra Fund?",
+   "The Assets Under Management (AUM) of Motilal Oswal Contra Fund is ₹469.63 Cr."
+  ],
+  [
+   "What is the expense ratio of Motilal Oswal Contra Fund?",
+   "The expense ratio of Motilal Oswal Contra Fund is 3.62%."
+  ],
+  [
+   "Who is the fund manager of Motilal Oswal Contra Fund?",
+   "Motilal Oswal Contra Fund is managed by Swapnil P Mayekar."
+  ],
+  [
+   "What is the exit load for Motilal Oswal Contra Fund?",
+   "The exit load for Motilal Oswal Contra Fund is 1%."
+  ],
+  [
+   "What is the risk level of Motilal Oswal Contra Fund?",
+   "As per the SEBI Riskometer, Motilal Oswal Contra Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Motilal Oswal Contra Fund?",
+   "Motilal Oswal Contra Fund has delivered 0% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

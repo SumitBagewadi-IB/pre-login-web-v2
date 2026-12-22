@@ -3558,7 +3558,7 @@ JS=r'''
   var ftb = [].slice.call(document.querySelectorAll('#ft button')), ftp = ftb.map(function (b) { return $(b.getAttribute('aria-controls')); });
   ftb.forEach(function (b, i) { b.addEventListener('click', function () { ftb.forEach(function (x, k) { x.setAttribute('aria-selected', String(k === i)); ftp[k].hidden = k !== i; }); }); });
   /* ---------- search ---------- */
-  var LEGACY_SEARCH = !!$('sw'); /* the shared header (site.js) owns search; the old box only runs if it is still on the page */
+  var LEGACY_SEARCH = !!document.getElementById('sw');   /* $() returns a dummy element when missing, so ask the DOM directly */ /* the shared header (site.js) owns search; the old box only runs if it is still on the page */
   var q = $('q'), sm = $('sm');
   function results() {
     var v = q.value.trim().toLowerCase(); if (!v) { sm.hidden = true; q.setAttribute('aria-expanded', 'false'); return []; }
@@ -3897,6 +3897,7 @@ addEventListener('pagereveal',function(){{if(window._tnY!=null)scrollTo({{top:wi
 <link rel="stylesheet" href="{ASSET_BASE}design-system.css?v={DS_V}" />
 <link rel="stylesheet" href="{ASSET_BASE}app.css?v={CSS_V}" />
 <script defer src="{ASSET_BASE}app.js?v={JS_V}"></script>
+<script>window.IB_URLBASE='../web-pages/';</script>
 <script defer src="{ASSET_BASE}search-index.js?v={DS_V}"></script>
 <script defer src="{ASSET_BASE}site.js?v={DS_V}"></script>
 <script type="application/ld+json">
@@ -4197,7 +4198,7 @@ OUT=R+'../stock-page/'; _os.makedirs(OUT,exist_ok=True)
 _os.makedirs(OUT+'assets',exist_ok=True)
 open(OUT+'assets/app.css','w').write(CSS_MIN); open(OUT+'assets/app.js','w').write(JS_MIN)
 import shutil
-for f in ('design-system.css','site.js','search-index.js'): shutil.copy(R+'../web-pages/assets/'+f, OUT+'assets/'+f)   # shared header/footer assets (run web/build.py first)
+for f in ('design-system.css','site.js','search-index.js','search-stocks.js','search-funds.js'): shutil.copy(R+'../web-pages/assets/'+f, OUT+'assets/'+f)   # shared header/footer assets (run web/build.py first)
 DS_PAD={'dpc','anr','fcard','news','shc','tc','qc','dch','fut'}; DS_FLUSH={'sc','tw','evc','allfin','howcard','evd'}
 def add_ds(h):
     def f(m):
@@ -4219,3 +4220,4 @@ print('built',len(HTML),'ltp',ltp,'verdict',verdict,n_bull,n_neu,n_bear,'macd',r
 
 print('pages:',', '.join(FILES[n] for n in ORDER))
 import subprocess,sys;subprocess.run([sys.executable,os.path.join(os.path.dirname(os.path.abspath(__file__)),'css_prune.py')],check=True)
+subprocess.run([sys.executable,os.path.join(os.path.dirname(os.path.abspath(__file__)),'export_site.py')],check=True)   # copy the Reliance pages into web-pages/ for the Worker

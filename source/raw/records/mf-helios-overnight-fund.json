@@ -1,60 +1,137 @@
 {
  "slug": "helios-overnight-fund",
  "name": "Helios Overnight Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Overnight",
+ "rank": "31",
+ "rating": "2/5",
+ "nav_date": "2026-12-16",
+ "nav": "1195.94",
+ "aum": "2,023 Cr",
+ "expense": "0.25",
+ "risk": "Low",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.11,
+   "vs": -0.05,
+   "rank": "31"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.79,
+   "vs": -0.04,
+   "rank": "30"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.85,
+   "vs": -0.18,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period",
+  "Low expense ratio (0.25%)"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "1Y category rank outside top 15 (#31)",
+  "Overall rank #31 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF0R8701095",
+  "NAV": "₹1195.94",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹2,023 Cr",
+  "Expense Ratio": "0.25%",
+  "Risk": "Low",
+  "Rating": "2 / 5",
+  "Min Additional Inv.": "₹5000",
+  "SIP Allowed": "No",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2021-05-21"
+ },
+ "objective": "The Scheme seeks to seek to generate returns commensurate with low risk and providing high level of liquidity, through investments made in debt and money market securities having maturity of 1 business day including TREPS (Tri-Party Repo) and Reverse Repo.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Devesh Kumar Bhatt",
+  "bio": "CFA Level III Cleared (August 2023), Master of Commerce (Accountancy), Bachelor of Management Studies (Finance) Prior to joining the Helios AMC, he was associated with Acko Life Insurance Limited, SBI DHFL Limited, Lalit Mohan Bhatt & Associates and Kotak Mahindra Bank Limited."
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "Helios Flexi Cap Fund",
+   "cat": "Equity Flexi Cap",
+   "r3": "14.43%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "Helios Small Cap Fund",
+   "cat": "Equity Small Cap",
+   "r3": "",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Helios Overnight Fund?",
+   "The latest Net Asset Value (NAV) of Helios Overnight Fund is ₹1,195.94 as of 2026-12-16."
+  ],
+  [
+   "Which category does Helios Overnight Fund belong to?",
+   "Helios Overnight Fund is classified as a Overnight fund."
+  ],
+  [
+   "Which fund house manages Helios Overnight Fund?",
+   "Helios Overnight Fund is managed by Helios Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Helios Overnight Fund?",
+   "The Assets Under Management (AUM) of Helios Overnight Fund is ₹2,023 Cr."
+  ],
+  [
+   "What is the expense ratio of Helios Overnight Fund?",
+   "The expense ratio of Helios Overnight Fund is 0.25%."
+  ],
+  [
+   "Who is the fund manager of Helios Overnight Fund?",
+   "Helios Overnight Fund is managed by Devesh Kumar Bhatt."
+  ],
+  [
+   "What is the risk level of Helios Overnight Fund?",
+   "As per the SEBI Riskometer, Helios Overnight Fund carries a Low risk level."
+  ],
+  [
+   "What are the historical returns of Helios Overnight Fund?",
+   "Helios Overnight Fund has delivered 5.11% (1Y), 5.79% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Helios Overnight Fund launched?",
+   "Helios Overnight Fund was launched on 2021-05-21."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

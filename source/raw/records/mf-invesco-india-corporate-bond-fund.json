@@ -1,60 +1,163 @@
 {
  "slug": "invesco-india-corporate-bond-fund",
- "name": "Invesco India Corporate Bond Fund",
- "category": "Mutual fund",
+ "name": "Invesco India Corporate Bond Fund - Plan B",
+ "category": "Corporate Bond",
  "rank": "",
- "rating": "",
+ "rating": "Not Rated",
  "nav_date": "",
  "nav": "",
- "aum": "",
+ "aum": "3,346.85 Cr",
  "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
- "returns": [
-  {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  }
+ "risk": "Moderate",
+ "returns": [],
+ "pros": [
+  "No lock-in period"
  ],
- "pros": [],
  "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "details": {
+  "ISIN": "INF205K01RR3",
+  "AUM": "₹3,346.85 Cr",
+  "Risk": "Moderate",
+  "Rating": "Not Rated / 5",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "No",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2006-07-24"
+ },
+ "objective": "The fund generates regular and stable income by investing predominantly in bonds issued by corporates. The scheme will invest in bonds which are rated AA+/ AAA by credit rating agencies.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Krishna Venkat Cheemalapati",
+  "bio": "Mr. Cheemalapati is a B.E., PGDBA and CFA from ICFAI Hyderabad. Prior to joining Invesco Mutual Fund, he has worked with Reliance General Insurance Company Ltd. as CIO and with ICAP India Pvt. Ltd as fixed income dealer."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "HDFC Bank Ltd. 10/06/2026",
+   "sector": "Financial",
+   "value": "147.91",
+   "pct": "3.03"
+  },
+  {
+   "company": "LIC Housing Finance Ltd. 8.7 23/03/2029",
+   "sector": "Financial",
+   "value": "100.52",
+   "pct": "3.00"
+  },
+  {
+   "company": "REC Ltd. 7.89 31/03/2030",
+   "sector": "Financial",
+   "value": "99.17",
+   "pct": "2.96"
+  },
+  {
+   "company": "Mindspace Business Parks REIT 14/09/2027",
+   "sector": "Construction",
+   "value": "99.33",
+   "pct": "2.86"
+  },
+  {
+   "company": "Indian Railway Finance Corporation Ltd. 8.35 13/03/2029",
+   "sector": "Financial",
+   "value": "75.18",
+   "pct": "2.25"
+  },
+  {
+   "company": "Bajaj Housing Finance Ltd. 8.25 27/05/2031",
+   "sector": "Financial",
+   "value": "74.21",
+   "pct": "2.22"
+  },
+  {
+   "company": "Power Finance Corporation Ltd. 7.41 25/02/2030",
+   "sector": "Financial",
+   "value": "73.40",
+   "pct": "2.19"
+  },
+  {
+   "company": "Power Finance Corporation Ltd. 0.08",
+   "sector": "Financial",
+   "value": "73.40",
+   "pct": "2.19"
+  },
+  {
+   "company": "Bajaj Housing Finance Ltd. 6.95 28/01/2028",
+   "sector": "Financial",
+   "value": "74.14",
+   "pct": "1.81"
+  },
+  {
+   "company": "Bajaj Finance Ltd. 7.82 31/01/2034",
+   "sector": "Financial",
+   "value": "74.76",
+   "pct": "1.77"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Invesco India Gold ETF FoF",
+   "cat": "Commodities Gold",
+   "r3": "24.37%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "Invesco India Mid Cap Fund",
+   "cat": "Equity Mid Cap",
+   "r3": "21.38%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "Invesco India Large & Mid Cap Fund",
+   "cat": "Equity Large & MidCap",
+   "r3": "20.61%",
+   "rating": "5 /5"
+  }
+ ],
+ "faq": [
+  [
+   "Which category does Invesco India Corporate Bond Fund - Plan B belong to?",
+   "Invesco India Corporate Bond Fund - Plan B is classified as a Corporate Bond fund."
+  ],
+  [
+   "Which fund house manages Invesco India Corporate Bond Fund - Plan B?",
+   "Invesco India Corporate Bond Fund - Plan B is managed by Invesco Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Invesco India Corporate Bond Fund - Plan B?",
+   "The Assets Under Management (AUM) of Invesco India Corporate Bond Fund - Plan B is ₹3,346.85 Cr."
+  ],
+  [
+   "Who is the fund manager of Invesco India Corporate Bond Fund - Plan B?",
+   "Invesco India Corporate Bond Fund - Plan B is managed by Krishna Venkat Cheemalapati."
+  ],
+  [
+   "What is the risk level of Invesco India Corporate Bond Fund - Plan B?",
+   "As per the SEBI Riskometer, Invesco India Corporate Bond Fund - Plan B carries a Moderate risk level."
+  ],
+  [
+   "When was Invesco India Corporate Bond Fund - Plan B launched?",
+   "Invesco India Corporate Bond Fund - Plan B was launched on 2006-07-24."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

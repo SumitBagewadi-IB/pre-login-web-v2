@@ -1,60 +1,142 @@
 {
  "slug": "sbi-dynamic-asset-allocation-active-fof",
- "name": "Sbi Dynamic Asset Allocation Active Fof",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "SBI Dynamic Asset Allocation Active FoF",
+ "category": "Dynamic Asset Allocation",
+ "rank": "22",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-15",
+ "nav": "10.61",
+ "aum": "2,232.45 Cr",
+ "expense": "1.34",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 4.15,
+   "vs": 0.63,
+   "rank": "22"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 4.87,
+   "vs": -6.51,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "1Y category rank outside top 15 (#22)",
+  "Overall rank #22 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF200KB1977",
+  "NAV": "₹10.61",
+  "NAV Date": "2026-12-15",
+  "AUM": "₹2,232.45 Cr",
+  "Expense Ratio": "1.34%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1987-06-29"
+ },
+ "objective": "The scheme seeks to generate long-term capital appreciation by investing in actively managed equity oriented and actively managed debt oriented mutual fund schemes.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "NA"
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Nidhi Chawla",
+  "bio": "Ms. Chawla holds BBS degree and has also done MBE and CFA. She joined SBI Mutual Fund in May 2007. She has been working as an equity research analyst covering various sectors including Real Estate, Infrastructure and Construction."
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "SBI Healthcare Opportunities Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "25.3%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "SBI Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.37%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "SBI Children's Fund - Investment Plan",
+   "cat": "Equity Flexi Cap",
+   "r3": "17.55%",
+   "rating": "5 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of SBI Dynamic Asset Allocation Active FoF?",
+   "The latest Net Asset Value (NAV) of SBI Dynamic Asset Allocation Active FoF is ₹10.61 as of 2026-12-15."
+  ],
+  [
+   "Which category does SBI Dynamic Asset Allocation Active FoF belong to?",
+   "SBI Dynamic Asset Allocation Active FoF is classified as a Dynamic Asset Allocation fund."
+  ],
+  [
+   "Which fund house manages SBI Dynamic Asset Allocation Active FoF?",
+   "SBI Dynamic Asset Allocation Active FoF is managed by SBI Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of SBI Dynamic Asset Allocation Active FoF?",
+   "The Assets Under Management (AUM) of SBI Dynamic Asset Allocation Active FoF is ₹2,232.45 Cr."
+  ],
+  [
+   "What is the expense ratio of SBI Dynamic Asset Allocation Active FoF?",
+   "The expense ratio of SBI Dynamic Asset Allocation Active FoF is 1.34%."
+  ],
+  [
+   "Who is the fund manager of SBI Dynamic Asset Allocation Active FoF?",
+   "SBI Dynamic Asset Allocation Active FoF is managed by Nidhi Chawla."
+  ],
+  [
+   "What is the minimum SIP amount for SBI Dynamic Asset Allocation Active FoF?",
+   "The minimum SIP investment for SBI Dynamic Asset Allocation Active FoF is ₹500."
+  ],
+  [
+   "What is the risk level of SBI Dynamic Asset Allocation Active FoF?",
+   "As per the SEBI Riskometer, SBI Dynamic Asset Allocation Active FoF carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of SBI Dynamic Asset Allocation Active FoF?",
+   "SBI Dynamic Asset Allocation Active FoF has delivered 4.15% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-15."
+  ],
+  [
+   "When was SBI Dynamic Asset Allocation Active FoF launched?",
+   "SBI Dynamic Asset Allocation Active FoF was launched on 1987-06-29."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

@@ -1,60 +1,135 @@
 {
  "slug": "groww-multi-asset-omni-fof",
- "name": "Groww Multi Asset Omni Fof",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "Groww Multi Asset Omni FoF",
+ "category": "Multi Asset Allocation",
+ "rank": "7",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-15",
+ "nav": "10.49",
+ "aum": "76.42 Cr",
+ "expense": "1.24",
+ "risk": "Very High",
  "returns": [
   {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 4.85,
+   "vs": -8.24,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period",
+  "Overall top-10 rank in category (#7)"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF666M01NF6",
+  "NAV": "₹10.49",
+  "NAV Date": "2026-12-15",
+  "AUM": "₹76.42 Cr",
+  "Expense Ratio": "1.24%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹500",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2008-04-10"
+ },
+ "objective": "The scheme seeks to generate capital appreciation and income through a diversified portfolio of equity, debt, Gold & Silver ETFs. There is no assurance or guarantee that the investment objective of the Scheme will be achieved.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "NA"
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Shashi Kumar",
+  "bio": "BBA, PGDBM Prior to joining Groww MF, he was associated with Bharti Axa Life Co. Ltd. & Canara HSBC Life Insurance Co. Ltd."
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "Groww Large Cap Fund",
+   "cat": "Equity Large Cap",
+   "r3": "8.14%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Groww Nifty Total Market Index Fund",
+   "cat": "Equity Flexi Cap",
+   "r3": "7.64%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Groww Value Fund",
+   "cat": "Equity Value Oriented",
+   "r3": "7.14%",
+   "rating": "2 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Groww Multi Asset Omni FoF?",
+   "The latest Net Asset Value (NAV) of Groww Multi Asset Omni FoF is ₹10.49 as of 2026-12-15."
+  ],
+  [
+   "Which category does Groww Multi Asset Omni FoF belong to?",
+   "Groww Multi Asset Omni FoF is classified as a Multi Asset Allocation fund."
+  ],
+  [
+   "Which fund house manages Groww Multi Asset Omni FoF?",
+   "Groww Multi Asset Omni FoF is managed by Groww Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Groww Multi Asset Omni FoF?",
+   "The Assets Under Management (AUM) of Groww Multi Asset Omni FoF is ₹76.42 Cr."
+  ],
+  [
+   "What is the expense ratio of Groww Multi Asset Omni FoF?",
+   "The expense ratio of Groww Multi Asset Omni FoF is 1.24%."
+  ],
+  [
+   "Who is the fund manager of Groww Multi Asset Omni FoF?",
+   "Groww Multi Asset Omni FoF is managed by Shashi Kumar."
+  ],
+  [
+   "What is the minimum SIP amount for Groww Multi Asset Omni FoF?",
+   "The minimum SIP investment for Groww Multi Asset Omni FoF is ₹500."
+  ],
+  [
+   "What is the risk level of Groww Multi Asset Omni FoF?",
+   "As per the SEBI Riskometer, Groww Multi Asset Omni FoF carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Groww Multi Asset Omni FoF?",
+   "Groww Multi Asset Omni FoF has delivered 0% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-15."
+  ],
+  [
+   "When was Groww Multi Asset Omni FoF launched?",
+   "Groww Multi Asset Omni FoF was launched on 2008-04-10."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

@@ -1,60 +1,202 @@
 {
  "slug": "bajaj-finserv-consumption-fund",
  "name": "Bajaj Finserv Consumption Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Thematic-Consumption",
+ "rank": "18",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "9.53",
+ "aum": "593.89 Cr",
+ "expense": "2.89",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 1.33,
+   "vs": -2.09,
+   "rank": "22"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": -2.34,
+   "vs": -15.8,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Higher expense ratio (2.89%)",
+  "1Y category rank outside top 15 (#22)",
+  "Overall rank #18 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF0QA701979",
+  "NAV": "₹9.53",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹593.89 Cr",
+  "Expense Ratio": "2.89%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2021-10-18"
+ },
+ "objective": "The scheme seeks to generate long term capital appreciation by predominantly investing in equity and equity related securities of companies that are likely to benefit directly or indirectly from the domestic consumption led demand.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Kishore Agarwal",
+  "bio": "CFA Charter holder and Bachelors in finance Prior to joining the Bajaj Finserv AMC, he was associated with CRISIL Limited and Visible Alpha (now S&P Global Market Intelligence)."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Eternal Ltd.",
+   "sector": "Services",
+   "value": "57.41",
+   "pct": "9.67"
+  },
+  {
+   "company": "Bharti Airtel Ltd.",
+   "sector": "Communication",
+   "value": "32.46",
+   "pct": "5.47"
+  },
+  {
+   "company": "Mahindra & Mahindra Ltd.",
+   "sector": "Automobile",
+   "value": "27.12",
+   "pct": "4.57"
+  },
+  {
+   "company": "Hindustan Unilever Ltd.",
+   "sector": "Consumer Staples",
+   "value": "22.98",
+   "pct": "3.87"
+  },
+  {
+   "company": "Trent Ltd.",
+   "sector": "Services",
+   "value": "21.45",
+   "pct": "3.61"
+  },
+  {
+   "company": "Zydus Wellness Ltd.",
+   "sector": "Consumer Staples",
+   "value": "20.60",
+   "pct": "3.47"
+  },
+  {
+   "company": "PVR Inox Ltd.",
+   "sector": "Services",
+   "value": "18.36",
+   "pct": "3.09"
+  },
+  {
+   "company": "TVS Motor Company Ltd.",
+   "sector": "Automobile",
+   "value": "18.22",
+   "pct": "3.07"
+  },
+  {
+   "company": "Bajaj Auto Ltd.",
+   "sector": "Automobile",
+   "value": "16.93",
+   "pct": "3.06"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Bajaj Finserv Flexi Cap Fund",
+   "cat": "Equity Flexi Cap",
+   "r3": "14.51%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "Bajaj Finserv Liquid Fund",
+   "cat": "Debt Liquid",
+   "r3": "6.72%",
+   "rating": "2 /5"
+  },
+  {
+   "name": "Bajaj Finserv Money Market Fund",
+   "cat": "Debt Money Market",
+   "r3": "6.64%",
+   "rating": "1 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Bajaj Finserv Consumption Fund?",
+   "The latest Net Asset Value (NAV) of Bajaj Finserv Consumption Fund is ₹9.53 as of 2026-12-16."
+  ],
+  [
+   "Which category does Bajaj Finserv Consumption Fund belong to?",
+   "Bajaj Finserv Consumption Fund is classified as a Thematic-Consumption fund."
+  ],
+  [
+   "Which fund house manages Bajaj Finserv Consumption Fund?",
+   "Bajaj Finserv Consumption Fund is managed by Bajaj Finserv Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Bajaj Finserv Consumption Fund?",
+   "The Assets Under Management (AUM) of Bajaj Finserv Consumption Fund is ₹593.89 Cr."
+  ],
+  [
+   "What is the expense ratio of Bajaj Finserv Consumption Fund?",
+   "The expense ratio of Bajaj Finserv Consumption Fund is 2.89%."
+  ],
+  [
+   "Who is the fund manager of Bajaj Finserv Consumption Fund?",
+   "Bajaj Finserv Consumption Fund is managed by Kishore Agarwal."
+  ],
+  [
+   "What is the minimum SIP amount for Bajaj Finserv Consumption Fund?",
+   "The minimum SIP investment for Bajaj Finserv Consumption Fund is ₹500."
+  ],
+  [
+   "What is the exit load for Bajaj Finserv Consumption Fund?",
+   "The exit load for Bajaj Finserv Consumption Fund is 1%."
+  ],
+  [
+   "What is the risk level of Bajaj Finserv Consumption Fund?",
+   "As per the SEBI Riskometer, Bajaj Finserv Consumption Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Bajaj Finserv Consumption Fund?",
+   "Bajaj Finserv Consumption Fund has delivered 1.33% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Bajaj Finserv Consumption Fund launched?",
+   "Bajaj Finserv Consumption Fund was launched on 2021-10-18."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

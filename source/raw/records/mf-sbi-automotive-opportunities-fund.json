@@ -1,60 +1,208 @@
 {
  "slug": "sbi-automotive-opportunities-fund",
- "name": "Sbi Automotive Opportunities Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "SBI Automotive Opportunities Fund",
+ "category": "Sectoral-Auto & Transportation",
+ "rank": "1",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-15",
+ "nav": "14.39",
+ "aum": "6,460.19 Cr",
+ "expense": "1.96",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 29.62,
+   "vs": 20.61,
+   "rank": "1"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 15.22,
+   "vs": -0.6,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Top-5 ranked in category for 1Y (#1)",
+  "Overall top-10 rank in category (#1)"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Higher expense ratio (1.96%)",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF200KB1159",
+  "NAV": "₹14.39",
+  "NAV Date": "2026-12-15",
+  "AUM": "₹6,460.19 Cr",
+  "Expense Ratio": "1.96%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1987-06-29"
+ },
+ "objective": "The scheme seeks to generate long-term capital appreciation to unit holders from a portfolio that is invested in equity and equity related instruments of companies engaged in automotive & allied business activities theme.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Tanmaya Desai",
+  "bio": "Mr. Desai is a B.E. (Electronics), MBA (Finance) and CFA (Level III). Prior to joining SBI Mutual Fund he has worked with D.J. Sanghvi College of Engineering and Patni Computer Systems Ltd."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Mahindra & Mahindra Ltd.",
+   "sector": "Automobile",
+   "value": "812.00",
+   "pct": "12.57"
+  },
+  {
+   "company": "Eicher Motors Ltd.",
+   "sector": "Automobile",
+   "value": "387.36",
+   "pct": "6.00"
+  },
+  {
+   "company": "Samvardhana Motherson International Ltd.",
+   "sector": "Automobile",
+   "value": "363.15",
+   "pct": "5.62"
+  },
+  {
+   "company": "TVS Motor Company Ltd.",
+   "sector": "Automobile",
+   "value": "332.20",
+   "pct": "5.14"
+  },
+  {
+   "company": "Sona BLW Precision Forgings Ltd.",
+   "sector": "Automobile",
+   "value": "321.62",
+   "pct": "4.98"
+  },
+  {
+   "company": "Bosch Ltd.",
+   "sector": "Automobile",
+   "value": "265.50",
+   "pct": "4.11"
+  },
+  {
+   "company": "Ather Energy Ltd.",
+   "sector": "Automobile",
+   "value": "240.34",
+   "pct": "3.72"
+  },
+  {
+   "company": "Sansera Engineering Ltd.",
+   "sector": "Automobile",
+   "value": "223.20",
+   "pct": "3.46"
+  },
+  {
+   "company": "Tata Motors Ltd.",
+   "sector": "Automobile",
+   "value": "223.08",
+   "pct": "3.45"
+  },
+  {
+   "company": "Tata Motors Passenger Vehicles Ltd.",
+   "sector": "Automobile",
+   "value": "170.05",
+   "pct": "3.15"
+  }
+ ],
+ "similar": [
+  {
+   "name": "SBI Healthcare Opportunities Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "25.3%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "SBI Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.37%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "SBI Children's Fund - Investment Plan",
+   "cat": "Equity Flexi Cap",
+   "r3": "17.55%",
+   "rating": "5 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of SBI Automotive Opportunities Fund?",
+   "The latest Net Asset Value (NAV) of SBI Automotive Opportunities Fund is ₹14.39 as of 2026-12-15."
+  ],
+  [
+   "Which category does SBI Automotive Opportunities Fund belong to?",
+   "SBI Automotive Opportunities Fund is classified as a Sectoral-Auto & Transportation fund."
+  ],
+  [
+   "Which fund house manages SBI Automotive Opportunities Fund?",
+   "SBI Automotive Opportunities Fund is managed by SBI Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of SBI Automotive Opportunities Fund?",
+   "The Assets Under Management (AUM) of SBI Automotive Opportunities Fund is ₹6,460.19 Cr."
+  ],
+  [
+   "What is the expense ratio of SBI Automotive Opportunities Fund?",
+   "The expense ratio of SBI Automotive Opportunities Fund is 1.96%."
+  ],
+  [
+   "Who is the fund manager of SBI Automotive Opportunities Fund?",
+   "SBI Automotive Opportunities Fund is managed by Tanmaya Desai."
+  ],
+  [
+   "What is the minimum SIP amount for SBI Automotive Opportunities Fund?",
+   "The minimum SIP investment for SBI Automotive Opportunities Fund is ₹500."
+  ],
+  [
+   "What is the exit load for SBI Automotive Opportunities Fund?",
+   "The exit load for SBI Automotive Opportunities Fund is 1%."
+  ],
+  [
+   "What is the risk level of SBI Automotive Opportunities Fund?",
+   "As per the SEBI Riskometer, SBI Automotive Opportunities Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of SBI Automotive Opportunities Fund?",
+   "SBI Automotive Opportunities Fund has delivered 29.62% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-15."
+  ],
+  [
+   "When was SBI Automotive Opportunities Fund launched?",
+   "SBI Automotive Opportunities Fund was launched on 1987-06-29."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

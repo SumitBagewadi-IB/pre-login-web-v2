@@ -1,60 +1,195 @@
 {
  "slug": "kotak-services-fund",
  "name": "Kotak Services Fund",
- "category": "Mutual fund",
+ "category": "Thematic-Other",
  "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "11.26",
+ "aum": "782.43 Cr",
+ "expense": "2.62",
+ "risk": "Very High",
  "returns": [
   {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 12.55,
+   "vs": -2.17,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Higher expense ratio (2.62%)",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF174KA1YY2",
+  "NAV": "₹11.26",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹782.43 Cr",
+  "Expense Ratio": "2.62%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No"
+ },
+ "objective": "",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.50%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Venkata Sudheer Guntupalli",
+  "bio": "PGDM IIM Kozhikode, B.Tech (CSE) JNTU Prior to joining Kotak Mahindra Asset Management Company, he was associated with ICICI Securities and Motilal Oswal Financial Services as a Research Analyst. He also worked as an Institutional Equities Analyst with Ambit Capital."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "67.45",
+   "pct": "8.62"
+  },
+  {
+   "company": "Tata Consultancy Services Ltd.",
+   "sector": "Technology",
+   "value": "58.32",
+   "pct": "7.45"
+  },
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "54.56",
+   "pct": "6.97"
+  },
+  {
+   "company": "State Bank of India",
+   "sector": "Financial",
+   "value": "54.16",
+   "pct": "6.92"
+  },
+  {
+   "company": "Bharti Airtel Ltd.",
+   "sector": "Communication",
+   "value": "51.71",
+   "pct": "6.61"
+  },
+  {
+   "company": "Axis Bank Ltd.",
+   "sector": "Financial",
+   "value": "42.02",
+   "pct": "5.37"
+  },
+  {
+   "company": "Infosys Ltd.",
+   "sector": "Technology",
+   "value": "40.26",
+   "pct": "5.15"
+  },
+  {
+   "company": "Max Healthcare Institute Ltd.",
+   "sector": "Healthcare",
+   "value": "36.39",
+   "pct": "4.86"
+  },
+  {
+   "company": "Titan Company Ltd.",
+   "sector": "Consumer Discretionary",
+   "value": "34.36",
+   "pct": "4.81"
+  },
+  {
+   "company": "Tech Mahindra Ltd.",
+   "sector": "Technology",
+   "value": "33.37",
+   "pct": "4.27"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Kotak Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.17%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Kotak Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.1%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Kotak Silver ETF FoF",
+   "cat": "Commodities Silver",
+   "r3": "23.15%",
+   "rating": "3 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Kotak Services Fund?",
+   "The latest Net Asset Value (NAV) of Kotak Services Fund is ₹11.26 as of 2026-12-16."
+  ],
+  [
+   "Which category does Kotak Services Fund belong to?",
+   "Kotak Services Fund is classified as a Thematic-Other fund."
+  ],
+  [
+   "Which fund house manages Kotak Services Fund?",
+   "Kotak Services Fund is managed by Kotak Mahindra Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Kotak Services Fund?",
+   "The Assets Under Management (AUM) of Kotak Services Fund is ₹782.43 Cr."
+  ],
+  [
+   "What is the expense ratio of Kotak Services Fund?",
+   "The expense ratio of Kotak Services Fund is 2.62%."
+  ],
+  [
+   "Who is the fund manager of Kotak Services Fund?",
+   "Kotak Services Fund is managed by Venkata Sudheer Guntupalli."
+  ],
+  [
+   "What is the minimum SIP amount for Kotak Services Fund?",
+   "The minimum SIP investment for Kotak Services Fund is ₹500."
+  ],
+  [
+   "What is the exit load for Kotak Services Fund?",
+   "The exit load for Kotak Services Fund is 0.5%."
+  ],
+  [
+   "What is the risk level of Kotak Services Fund?",
+   "As per the SEBI Riskometer, Kotak Services Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Kotak Services Fund?",
+   "Kotak Services Fund has delivered 0% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

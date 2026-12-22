@@ -1,60 +1,203 @@
 {
  "slug": "mirae-asset-nifty-total-market-index-fund",
  "name": "Mirae Asset Nifty Total Market Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Flexi Cap",
+ "rank": "46",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "10.63",
+ "aum": "39.3 Cr",
+ "expense": "0.99",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 2.47,
+   "vs": -2.86,
+   "rank": "46"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 2.92,
+   "vs": -12.39,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "1Y category rank outside top 15 (#46)",
+  "Overall rank #46 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF769K01MA5",
+  "NAV": "₹10.63",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹39.3 Cr",
+  "Expense Ratio": "0.99%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹99",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹5000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2007-11-30"
+ },
+ "objective": "The scheme seeks to generate returns, before expenses, that are commensurate with the performance of Nifty Total Market Total Return Index, subject to tracking error.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Sudip Shere",
+  "bio": "PGDM in Supply Chain Management & BSC Statistics. Prior to joining Mirae Asset AMC, he was associated with ICICI Prudential Asset Management Company Limited, Avenue Supermart Limited and Cipla Limited."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "2.39",
+   "pct": "6.08"
+  },
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "2.15",
+   "pct": "5.48"
+  },
+  {
+   "company": "Reliance Industries Ltd.",
+   "sector": "Energy",
+   "value": "1.65",
+   "pct": "4.19"
+  },
+  {
+   "company": "Bharti Airtel Ltd.",
+   "sector": "Communication",
+   "value": "1.16",
+   "pct": "2.96"
+  },
+  {
+   "company": "Larsen & Toubro Ltd.",
+   "sector": "Construction",
+   "value": "0.88",
+   "pct": "2.23"
+  },
+  {
+   "company": "State Bank of India",
+   "sector": "Financial",
+   "value": "0.86",
+   "pct": "2.18"
+  },
+  {
+   "company": "Infosys Ltd.",
+   "sector": "Technology",
+   "value": "0.75",
+   "pct": "1.90"
+  },
+  {
+   "company": "Axis Bank Ltd.",
+   "sector": "Financial",
+   "value": "0.71",
+   "pct": "1.81"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "0.67",
+   "pct": "1.71"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "0.75",
+   "pct": "1.55"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Mirae Asset NYSE FANG+ ETF FoF",
+   "cat": "Equity International",
+   "r3": "49.7%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Mirae Asset S&P 500 Top 50 ETF FoF",
+   "cat": "Equity International",
+   "r3": "36.46%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Mirae Asset Global X Artificial Intelligence & Technology ETF FoF",
+   "cat": "Equity International",
+   "r3": "25.21%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Mirae Asset Nifty Total Market Index Fund?",
+   "The latest Net Asset Value (NAV) of Mirae Asset Nifty Total Market Index Fund is ₹10.63 as of 2026-12-16."
+  ],
+  [
+   "Which category does Mirae Asset Nifty Total Market Index Fund belong to?",
+   "Mirae Asset Nifty Total Market Index Fund is classified as a Flexi Cap fund."
+  ],
+  [
+   "Which fund house manages Mirae Asset Nifty Total Market Index Fund?",
+   "Mirae Asset Nifty Total Market Index Fund is managed by Mirae Asset Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Mirae Asset Nifty Total Market Index Fund?",
+   "The Assets Under Management (AUM) of Mirae Asset Nifty Total Market Index Fund is ₹39.3 Cr."
+  ],
+  [
+   "What is the expense ratio of Mirae Asset Nifty Total Market Index Fund?",
+   "The expense ratio of Mirae Asset Nifty Total Market Index Fund is 0.99%."
+  ],
+  [
+   "Who is the fund manager of Mirae Asset Nifty Total Market Index Fund?",
+   "Mirae Asset Nifty Total Market Index Fund is managed by Sudip Shere."
+  ],
+  [
+   "What is the minimum SIP amount for Mirae Asset Nifty Total Market Index Fund?",
+   "The minimum SIP investment for Mirae Asset Nifty Total Market Index Fund is ₹99."
+  ],
+  [
+   "What is the risk level of Mirae Asset Nifty Total Market Index Fund?",
+   "As per the SEBI Riskometer, Mirae Asset Nifty Total Market Index Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Mirae Asset Nifty Total Market Index Fund?",
+   "Mirae Asset Nifty Total Market Index Fund has delivered 2.47% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Mirae Asset Nifty Total Market Index Fund launched?",
+   "Mirae Asset Nifty Total Market Index Fund was launched on 2007-11-30."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

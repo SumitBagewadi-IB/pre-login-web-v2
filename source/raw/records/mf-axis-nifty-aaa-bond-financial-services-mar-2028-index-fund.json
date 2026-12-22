@@ -1,60 +1,103 @@
 {
  "slug": "axis-nifty-aaa-bond-financial-services-mar-2028-index-fund",
- "name": "Axis Nifty Aaa Bond Financial Services Mar 2028 Index Fund",
- "category": "Mutual fund",
+ "name": "Axis Nifty AAA Bond Financial Services - Mar 2028 Index Fund",
+ "category": "Target Maturity",
  "rank": "",
- "rating": "",
+ "rating": "Not Rated",
  "nav_date": "",
  "nav": "",
  "aum": "",
  "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
- "returns": [
-  {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  }
+ "risk": "Moderate",
+ "returns": [],
+ "pros": [
+  "No lock-in period"
  ],
- "pros": [],
  "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "details": {
+  "ISIN": "INF846KA1093",
+  "Risk": "Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹1000",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹5000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2009-09-04"
+ },
+ "objective": "The scheme seeks to provide investment returns before fees and expenses that closely correspond to the total returns of the securities as represented by the Nifty AAA Financial Services Bond Mar 2028 Index, subject to tracking error/ tracking difference.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Hardik Shah",
+  "bio": "Mr. Shah has done B.E. Information Technology and MBA Finance. Prior to joining Axis Mutual Fund, he has worked with Nippon India Mutual Fund, Quantum Asset Management Company and ICAP India (P) Ltd."
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "Axis Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.03%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "Axis Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "23.87%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Axis Silver FoF",
+   "cat": "Commodities Silver",
+   "r3": "23.19%",
+   "rating": "4 /5"
+  }
+ ],
+ "faq": [
+  [
+   "Which category does Axis Nifty AAA Bond Financial Services - Mar 2028 Index Fund belong to?",
+   "Axis Nifty AAA Bond Financial Services - Mar 2028 Index Fund is classified as a Target Maturity fund."
+  ],
+  [
+   "Which fund house manages Axis Nifty AAA Bond Financial Services - Mar 2028 Index Fund?",
+   "Axis Nifty AAA Bond Financial Services - Mar 2028 Index Fund is managed by Axis Mutual Fund."
+  ],
+  [
+   "Who is the fund manager of Axis Nifty AAA Bond Financial Services - Mar 2028 Index Fund?",
+   "Axis Nifty AAA Bond Financial Services - Mar 2028 Index Fund is managed by Hardik Shah."
+  ],
+  [
+   "What is the minimum SIP amount for Axis Nifty AAA Bond Financial Services - Mar 2028 Index Fund?",
+   "The minimum SIP investment for Axis Nifty AAA Bond Financial Services - Mar 2028 Index Fund is ₹1,000."
+  ],
+  [
+   "What is the risk level of Axis Nifty AAA Bond Financial Services - Mar 2028 Index Fund?",
+   "As per the SEBI Riskometer, Axis Nifty AAA Bond Financial Services - Mar 2028 Index Fund carries a Moderate risk level."
+  ],
+  [
+   "When was Axis Nifty AAA Bond Financial Services - Mar 2028 Index Fund launched?",
+   "Axis Nifty AAA Bond Financial Services - Mar 2028 Index Fund was launched on 2009-09-04."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

@@ -1,60 +1,214 @@
 {
  "slug": "hdfc-technology-fund",
- "name": "Hdfc Technology Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "HDFC Technology Fund",
+ "category": "Sectoral-Technology",
+ "rank": "9",
+ "rating": "4/5",
+ "nav_date": "2026-12-16",
+ "nav": "12.45",
+ "aum": "1,576.54 Cr",
+ "expense": "2.14",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": -10.12,
+   "vs": -0.8,
+   "rank": "9"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 4.07,
+   "vs": 1.72,
+   "rank": "3"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.93,
+   "vs": -12.78,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Strong 3Y track record vs category",
+  "No lock-in period",
+  "Decent 1Y category rank (#9)",
+  "Overall top-10 rank in category (#9)"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "Higher expense ratio (2.14%)",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF179KC1HF9",
+  "NAV": "₹12.45",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹1,576.54 Cr",
+  "Expense Ratio": "2.14%",
+  "Risk": "Very High",
+  "Rating": "4 / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1999-12-10"
+ },
+ "objective": "The scheme seeks to provide long-term capital appreciation by investing predominantly in equity and equity related securities of Technology & technology related companies.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Bhagyesh Kagalkar",
+  "bio": "Mr. Kagalkar is a B.E. (Production) and MMS (Finance) Prior to joining HDFC Asset Management Company Limited, he has worked with Dolat Capital Markets Ltd., India Infoline Ltd., Sun Engineering Ltd., Al Ahlia Portfolio Securities Co., IIT Investrust."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Bharti Airtel Ltd.",
+   "sector": "Communication",
+   "value": "249.37",
+   "pct": "15.82"
+  },
+  {
+   "company": "Infosys Ltd.",
+   "sector": "Technology",
+   "value": "182.02",
+   "pct": "11.55"
+  },
+  {
+   "company": "Tata Consultancy Services Ltd.",
+   "sector": "Technology",
+   "value": "159.19",
+   "pct": "10.10"
+  },
+  {
+   "company": "HCL Technologies Ltd.",
+   "sector": "Technology",
+   "value": "121.51",
+   "pct": "7.71"
+  },
+  {
+   "company": "Tech Mahindra Ltd.",
+   "sector": "Technology",
+   "value": "84.72",
+   "pct": "5.37"
+  },
+  {
+   "company": "Mphasis Ltd.",
+   "sector": "Technology",
+   "value": "78.28",
+   "pct": "4.97"
+  },
+  {
+   "company": "Coforge Ltd.",
+   "sector": "Technology",
+   "value": "71.82",
+   "pct": "4.56"
+  },
+  {
+   "company": "Firstsource Solutions Ltd.",
+   "sector": "Services",
+   "value": "64.52",
+   "pct": "4.09"
+  },
+  {
+   "company": "Info Edge (India) Ltd.",
+   "sector": "Services",
+   "value": "64.37",
+   "pct": "4.08"
+  },
+  {
+   "company": "Zensar Technologies Ltd.",
+   "sector": "Technology",
+   "value": "57.99",
+   "pct": "3.68"
+  }
+ ],
+ "similar": [
+  {
+   "name": "HDFC Pharma And Healthcare Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "30.81%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "HDFC Defence Fund",
+   "cat": "Equity Thematic-Other",
+   "r3": "28.8%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "HDFC Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.26%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of HDFC Technology Fund?",
+   "The latest Net Asset Value (NAV) of HDFC Technology Fund is ₹12.45 as of 2026-12-16."
+  ],
+  [
+   "Which category does HDFC Technology Fund belong to?",
+   "HDFC Technology Fund is classified as a Sectoral-Technology fund."
+  ],
+  [
+   "Which fund house manages HDFC Technology Fund?",
+   "HDFC Technology Fund is managed by HDFC Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of HDFC Technology Fund?",
+   "The Assets Under Management (AUM) of HDFC Technology Fund is ₹1,576.54 Cr."
+  ],
+  [
+   "What is the expense ratio of HDFC Technology Fund?",
+   "The expense ratio of HDFC Technology Fund is 2.14%."
+  ],
+  [
+   "Who is the fund manager of HDFC Technology Fund?",
+   "HDFC Technology Fund is managed by Bhagyesh Kagalkar."
+  ],
+  [
+   "What is the minimum SIP amount for HDFC Technology Fund?",
+   "The minimum SIP investment for HDFC Technology Fund is ₹100."
+  ],
+  [
+   "What is the exit load for HDFC Technology Fund?",
+   "The exit load for HDFC Technology Fund is 1%."
+  ],
+  [
+   "What is the risk level of HDFC Technology Fund?",
+   "As per the SEBI Riskometer, HDFC Technology Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of HDFC Technology Fund?",
+   "HDFC Technology Fund has delivered -10.12% (1Y), 4.07% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was HDFC Technology Fund launched?",
+   "HDFC Technology Fund was launched on 1999-12-10."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

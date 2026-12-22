@@ -1,60 +1,214 @@
 {
  "slug": "icici-prudential-transportation-and-logistics-fund",
- "name": "Icici Prudential Transportation And Logistics Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "ICICI Prudential Transportation and Logistics Fund",
+ "category": "Sectoral-Auto & Transportation",
+ "rank": "4",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "23.12",
+ "aum": "2,024 Cr",
+ "expense": "2.06",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 11.91,
+   "vs": 2.9,
+   "rank": "4"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 18.7,
+   "vs": 2.71,
+   "rank": "3"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 22.46,
+   "vs": 6.64,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "Strong 3Y track record vs category",
+  "No lock-in period",
+  "Top-5 ranked in category for 1Y (#4)",
+  "Overall top-10 rank in category (#4)",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "Higher expense ratio (2.06%)"
+ ],
+ "details": {
+  "ISIN": "INF109KC19J8",
+  "NAV": "₹23.12",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹2,024 Cr",
+  "Expense Ratio": "2.06%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1993-10-12"
+ },
+ "objective": "The scheme is seeks to generate long term capital appreciation by investing predominantly in equity and equity related securities of companies engaged in transportation and logistics sectors.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Rajat Chandak",
+  "bio": "Mr. Chandak is a B.Com (H) and MBA. He has been associated with ICICI Prudential AMC since 2008."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Mahindra & Mahindra Ltd.",
+   "sector": "Automobile",
+   "value": "589.94",
+   "pct": "14.20"
+  },
+  {
+   "company": "Eternal Ltd.",
+   "sector": "Services",
+   "value": "367.02",
+   "pct": "8.83"
+  },
+  {
+   "company": "Maruti Suzuki India Ltd.",
+   "sector": "Automobile",
+   "value": "302.20",
+   "pct": "7.27"
+  },
+  {
+   "company": "TVS Motor Company Ltd.",
+   "sector": "Automobile",
+   "value": "275.43",
+   "pct": "6.63"
+  },
+  {
+   "company": "Interglobe Aviation Ltd.",
+   "sector": "Services",
+   "value": "251.94",
+   "pct": "6.06"
+  },
+  {
+   "company": "Hyundai Motor India Ltd.",
+   "sector": "Automobile",
+   "value": "221.01",
+   "pct": "5.32"
+  },
+  {
+   "company": "Adani Ports and Special Economic Zone Ltd.",
+   "sector": "Services",
+   "value": "208.81",
+   "pct": "5.03"
+  },
+  {
+   "company": "Tata Motors Ltd.",
+   "sector": "Automobile",
+   "value": "199.55",
+   "pct": "4.80"
+  },
+  {
+   "company": "Eicher Motors Ltd.",
+   "sector": "Automobile",
+   "value": "153.13",
+   "pct": "3.69"
+  },
+  {
+   "company": "Bajaj Auto Ltd.",
+   "sector": "Automobile",
+   "value": "147.13",
+   "pct": "3.54"
+  }
+ ],
+ "similar": [
+  {
+   "name": "ICICI Prudential Strategic Metal and Energy Equity FoF",
+   "cat": "Equity International",
+   "r3": "26.21%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "ICICI Prudential Gold ETF FoF",
+   "cat": "Commodities Gold",
+   "r3": "24.43%",
+   "rating": "2 /5"
+  },
+  {
+   "name": "ICICI Prudential Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.11%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of ICICI Prudential Transportation and Logistics Fund?",
+   "The latest Net Asset Value (NAV) of ICICI Prudential Transportation and Logistics Fund is ₹23.12 as of 2026-12-16."
+  ],
+  [
+   "Which category does ICICI Prudential Transportation and Logistics Fund belong to?",
+   "ICICI Prudential Transportation and Logistics Fund is classified as a Sectoral-Auto & Transportation fund."
+  ],
+  [
+   "Which fund house manages ICICI Prudential Transportation and Logistics Fund?",
+   "ICICI Prudential Transportation and Logistics Fund is managed by ICICI Prudential Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of ICICI Prudential Transportation and Logistics Fund?",
+   "The Assets Under Management (AUM) of ICICI Prudential Transportation and Logistics Fund is ₹2,024 Cr."
+  ],
+  [
+   "What is the expense ratio of ICICI Prudential Transportation and Logistics Fund?",
+   "The expense ratio of ICICI Prudential Transportation and Logistics Fund is 2.06%."
+  ],
+  [
+   "Who is the fund manager of ICICI Prudential Transportation and Logistics Fund?",
+   "ICICI Prudential Transportation and Logistics Fund is managed by Rajat Chandak."
+  ],
+  [
+   "What is the minimum SIP amount for ICICI Prudential Transportation and Logistics Fund?",
+   "The minimum SIP investment for ICICI Prudential Transportation and Logistics Fund is ₹100."
+  ],
+  [
+   "What is the exit load for ICICI Prudential Transportation and Logistics Fund?",
+   "The exit load for ICICI Prudential Transportation and Logistics Fund is 1%."
+  ],
+  [
+   "What is the risk level of ICICI Prudential Transportation and Logistics Fund?",
+   "As per the SEBI Riskometer, ICICI Prudential Transportation and Logistics Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of ICICI Prudential Transportation and Logistics Fund?",
+   "ICICI Prudential Transportation and Logistics Fund has delivered 11.91% (1Y), 18.7% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was ICICI Prudential Transportation and Logistics Fund launched?",
+   "ICICI Prudential Transportation and Logistics Fund was launched on 1993-10-12."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

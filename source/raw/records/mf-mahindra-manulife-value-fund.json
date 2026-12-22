@@ -1,60 +1,208 @@
 {
  "slug": "mahindra-manulife-value-fund",
  "name": "Mahindra Manulife Value Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Value Oriented",
+ "rank": "6",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "12.24",
+ "aum": "1,086.55 Cr",
+ "expense": "2.54",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 4.27,
+   "vs": 2.72,
+   "rank": "6"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 11.97,
+   "vs": -4.1,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Decent 1Y category rank (#6)",
+  "Overall top-10 rank in category (#6)"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Higher expense ratio (2.54%)",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF174V01CF5",
+  "NAV": "₹12.24",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹1,086.55 Cr",
+  "Expense Ratio": "2.54%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2016-02-04"
+ },
+ "objective": "The scheme seeks to generate long-term capital appreciation from a diversified portfolio of predominantly equity and equity related instruments of companies which are undervalued (or are trading below their intrinsic value).",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.50%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Krishna Sanghavi",
+  "bio": "Mr. Sanghvi is a B.Com (H), CWA from ICWAI, Master of Management Studies (Finance) from NMIMS, Mumbai and CFA from ICFAI. Prior to joining Mahindra Manulife Investment Management Pvt. Ltd., he has worked with Canara Robeco AMC, Kotak Mahindra AMC Ltd. and Kotak Life Insurance, Aviva Life Insurance Company Ltd.."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Reliance Industries Ltd.",
+   "sector": "Energy",
+   "value": "48.42",
+   "pct": "4.46"
+  },
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "45.33",
+   "pct": "4.17"
+  },
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "38.45",
+   "pct": "3.86"
+  },
+  {
+   "company": "Axis Bank Ltd.",
+   "sector": "Financial",
+   "value": "41.73",
+   "pct": "3.84"
+  },
+  {
+   "company": "Adani Enterprises Ltd.",
+   "sector": "Services",
+   "value": "29.80",
+   "pct": "2.74"
+  },
+  {
+   "company": "Life Insurance Corporation of India",
+   "sector": "Insurance",
+   "value": "28.70",
+   "pct": "2.64"
+  },
+  {
+   "company": "Vodafone Idea Ltd.",
+   "sector": "Communication",
+   "value": "28.31",
+   "pct": "2.61"
+  },
+  {
+   "company": "Oil India Ltd.",
+   "sector": "Energy",
+   "value": "22.88",
+   "pct": "2.11"
+  },
+  {
+   "company": "State Bank of India",
+   "sector": "Financial",
+   "value": "14.42",
+   "pct": "2.04"
+  },
+  {
+   "company": "Indusind Bank Ltd.",
+   "sector": "Financial",
+   "value": "21.47",
+   "pct": "1.98"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Mahindra Manulife Small Cap Fund",
+   "cat": "Equity Small Cap",
+   "r3": "13.63%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "Mahindra Manulife Multi Cap Fund",
+   "cat": "Equity Multi Cap",
+   "r3": "12.26%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "Mahindra Manulife Mid Cap Fund",
+   "cat": "Equity Mid Cap",
+   "r3": "11.52%",
+   "rating": "4 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Mahindra Manulife Value Fund?",
+   "The latest Net Asset Value (NAV) of Mahindra Manulife Value Fund is ₹12.24 as of 2026-12-16."
+  ],
+  [
+   "Which category does Mahindra Manulife Value Fund belong to?",
+   "Mahindra Manulife Value Fund is classified as a Value Oriented fund."
+  ],
+  [
+   "Which fund house manages Mahindra Manulife Value Fund?",
+   "Mahindra Manulife Value Fund is managed by Mahindra Manulife Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Mahindra Manulife Value Fund?",
+   "The Assets Under Management (AUM) of Mahindra Manulife Value Fund is ₹1,086.55 Cr."
+  ],
+  [
+   "What is the expense ratio of Mahindra Manulife Value Fund?",
+   "The expense ratio of Mahindra Manulife Value Fund is 2.54%."
+  ],
+  [
+   "Who is the fund manager of Mahindra Manulife Value Fund?",
+   "Mahindra Manulife Value Fund is managed by Krishna Sanghavi."
+  ],
+  [
+   "What is the minimum SIP amount for Mahindra Manulife Value Fund?",
+   "The minimum SIP investment for Mahindra Manulife Value Fund is ₹500."
+  ],
+  [
+   "What is the exit load for Mahindra Manulife Value Fund?",
+   "The exit load for Mahindra Manulife Value Fund is 0.5%."
+  ],
+  [
+   "What is the risk level of Mahindra Manulife Value Fund?",
+   "As per the SEBI Riskometer, Mahindra Manulife Value Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Mahindra Manulife Value Fund?",
+   "Mahindra Manulife Value Fund has delivered 4.27% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Mahindra Manulife Value Fund launched?",
+   "Mahindra Manulife Value Fund was launched on 2016-02-04."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

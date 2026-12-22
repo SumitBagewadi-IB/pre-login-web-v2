@@ -1,60 +1,209 @@
 {
  "slug": "jm-short-term-fund",
- "name": "Jm Short Term Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "JM Short Term Fund",
+ "category": "Short Term",
+ "rank": "17",
+ "rating": "2/5",
+ "nav_date": "2026-12-16",
+ "nav": "12.82",
+ "aum": "74.56 Cr",
+ "expense": "1.08",
+ "risk": "Low To Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 4.11,
+   "vs": -0.08,
+   "rank": "17"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.08,
+   "vs": -0.26,
+   "rank": "23"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.95,
+   "vs": -1.11,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "1Y category rank outside top 15 (#17)",
+  "Overall rank #17 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF192K01MM5",
+  "NAV": "₹12.82",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹74.56 Cr",
+  "Expense Ratio": "1.08%",
+  "Risk": "Low To Moderate",
+  "Rating": "2 / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1994-09-15"
+ },
+ "objective": "The scheme seeks to generate stable returns with a low risk strategy while maintaining liquidity through a portfolio comprising of debt and money market instruments.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Jayant Dhoot",
+  "bio": "Chartered Accountant, Company Secretary, B.Com Prior to joining the JM MF, he was worked with Taurus Corporate Advisory Services Pvt Ltd, Nuvama Wealth & Investment Ltd, NVS Brokerage Pvt. Ltd."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "HDFC Bank Ltd. 12/03/2027",
+   "sector": "Financial",
+   "value": "5.87",
+   "pct": "7.88"
+  },
+  {
+   "company": "HDFC Bank Ltd. 05/03/2027",
+   "sector": "Financial",
+   "value": "5.85",
+   "pct": "7.46"
+  },
+  {
+   "company": "HDB Financial Services Ltd. 7.96 05/01/2028",
+   "sector": "Financial",
+   "value": "4.96",
+   "pct": "6.66"
+  },
+  {
+   "company": "Mahindra & Mahindra Financial Services Ltd. 7.9 21/02/2028",
+   "sector": "Financial",
+   "value": "4.96",
+   "pct": "6.65"
+  },
+  {
+   "company": "Bajaj Housing Finance Ltd. 7.85 01/09/2028",
+   "sector": "Financial",
+   "value": "4.94",
+   "pct": "6.62"
+  },
+  {
+   "company": "Indian Bank 05/02/2027",
+   "sector": "Financial",
+   "value": "4.93",
+   "pct": "6.61"
+  },
+  {
+   "company": "REC Ltd. 7.58 31/05/2029",
+   "sector": "Financial",
+   "value": "4.92",
+   "pct": "6.60"
+  },
+  {
+   "company": "Bank Of Baroda 06/01/2027",
+   "sector": "Financial",
+   "value": "4.93",
+   "pct": "6.30"
+  },
+  {
+   "company": "Power Finance Corporation Ltd. 7.6 13/04/2029",
+   "sector": "Financial",
+   "value": "5.11",
+   "pct": "6.03"
+  },
+  {
+   "company": "Bajaj Finance Ltd. 27/02/2026",
+   "sector": "Financial",
+   "value": "5.03",
+   "pct": "5.12"
+  }
+ ],
+ "similar": [
+  {
+   "name": "JM Mid Cap Fund",
+   "cat": "Equity Mid Cap",
+   "r3": "14.06%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "JM ELSS - Tax Saver Fund",
+   "cat": "Equity ELSS - Tax Saver",
+   "r3": "11.38%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "JM Flexi Cap Fund",
+   "cat": "Equity Flexi Cap",
+   "r3": "10.29%",
+   "rating": "4 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of JM Short Term Fund?",
+   "The latest Net Asset Value (NAV) of JM Short Term Fund is ₹12.82 as of 2026-12-16."
+  ],
+  [
+   "Which category does JM Short Term Fund belong to?",
+   "JM Short Term Fund is classified as a Short Term fund."
+  ],
+  [
+   "Which fund house manages JM Short Term Fund?",
+   "JM Short Term Fund is managed by JM Financial Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of JM Short Term Fund?",
+   "The Assets Under Management (AUM) of JM Short Term Fund is ₹74.56 Cr."
+  ],
+  [
+   "What is the expense ratio of JM Short Term Fund?",
+   "The expense ratio of JM Short Term Fund is 1.08%."
+  ],
+  [
+   "Who is the fund manager of JM Short Term Fund?",
+   "JM Short Term Fund is managed by Jayant Dhoot."
+  ],
+  [
+   "What is the minimum SIP amount for JM Short Term Fund?",
+   "The minimum SIP investment for JM Short Term Fund is ₹100."
+  ],
+  [
+   "What is the risk level of JM Short Term Fund?",
+   "As per the SEBI Riskometer, JM Short Term Fund carries a Low To Moderate risk level."
+  ],
+  [
+   "What are the historical returns of JM Short Term Fund?",
+   "JM Short Term Fund has delivered 4.11% (1Y), 6.08% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was JM Short Term Fund launched?",
+   "JM Short Term Fund was launched on 1994-09-15."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

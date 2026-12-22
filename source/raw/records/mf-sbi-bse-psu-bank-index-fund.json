@@ -1,60 +1,203 @@
 {
  "slug": "sbi-bse-psu-bank-index-fund",
- "name": "Sbi Bse Psu Bank Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "SBI BSE PSU Bank Index Fund",
+ "category": "Sectoral-Banking & Financial Services",
+ "rank": "16",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "14.82",
+ "aum": "420.66 Cr",
+ "expense": "0.8",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 12.35,
+   "vs": 3.73,
+   "rank": "8"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 25.53,
+   "vs": 6.62,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Decent 1Y category rank (#8)",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Overall rank #16 in category"
+ ],
+ "details": {
+  "ISIN": "INF200KB1654",
+  "NAV": "₹14.82",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹420.66 Cr",
+  "Expense Ratio": "0.8%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1987-06-29"
+ },
+ "objective": "The scheme seeks to provide returns that, closely correspond to the total returns of the securities as represented by the underlying index, subject to tracking error.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Viral Chhadva",
+  "bio": "Mr. Chhadva has done MFM (Finance) and CFA Prior to joining SBI Mutual Fund, he has worked with India Infoline Ltd. and ICICI Securities"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "State Bank of India",
+   "sector": "Financial",
+   "value": "104.65",
+   "pct": "24.88"
+  },
+  {
+   "company": "Bank Of Baroda",
+   "sector": "Financial",
+   "value": "60.18",
+   "pct": "14.31"
+  },
+  {
+   "company": "Punjab National Bank",
+   "sector": "Financial",
+   "value": "58.69",
+   "pct": "13.95"
+  },
+  {
+   "company": "Canara Bank",
+   "sector": "Financial",
+   "value": "51.37",
+   "pct": "12.21"
+  },
+  {
+   "company": "Union Bank of India",
+   "sector": "Financial",
+   "value": "46.48",
+   "pct": "11.05"
+  },
+  {
+   "company": "Indian Bank",
+   "sector": "Financial",
+   "value": "38.14",
+   "pct": "9.07"
+  },
+  {
+   "company": "Bank of India",
+   "sector": "Financial",
+   "value": "23.00",
+   "pct": "5.47"
+  },
+  {
+   "company": "Bank of Maharashtra",
+   "sector": "Financial",
+   "value": "22.53",
+   "pct": "5.36"
+  },
+  {
+   "company": "Central Bank of India",
+   "sector": "Financial",
+   "value": "6.62",
+   "pct": "1.57"
+  },
+  {
+   "company": "Indian Overseas Bank",
+   "sector": "Financial",
+   "value": "4.77",
+   "pct": "1.13"
+  }
+ ],
+ "similar": [
+  {
+   "name": "SBI Healthcare Opportunities Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "25.3%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "SBI Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.37%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "SBI Children's Fund - Investment Plan",
+   "cat": "Equity Flexi Cap",
+   "r3": "17.55%",
+   "rating": "5 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of SBI BSE PSU Bank Index Fund?",
+   "The latest Net Asset Value (NAV) of SBI BSE PSU Bank Index Fund is ₹14.82 as of 2026-12-16."
+  ],
+  [
+   "Which category does SBI BSE PSU Bank Index Fund belong to?",
+   "SBI BSE PSU Bank Index Fund is classified as a Sectoral-Banking & Financial Services fund."
+  ],
+  [
+   "Which fund house manages SBI BSE PSU Bank Index Fund?",
+   "SBI BSE PSU Bank Index Fund is managed by SBI Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of SBI BSE PSU Bank Index Fund?",
+   "The Assets Under Management (AUM) of SBI BSE PSU Bank Index Fund is ₹420.66 Cr."
+  ],
+  [
+   "What is the expense ratio of SBI BSE PSU Bank Index Fund?",
+   "The expense ratio of SBI BSE PSU Bank Index Fund is 0.8%."
+  ],
+  [
+   "Who is the fund manager of SBI BSE PSU Bank Index Fund?",
+   "SBI BSE PSU Bank Index Fund is managed by Viral Chhadva."
+  ],
+  [
+   "What is the minimum SIP amount for SBI BSE PSU Bank Index Fund?",
+   "The minimum SIP investment for SBI BSE PSU Bank Index Fund is ₹500."
+  ],
+  [
+   "What is the risk level of SBI BSE PSU Bank Index Fund?",
+   "As per the SEBI Riskometer, SBI BSE PSU Bank Index Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of SBI BSE PSU Bank Index Fund?",
+   "SBI BSE PSU Bank Index Fund has delivered 12.35% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was SBI BSE PSU Bank Index Fund launched?",
+   "SBI BSE PSU Bank Index Fund was launched on 1987-06-29."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

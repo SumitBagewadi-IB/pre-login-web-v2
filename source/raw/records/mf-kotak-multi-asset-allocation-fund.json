@@ -1,60 +1,214 @@
 {
  "slug": "kotak-multi-asset-allocation-fund",
  "name": "Kotak Multi Asset Allocation Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Multi Asset Allocation",
+ "rank": "22",
+ "rating": "3/5",
+ "nav_date": "2026-12-16",
+ "nav": "15.53",
+ "aum": "15,691.22 Cr",
+ "expense": "1.74",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 3.29,
+   "vs": 1.11,
+   "rank": "11"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 12.71,
+   "vs": 1.63,
+   "rank": "2"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 14.58,
+   "vs": 1.49,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "Strong 3Y track record vs category",
+  "No lock-in period",
+  "Decent 1Y category rank (#11)",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "Higher expense ratio (1.74%)",
+  "Overall rank #22 in category"
+ ],
+ "details": {
+  "ISIN": "INF174KA1PA0",
+  "NAV": "₹15.53",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹15,691.22 Cr",
+  "Expense Ratio": "1.74%",
+  "Risk": "Very High",
+  "Rating": "3 / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1994-08-05"
+ },
+ "objective": "The scheme seeks to generate long term capital appreciation by investing in Equity & Equity related Securities, Debt & Money Market Instruments, Commodity ETFs and Exchange Traded Commodity Derivatives.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "NA"
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Abhishek Bisen",
+  "bio": "Mr. Bisen is a BA and MBA in Finance. Prior to joining Kotak AMC, he was working with Securities Trading Corporation Of India Ltd where he was looking at Sales & Trading of Fixed Income Products apart from doing Portfolio Advisory. His earlier assignments also include 2 years of merchant banking experience with a leading merchant banking firm."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "State Bank of India",
+   "sector": "Financial",
+   "value": "604.43",
+   "pct": "3.85"
+  },
+  {
+   "company": "Maruti Suzuki India Ltd.",
+   "sector": "Automobile",
+   "value": "464.98",
+   "pct": "2.96"
+  },
+  {
+   "company": "ITC Ltd.",
+   "sector": "Consumer Staples",
+   "value": "458.06",
+   "pct": "2.92"
+  },
+  {
+   "company": "Eternal Ltd.",
+   "sector": "Services",
+   "value": "453.66",
+   "pct": "2.89"
+  },
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "449.39",
+   "pct": "2.86"
+  },
+  {
+   "company": "NTPC Ltd.",
+   "sector": "Energy",
+   "value": "397.17",
+   "pct": "2.53"
+  },
+  {
+   "company": "Hero Motocorp Ltd.",
+   "sector": "Automobile",
+   "value": "372.58",
+   "pct": "2.37"
+  },
+  {
+   "company": "Bank Of Baroda",
+   "sector": "Financial",
+   "value": "353.75",
+   "pct": "2.25"
+  },
+  {
+   "company": "Hindustan Unilever Ltd.",
+   "sector": "Consumer Staples",
+   "value": "343.77",
+   "pct": "2.19"
+  },
+  {
+   "company": "Bharti Airtel Ltd.",
+   "sector": "Communication",
+   "value": "343.41",
+   "pct": "2.19"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Kotak Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.17%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Kotak Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.1%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Kotak Silver ETF FoF",
+   "cat": "Commodities Silver",
+   "r3": "23.15%",
+   "rating": "3 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Kotak Multi Asset Allocation Fund?",
+   "The latest Net Asset Value (NAV) of Kotak Multi Asset Allocation Fund is ₹15.53 as of 2026-12-16."
+  ],
+  [
+   "Which category does Kotak Multi Asset Allocation Fund belong to?",
+   "Kotak Multi Asset Allocation Fund is classified as a Multi Asset Allocation fund."
+  ],
+  [
+   "Which fund house manages Kotak Multi Asset Allocation Fund?",
+   "Kotak Multi Asset Allocation Fund is managed by Kotak Mahindra Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Kotak Multi Asset Allocation Fund?",
+   "The Assets Under Management (AUM) of Kotak Multi Asset Allocation Fund is ₹15,691.22 Cr."
+  ],
+  [
+   "What is the expense ratio of Kotak Multi Asset Allocation Fund?",
+   "The expense ratio of Kotak Multi Asset Allocation Fund is 1.74%."
+  ],
+  [
+   "Who is the fund manager of Kotak Multi Asset Allocation Fund?",
+   "Kotak Multi Asset Allocation Fund is managed by Abhishek Bisen."
+  ],
+  [
+   "What is the minimum SIP amount for Kotak Multi Asset Allocation Fund?",
+   "The minimum SIP investment for Kotak Multi Asset Allocation Fund is ₹100."
+  ],
+  [
+   "What is the exit load for Kotak Multi Asset Allocation Fund?",
+   "The exit load for Kotak Multi Asset Allocation Fund is 1%."
+  ],
+  [
+   "What is the risk level of Kotak Multi Asset Allocation Fund?",
+   "As per the SEBI Riskometer, Kotak Multi Asset Allocation Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Kotak Multi Asset Allocation Fund?",
+   "Kotak Multi Asset Allocation Fund has delivered 3.29% (1Y), 12.71% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Kotak Multi Asset Allocation Fund launched?",
+   "Kotak Multi Asset Allocation Fund was launched on 1994-08-05."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

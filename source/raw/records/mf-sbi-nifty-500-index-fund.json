@@ -1,60 +1,207 @@
 {
  "slug": "sbi-nifty-500-index-fund",
- "name": "Sbi Nifty 500 Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "SBI Nifty 500 Index Fund",
+ "category": "Flexi Cap",
+ "rank": "57",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "9.91",
+ "aum": "813.32 Cr",
+ "expense": "0.79",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 1.84,
+   "vs": -3.49,
+   "rank": "54"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": -0.41,
+   "vs": -15.72,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "1Y category rank outside top 15 (#54)",
+  "Overall rank #57 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF200KB1357",
+  "NAV": "₹9.91",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹813.32 Cr",
+  "Expense Ratio": "0.79%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1987-06-29"
+ },
+ "objective": "The scheme seeks to provide returns that correspond to the total returns of the securities as represented by the underlying index, subject to tracking error.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.25%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Viral Chhadva",
+  "bio": "Mr. Chhadva has done MFM (Finance) and CFA Prior to joining SBI Mutual Fund, he has worked with India Infoline Ltd. and ICICI Securities"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "51.35",
+   "pct": "6.31"
+  },
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "46.28",
+   "pct": "5.69"
+  },
+  {
+   "company": "Reliance Industries Ltd.",
+   "sector": "Energy",
+   "value": "35.44",
+   "pct": "4.36"
+  },
+  {
+   "company": "Bharti Airtel Ltd.",
+   "sector": "Communication",
+   "value": "25.01",
+   "pct": "3.07"
+  },
+  {
+   "company": "Larsen & Toubro Ltd.",
+   "sector": "Construction",
+   "value": "18.84",
+   "pct": "2.32"
+  },
+  {
+   "company": "State Bank of India",
+   "sector": "Financial",
+   "value": "18.44",
+   "pct": "2.27"
+  },
+  {
+   "company": "Infosys Ltd.",
+   "sector": "Technology",
+   "value": "16.03",
+   "pct": "1.97"
+  },
+  {
+   "company": "Axis Bank Ltd.",
+   "sector": "Financial",
+   "value": "15.32",
+   "pct": "1.88"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "14.43",
+   "pct": "1.77"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "13.37",
+   "pct": "1.61"
+  }
+ ],
+ "similar": [
+  {
+   "name": "SBI Healthcare Opportunities Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "25.3%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "SBI Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.37%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "SBI Children's Fund - Investment Plan",
+   "cat": "Equity Flexi Cap",
+   "r3": "17.55%",
+   "rating": "5 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of SBI Nifty 500 Index Fund?",
+   "The latest Net Asset Value (NAV) of SBI Nifty 500 Index Fund is ₹9.91 as of 2026-12-16."
+  ],
+  [
+   "Which category does SBI Nifty 500 Index Fund belong to?",
+   "SBI Nifty 500 Index Fund is classified as a Flexi Cap fund."
+  ],
+  [
+   "Which fund house manages SBI Nifty 500 Index Fund?",
+   "SBI Nifty 500 Index Fund is managed by SBI Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of SBI Nifty 500 Index Fund?",
+   "The Assets Under Management (AUM) of SBI Nifty 500 Index Fund is ₹813.32 Cr."
+  ],
+  [
+   "What is the expense ratio of SBI Nifty 500 Index Fund?",
+   "The expense ratio of SBI Nifty 500 Index Fund is 0.79%."
+  ],
+  [
+   "Who is the fund manager of SBI Nifty 500 Index Fund?",
+   "SBI Nifty 500 Index Fund is managed by Viral Chhadva."
+  ],
+  [
+   "What is the minimum SIP amount for SBI Nifty 500 Index Fund?",
+   "The minimum SIP investment for SBI Nifty 500 Index Fund is ₹500."
+  ],
+  [
+   "What is the exit load for SBI Nifty 500 Index Fund?",
+   "The exit load for SBI Nifty 500 Index Fund is 0.25%."
+  ],
+  [
+   "What is the risk level of SBI Nifty 500 Index Fund?",
+   "As per the SEBI Riskometer, SBI Nifty 500 Index Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of SBI Nifty 500 Index Fund?",
+   "SBI Nifty 500 Index Fund has delivered 1.84% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was SBI Nifty 500 Index Fund launched?",
+   "SBI Nifty 500 Index Fund was launched on 1987-06-29."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

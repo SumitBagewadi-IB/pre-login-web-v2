@@ -1,60 +1,196 @@
 {
  "slug": "aditya-birla-sun-life-conglomerate-fund",
  "name": "Aditya Birla Sun Life Conglomerate Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Thematic-Other",
+ "rank": "51",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "10.44",
+ "aum": "1,517.67 Cr",
+ "expense": "2.32",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": -3.24,
+   "vs": -11.75,
+   "rank": "50"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 2.21,
+   "vs": -12.51,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Higher expense ratio (2.32%)",
+  "1Y category rank outside top 15 (#50)",
+  "Overall rank #51 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF209KC1399",
+  "NAV": "₹10.44",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹1,517.67 Cr",
+  "Expense Ratio": "2.32%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1994-12-23"
+ },
+ "objective": "The Scheme seeks to achieve long term capital appreciation by investing in equity and equity related securities of companies that follow conglomerate theme.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.50%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Harish Krishnan",
+  "bio": "Mr. Krishnan is a Graduate from Government Engineering College Trichur and MBA from IIM Kozhikode Prior to joining Aditya Birla Sun Life Mutual Fund, he has also worked at Kotak Mahindra Mutual Fund, Infosys Technologies Ltd in his earlier stint."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Reliance Industries Ltd.",
+   "sector": "Energy",
+   "value": "202.94",
+   "pct": "13.37"
+  },
+  {
+   "company": "Larsen & Toubro Ltd.",
+   "sector": "Construction",
+   "value": "96.93",
+   "pct": "6.39"
+  },
+  {
+   "company": "Mahindra & Mahindra Ltd.",
+   "sector": "Automobile",
+   "value": "76.32",
+   "pct": "5.03"
+  },
+  {
+   "company": "Bajaj Finance Ltd.",
+   "sector": "Financial",
+   "value": "65.86",
+   "pct": "4.34"
+  },
+  {
+   "company": "Adani Enterprises Ltd.",
+   "sector": "Services",
+   "value": "64.45",
+   "pct": "4.25"
+  },
+  {
+   "company": "Adani Energy Solutions Ltd.",
+   "sector": "Energy",
+   "value": "55.71",
+   "pct": "3.67"
+  },
+  {
+   "company": "Bajaj Finance Ltd.",
+   "sector": "Financial",
+   "value": "53.56",
+   "pct": "3.39"
+  },
+  {
+   "company": "Tube Investments Of India Ltd.",
+   "sector": "Automobile",
+   "value": "40.84",
+   "pct": "2.69"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Aditya Birla Sun Life Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.21%",
+   "rating": "2 /5"
+  },
+  {
+   "name": "Aditya Birla Sun Life Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.2%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Aditya Birla Sun Life Nifty Healthcare ETF",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "22.83%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Aditya Birla Sun Life Conglomerate Fund?",
+   "The latest Net Asset Value (NAV) of Aditya Birla Sun Life Conglomerate Fund is ₹10.44 as of 2026-12-16."
+  ],
+  [
+   "Which category does Aditya Birla Sun Life Conglomerate Fund belong to?",
+   "Aditya Birla Sun Life Conglomerate Fund is classified as a Thematic-Other fund."
+  ],
+  [
+   "Which fund house manages Aditya Birla Sun Life Conglomerate Fund?",
+   "Aditya Birla Sun Life Conglomerate Fund is managed by Aditya Birla Sun Life Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Aditya Birla Sun Life Conglomerate Fund?",
+   "The Assets Under Management (AUM) of Aditya Birla Sun Life Conglomerate Fund is ₹1,517.67 Cr."
+  ],
+  [
+   "What is the expense ratio of Aditya Birla Sun Life Conglomerate Fund?",
+   "The expense ratio of Aditya Birla Sun Life Conglomerate Fund is 2.32%."
+  ],
+  [
+   "Who is the fund manager of Aditya Birla Sun Life Conglomerate Fund?",
+   "Aditya Birla Sun Life Conglomerate Fund is managed by Harish Krishnan."
+  ],
+  [
+   "What is the minimum SIP amount for Aditya Birla Sun Life Conglomerate Fund?",
+   "The minimum SIP investment for Aditya Birla Sun Life Conglomerate Fund is ₹100."
+  ],
+  [
+   "What is the exit load for Aditya Birla Sun Life Conglomerate Fund?",
+   "The exit load for Aditya Birla Sun Life Conglomerate Fund is 0.5%."
+  ],
+  [
+   "What is the risk level of Aditya Birla Sun Life Conglomerate Fund?",
+   "As per the SEBI Riskometer, Aditya Birla Sun Life Conglomerate Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Aditya Birla Sun Life Conglomerate Fund?",
+   "Aditya Birla Sun Life Conglomerate Fund has delivered -3.24% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Aditya Birla Sun Life Conglomerate Fund launched?",
+   "Aditya Birla Sun Life Conglomerate Fund was launched on 1994-12-23."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

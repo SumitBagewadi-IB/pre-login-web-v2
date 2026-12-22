@@ -1,60 +1,213 @@
 {
  "slug": "hsbc-liquid-fund",
- "name": "Hsbc Liquid Fund",
- "category": "Mutual fund",
+ "name": "HSBC Liquid Fund",
+ "category": "Liquid",
  "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "4105.71",
+ "aum": "19,756.3 Cr",
  "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "risk": "Low To Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.51,
+   "vs": 0.38,
+   "rank": null
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.79,
+   "vs": 0.33,
+   "rank": null
   },
   {
    "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.26,
+   "vs": 0.1,
+   "rank": null
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.05,
+   "vs": -0.84,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "Strong 3Y track record vs category",
+  "Above category avg 5Y returns",
+  "No lock-in period"
+ ],
+ "cons": [
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF336L01BL1",
+  "NAV": "₹4105.71",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹19,756.3 Cr",
+  "Risk": "Low To Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹1999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "No",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2002-05-27"
+ },
+ "objective": "The scheme aims to provide reasonable returns, commensurate with low risk while providing a high level of liquidity, through a portfolio of money market and debt securities.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.01%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Rahul Totla",
+  "bio": "Mr. Totla is an MBA (Finance) Prior to joining Edelweiss AMC he has worked with Godfrey Philips India."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Power Finance Corporation Ltd. 09/12/2026",
+   "sector": "Financial",
+   "value": "1058.41",
+   "pct": "5.36"
+  },
+  {
+   "company": "Punjab National Bank 11/02/2025",
+   "sector": "Financial",
+   "value": "793.49",
+   "pct": "4.89"
+  },
+  {
+   "company": "Canara Bank 14/08/2026",
+   "sector": "Financial",
+   "value": "793.88",
+   "pct": "4.04"
+  },
+  {
+   "company": "NTPC Ltd. 19/10/2026",
+   "sector": "Energy",
+   "value": "897.39",
+   "pct": "3.90"
+  },
+  {
+   "company": "Axis Bank Ltd. 02/05/2025",
+   "sector": "Financial",
+   "value": "497.03",
+   "pct": "3.50"
+  },
+  {
+   "company": "Bank Of Baroda 30/04/2025",
+   "sector": "Financial",
+   "value": "497.21",
+   "pct": "3.50"
+  },
+  {
+   "company": "Bank of India 09/05/2025",
+   "sector": "Financial",
+   "value": "496.35",
+   "pct": "3.49"
+  },
+  {
+   "company": "HDFC Bank Ltd. 27/05/2025",
+   "sector": "Financial",
+   "value": "494.71",
+   "pct": "3.48"
+  },
+  {
+   "company": "Punjab National Bank 04/06/2025",
+   "sector": "Financial",
+   "value": "493.94",
+   "pct": "3.48"
+  },
+  {
+   "company": "Canara Bank 01/09/2026",
+   "sector": "Financial",
+   "value": "696.26",
+   "pct": "3.47"
+  }
+ ],
+ "similar": [
+  {
+   "name": "HSBC Midcap Fund",
+   "cat": "Equity Mid Cap",
+   "r3": "17.93%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "HSBC Asia Pacific (Ex Japan) Dividend Yield Fund",
+   "cat": "Equity International",
+   "r3": "17.64%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "HSBC Global Emerging Markets Fund",
+   "cat": "Equity International",
+   "r3": "16.85%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of HSBC Liquid Fund?",
+   "The latest Net Asset Value (NAV) of HSBC Liquid Fund is ₹4,105.71 as of 2026-12-16."
+  ],
+  [
+   "Which category does HSBC Liquid Fund belong to?",
+   "HSBC Liquid Fund is classified as a Liquid fund."
+  ],
+  [
+   "Which fund house manages HSBC Liquid Fund?",
+   "HSBC Liquid Fund is managed by HSBC Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of HSBC Liquid Fund?",
+   "The Assets Under Management (AUM) of HSBC Liquid Fund is ₹19,756.3 Cr."
+  ],
+  [
+   "Who is the fund manager of HSBC Liquid Fund?",
+   "HSBC Liquid Fund is managed by Rahul Totla."
+  ],
+  [
+   "What is the minimum SIP amount for HSBC Liquid Fund?",
+   "The minimum SIP investment for HSBC Liquid Fund is ₹100."
+  ],
+  [
+   "What is the exit load for HSBC Liquid Fund?",
+   "The exit load for HSBC Liquid Fund is 0.01%."
+  ],
+  [
+   "What is the risk level of HSBC Liquid Fund?",
+   "As per the SEBI Riskometer, HSBC Liquid Fund carries a Low To Moderate risk level."
+  ],
+  [
+   "What are the historical returns of HSBC Liquid Fund?",
+   "HSBC Liquid Fund has delivered 6.51% (1Y), 6.79% (3Y) and 6.26% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was HSBC Liquid Fund launched?",
+   "HSBC Liquid Fund was launched on 2002-05-27."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

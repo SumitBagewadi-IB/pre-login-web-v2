@@ -1,60 +1,104 @@
 {
  "slug": "kotak-nifty-infrastructure-index-fund",
  "name": "Kotak Nifty Infrastructure Index Fund",
- "category": "Mutual fund",
+ "category": "Thematic-Infrastructure",
  "rank": "",
- "rating": "",
+ "rating": "Not Rated",
  "nav_date": "",
- "nav": "",
+ "nav": "10",
  "aum": "",
  "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
- "returns": [
-  {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  }
+ "risk": "Very High",
+ "returns": [],
+ "pros": [
+  "No lock-in period"
  ],
- "pros": [],
  "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "details": {
+  "ISIN": "INF174KA1J53",
+  "NAV": "₹10",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "Yes",
+  "Fund House Incorp.": "1994-08-05"
+ },
+ "objective": "The scheme seeks to provide passive investment in equity and equity related securities replicating the composition of Nifty Infrastructure Index, subject to tracking error.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Jeetu Valechha Sonar",
+  "bio": "Mr. Sonar is a Post Graduate Diploma in Management in Finance management Prior to joining Kotak AMC Limited, he has worked as institutional dealer with Kotak Securities Ltd. and is part of Kotak Group since 2014."
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "Kotak Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.17%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Kotak Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.1%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Kotak Silver ETF FoF",
+   "cat": "Commodities Silver",
+   "r3": "23.15%",
+   "rating": "3 /5"
+  }
+ ],
+ "faq": [
+  [
+   "Which category does Kotak Nifty Infrastructure Index Fund belong to?",
+   "Kotak Nifty Infrastructure Index Fund is classified as a Thematic-Infrastructure fund."
+  ],
+  [
+   "Which fund house manages Kotak Nifty Infrastructure Index Fund?",
+   "Kotak Nifty Infrastructure Index Fund is managed by Kotak Mahindra Mutual Fund."
+  ],
+  [
+   "Who is the fund manager of Kotak Nifty Infrastructure Index Fund?",
+   "Kotak Nifty Infrastructure Index Fund is managed by Jeetu Valechha Sonar."
+  ],
+  [
+   "What is the minimum SIP amount for Kotak Nifty Infrastructure Index Fund?",
+   "The minimum SIP investment for Kotak Nifty Infrastructure Index Fund is ₹500."
+  ],
+  [
+   "What is the risk level of Kotak Nifty Infrastructure Index Fund?",
+   "As per the SEBI Riskometer, Kotak Nifty Infrastructure Index Fund carries a Very High risk level."
+  ],
+  [
+   "When was Kotak Nifty Infrastructure Index Fund launched?",
+   "Kotak Nifty Infrastructure Index Fund was launched on 1994-08-05."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

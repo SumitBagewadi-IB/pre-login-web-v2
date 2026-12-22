@@ -1,0 +1,130 @@
+{
+ "slug": "nippon-india-silver-etf",
+ "name": "Nippon India Silver ETF",
+ "category": "Silver",
+ "rank": "22",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "139.16",
+ "aum": "27,349.81 Cr",
+ "expense": "0.58",
+ "risk": "Very High",
+ "returns": [
+  {
+   "period": "1 Year",
+   "ret": -24.14,
+   "vs": -3.53,
+   "rank": "12"
+  },
+  {
+   "period": "3 Year",
+   "ret": 23.87,
+   "vs": -1.87,
+   "rank": "7"
+  },
+  {
+   "period": "Since Launch",
+   "ret": 18.34,
+   "vs": -0.0,
+   "rank": null
+  }
+ ],
+ "pros": [
+  "No lock-in period",
+  "Decent 1Y category rank (#12)"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Overall rank #22 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF204KC1402",
+  "NAV": "₹139.16",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹27,349.81 Cr",
+  "Expense Ratio": "0.58%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "No",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1995-06-30"
+ },
+ "objective": "The scheme seeks to generate returns that are in line with the performance of physical silver in domestic prices, before expenses, subject to tracking errors.",
+ "exit": {
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
+ },
+ "manager": {
+  "name": "Saif Rahiman Mukadam",
+  "bio": "B.Sc (Biotechnology), and MMS (Finance). Prior to joining Nippon AMC, he was associated with ICICI Securities Ltd, Edelweiss Broking Limited, ICICI Securities Ltd and Sharekhan Limited"
+ },
+ "holdings": [],
+ "similar": [
+  {
+   "name": "Nippon India Taiwan Equity Fund",
+   "cat": "Equity International",
+   "r3": "32.75%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Nippon India Nifty Pharma ETF",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "24.4%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Nippon India Gold Savings Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.2%",
+   "rating": "2 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Nippon India Silver ETF?",
+   "The latest Net Asset Value (NAV) of Nippon India Silver ETF is ₹139.16 as of 2026-12-16."
+  ],
+  [
+   "What is the expense ratio of Nippon India Silver ETF?",
+   "The expense ratio of Nippon India Silver ETF is 0.58%."
+  ],
+  [
+   "What is the AUM of Nippon India Silver ETF?",
+   "The Assets Under Management (AUM) of Nippon India Silver ETF is ₹27,349.81 Cr."
+  ],
+  [
+   "Which fund house manages Nippon India Silver ETF?",
+   "Nippon India Silver ETF is managed by Nippon India Mutual Fund."
+  ],
+  [
+   "What type of ETF is Nippon India Silver ETF?",
+   "Nippon India Silver ETF is a Silver ETF."
+  ],
+  [
+   "What is the ISIN for Nippon India Silver ETF?",
+   "The ISIN for Nippon India Silver ETF is INF204KC1402."
+  ],
+  [
+   "How can I buy units of this ETF?",
+   "Open a Demat & Trading account with Indiabulls Securities, complete your KYC, and place a buy order on the exchange during market hours."
+  ],
+  [
+   "What charges apply when trading ETFs?",
+   "A flat brokerage of ₹11 per executed order applies (ETFs are exchange-traded), along with statutory charges (STT, Exchange Transaction Charges, GST) as per SEBI guidelines. The fund's expense ratio is charged by the AMC and is already reflected in the NAV."
+  ],
+  [
+   "Why can an ETF's market price differ from its NAV?",
+   "An ETF's market price is set by demand and supply on the exchange, so it may trade at a small premium or discount to its NAV."
+  ],
+  [
+   "When can I trade this ETF?",
+   "ETFs trade on NSE/BSE from 9:15 AM to 3:30 PM, Monday to Friday, excluding exchange-declared holidays."
+  ]
+ ]
+}

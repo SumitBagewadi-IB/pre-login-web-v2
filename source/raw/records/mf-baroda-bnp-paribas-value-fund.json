@@ -1,60 +1,214 @@
 {
  "slug": "baroda-bnp-paribas-value-fund",
- "name": "Baroda Bnp Paribas Value Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "Baroda BNP Paribas Value Fund",
+ "category": "Value Oriented",
+ "rank": "15",
+ "rating": "1/5",
+ "nav_date": "2026-12-16",
+ "nav": "14.08",
+ "aum": "972.3 Cr",
+ "expense": "2.4",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 0.32,
+   "vs": -1.23,
+   "rank": "20"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.54,
+   "vs": -3.54,
+   "rank": "24"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 10.19,
+   "vs": -5.88,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Higher expense ratio (2.4%)",
+  "1Y category rank outside top 15 (#20)",
+  "Overall rank #15 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF251K01SA1",
+  "NAV": "₹14.08",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹972.3 Cr",
+  "Expense Ratio": "2.4%",
+  "Risk": "Very High",
+  "Rating": "1 / 5",
+  "Min SIP Amount": "₹250",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2004-04-15"
+ },
+ "objective": "The scheme seeks to generate long-term capital appreciation from a diversified portfolio of predominantly equity and equity related instruments by following a value investment strategy.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Ankeet Pandya",
+  "bio": "MBA Finance Prior to joining Baroda BNP Paribas Mutual Fund, he was working with InCred Asset management Private Ltd, Motilal Oswal Securities Ltd and Elara Capital India Private Ltd."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "61.38",
+   "pct": "6.31"
+  },
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "55.61",
+   "pct": "5.72"
+  },
+  {
+   "company": "Reliance Industries Ltd.",
+   "sector": "Energy",
+   "value": "48.42",
+   "pct": "4.98"
+  },
+  {
+   "company": "Bharat Heavy Electricals Ltd.",
+   "sector": "Capital Goods",
+   "value": "43.45",
+   "pct": "4.47"
+  },
+  {
+   "company": "Divi's Laboratories Ltd.",
+   "sector": "Healthcare",
+   "value": "42.55",
+   "pct": "4.38"
+  },
+  {
+   "company": "Larsen & Toubro Ltd.",
+   "sector": "Construction",
+   "value": "39.90",
+   "pct": "4.10"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "33.68",
+   "pct": "2.88"
+  },
+  {
+   "company": "State Bank of India",
+   "sector": "Financial",
+   "value": "27.95",
+   "pct": "2.87"
+  },
+  {
+   "company": "Infosys Ltd.",
+   "sector": "Technology",
+   "value": "26.65",
+   "pct": "2.74"
+  },
+  {
+   "company": "Sun Pharmaceutical Industries Ltd.",
+   "sector": "Healthcare",
+   "value": "26.59",
+   "pct": "2.74"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Baroda BNP Paribas Midcap Fund",
+   "cat": "Equity Mid Cap",
+   "r3": "11.48%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Baroda BNP Paribas Multi Asset Allocation Fund",
+   "cat": "Hybrid Multi Asset Allocation",
+   "r3": "10.56%",
+   "rating": "2 /5"
+  },
+  {
+   "name": "Baroda BNP Paribas Multi Cap Fund",
+   "cat": "Equity Multi Cap",
+   "r3": "10.5%",
+   "rating": "3 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Baroda BNP Paribas Value Fund?",
+   "The latest Net Asset Value (NAV) of Baroda BNP Paribas Value Fund is ₹14.08 as of 2026-12-16."
+  ],
+  [
+   "Which category does Baroda BNP Paribas Value Fund belong to?",
+   "Baroda BNP Paribas Value Fund is classified as a Value Oriented fund."
+  ],
+  [
+   "Which fund house manages Baroda BNP Paribas Value Fund?",
+   "Baroda BNP Paribas Value Fund is managed by Baroda BNP Paribas Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Baroda BNP Paribas Value Fund?",
+   "The Assets Under Management (AUM) of Baroda BNP Paribas Value Fund is ₹972.3 Cr."
+  ],
+  [
+   "What is the expense ratio of Baroda BNP Paribas Value Fund?",
+   "The expense ratio of Baroda BNP Paribas Value Fund is 2.4%."
+  ],
+  [
+   "Who is the fund manager of Baroda BNP Paribas Value Fund?",
+   "Baroda BNP Paribas Value Fund is managed by Ankeet Pandya."
+  ],
+  [
+   "What is the minimum SIP amount for Baroda BNP Paribas Value Fund?",
+   "The minimum SIP investment for Baroda BNP Paribas Value Fund is ₹250."
+  ],
+  [
+   "What is the exit load for Baroda BNP Paribas Value Fund?",
+   "The exit load for Baroda BNP Paribas Value Fund is 1%."
+  ],
+  [
+   "What is the risk level of Baroda BNP Paribas Value Fund?",
+   "As per the SEBI Riskometer, Baroda BNP Paribas Value Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Baroda BNP Paribas Value Fund?",
+   "Baroda BNP Paribas Value Fund has delivered 0.32% (1Y), 5.54% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Baroda BNP Paribas Value Fund launched?",
+   "Baroda BNP Paribas Value Fund was launched on 2004-04-15."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

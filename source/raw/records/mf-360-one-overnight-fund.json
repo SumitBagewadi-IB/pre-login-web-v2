@@ -1,60 +1,198 @@
 {
  "slug": "360-one-overnight-fund",
- "name": "360 One Overnight Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "360 ONE Overnight Fund",
+ "category": "Overnight",
+ "rank": "6",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "1077.65",
+ "aum": "545.83 Cr",
+ "expense": "0.21",
+ "risk": "Low To Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.28,
+   "vs": 0.12,
+   "rank": "6"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.35,
+   "vs": -0.68,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Low expense ratio (0.21%)",
+  "Decent 1Y category rank (#6)",
+  "Overall top-10 rank in category (#6)"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF579M01BD1",
+  "NAV": "₹1077.65",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹545.83 Cr",
+  "Expense Ratio": "0.21%",
+  "Risk": "Low To Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹1000",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2010-03-22"
+ },
+ "objective": "The Scheme is to generate reasonable returns commensurate with low risk and providing high level of liquidity, through investments made in debt and money market securities having maturity of 1 business day.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Viral Mehta",
+  "bio": "B.COM, Chartered Accountant, CFA Prior joining the 360 One AMC, he was associated with Aditya Birla Capital, Axis Bank, PPFAS Mutual Fund and Edelweiss Global Wealth."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Indian Bank 01/09/2026",
+   "sector": "Financial",
+   "value": "11.75",
+   "pct": "9.29"
+  },
+  {
+   "company": "HDFC Bank Ltd. 01/10/2025",
+   "sector": "Financial",
+   "value": "16.00",
+   "pct": "9.21"
+  },
+  {
+   "company": "Union Bank of India 01/06/2026",
+   "sector": "Financial",
+   "value": "100.00",
+   "pct": "8.79"
+  },
+  {
+   "company": "Bajaj Finance Ltd. 91-D 01/06/2026",
+   "sector": "Financial",
+   "value": "100.00",
+   "pct": "8.79"
+  },
+  {
+   "company": "HDFC Bank Ltd. 02/11/2026",
+   "sector": "Financial",
+   "value": "25.00",
+   "pct": "7.18"
+  },
+  {
+   "company": "HDFC Bank Ltd. 01/10/2026",
+   "sector": "Financial",
+   "value": "24.00",
+   "pct": "6.71"
+  },
+  {
+   "company": "Indusind Bank Ltd. 01/06/2026",
+   "sector": "Financial",
+   "value": "75.00",
+   "pct": "6.59"
+  },
+  {
+   "company": "Godrej Industries Ltd. 91-D 01/06/2026",
+   "sector": "Consumer Staples",
+   "value": "75.00",
+   "pct": "6.59"
+  },
+  {
+   "company": "Indian Bank 01/10/2026",
+   "sector": "Financial",
+   "value": "23.00",
+   "pct": "6.43"
+  }
+ ],
+ "similar": [
+  {
+   "name": "360 ONE Flexicap Fund",
+   "cat": "Equity Flexi Cap",
+   "r3": "12.75%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "360 ONE Focused Fund",
+   "cat": "Equity Focused",
+   "r3": "9.19%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "360 ONE Quant Fund",
+   "cat": "Equity Thematic-Quant",
+   "r3": "8.12%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of 360 ONE Overnight Fund?",
+   "The latest Net Asset Value (NAV) of 360 ONE Overnight Fund is ₹1,077.65 as of 2026-12-16."
+  ],
+  [
+   "Which category does 360 ONE Overnight Fund belong to?",
+   "360 ONE Overnight Fund is classified as a Overnight fund."
+  ],
+  [
+   "Which fund house manages 360 ONE Overnight Fund?",
+   "360 ONE Overnight Fund is managed by 360 ONE Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of 360 ONE Overnight Fund?",
+   "The Assets Under Management (AUM) of 360 ONE Overnight Fund is ₹545.83 Cr."
+  ],
+  [
+   "What is the expense ratio of 360 ONE Overnight Fund?",
+   "The expense ratio of 360 ONE Overnight Fund is 0.21%."
+  ],
+  [
+   "Who is the fund manager of 360 ONE Overnight Fund?",
+   "360 ONE Overnight Fund is managed by Viral Mehta."
+  ],
+  [
+   "What is the minimum SIP amount for 360 ONE Overnight Fund?",
+   "The minimum SIP investment for 360 ONE Overnight Fund is ₹1,000."
+  ],
+  [
+   "What is the risk level of 360 ONE Overnight Fund?",
+   "As per the SEBI Riskometer, 360 ONE Overnight Fund carries a Low To Moderate risk level."
+  ],
+  [
+   "What are the historical returns of 360 ONE Overnight Fund?",
+   "360 ONE Overnight Fund has delivered 5.28% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was 360 ONE Overnight Fund launched?",
+   "360 ONE Overnight Fund was launched on 2010-03-22."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

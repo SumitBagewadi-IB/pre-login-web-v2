@@ -1,60 +1,214 @@
 {
  "slug": "edelweiss-crisil-psu-plus-sdl-5050-oct-2025-index-fund",
- "name": "Edelweiss Crisil Psu Plus Sdl 5050 Oct 2025 Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "Edelweiss CRISIL PSU Plus SDL 50:50 Oct 2025 Index Fund",
+ "category": "Target Maturity",
+ "rank": "101",
+ "rating": "Not Rated",
+ "nav_date": "2025-10-31",
+ "nav": "12.3",
+ "aum": "532.1 Cr",
+ "expense": "0.4",
+ "risk": "Low",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.58,
+   "vs": 1.92,
+   "rank": "97"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.01,
+   "vs": 0.19,
+   "rank": "44"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.85,
+   "vs": -0.81,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "Strong 3Y track record vs category",
+  "No lock-in period",
+  "Low expense ratio (0.4%)"
+ ],
+ "cons": [
+  "1Y category rank outside top 15 (#97)",
+  "Overall rank #101 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF754K01OC9",
+  "NAV": "₹12.3",
+  "NAV Date": "2025-10-31",
+  "AUM": "₹532.1 Cr",
+  "Expense Ratio": "0.4%",
+  "Risk": "Low",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2008-04-30"
+ },
+ "objective": "The scheme seeks to track the CRISIL [IBX] 50:50 PSU + SDL Index  October 2025 by investing in AAA rated PSU Bonds and SDLs, maturing on or before October 2025, subject to tracking errors.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.10%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Dhawal Dalal",
+  "bio": "Mr. Dalal is a B.E and MBA. Prior to joining Edelweiss AMC he has worked with DSP Mutual Fund, Merrill Lynch Asset Management, Private Client Group and MLAM."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "REC Ltd. 8.11 07/10/2025",
+   "sector": "Financial",
+   "value": "95.03",
+   "pct": "16.82"
+  },
+  {
+   "company": "NTPC Ltd. 5.45 15/10/2025",
+   "sector": "Energy",
+   "value": "49.98",
+   "pct": "8.85"
+  },
+  {
+   "company": "Power Finance Corporation Ltd. 6.5 17/09/2025",
+   "sector": "Financial",
+   "value": "65.01",
+   "pct": "8.57"
+  },
+  {
+   "company": "NHPC Ltd. 7.5 07/10/2025",
+   "sector": "Energy",
+   "value": "25.00",
+   "pct": "4.43"
+  },
+  {
+   "company": "Hindustan Petroleum Corporation Ltd. 7.12 30/07/2025",
+   "sector": "Energy",
+   "value": "20.01",
+   "pct": "2.56"
+  },
+  {
+   "company": "Power Finance Corporation Ltd. 7.17 22/05/2025",
+   "sector": "Financial",
+   "value": "14.93",
+   "pct": "1.78"
+  },
+  {
+   "company": "Power Grid Corporation Of India Ltd. 8.85 19/10/2025",
+   "sector": "Energy",
+   "value": "10.01",
+   "pct": "1.77"
+  },
+  {
+   "company": "REC Ltd. 8.75 12/07/2025",
+   "sector": "Financial",
+   "value": "5.00",
+   "pct": "0.64"
+  },
+  {
+   "company": "Bharat Petroleum Corporation Ltd. 6.11 06/07/2025",
+   "sector": "Energy",
+   "value": "5.00",
+   "pct": "0.64"
+  },
+  {
+   "company": "Power Grid Corporation Of India Ltd. 8.4 27/05/2025",
+   "sector": "Energy",
+   "value": "5.02",
+   "pct": "0.60"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Edelweiss Gold and Silver ETF FoF",
+   "cat": "Commodities Gold & Silver",
+   "r3": "24.79%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "20.8%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Edelweiss Emerging Markets Opportunities Equity Offshore Fund",
+   "cat": "Equity International",
+   "r3": "17.92%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Edelweiss CRISIL PSU Plus SDL 50:50 Oct 2025 Index Fund?",
+   "The latest Net Asset Value (NAV) of Edelweiss CRISIL PSU Plus SDL 50:50 Oct 2025 Index Fund is ₹12.3 as of 2025-10-31."
+  ],
+  [
+   "Which category does Edelweiss CRISIL PSU Plus SDL 50:50 Oct 2025 Index Fund belong to?",
+   "Edelweiss CRISIL PSU Plus SDL 50:50 Oct 2025 Index Fund is classified as a Target Maturity fund."
+  ],
+  [
+   "Which fund house manages Edelweiss CRISIL PSU Plus SDL 50:50 Oct 2025 Index Fund?",
+   "Edelweiss CRISIL PSU Plus SDL 50:50 Oct 2025 Index Fund is managed by Edelweiss Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Edelweiss CRISIL PSU Plus SDL 50:50 Oct 2025 Index Fund?",
+   "The Assets Under Management (AUM) of Edelweiss CRISIL PSU Plus SDL 50:50 Oct 2025 Index Fund is ₹532.1 Cr."
+  ],
+  [
+   "What is the expense ratio of Edelweiss CRISIL PSU Plus SDL 50:50 Oct 2025 Index Fund?",
+   "The expense ratio of Edelweiss CRISIL PSU Plus SDL 50:50 Oct 2025 Index Fund is 0.4%."
+  ],
+  [
+   "Who is the fund manager of Edelweiss CRISIL PSU Plus SDL 50:50 Oct 2025 Index Fund?",
+   "Edelweiss CRISIL PSU Plus SDL 50:50 Oct 2025 Index Fund is managed by Dhawal Dalal."
+  ],
+  [
+   "What is the minimum SIP amount for Edelweiss CRISIL PSU Plus SDL 50:50 Oct 2025 Index Fund?",
+   "The minimum SIP investment for Edelweiss CRISIL PSU Plus SDL 50:50 Oct 2025 Index Fund is ₹100."
+  ],
+  [
+   "What is the exit load for Edelweiss CRISIL PSU Plus SDL 50:50 Oct 2025 Index Fund?",
+   "The exit load for Edelweiss CRISIL PSU Plus SDL 50:50 Oct 2025 Index Fund is 0.1%."
+  ],
+  [
+   "What is the risk level of Edelweiss CRISIL PSU Plus SDL 50:50 Oct 2025 Index Fund?",
+   "As per the SEBI Riskometer, Edelweiss CRISIL PSU Plus SDL 50:50 Oct 2025 Index Fund carries a Low risk level."
+  ],
+  [
+   "What are the historical returns of Edelweiss CRISIL PSU Plus SDL 50:50 Oct 2025 Index Fund?",
+   "Edelweiss CRISIL PSU Plus SDL 50:50 Oct 2025 Index Fund has delivered 6.58% (1Y), 7.01% (3Y) and 0% (5Y) annualised returns as of 2025-10-31."
+  ],
+  [
+   "When was Edelweiss CRISIL PSU Plus SDL 50:50 Oct 2025 Index Fund launched?",
+   "Edelweiss CRISIL PSU Plus SDL 50:50 Oct 2025 Index Fund was launched on 2008-04-30."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

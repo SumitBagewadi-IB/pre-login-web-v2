@@ -1,60 +1,149 @@
 {
  "slug": "hdfc-nifty-g-sec-jun-2027-index",
- "name": "Hdfc Nifty G Sec Jun 2027 Index",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "HDFC Nifty G-Sec Jun 2027 Index",
+ "category": "Target Maturity",
+ "rank": "29",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "13.09",
+ "aum": "554.17 Cr",
+ "expense": "0.35",
+ "risk": "Low",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 4.97,
+   "vs": 0.31,
+   "rank": "30"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.81,
+   "vs": -0.01,
+   "rank": "47"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.93,
+   "vs": 0.27,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Low expense ratio (0.35%)",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "1Y category rank outside top 15 (#30)",
+  "Overall rank #29 in category"
+ ],
+ "details": {
+  "ISIN": "INF179KC1EK6",
+  "NAV": "₹13.09",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹554.17 Cr",
+  "Expense Ratio": "0.35%",
+  "Risk": "Low",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1999-12-10"
+ },
+ "objective": "The scheme seeks to generate returns that are commensurate (before fees and expenses) with the performance of the Nifty G-Sec Jun 2027 Index (Underlying Index), subject to tracking difference.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Sankalp Baid",
+  "bio": "Mr. Baid is a PG Diploma in Business Management from XLRI, Jamshedpur, Chartered Accountant, B.Com Hons. (University of Calcutta). Prior to joining HDFC Asset Management Company Limited, he has worked with BNP Paribas Bank, India Ratings & Research, Future First Info Services and BSR & Co (part of KPMG)."
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "HDFC Pharma And Healthcare Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "30.81%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "HDFC Defence Fund",
+   "cat": "Equity Thematic-Other",
+   "r3": "28.8%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "HDFC Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.26%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of HDFC Nifty G-Sec Jun 2027 Index?",
+   "The latest Net Asset Value (NAV) of HDFC Nifty G-Sec Jun 2027 Index is ₹13.09 as of 2026-12-16."
+  ],
+  [
+   "Which category does HDFC Nifty G-Sec Jun 2027 Index belong to?",
+   "HDFC Nifty G-Sec Jun 2027 Index is classified as a Target Maturity fund."
+  ],
+  [
+   "Which fund house manages HDFC Nifty G-Sec Jun 2027 Index?",
+   "HDFC Nifty G-Sec Jun 2027 Index is managed by HDFC Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of HDFC Nifty G-Sec Jun 2027 Index?",
+   "The Assets Under Management (AUM) of HDFC Nifty G-Sec Jun 2027 Index is ₹554.17 Cr."
+  ],
+  [
+   "What is the expense ratio of HDFC Nifty G-Sec Jun 2027 Index?",
+   "The expense ratio of HDFC Nifty G-Sec Jun 2027 Index is 0.35%."
+  ],
+  [
+   "Who is the fund manager of HDFC Nifty G-Sec Jun 2027 Index?",
+   "HDFC Nifty G-Sec Jun 2027 Index is managed by Sankalp Baid."
+  ],
+  [
+   "What is the minimum SIP amount for HDFC Nifty G-Sec Jun 2027 Index?",
+   "The minimum SIP investment for HDFC Nifty G-Sec Jun 2027 Index is ₹100."
+  ],
+  [
+   "What is the risk level of HDFC Nifty G-Sec Jun 2027 Index?",
+   "As per the SEBI Riskometer, HDFC Nifty G-Sec Jun 2027 Index carries a Low risk level."
+  ],
+  [
+   "What are the historical returns of HDFC Nifty G-Sec Jun 2027 Index?",
+   "HDFC Nifty G-Sec Jun 2027 Index has delivered 4.97% (1Y), 6.81% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was HDFC Nifty G-Sec Jun 2027 Index launched?",
+   "HDFC Nifty G-Sec Jun 2027 Index was launched on 1999-12-10."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

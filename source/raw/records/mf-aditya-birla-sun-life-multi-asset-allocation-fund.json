@@ -1,60 +1,214 @@
 {
  "slug": "aditya-birla-sun-life-multi-asset-allocation-fund",
  "name": "Aditya Birla Sun Life Multi Asset Allocation Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Multi Asset Allocation",
+ "rank": "6",
+ "rating": "3/5",
+ "nav_date": "2026-12-16",
+ "nav": "17.12",
+ "aum": "7,906.8 Cr",
+ "expense": "1.78",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.13,
+   "vs": 3.95,
+   "rank": "4"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 13.01,
+   "vs": 1.93,
+   "rank": "1"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 14.87,
+   "vs": 1.78,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "Strong 3Y track record vs category",
+  "No lock-in period",
+  "Top-5 ranked in category for 1Y (#4)",
+  "Overall top-10 rank in category (#6)",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "Higher expense ratio (1.78%)"
+ ],
+ "details": {
+  "ISIN": "INF209KB12R6",
+  "NAV": "₹17.12",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹7,906.8 Cr",
+  "Expense Ratio": "1.78%",
+  "Risk": "Very High",
+  "Rating": "3 / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹500",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1994-12-23"
+ },
+ "objective": "The Scheme seeks to provide long term capital appreciation by investing across asset classes like Equity, Debt, Commodities, & units of REITs & InvITs.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "NA"
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Dhaval Gala",
+  "bio": "Mr. Gala has done BMS from Mithibai College and PGDBM-Finance from N.L.Dalmia Institute of Management Studies & Research. Prior to joining Aditya Birla Sun Life Mutual Fund, he has worked with B&K Securities( January 2008- February 2011) and J.P.Morgan Chase India Private Ltd ( May 2005-July 2006)."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "386.99",
+   "pct": "4.89"
+  },
+  {
+   "company": "Axis Bank Ltd.",
+   "sector": "Financial",
+   "value": "232.51",
+   "pct": "2.94"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "125.22",
+   "pct": "2.24"
+  },
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "165.25",
+   "pct": "2.09"
+  },
+  {
+   "company": "Bharti Airtel Ltd.",
+   "sector": "Communication",
+   "value": "160.99",
+   "pct": "2.04"
+  },
+  {
+   "company": "Reliance Industries Ltd.",
+   "sector": "Energy",
+   "value": "160.07",
+   "pct": "2.02"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "146.80",
+   "pct": "1.86"
+  },
+  {
+   "company": "SEDEMAC Mechatronics Ltd.",
+   "sector": "Capital Goods",
+   "value": "145.53",
+   "pct": "1.84"
+  },
+  {
+   "company": "Eternal Ltd.",
+   "sector": "Services",
+   "value": "141.24",
+   "pct": "1.79"
+  },
+  {
+   "company": "Sansera Engineering Ltd.",
+   "sector": "Automobile",
+   "value": "138.97",
+   "pct": "1.76"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Aditya Birla Sun Life Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.21%",
+   "rating": "2 /5"
+  },
+  {
+   "name": "Aditya Birla Sun Life Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.2%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Aditya Birla Sun Life Nifty Healthcare ETF",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "22.83%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Aditya Birla Sun Life Multi Asset Allocation Fund?",
+   "The latest Net Asset Value (NAV) of Aditya Birla Sun Life Multi Asset Allocation Fund is ₹17.12 as of 2026-12-16."
+  ],
+  [
+   "Which category does Aditya Birla Sun Life Multi Asset Allocation Fund belong to?",
+   "Aditya Birla Sun Life Multi Asset Allocation Fund is classified as a Multi Asset Allocation fund."
+  ],
+  [
+   "Which fund house manages Aditya Birla Sun Life Multi Asset Allocation Fund?",
+   "Aditya Birla Sun Life Multi Asset Allocation Fund is managed by Aditya Birla Sun Life Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Aditya Birla Sun Life Multi Asset Allocation Fund?",
+   "The Assets Under Management (AUM) of Aditya Birla Sun Life Multi Asset Allocation Fund is ₹7,906.8 Cr."
+  ],
+  [
+   "What is the expense ratio of Aditya Birla Sun Life Multi Asset Allocation Fund?",
+   "The expense ratio of Aditya Birla Sun Life Multi Asset Allocation Fund is 1.78%."
+  ],
+  [
+   "Who is the fund manager of Aditya Birla Sun Life Multi Asset Allocation Fund?",
+   "Aditya Birla Sun Life Multi Asset Allocation Fund is managed by Dhaval Gala."
+  ],
+  [
+   "What is the minimum SIP amount for Aditya Birla Sun Life Multi Asset Allocation Fund?",
+   "The minimum SIP investment for Aditya Birla Sun Life Multi Asset Allocation Fund is ₹100."
+  ],
+  [
+   "What is the exit load for Aditya Birla Sun Life Multi Asset Allocation Fund?",
+   "The exit load for Aditya Birla Sun Life Multi Asset Allocation Fund is 1%."
+  ],
+  [
+   "What is the risk level of Aditya Birla Sun Life Multi Asset Allocation Fund?",
+   "As per the SEBI Riskometer, Aditya Birla Sun Life Multi Asset Allocation Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Aditya Birla Sun Life Multi Asset Allocation Fund?",
+   "Aditya Birla Sun Life Multi Asset Allocation Fund has delivered 6.13% (1Y), 13.01% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Aditya Birla Sun Life Multi Asset Allocation Fund launched?",
+   "Aditya Birla Sun Life Multi Asset Allocation Fund was launched on 1994-12-23."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

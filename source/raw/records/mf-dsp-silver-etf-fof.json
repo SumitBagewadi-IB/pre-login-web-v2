@@ -1,60 +1,142 @@
 {
  "slug": "dsp-silver-etf-fof",
- "name": "Dsp Silver Etf Fof",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "DSP Silver ETF FoF",
+ "category": "Silver",
+ "rank": "24",
+ "rating": "1/5",
+ "nav_date": "2026-12-16",
+ "nav": "14.9",
+ "aum": "488.9 Cr",
+ "expense": "1.01",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": -25.88,
+   "vs": -5.27,
+   "rank": "27"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 28.55,
+   "vs": 10.21,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "1Y category rank outside top 15 (#27)",
+  "Overall rank #24 in category"
+ ],
+ "details": {
+  "ISIN": "INF740KA1VW7",
+  "NAV": "₹14.9",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹488.9 Cr",
+  "Expense Ratio": "1.01%",
+  "Risk": "Very High",
+  "Rating": "1 / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1996-12-16"
+ },
+ "objective": "The scheme seek to generate returns by investing in units of DSP Silver ETF.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Ravi Gehani",
+  "bio": "Mr. Gehani has done B.Com and MMS- Finance. Prior to joining DSP Mutual Fund, he has worked with Muthoot Exim Pvt Ltd., Bullion Price Risk, Products and Operations, S-Ancial Global Solutions Pvt Ltd. and Latin Manharlal Commodities Pvt Ltd."
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "DSP World Gold Mining Overseas Equity Omni FoF",
+   "cat": "Equity International",
+   "r3": "42.22%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "DSP Gold ETF",
+   "cat": "Commodities Gold",
+   "r3": "24.77%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "DSP Gold ETF FoF",
+   "cat": "Commodities Gold",
+   "r3": "23.79%",
+   "rating": "3 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of DSP Silver ETF FoF?",
+   "The latest Net Asset Value (NAV) of DSP Silver ETF FoF is ₹14.9 as of 2026-12-16."
+  ],
+  [
+   "Which category does DSP Silver ETF FoF belong to?",
+   "DSP Silver ETF FoF is classified as a Silver fund."
+  ],
+  [
+   "Which fund house manages DSP Silver ETF FoF?",
+   "DSP Silver ETF FoF is managed by DSP Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of DSP Silver ETF FoF?",
+   "The Assets Under Management (AUM) of DSP Silver ETF FoF is ₹488.9 Cr."
+  ],
+  [
+   "What is the expense ratio of DSP Silver ETF FoF?",
+   "The expense ratio of DSP Silver ETF FoF is 1.01%."
+  ],
+  [
+   "Who is the fund manager of DSP Silver ETF FoF?",
+   "DSP Silver ETF FoF is managed by Ravi Gehani."
+  ],
+  [
+   "What is the minimum SIP amount for DSP Silver ETF FoF?",
+   "The minimum SIP investment for DSP Silver ETF FoF is ₹100."
+  ],
+  [
+   "What is the risk level of DSP Silver ETF FoF?",
+   "As per the SEBI Riskometer, DSP Silver ETF FoF carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of DSP Silver ETF FoF?",
+   "DSP Silver ETF FoF has delivered -25.88% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was DSP Silver ETF FoF launched?",
+   "DSP Silver ETF FoF was launched on 1996-12-16."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

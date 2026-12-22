@@ -1,60 +1,214 @@
 {
  "slug": "mirae-asset-balanced-advantage-fund",
  "name": "Mirae Asset Balanced Advantage Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Dynamic Asset Allocation",
+ "rank": "12",
+ "rating": "3/5",
+ "nav_date": "2026-12-15",
+ "nav": "15.33",
+ "aum": "2,256.1 Cr",
+ "expense": "2.22",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.79,
+   "vs": 2.27,
+   "rank": "11"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 8.28,
+   "vs": 0.96,
+   "rank": "11"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 10.2,
+   "vs": -1.18,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "Strong 3Y track record vs category",
+  "No lock-in period",
+  "Decent 1Y category rank (#11)"
+ ],
+ "cons": [
+  "Higher expense ratio (2.22%)",
+  "Overall rank #12 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF769K01IK2",
+  "NAV": "₹15.33",
+  "NAV Date": "2026-12-15",
+  "AUM": "₹2,256.1 Cr",
+  "Expense Ratio": "2.22%",
+  "Risk": "Very High",
+  "Rating": "3 / 5",
+  "Min SIP Amount": "₹99",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2007-11-30"
+ },
+ "objective": "The scheme seeks to capitalize on the potential upside of equities while attempting to limit the downside by dynamically managing the portfolio through investment in equity & equity related instruments and active use of debt, money market instruments and derivatives.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "NA"
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Basant Bafna",
+  "bio": "Mr. Bafna has done B.Com, MBA, CS, CA, FRM and CFA Prior to joining Mirae Asset Mutual Fund, he has worked with India Exim Bank and Union Bank of India"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "123.30",
+   "pct": "5.47"
+  },
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "94.73",
+   "pct": "4.20"
+  },
+  {
+   "company": "Bharti Airtel Ltd.",
+   "sector": "Communication",
+   "value": "72.74",
+   "pct": "3.22"
+  },
+  {
+   "company": "Power Finance Corporation Ltd. 7.77 15/07/2026",
+   "sector": "Financial",
+   "value": "60.32",
+   "pct": "2.98"
+  },
+  {
+   "company": "Reliance Industries Ltd.",
+   "sector": "Energy",
+   "value": "65.86",
+   "pct": "2.92"
+  },
+  {
+   "company": "State Bank of India",
+   "sector": "Financial",
+   "value": "65.24",
+   "pct": "2.89"
+  },
+  {
+   "company": "Punjab National Bank 11/12/2025",
+   "sector": "Financial",
+   "value": "54.39",
+   "pct": "2.81"
+  },
+  {
+   "company": "Canara Bank 03/02/2026",
+   "sector": "Financial",
+   "value": "47.16",
+   "pct": "2.67"
+  },
+  {
+   "company": "Union Bank of India 05/12/2025",
+   "sector": "Financial",
+   "value": "49.49",
+   "pct": "2.56"
+  },
+  {
+   "company": "Torrent Pharmaceuticals Ltd. 7.6 19/01/2029",
+   "sector": "Healthcare",
+   "value": "49.01",
+   "pct": "2.17"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Mirae Asset NYSE FANG+ ETF FoF",
+   "cat": "Equity International",
+   "r3": "49.7%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Mirae Asset S&P 500 Top 50 ETF FoF",
+   "cat": "Equity International",
+   "r3": "36.46%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Mirae Asset Global X Artificial Intelligence & Technology ETF FoF",
+   "cat": "Equity International",
+   "r3": "25.21%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Mirae Asset Balanced Advantage Fund?",
+   "The latest Net Asset Value (NAV) of Mirae Asset Balanced Advantage Fund is ₹15.33 as of 2026-12-15."
+  ],
+  [
+   "Which category does Mirae Asset Balanced Advantage Fund belong to?",
+   "Mirae Asset Balanced Advantage Fund is classified as a Dynamic Asset Allocation fund."
+  ],
+  [
+   "Which fund house manages Mirae Asset Balanced Advantage Fund?",
+   "Mirae Asset Balanced Advantage Fund is managed by Mirae Asset Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Mirae Asset Balanced Advantage Fund?",
+   "The Assets Under Management (AUM) of Mirae Asset Balanced Advantage Fund is ₹2,256.1 Cr."
+  ],
+  [
+   "What is the expense ratio of Mirae Asset Balanced Advantage Fund?",
+   "The expense ratio of Mirae Asset Balanced Advantage Fund is 2.22%."
+  ],
+  [
+   "Who is the fund manager of Mirae Asset Balanced Advantage Fund?",
+   "Mirae Asset Balanced Advantage Fund is managed by Basant Bafna."
+  ],
+  [
+   "What is the minimum SIP amount for Mirae Asset Balanced Advantage Fund?",
+   "The minimum SIP investment for Mirae Asset Balanced Advantage Fund is ₹99."
+  ],
+  [
+   "What is the exit load for Mirae Asset Balanced Advantage Fund?",
+   "The exit load for Mirae Asset Balanced Advantage Fund is 1%."
+  ],
+  [
+   "What is the risk level of Mirae Asset Balanced Advantage Fund?",
+   "As per the SEBI Riskometer, Mirae Asset Balanced Advantage Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Mirae Asset Balanced Advantage Fund?",
+   "Mirae Asset Balanced Advantage Fund has delivered 5.79% (1Y), 8.28% (3Y) and 0% (5Y) annualised returns as of 2026-12-15."
+  ],
+  [
+   "When was Mirae Asset Balanced Advantage Fund launched?",
+   "Mirae Asset Balanced Advantage Fund was launched on 2007-11-30."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

@@ -1,60 +1,208 @@
 {
  "slug": "hsbc-multi-asset-allocation-fund",
- "name": "Hsbc Multi Asset Allocation Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "HSBC Multi Asset Allocation Fund",
+ "category": "Multi Asset Allocation",
+ "rank": "1",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "14.08",
+ "aum": "3,363.76 Cr",
+ "expense": "2.22",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 9.06,
+   "vs": 6.88,
+   "rank": "1"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 13.01,
+   "vs": -0.08,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Top-5 ranked in category for 1Y (#1)",
+  "Overall top-10 rank in category (#1)"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Higher expense ratio (2.22%)",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF336L01RF9",
+  "NAV": "₹14.08",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹3,363.76 Cr",
+  "Expense Ratio": "2.22%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2002-05-27"
+ },
+ "objective": "The scheme seeks to generate long-term capital growth and generate income by investing in Equity & Equity Related instruments, Debt & Money Market Securities and Gold / Silver ETFs.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "NA"
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Praveen Ayathan",
+  "bio": "Mr. Praveen is a B.Sc (Mathematics). Prior to joining HSBC Mutual Fund, he has worked with L&T MF, Kotak Mahindra AMC and Dalal & Broacha Stock Broking Pvt. Ltd."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "282.99",
+   "pct": "8.41"
+  },
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "190.10",
+   "pct": "5.65"
+  },
+  {
+   "company": "Lenskart Solutions Ltd.",
+   "sector": "Consumer Discretionary",
+   "value": "151.68",
+   "pct": "4.51"
+  },
+  {
+   "company": "Meesho Ltd.",
+   "sector": "Services",
+   "value": "117.40",
+   "pct": "3.49"
+  },
+  {
+   "company": "The Federal Bank Ltd.",
+   "sector": "Financial",
+   "value": "113.59",
+   "pct": "3.38"
+  },
+  {
+   "company": "Tech Mahindra Ltd.",
+   "sector": "Technology",
+   "value": "101.24",
+   "pct": "3.01"
+  },
+  {
+   "company": "Ashok Leyland Ltd.",
+   "sector": "Automobile",
+   "value": "82.97",
+   "pct": "2.98"
+  },
+  {
+   "company": "Aditya Infotech Ltd.",
+   "sector": "Communication",
+   "value": "94.14",
+   "pct": "2.80"
+  },
+  {
+   "company": "ITC Ltd.",
+   "sector": "Consumer Staples",
+   "value": "90.53",
+   "pct": "2.69"
+  },
+  {
+   "company": "GE Vernova T&D India Ltd",
+   "sector": "Capital Goods",
+   "value": "79.63",
+   "pct": "2.37"
+  }
+ ],
+ "similar": [
+  {
+   "name": "HSBC Midcap Fund",
+   "cat": "Equity Mid Cap",
+   "r3": "17.93%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "HSBC Asia Pacific (Ex Japan) Dividend Yield Fund",
+   "cat": "Equity International",
+   "r3": "17.64%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "HSBC Global Emerging Markets Fund",
+   "cat": "Equity International",
+   "r3": "16.85%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of HSBC Multi Asset Allocation Fund?",
+   "The latest Net Asset Value (NAV) of HSBC Multi Asset Allocation Fund is ₹14.08 as of 2026-12-16."
+  ],
+  [
+   "Which category does HSBC Multi Asset Allocation Fund belong to?",
+   "HSBC Multi Asset Allocation Fund is classified as a Multi Asset Allocation fund."
+  ],
+  [
+   "Which fund house manages HSBC Multi Asset Allocation Fund?",
+   "HSBC Multi Asset Allocation Fund is managed by HSBC Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of HSBC Multi Asset Allocation Fund?",
+   "The Assets Under Management (AUM) of HSBC Multi Asset Allocation Fund is ₹3,363.76 Cr."
+  ],
+  [
+   "What is the expense ratio of HSBC Multi Asset Allocation Fund?",
+   "The expense ratio of HSBC Multi Asset Allocation Fund is 2.22%."
+  ],
+  [
+   "Who is the fund manager of HSBC Multi Asset Allocation Fund?",
+   "HSBC Multi Asset Allocation Fund is managed by Praveen Ayathan."
+  ],
+  [
+   "What is the minimum SIP amount for HSBC Multi Asset Allocation Fund?",
+   "The minimum SIP investment for HSBC Multi Asset Allocation Fund is ₹500."
+  ],
+  [
+   "What is the exit load for HSBC Multi Asset Allocation Fund?",
+   "The exit load for HSBC Multi Asset Allocation Fund is 1%."
+  ],
+  [
+   "What is the risk level of HSBC Multi Asset Allocation Fund?",
+   "As per the SEBI Riskometer, HSBC Multi Asset Allocation Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of HSBC Multi Asset Allocation Fund?",
+   "HSBC Multi Asset Allocation Fund has delivered 9.06% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was HSBC Multi Asset Allocation Fund launched?",
+   "HSBC Multi Asset Allocation Fund was launched on 2002-05-27."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

@@ -204,7 +204,7 @@ def sip():
     body += band('Turn this plan into a SIP', 'Open a free Demat account and start investing in mutual funds in minutes.', ('Open free account', ONBOARD), ('Explore mutual funds', '/mutual-fund'))
     body += section('Mutual fund SIP calculators', f'<p class="ds-links">{amcs}</p>')
     body += section('More calculators', feat_grid([('calc', t, d, f'/calculators/{s}', 'Calculate') for t, s, d, c in CALCS if s in ('lumpsum-calculator', 'step-up-sip-calculator', 'swp-calculator')], 3) +
-                    f'<p style="margin:12px 0 0"><a class="ds-link ds-arrow" href="calculators.html">All 25 calculators</a></p>')
+                    f'<p style="margin:12px 0 0"><a class="ds-link ds-arrow" href="calculators.html">All calculators</a></p>')
     body += section('Frequently asked questions', faq(faqs))
     return page('sip-calculator', 'SIP Calculator: Systematic Investment Plan Calculator Online | Indiabulls Securities',
                 'Free SIP calculator. Estimate the maturity value of your monthly mutual fund investment, see year-wise growth and compare it with a lump sum.',

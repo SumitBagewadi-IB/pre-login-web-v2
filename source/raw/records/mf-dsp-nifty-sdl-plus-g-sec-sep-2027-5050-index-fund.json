@@ -1,60 +1,149 @@
 {
  "slug": "dsp-nifty-sdl-plus-g-sec-sep-2027-5050-index-fund",
- "name": "Dsp Nifty Sdl Plus G Sec Sep 2027 5050 Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund",
+ "category": "Target Maturity",
+ "rank": "26",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "13.05",
+ "aum": "84.38 Cr",
+ "expense": "0.33",
+ "risk": "Low To Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.13,
+   "vs": 0.47,
+   "rank": "25"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.01,
+   "vs": 0.19,
+   "rank": "21"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.18,
+   "vs": 0.52,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "Strong 3Y track record vs category",
+  "No lock-in period",
+  "Low expense ratio (0.33%)",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "1Y category rank outside top 15 (#25)",
+  "Overall rank #26 in category"
+ ],
+ "details": {
+  "ISIN": "INF740KA1SE1",
+  "NAV": "₹13.05",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹84.38 Cr",
+  "Expense Ratio": "0.33%",
+  "Risk": "Low To Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1996-12-16"
+ },
+ "objective": "The scheme seeks to track the Nifty SDL Plus G-Sec Sep 2027 50:50 Index by investing in Government Securities (G-Sec) and SDLs, maturing on or before September, 2027 and seeks to generate returns that are commensurate (before fees and expenses) with the performance of the underlying Index, subject to tracking error.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Shantanu Godambe",
+  "bio": "Mr. Godambehas done B.Com, MS (Finance) and CFA Prior to joining DSP Mutual Fund, he has worked with Yes Bank, Prebon Yamane and ICAP India Private Limited"
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "DSP World Gold Mining Overseas Equity Omni FoF",
+   "cat": "Equity International",
+   "r3": "42.22%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "DSP Gold ETF",
+   "cat": "Commodities Gold",
+   "r3": "24.77%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "DSP Gold ETF FoF",
+   "cat": "Commodities Gold",
+   "r3": "23.79%",
+   "rating": "3 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund?",
+   "The latest Net Asset Value (NAV) of DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund is ₹13.05 as of 2026-12-16."
+  ],
+  [
+   "Which category does DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund belong to?",
+   "DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund is classified as a Target Maturity fund."
+  ],
+  [
+   "Which fund house manages DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund?",
+   "DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund is managed by DSP Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund?",
+   "The Assets Under Management (AUM) of DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund is ₹84.38 Cr."
+  ],
+  [
+   "What is the expense ratio of DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund?",
+   "The expense ratio of DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund is 0.33%."
+  ],
+  [
+   "Who is the fund manager of DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund?",
+   "DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund is managed by Shantanu Godambe."
+  ],
+  [
+   "What is the minimum SIP amount for DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund?",
+   "The minimum SIP investment for DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund is ₹100."
+  ],
+  [
+   "What is the risk level of DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund?",
+   "As per the SEBI Riskometer, DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund carries a Low To Moderate risk level."
+  ],
+  [
+   "What are the historical returns of DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund?",
+   "DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund has delivered 5.13% (1Y), 7.01% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund launched?",
+   "DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund was launched on 1996-12-16."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

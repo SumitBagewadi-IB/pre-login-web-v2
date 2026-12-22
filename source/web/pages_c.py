@@ -10,10 +10,15 @@ RAW = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'raw', 'web
 def load(n): return json.load(open(os.path.join(RAW, n + '.json'), encoding='utf-8'))
 
 MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+TBA = 'To be announced'
+def _ymd(iso):
+    try:
+        y, m, d = str(iso).split('-'); return y, int(m), int(d)
+    except Exception: return None
 def dl(iso):
-    y, m, d = iso.split('-'); return f'{int(d):02d} {MON[int(m) - 1]} {y}'
+    p = _ymd(iso); return f'{p[2]:02d} {MON[p[1] - 1]} {p[0]}' if p else TBA
 def dls(iso):
-    y, m, d = iso.split('-'); return f'{int(d)} {MON[int(m) - 1]}'
+    p = _ymd(iso); return f'{p[2]} {MON[p[1] - 1]}' if p else TBA
 def num(x, dp=2): return inr(x, dp)
 def trim(t, n=96):
     t = re.sub(r'\s+', ' ', t).strip()
@@ -49,76 +54,102 @@ DISC_MF = 'Mutual fund investments are subject to market risks. Read all scheme 
 def mf_scheme(d=None):
     d = d or load('mf')
     name, cat = d['name'], d['category']
-    nav, nd = d['nav'], dl(d['nav_date'])
-    det = d['details']
+    nav = d.get('nav') or ''
+    nd = dl(d['nav_date']) if d.get('nav_date') else 'the latest available date'
+    det = {**{k: '–' for k in ('Min SIP Amount', 'Min Additional Inv.', 'Plan Type', 'Plan Option', 'ISIN', 'SIP Allowed')}, **(d.get('details') or {})}
     house = name.split(' ')[0]
-    r = {x['period']: x for x in d['returns']}
-    r5 = r['5 Year']
-    hold = d['holdings']
+    r = {x['period']: x for x in d.get('returns') or []}
+    r5 = r.get('5 Year')
+    hold = d.get('holdings') or []
     top_sum = sum(float(h['pct']) for h in hold)
+    expense = d.get('expense') or ''
+    expense_txt = f'{expense}%' if expense else '–'
+    aum_txt = f'₹{d["aum"]}' if d.get('aum') else '–'
+    mgr = d.get('manager') or {}
+    mname, mbio = mgr.get('name') or '', mgr.get('bio') or ''
+    has_sip = det['Min SIP Amount'] not in ('–', '', None)
+    sip_txt = f'You can start a SIP from {det["Min SIP Amount"]} a month.' if has_sip else 'Check the scheme information document for the minimum SIP amount.'
+    parts = []
+    for per, lab in (('1 Year', 'in 1 year'), ('3 Year', 'a year over 3 years'), ('5 Year', 'a year over 5 years')):
+        if per in r: parts.append(f'{pct_cell(r[per]["ret"])} {lab}')
+    ret_txt = (f'This {cat} fund has returned ' + ', '.join(parts) + (f'. Since launch it has returned {pct_cell(r["Since Launch"]["ret"])} a year.' if 'Since Launch' in r else '.')
+               if (parts or 'Since Launch' in r) else f'Returns are not published for this {cat} fund on its page yet.') + ' Past performance is not a guide to future returns.'
     faqs = [
-        (f'What is the latest NAV of {name}?', f'The latest NAV of {name} is ₹{nav} as of {nd}.'),
-        (f'What is the minimum SIP amount for {name}?', f'You can start a SIP from {det["Min SIP Amount"]} a month. Additional investments start from {det["Min Additional Inv."]}.'),
-        (f'What are the returns of {name}?', f'This {cat} fund has returned {pct_cell(r["1 Year"]["ret"])} in 1 year, {pct_cell(r["3 Year"]["ret"])} a year over 3 years and {pct_cell(r["5 Year"]["ret"])} a year over 5 years. Since launch it has returned {pct_cell(r["Since Launch"]["ret"])} a year. Past performance is not a guide to future returns.'),
-        (f'What is the expense ratio of {name}?', f'The expense ratio is {d["expense"]}% for the {det["Plan Type"]} plan. It is deducted from the fund’s assets every day, so it is already reflected in the NAV.'),
-        (f'Who manages {name}?', f'{d["manager"]["name"]} is the fund manager.'),
-        (f'What is the risk level of {name}?', f'The scheme is marked {d["risk"]} risk. As an {cat.lower()} fund it holds mostly equity along with debt, so its value can swing sharply in the short term.'),
-        (f'What is the exit load and tax on {name}?', [f'Exit load: {"none" if d["exit"].get("Exit Load") in ("--", None) else d["exit"]["Exit Load"]}.', d['exit'].get('Tax implications', '') + ' Tax rules change, so check with your tax adviser.']),
+        (f'What is the latest NAV of {name}?', (f'The latest NAV of {name} is ₹{nav} as of {nd}.' if nav else f'A current NAV is not published for {name}. This can happen for closed, matured or fixed-term schemes.')),
+        (f'What is the minimum SIP amount for {name}?', f'{sip_txt} Additional investments start from {det["Min Additional Inv."]}.'),
+        (f'What are the returns of {name}?', ret_txt),
+        *([(f'What is the expense ratio of {name}?', f'The expense ratio is {expense}% for the {det["Plan Type"]} plan. It is deducted from the fund’s assets every day, so it is already reflected in the NAV.')] if expense else []),
+        *([(f'Who manages {name}?', f'{mname} is the fund manager.')] if mname else []),
+        (f'What is the risk level of {name}?', f'The scheme is marked {d.get("risk") or "not rated"} risk. Its value can change with the market, so check that the risk level suits you.'),
+        (f'What is the exit load and tax on {name}?', [f'Exit load: {"none" if (d.get("exit") or {}).get("Exit Load") in ("--", None) else d["exit"]["Exit Load"]}.', (d.get('exit') or {}).get('Tax implications', '') + ' Tax rules change, so check with your tax adviser.']),
         ('How can I invest in this fund with Indiabulls Securities?', 'Open a free Demat account, complete your KYC, then start a SIP or invest a lump sum from the Indiabulls Securities app or web platform. Indiabulls Securities distributes mutual funds as an AMFI-registered distributor.'),
         ('When is the NAV updated?', 'Mutual fund NAVs are declared for each business day, usually by late evening. The NAV shown here is the latest one available.'),
     ]
     tags = (f'<div class="ds-tags"><span class="ds-tag">{cat}</span><span class="ds-tag">{det["Plan Type"]} plan · {det["Plan Option"]}</span>'
-            f'<span class="ds-tag">{d["risk"]} risk</span><span class="ds-tag">Rating {d["rating"]}</span>'
+            + (f'<span class="ds-tag">{d["risk"]} risk</span>' if d.get('risk') else '') + f'<span class="ds-tag">Rating {d.get("rating") or "Not Rated"}</span>'
             + (f'<span class="ds-tag">Rank #{d["rank"]} in category</span>' if d.get('rank') else '') + '</div>')
     head = (f'<header class="ds-hero"><ol class="ds-crumb" aria-label="Breadcrumb"><li><a href="{L("/")}">Home</a></li><li><a href="{L("/mutual-fund")}">Mutual funds</a></li><li aria-current="page">{E(name)}</li></ol>'
             f'<div style="margin-top:16px"><h1 class="ds-h1">{E(name)}</h1>{tags}'
-            f'<div class="ds-quote"><span class="ds-big">₹{nav}</span><small>NAV as of {nd}</small></div></div></header>')
+            f'<div class="ds-quote">' + (f'<span class="ds-big">₹{nav}</span><small>NAV as of {nd}</small>' if nav else '<small>NAV not published for this scheme</small>') + '</div></div></header>')
 
-    keys = kv([('AUM (fund size)', f'₹{d["aum"]}'), ('Expense ratio', f'{d["expense"]}%'), ('Min SIP', det['Min SIP Amount']), ('Min additional investment', det['Min Additional Inv.']),
-               ('Risk level', d['risk']), ('Exit load', 'None' if d['exit'].get('Exit Load') in ('--', None) else d['exit']['Exit Load'])])
+    ex0 = d.get('exit') or {}
+    keys = kv([('AUM (fund size)', aum_txt), ('Expense ratio', expense_txt), ('Min SIP', det['Min SIP Amount']), ('Min additional investment', det['Min Additional Inv.']),
+               ('Risk level', d.get('risk') or '–'), ('Exit load', 'None' if ex0.get('Exit Load') in ('--', None) else ex0['Exit Load'])])
     main = section('Fund snapshot', f'<div class="ds-card">{keys}</div><p class="ds-note">Fund data as of {nd}. Source: Indiabulls Securities mutual fund page, {SNAP}.</p>', id='snapshot')
 
     rows = ''.join(f'<tr><th scope="row">{x["period"]}</th><td>{pct_cell(x["ret"])}</td><td>{pp(x["vs"])}</td><td>{("#" + x["rank"]) if x["rank"] else "–"}</td></tr>' for x in d['returns'])
-    ret = (f'<div class="ds-tw"><table><caption class="ds-sr">Returns of {E(name)} compared with its category average</caption><thead><tr><th scope="col">Period</th><th scope="col">Fund return</th><th scope="col">Vs category average</th><th scope="col">Category rank</th></tr></thead><tbody>{rows}</tbody></table></div>'
+    if not rows:
+        ret = f'<div class="ds-card"><p class="ds-p">Returns are not published for this scheme yet. This is common for new, closed, matured or fixed-term schemes. Read the scheme information document for performance details.</p></div>'
+    else:
+      ret = (f'<div class="ds-tw"><table><caption class="ds-sr">Returns of {E(name)} compared with its category average</caption><thead><tr><th scope="col">Period</th><th scope="col">Fund return</th><th scope="col">Vs category average</th><th scope="col">Category rank</th></tr></thead><tbody>{rows}</tbody></table></div>'
            f'<p class="ds-note">Returns for 1, 3 and 5 years are annualised. “Vs category average” is the fund return minus the category average, in percentage points. {DISC_MF}</p>')
     main += section('Returns', ret, id='returns')
 
     main += mobile_lead('mf-scheme')
 
     # pros and cons
-    pc = ('<div class="ds-prc"><div class="ds-card"><h3>Pros</h3>' + checks(d['pros']) + '</div>'
-          '<div class="ds-card"><h3>Cons</h3><ul class="ds-list">' + ''.join(f'<li>{E(c)}</li>' for c in d['cons']) + '</ul></div></div>'
-          '<p class="ds-note">Generated from the fund’s returns, costs and rank. It is a data summary, not advice.</p>')
-    main += section('Pros and cons', pc, id='proscons')
+    pros, cons = d.get('pros') or [], d.get('cons') or []
+    if pros or cons:
+        pc = ('<div class="ds-prc">' + (('<div class="ds-card"><h3>Pros</h3>' + checks(pros) + '</div>') if pros else '') +
+              (('<div class="ds-card"><h3>Cons</h3><ul class="ds-list">' + ''.join(f'<li>{E(c)}</li>' for c in cons) + '</ul></div>') if cons else '') + '</div>'
+              '<p class="ds-note">Generated from the fund’s returns, costs and rank. It is a data summary, not advice.</p>')
+        main += section('Pros and cons', pc, id='proscons')
 
     # SIP planner
     sip = sip_card('mf-sip', rate=8.5)
-    main += section('Plan a SIP', f'<p class="ds-p" style="margin-bottom:16px">Start from {det["Min SIP Amount"]} a month. The return rate below is pre-set near this fund’s 5-year return of {r5["ret"]:.2f}% a year. Change it to see other cases. Estimates only.</p>{sip}', id='sip')
+    sip_intro = (f'Start from {det["Min SIP Amount"]} a month. ' if has_sip else '') + (f'The return rate below is pre-set near this fund’s 5-year return of {r5["ret"]:.2f}% a year. ' if r5 else 'The return rate below is a sample. ') + 'Change it to see other cases. Estimates only.'
+    if det['SIP Allowed'] == 'No': sip_intro = 'SIP is not available for this scheme. The planner below is for a general estimate only. ' + sip_intro
+    main += section('Plan a SIP', f'<p class="ds-p" style="margin-bottom:16px">{sip_intro}</p>{sip}', id='sip')
 
     # holdings
-    mx = max(float(h['pct']) for h in hold)
-    hr = ''.join(f'<tr><th scope="row">{E(h["company"])}</th><td class="l hm">{E(h["sector"])}</td><td class="hm">{num(float(h["value"]))}</td>'
-                 f'<td><div style="display:flex;align-items:center;gap:8px;justify-content:flex-end">{h["pct"]}%<div class="ds-bar" style="width:56px" aria-hidden="true"><i style="width:{float(h["pct"]) / mx * 100:.0f}%"></i></div></div></td></tr>' for h in hold)
-    ht = (f'<div class="ds-tw"><table><caption class="ds-sr">Top {len(hold)} holdings of {E(name)}</caption><thead><tr><th scope="col">Company</th><th scope="col" class="l hm">Sector</th><th scope="col" class="hm">Value (₹ Cr)</th><th scope="col">% of assets</th></tr></thead><tbody>{hr}</tbody></table></div>'
-          f'<p class="ds-note">The top {len(hold)} holdings make up {top_sum:.2f}% of the fund. Holdings change as the fund manager rebalances.</p>')
+    if hold:
+        mx = max(float(h['pct']) for h in hold)
+        hr = ''.join(f'<tr><th scope="row">{E(h["company"])}</th><td class="l hm">{E(h["sector"])}</td><td class="hm">{num(float(h["value"]))}</td>'
+                     f'<td><div style="display:flex;align-items:center;gap:8px;justify-content:flex-end">{h["pct"]}%<div class="ds-bar" style="width:56px" aria-hidden="true"><i style="width:{float(h["pct"]) / mx * 100:.0f}%"></i></div></div></td></tr>' for h in hold)
+        ht = (f'<div class="ds-tw"><table><caption class="ds-sr">Top {len(hold)} holdings of {E(name)}</caption><thead><tr><th scope="col">Company</th><th scope="col" class="l hm">Sector</th><th scope="col" class="hm">Value (₹ Cr)</th><th scope="col">% of assets</th></tr></thead><tbody>{hr}</tbody></table></div>'
+              f'<p class="ds-note">The top {len(hold)} holdings make up {top_sum:.2f}% of the fund. Holdings change as the fund manager rebalances.</p>')
+    else:
+        ht = '<div class="ds-card"><p class="ds-p">Top holdings are not published for this scheme yet. Read the latest factsheet and scheme information document for the portfolio.</p></div>'
     main += section('Top holdings', ht, id='holdings')
 
     # about the fund
-    ex = d['exit']
+    ex = d.get('exit') or {}
+    obj = (d.get('objective') or '').rstrip('. ')
     info = ('<ul class="ds-lines">' +
-            f'<li><span>Investment objective</span><b style="font-weight:500;max-width:60ch">{E(d["objective"])}.</b></li>'
-            f'<li><span>Fund manager</span><b>{E(d["manager"]["name"])}</b></li>'
+            (f'<li><span>Investment objective</span><b style="font-weight:500;max-width:60ch">{E(obj)}.</b></li>' if obj else '') +
+            (f'<li><span>Fund manager</span><b>{E(mname)}</b></li>' if mname else '') +
             f'<li><span>Plan and option</span><b>{det["Plan Type"]} · {det["Plan Option"]}</b></li>'
             f'<li><span>ISIN</span><b>{det["ISIN"]}</b></li>'
             f'<li><span>SIP allowed</span><b>{det["SIP Allowed"]}</b></li>'
             f'<li><span>Exit load</span><b>{"None" if ex.get("Exit Load") in ("--", None) else E(ex["Exit Load"])}</b></li>'
             f'<li><span>Stamp duty on investment</span><b>{E(ex.get("Stamp duty on investment", "–"))}</b></li></ul>')
     main += section('About the fund', f'<div class="ds-card">{info}</div><p class="ds-note">{E(ex.get("Tax implications", ""))} Tax rules change. Check with your tax adviser.</p>', id='about')
-    main += section('Fund manager', f'<div class="ds-card"><h3 style="margin:0 0 8px;font-size:var(--fs-md);line-height:24px;font-weight:600">{E(d["manager"]["name"])}</h3><p class="ds-p">{E(d["manager"]["bio"])}</p></div>')
+    if mname:
+        main += section('Fund manager', f'<div class="ds-card"><h3 style="margin:0 0 8px;font-size:var(--fs-md);line-height:24px;font-weight:600">{E(mname)}</h3>' + (f'<p class="ds-p">{E(mbio)}</p>' if mbio else '') + '</div>')
 
     # similar funds
     sim = ''.join(f'<a class="ds-card ds-feat" href="{SITE}/mutual-fund/{re.sub(r"[^a-z0-9]+", "-", s["name"].lower()).strip("-")}" rel="noopener"><h3>{E(s["name"])}</h3><p>{E(s["cat"])}</p>'
-                  f'<span class="ds-big" style="font-size:var(--fs-lg);line-height:24px">{s["r3"]}</span><p style="margin-top:0">3-year return a year</p><span class="ds-go">View fund</span></a>' for s in d['similar'])
+                  f'<span class="ds-big" style="font-size:var(--fs-lg);line-height:24px">{s["r3"]}</span><p style="margin-top:0">3-year return a year</p><span class="ds-go">View fund</span></a>' for s in d.get('similar') or [])
     if sim: main += section('Similar funds from the same fund house', f'<div class="ds-grid ds-grid-3">{sim}</div><p class="ds-note">Different category. Compare before you choose.</p>')
 
     main += band('Start a SIP with Indiabulls Securities', f'Open a free Demat account, then begin from {det["Min SIP Amount"]} a month.', ('Open free account', ONBOARD), ('Download app', APP))
@@ -130,7 +161,7 @@ def mf_scheme(d=None):
         {'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': SITE + '/'}, {'@type': 'ListItem', 'position': 2, 'name': 'Mutual funds', 'item': SITE + '/mutual-fund'},
         {'@type': 'ListItem', 'position': 3, 'name': name, 'item': f'{SITE}/mutual-fund/{d["slug"]}'}]}]
     return page('mf-' + d['slug'], f'{name}: NAV, Returns, Holdings & SIP | Indiabulls Securities',
-                f'{name} NAV ₹{nav}, {pct_cell(r5["ret"])} 5-year return, expense ratio {d["expense"]}%, top holdings and SIP from {det["Min SIP Amount"]}. Invest with Indiabulls Securities.',
+                f'{name}: ' + (f'NAV ₹{nav}, ' if nav else '') + (f'{pct_cell(r5["ret"])} 5-year return, ' if r5 else '') + (f'expense ratio {expense}%, ' if expense else '') + 'fund details and SIP. Invest with Indiabulls Securities.',
                 body, '/mutual-fund', ld, mob=('Start a SIP', 'Open account'))
 
 # ====================================================================== IPO DETAIL
@@ -139,14 +170,19 @@ def ipo_detail(d=None):
     c, i = d['compDetails'], d['ipoDetails']
     name = c['compName']
     lo, hi, lot = i['lowLt'], i['uppLt'], i['lotSize']
+    priced = bool(hi and lot)
+    band_txt = (f'₹{lo} – ₹{hi}' if lo and lo != hi else f'₹{hi}') if hi else TBA
+    lot_txt = f'{lot} shares' if lot else TBA
+    min_txt = f'₹{num(lot * hi, 0)}' if priced else TBA
+    size_txt = f'₹{i["issueSize"]} Cr' if i.get('issueSize') else TBA
     ini = ''.join(w[0] for w in name.split()[:2]).upper()
     fin = d['financials']
     lots = d.get('ipoLotSize') or []
     faqs = [
-        (f'What is the price band of the {name} IPO?', f'The price band is ₹{lo} to ₹{hi} per share. The issue opens on {dl(i["startDt"])} and closes on {dl(i["endDt"])}.'),
-        (f'What is the lot size of the {name} IPO?', f'One lot is {lot} shares. At the upper price band of ₹{hi}, the minimum application is ₹{num(lot * hi, 0)}.'),
+        (f'What is the price band of the {name} IPO?', f'The price band is {("₹" + str(lo) + " to ₹" + str(hi)) if lo and hi else "not announced yet"} per share. The issue opens on {dl(i["startDt"])} and closes on {dl(i["endDt"])}.'),
+        (f'What is the lot size of the {name} IPO?', (f'One lot is {lot} shares. At the upper price band of ₹{hi}, the minimum application is ₹{num(lot * hi, 0)}.' if priced else 'The lot size and price band have not been announced yet. They are in the red herring prospectus once the company files it.')),
         (f'When will the {name} IPO list?', f'The tentative listing date is {dl(i["listedDt"])}. Allotment is expected on {dl(i["allotDt"])}, refunds start on {dl(i["initiationOfRefunds"])} and shares are credited on {dl(i["creditOfShares"])}.'),
-        (f'How big is the {name} IPO?', f'The issue size is ₹{i["issueSize"]} crore.'),
+        (f'How big is the {name} IPO?', (f'The issue size is ₹{i["issueSize"]} crore.' if i.get('issueSize') else 'The issue size has not been announced yet.')),
         ('How do I apply for this IPO?', 'Log in to your Indiabulls Securities account, open the IPO section, choose this issue, enter your lots and approve the UPI mandate. You need a Demat account and PAN.'),
         ('How is IPO allotment decided?', 'If retail applications exceed the shares on offer, the registrar runs a computerised lottery. Applying for more lots does not improve your odds once an issue is heavily oversubscribed.'),
         ("What happens if I don't get an allotment?", 'The amount blocked in your bank account through UPI or ASBA is released after allotment. You are not charged.'),
@@ -155,10 +191,10 @@ def ipo_detail(d=None):
     head = (f'<header class="ds-hero">{crumbs}<div style="margin-top:16px">'
             f'<div class="ds-hd2"><span class="lg" aria-hidden="true">{ini}</span><h1 class="ds-h1">{E(name)} IPO</h1></div>'
             f'<div class="ds-tags"><span class="ds-tag">{i["compCategory"]}</span><span class="ds-tag" id="ipo-status" data-open="{i["startDt"]}" data-close="{i["endDt"]}" data-list="{i["listedDt"]}">–</span><span class="ds-tag">ISIN {c["isin"]}</span></div>'
-            f'<div class="ds-quote"><span class="ds-big">₹{lo} – ₹{hi}</span><small>Price band per share · Lot size {lot} shares</small></div></div></header>')
+            f'<div class="ds-quote"><span class="ds-big">{band_txt}</span><small>Price band per share · Lot size {lot_txt}</small></div></div></header>')
 
-    keys = kv([('Opens', dl(i['startDt'])), ('Closes', dl(i['endDt'])), ('Listing', dl(i['listedDt'])), ('Issue size', f'₹{i["issueSize"]} Cr'), ('Lot size', f'{lot} shares'),
-               ('Minimum amount', f'₹{num(lot * hi, 0)}')])
+    keys = kv([('Opens', dl(i['startDt'])), ('Closes', dl(i['endDt'])), ('Listing', dl(i['listedDt'])), ('Issue size', size_txt), ('Lot size', lot_txt),
+               ('Minimum amount', min_txt)])
     main = section('IPO details', f'<div class="ds-card">{keys}</div><p class="ds-note">Minimum amount is one lot at the upper price band. Source: Indiabulls Securities IPO page, {SNAP}. Dates can change. Check the offer document.</p>', id='details')
 
     steps_ = [('Issue opens', dl(i['startDt'])), ('Issue closes', dl(i['endDt'])), ('Allotment', dl(i['allotDt'])), ('Refunds start', dl(i['initiationOfRefunds'])), ('Shares credited', dl(i['creditOfShares'])), ('Listing', dl(i['listedDt']))]
@@ -167,7 +203,7 @@ def ipo_detail(d=None):
 
     if lots:
         lr = ''.join(f'<tr><th scope="row">{E(x["application"])}</th><td>{x["lots"]}</td><td>{num(x["shares"], 0)}</td><td>₹{num(x["amt"], 0)}</td></tr>' for x in lots)
-        main += section('How much do I need to apply?', f'<div class="ds-tw"><table><caption class="ds-sr">Application size by investor category</caption><thead><tr><th scope="col">Application</th><th scope="col">Lots</th><th scope="col">Shares</th><th scope="col">Amount at ₹{hi}</th></tr></thead><tbody>{lr}</tbody></table></div>'
+        main += section('How much do I need to apply?', f'<div class="ds-tw"><table><caption class="ds-sr">Application size by investor category</caption><thead><tr><th scope="col">Application</th><th scope="col">Lots</th><th scope="col">Shares</th><th scope="col">Amount at {("₹" + str(hi)) if hi else "the upper band"}</th></tr></thead><tbody>{lr}</tbody></table></div>'
                         '<p class="ds-note">Retail investors can apply up to ₹2,00,000 per PAN. S-HNI and B-HNI are the small and big non-institutional categories.</p>', id='apply-size')
 
     main += section(f'About {E(name)}', f'<div class="ds-card"><p class="ds-p">{E(d["about"])}</p></div><p class="ds-note">Company description from the offer document, as published on the Indiabulls Securities IPO page.</p>', id='about')
@@ -191,11 +227,11 @@ def ipo_detail(d=None):
     main += section(f'Key risks ({len(d["risks"])})', rk + '<p class="ds-note">Summary of risk factors from the offer document. Read the full red herring prospectus before you apply.</p>', id='risks')
 
     sub = ('<div class="ds-card"><p class="ds-p"><strong>Subscription data is not available yet.</strong> Subscription figures for each category are published once the issue is open. Check back from '
-           f'{dl(i["startDt"])}.</p></div><p class="ds-note">Grey market premium is not shown. It is unofficial and not a guide to listing gains.</p>')
+           f'{dl(i["startDt"])}.</p></div>')
     main += section('Subscription status', sub, id='subscription')
 
     others = [x for x in IPOS if x[1] != d['slug']][:3]
-    oc = ''.join(f'<a class="ds-card ds-feat" href="{L("/ipo/" + s)}"><h3>{E(n)}</h3><p>{cat} · ₹{lo2}' + (f' – ₹{hi2}' if hi2 != lo2 else '') + f' · Closes {dls(cl)}</p><span class="ds-go">View IPO</span></a>' for n, s, cat, st, cl, lo2, hi2 in others)
+    oc = ''.join(f'<a class="ds-card ds-feat" href="{L("/ipo/" + s)}"><h3>{E(n)}</h3><p>{cat} · {("₹" + str(lo2) + ((" – ₹" + str(hi2)) if hi2 != lo2 else "")) if lo2 else "Price band to be announced"}' + f' · Closes {dls(cl)}</p><span class="ds-go">View IPO</span></a>' for n, s, cat, st, cl, lo2, hi2 in others)
     main += section('More IPOs', f'<div class="ds-grid ds-grid-3">{oc}</div><p style="margin:12px 0 0"><a class="ds-link ds-arrow" href="{L("/ipo")}">See all IPOs</a></p>')
     main += band('Apply for this IPO in minutes', 'Open a free Demat account today and apply with UPI. No cheque needed.', ('Open free account', ONBOARD), ('Download app', APP))
     main += section('Frequently asked questions', faq(faqs))

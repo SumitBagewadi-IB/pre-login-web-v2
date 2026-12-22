@@ -1,60 +1,195 @@
 {
  "slug": "invesco-india-pharma-and-healthcare-fund",
  "name": "Invesco India Pharma And Healthcare Fund",
- "category": "Mutual fund",
+ "category": "Sectoral-Pharma",
  "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "rating": "Not Rated",
+ "nav_date": "2026-12-15",
+ "nav": "11.61",
+ "aum": "577.74 Cr",
+ "expense": "3.28",
+ "risk": "Very High",
  "returns": [
   {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 16.4,
+   "vs": -0.98,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Higher expense ratio (3.28%)",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF205KA1BU1",
+  "NAV": "₹11.61",
+  "NAV Date": "2026-12-15",
+  "AUM": "₹577.74 Cr",
+  "Expense Ratio": "3.28%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No"
+ },
+ "objective": "",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.50%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Aditya Khemani",
+  "bio": "Mr. Khemani has done B.Com (Hons) and PGDM from IIM, Lucknow. Prior to joining Invesco Mutual Fund, He was associated with Motilal Oswal Mutual Fund, HSBC AMC, SBI Mutual Fund, ICICI Prudential AMC and Morgan Stanley Advantage Services."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Dr. Agarwal's Health Care Ltd.",
+   "sector": "Healthcare",
+   "value": "53.88",
+   "pct": "9.33"
+  },
+  {
+   "company": "Max Healthcare Institute Ltd.",
+   "sector": "Healthcare",
+   "value": "53.80",
+   "pct": "9.31"
+  },
+  {
+   "company": "Divi's Laboratories Ltd.",
+   "sector": "Healthcare",
+   "value": "51.68",
+   "pct": "8.94"
+  },
+  {
+   "company": "Sun Pharmaceutical Industries Ltd.",
+   "sector": "Healthcare",
+   "value": "48.14",
+   "pct": "8.33"
+  },
+  {
+   "company": "Sai Life Sciences Ltd.",
+   "sector": "Healthcare",
+   "value": "47.42",
+   "pct": "8.21"
+  },
+  {
+   "company": "Apollo Hospitals Enterprise Ltd.",
+   "sector": "Healthcare",
+   "value": "46.52",
+   "pct": "8.05"
+  },
+  {
+   "company": "Global Health Ltd.",
+   "sector": "Healthcare",
+   "value": "32.08",
+   "pct": "5.55"
+  },
+  {
+   "company": "CORONA Remedies Ltd.",
+   "sector": "Healthcare",
+   "value": "29.14",
+   "pct": "5.04"
+  },
+  {
+   "company": "Glenmark Pharmaceuticals Ltd.",
+   "sector": "Healthcare",
+   "value": "25.79",
+   "pct": "4.46"
+  },
+  {
+   "company": "Torrent Pharmaceuticals Ltd.",
+   "sector": "Healthcare",
+   "value": "23.60",
+   "pct": "4.08"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Invesco India Gold ETF FoF",
+   "cat": "Commodities Gold",
+   "r3": "24.37%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "Invesco India Mid Cap Fund",
+   "cat": "Equity Mid Cap",
+   "r3": "21.38%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "Invesco India Large & Mid Cap Fund",
+   "cat": "Equity Large & MidCap",
+   "r3": "20.61%",
+   "rating": "5 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Invesco India Pharma And Healthcare Fund?",
+   "The latest Net Asset Value (NAV) of Invesco India Pharma And Healthcare Fund is ₹11.61 as of 2026-12-15."
+  ],
+  [
+   "Which category does Invesco India Pharma And Healthcare Fund belong to?",
+   "Invesco India Pharma And Healthcare Fund is classified as a Sectoral-Pharma fund."
+  ],
+  [
+   "Which fund house manages Invesco India Pharma And Healthcare Fund?",
+   "Invesco India Pharma And Healthcare Fund is managed by Invesco Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Invesco India Pharma And Healthcare Fund?",
+   "The Assets Under Management (AUM) of Invesco India Pharma And Healthcare Fund is ₹577.74 Cr."
+  ],
+  [
+   "What is the expense ratio of Invesco India Pharma And Healthcare Fund?",
+   "The expense ratio of Invesco India Pharma And Healthcare Fund is 3.28%."
+  ],
+  [
+   "Who is the fund manager of Invesco India Pharma And Healthcare Fund?",
+   "Invesco India Pharma And Healthcare Fund is managed by Aditya Khemani."
+  ],
+  [
+   "What is the minimum SIP amount for Invesco India Pharma And Healthcare Fund?",
+   "The minimum SIP investment for Invesco India Pharma And Healthcare Fund is ₹100."
+  ],
+  [
+   "What is the exit load for Invesco India Pharma And Healthcare Fund?",
+   "The exit load for Invesco India Pharma And Healthcare Fund is 0.5%."
+  ],
+  [
+   "What is the risk level of Invesco India Pharma And Healthcare Fund?",
+   "As per the SEBI Riskometer, Invesco India Pharma And Healthcare Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Invesco India Pharma And Healthcare Fund?",
+   "Invesco India Pharma And Healthcare Fund has delivered 0% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-15."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

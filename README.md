@@ -40,18 +40,21 @@ This writes `../stock-page/`. Open `stock-page/index.html` to check the result.
 Marketing pages:
 
 ```
-cd source/web
-python3 build.py
+python3 source/web/build.py     # every page in web-pages/ (add --assets to refresh only CSS, JS and search data)
+python3 source/build.py         # the five Reliance pages into stock-page/, then copied into web-pages/ (source/export_site.py)
 ```
 
-This writes `../../web-pages/`. Open `web-pages/index.html`.
+`npm run build` runs both. Open `web-pages/index.html`. Run the web build first: the Reliance build reads the shared header, footer and search files from `web-pages/assets/`.
+
+**Stock details pages.** Reliance Industries has the full five-tab page (`stock-reliance-industries-ltd.html`, `-technicals`, `-fno`, `-news`, `-events`), with chart, fundamentals, F&O data and news. Every other stock uses `source/web/pages_stock.py`: name, symbol, sector, last-session open, high, low and close, market cap, F&O and MTF eligibility and sector peers for the 900-odd stocks in the screener snapshot, and a plain "not on this page yet" state for the rest. Option-chain pages use the same module. To give another stock the full page, `source/build.py` needs that stock's candles, financials, peers and shareholding.
 
 ## Before production
 
 - **Complete frontend rebuild:** 568 HTML pages are generated across blogs and articles, calculators and variants, company and legal pages, investor relations, products, screeners and A–Z directories. Run the full cross-page Playwright checks after any module or shared CSS change.
 - **Marketing pages:** connect the stock search feed, connect the lead form (`IB.leadEndpoint`), replace snapshot and sample tabs with live feeds, and have compliance review drafted FAQ and compliance copy.
 - **Detail pages:** loop the fund, IPO and index templates over real feeds, and replace exemplar-only records and fallback states.
-- **Reliance pages:** the 5 legacy `stock-page/` pages now use the shared header and footer. Recheck real chart data, search, theme, tabs and sticky offsets after any shared header change.
+- **Reliance pages:** the 5 `stock-page/` pages use the shared header, footer and search, and are copied into `web-pages/` for the Worker. Recheck chart data, search, theme, tabs and sticky offsets after any shared header change.
+- **Other stock pages:** about 7,800 stock pages show a snapshot only for the stocks in the screener set. Connect the stock quote, chart and fundamentals feed for the rest.
 
 Older versions (v1 to v7), build backups, superseded docs and reference material are in `../archive/`.
 

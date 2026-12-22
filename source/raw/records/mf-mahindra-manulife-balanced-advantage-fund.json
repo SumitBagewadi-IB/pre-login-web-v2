@@ -1,60 +1,214 @@
 {
  "slug": "mahindra-manulife-balanced-advantage-fund",
  "name": "Mahindra Manulife Balanced Advantage Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Dynamic Asset Allocation",
+ "rank": "5",
+ "rating": "3/5",
+ "nav_date": "2026-12-16",
+ "nav": "15.54",
+ "aum": "938.48 Cr",
+ "expense": "2.38",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.2,
+   "vs": 3.68,
+   "rank": "3"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 8.22,
+   "vs": 0.9,
+   "rank": "12"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 9.28,
+   "vs": -2.1,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "Strong 3Y track record vs category",
+  "No lock-in period",
+  "Top-5 ranked in category for 1Y (#3)",
+  "Overall top-10 rank in category (#5)"
+ ],
+ "cons": [
+  "Higher expense ratio (2.38%)",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF174V01BB6",
+  "NAV": "₹15.54",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹938.48 Cr",
+  "Expense Ratio": "2.38%",
+  "Risk": "Very High",
+  "Rating": "3 / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2016-02-04"
+ },
+ "objective": "The scheme seeks to provide capital appreciation and generate income through a dynamic mix of equity, debt and money market instruments. The Scheme seeks to reduce the volatility by diversifying the assets across equity, debt and money market instruments.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "NA"
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Hemang Kapasi",
+  "bio": "Mr. Kapasi is B.Com (H), PGDBA (Finance) & CFA. Prior to joining Mahindra Manulife AMC, he has worked with Canara Robecco AMC and ICICI Bank."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "43.39",
+   "pct": "4.62"
+  },
+  {
+   "company": "Brookfield India Real Estate Trust REIT",
+   "sector": "Construction",
+   "value": "41.94",
+   "pct": "4.47"
+  },
+  {
+   "company": "Reliance Industries Ltd.",
+   "sector": "Energy",
+   "value": "28.77",
+   "pct": "3.07"
+  },
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "25.46",
+   "pct": "2.71"
+  },
+  {
+   "company": "JSW Steel Ltd.",
+   "sector": "Metals & Mining",
+   "value": "22.47",
+   "pct": "2.70"
+  },
+  {
+   "company": "Bharti Airtel Ltd.",
+   "sector": "Communication",
+   "value": "25.33",
+   "pct": "2.70"
+  },
+  {
+   "company": "Muthoot Finance Ltd. 8.52 07/04/2028",
+   "sector": "Financial",
+   "value": "24.76",
+   "pct": "2.64"
+  },
+  {
+   "company": "ITC Ltd.",
+   "sector": "Consumer Staples",
+   "value": "23.60",
+   "pct": "2.61"
+  },
+  {
+   "company": "Eternal Ltd.",
+   "sector": "Services",
+   "value": "23.10",
+   "pct": "2.46"
+  },
+  {
+   "company": "Axis Bank Ltd.",
+   "sector": "Financial",
+   "value": "20.86",
+   "pct": "2.22"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Mahindra Manulife Small Cap Fund",
+   "cat": "Equity Small Cap",
+   "r3": "13.63%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "Mahindra Manulife Multi Cap Fund",
+   "cat": "Equity Multi Cap",
+   "r3": "12.26%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "Mahindra Manulife Mid Cap Fund",
+   "cat": "Equity Mid Cap",
+   "r3": "11.52%",
+   "rating": "4 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Mahindra Manulife Balanced Advantage Fund?",
+   "The latest Net Asset Value (NAV) of Mahindra Manulife Balanced Advantage Fund is ₹15.54 as of 2026-12-16."
+  ],
+  [
+   "Which category does Mahindra Manulife Balanced Advantage Fund belong to?",
+   "Mahindra Manulife Balanced Advantage Fund is classified as a Dynamic Asset Allocation fund."
+  ],
+  [
+   "Which fund house manages Mahindra Manulife Balanced Advantage Fund?",
+   "Mahindra Manulife Balanced Advantage Fund is managed by Mahindra Manulife Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Mahindra Manulife Balanced Advantage Fund?",
+   "The Assets Under Management (AUM) of Mahindra Manulife Balanced Advantage Fund is ₹938.48 Cr."
+  ],
+  [
+   "What is the expense ratio of Mahindra Manulife Balanced Advantage Fund?",
+   "The expense ratio of Mahindra Manulife Balanced Advantage Fund is 2.38%."
+  ],
+  [
+   "Who is the fund manager of Mahindra Manulife Balanced Advantage Fund?",
+   "Mahindra Manulife Balanced Advantage Fund is managed by Hemang Kapasi."
+  ],
+  [
+   "What is the minimum SIP amount for Mahindra Manulife Balanced Advantage Fund?",
+   "The minimum SIP investment for Mahindra Manulife Balanced Advantage Fund is ₹500."
+  ],
+  [
+   "What is the exit load for Mahindra Manulife Balanced Advantage Fund?",
+   "The exit load for Mahindra Manulife Balanced Advantage Fund is 1%."
+  ],
+  [
+   "What is the risk level of Mahindra Manulife Balanced Advantage Fund?",
+   "As per the SEBI Riskometer, Mahindra Manulife Balanced Advantage Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Mahindra Manulife Balanced Advantage Fund?",
+   "Mahindra Manulife Balanced Advantage Fund has delivered 7.2% (1Y), 8.22% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Mahindra Manulife Balanced Advantage Fund launched?",
+   "Mahindra Manulife Balanced Advantage Fund was launched on 2016-02-04."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

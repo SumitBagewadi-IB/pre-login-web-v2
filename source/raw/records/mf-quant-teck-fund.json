@@ -1,60 +1,214 @@
 {
  "slug": "quant-teck-fund",
  "name": "Quant Teck Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Sectoral-Technology",
+ "rank": "8",
+ "rating": "2/5",
+ "nav_date": "2026-12-16",
+ "nav": "10.34",
+ "aum": "243.56 Cr",
+ "expense": "3.63",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": -8.33,
+   "vs": 0.99,
+   "rank": "8"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": -1.18,
+   "vs": -3.53,
+   "rank": "14"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 1.02,
+   "vs": -18.69,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Decent 1Y category rank (#8)",
+  "Overall top-10 rank in category (#8)"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Higher expense ratio (3.63%)",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF966L01CQ2",
+  "NAV": "₹10.34",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹243.56 Cr",
+  "Expense Ratio": "3.63%",
+  "Risk": "Very High",
+  "Rating": "2 / 5",
+  "Min SIP Amount": "₹1000",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1996-04-15"
+ },
+ "objective": "The scheme seeks to seek to generate consistent returns by investing in equity and equity related instruments of technology-centric companies.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Yug Tibrewal",
+  "bio": "B.M.S, CFA L1 Yug is an investment professional with over 2 years of experience in dealing related activities"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "HFCL Ltd.",
+   "sector": "Communication",
+   "value": "25.09",
+   "pct": "10.30"
+  },
+  {
+   "company": "ICICI Prudential Asset Management Company Ltd.",
+   "sector": "Financial",
+   "value": "19.43",
+   "pct": "10.17"
+  },
+  {
+   "company": "Tech Mahindra Ltd.",
+   "sector": "Technology",
+   "value": "24.16",
+   "pct": "9.64"
+  },
+  {
+   "company": "Black Box Ltd.",
+   "sector": "Technology",
+   "value": "23.25",
+   "pct": "9.55"
+  },
+  {
+   "company": "Reliance Industries Ltd.",
+   "sector": "Energy",
+   "value": "43.06",
+   "pct": "9.47"
+  },
+  {
+   "company": "PB Fintech Ltd.",
+   "sector": "Services",
+   "value": "37.07",
+   "pct": "9.38"
+  },
+  {
+   "company": "JIO Financial Services Ltd.",
+   "sector": "Financial",
+   "value": "34.31",
+   "pct": "9.34"
+  },
+  {
+   "company": "Tata Consultancy Services Ltd.",
+   "sector": "Technology",
+   "value": "24.95",
+   "pct": "9.34"
+  },
+  {
+   "company": "Redington Ltd.",
+   "sector": "Services",
+   "value": "24.57",
+   "pct": "9.30"
+  },
+  {
+   "company": "Infosys Ltd.",
+   "sector": "Technology",
+   "value": "24.33",
+   "pct": "9.03"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Quant Multi Asset Allocation Fund",
+   "cat": "Hybrid Multi Asset Allocation",
+   "r3": "14.29%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "Quant BFSI Fund",
+   "cat": "Equity Sectoral-Banking & Financial Services",
+   "r3": "11.33%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "Quant ESG Integration Strategy Fund",
+   "cat": "Equity Thematic-ESG",
+   "r3": "11.29%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Quant Teck Fund?",
+   "The latest Net Asset Value (NAV) of Quant Teck Fund is ₹10.34 as of 2026-12-16."
+  ],
+  [
+   "Which category does Quant Teck Fund belong to?",
+   "Quant Teck Fund is classified as a Sectoral-Technology fund."
+  ],
+  [
+   "Which fund house manages Quant Teck Fund?",
+   "Quant Teck Fund is managed by Quant Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Quant Teck Fund?",
+   "The Assets Under Management (AUM) of Quant Teck Fund is ₹243.56 Cr."
+  ],
+  [
+   "What is the expense ratio of Quant Teck Fund?",
+   "The expense ratio of Quant Teck Fund is 3.63%."
+  ],
+  [
+   "Who is the fund manager of Quant Teck Fund?",
+   "Quant Teck Fund is managed by Yug Tibrewal."
+  ],
+  [
+   "What is the minimum SIP amount for Quant Teck Fund?",
+   "The minimum SIP investment for Quant Teck Fund is ₹1,000."
+  ],
+  [
+   "What is the exit load for Quant Teck Fund?",
+   "The exit load for Quant Teck Fund is 1%."
+  ],
+  [
+   "What is the risk level of Quant Teck Fund?",
+   "As per the SEBI Riskometer, Quant Teck Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Quant Teck Fund?",
+   "Quant Teck Fund has delivered -8.33% (1Y), -1.18% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Quant Teck Fund launched?",
+   "Quant Teck Fund was launched on 1996-04-15."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

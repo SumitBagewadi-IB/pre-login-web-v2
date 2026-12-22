@@ -233,6 +233,7 @@ def ipo():
                 ['Apply in minutes using UPI. No cheque needed', 'Mainboard and SME issues in one list', 'Track allotment status from your dashboard', 'Step-by-step help from a Relationship Manager'])
     body += trust([('<span id="ipo-open-n">7</span>', 'IPOs open now'), ('<span id="ipo-up-n">3</span>', 'IPOs opening soon'), ('₹2 lakh', 'Retail application limit per PAN'), ('₹0', 'Account opening charges')], reg=False)
     body += section('IPO list', listing, id='list')
+    body += band('Track open IPOs in one place', 'See subscription by category, key dates and an allotment helper on the IPO dashboard.', ('Open the IPO dashboard', '/ipo/dashboard'), None)
     body += section('How to apply for an IPO', steps([
         ('Log in to your trading account', 'Use your Indiabulls Securities login.'), ('Go to the IPO section', 'Open the IPO tab in the app or web platform.'), ('View open IPOs', 'Check the price band, dates and category.'),
         ('Select lot size and apply with UPI', 'Choose your lots and approve the UPI mandate.'), ('Track your allotment', 'See the status from your dashboard.')]) +

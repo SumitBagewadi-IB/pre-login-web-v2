@@ -1,60 +1,209 @@
 {
  "slug": "whiteoak-capital-elss-tax-saver-fund",
- "name": "Whiteoak Capital Elss Tax Saver Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "WhiteOak Capital ELSS Tax Saver Fund",
+ "category": "ELSS - Tax Saver",
+ "rank": "8",
+ "rating": "5/5",
+ "nav_date": "2026-12-15",
+ "nav": "19",
+ "aum": "532.88 Cr",
+ "expense": "2.61",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.71,
+   "vs": 0.71,
+   "rank": "8"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 12.36,
+   "vs": 2.64,
+   "rank": "3"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 16.43,
+   "vs": 10.7,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "Strong 3Y track record vs category",
+  "Decent 1Y category rank (#8)",
+  "Overall top-10 rank in category (#8)",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "Higher expense ratio (2.61%)"
+ ],
+ "details": {
+  "ISIN": "INF03VN01647",
+  "NAV": "₹19",
+  "NAV Date": "2026-12-15",
+  "AUM": "₹532.88 Cr",
+  "Expense Ratio": "2.61%",
+  "Risk": "Very High",
+  "Rating": "5 / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹500",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2018-07-03"
+ },
+ "objective": "The scheme seeks to generate capital appreciation / income from a portfolio, comprising predominantly of equity & equity related instruments.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Ashish Agrawal",
+  "bio": "PGDBM in Finance from Institute of Management Technology, Ghaziabad and Bachelor of Commerce from University of Lucknow Prior to joining Whiteoak Capital AMC, he was working with Motilal Owal Asset Management Co. Ltd from 2016 till date. Citigroup Global Markets Ltd from 2010 to 2016"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "46.24",
+   "pct": "8.68"
+  },
+  {
+   "company": "Bharti Airtel Ltd.",
+   "sector": "Communication",
+   "value": "28.49",
+   "pct": "5.35"
+  },
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "26.12",
+   "pct": "4.90"
+  },
+  {
+   "company": "Nestle India Ltd.",
+   "sector": "Consumer Staples",
+   "value": "18.18",
+   "pct": "3.41"
+  },
+  {
+   "company": "ICICI Securities Ltd.",
+   "sector": "Financial",
+   "value": "9.37",
+   "pct": "3.15"
+  },
+  {
+   "company": "Eternal Ltd.",
+   "sector": "Services",
+   "value": "16.47",
+   "pct": "3.09"
+  },
+  {
+   "company": "Mahindra & Mahindra Ltd.",
+   "sector": "Automobile",
+   "value": "15.77",
+   "pct": "2.96"
+  },
+  {
+   "company": "State Bank of India",
+   "sector": "Financial",
+   "value": "15.26",
+   "pct": "2.86"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "15.23",
+   "pct": "2.86"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "11.58",
+   "pct": "2.58"
+  }
+ ],
+ "similar": [
+  {
+   "name": "WhiteOak Capital Mid Cap Fund",
+   "cat": "Equity Mid Cap",
+   "r3": "15.86%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "WhiteOak Capital Multi Cap Fund",
+   "cat": "Equity Multi Cap",
+   "r3": "14.03%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "WhiteOak Capital Multi Asset Allocation Fund",
+   "cat": "Hybrid Multi Asset Allocation",
+   "r3": "13.68%",
+   "rating": "5 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of WhiteOak Capital ELSS Tax Saver Fund?",
+   "The latest Net Asset Value (NAV) of WhiteOak Capital ELSS Tax Saver Fund is ₹19 as of 2026-12-15."
+  ],
+  [
+   "Which category does WhiteOak Capital ELSS Tax Saver Fund belong to?",
+   "WhiteOak Capital ELSS Tax Saver Fund is classified as a ELSS - Tax Saver fund."
+  ],
+  [
+   "Which fund house manages WhiteOak Capital ELSS Tax Saver Fund?",
+   "WhiteOak Capital ELSS Tax Saver Fund is managed by WhiteOak Capital Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of WhiteOak Capital ELSS Tax Saver Fund?",
+   "The Assets Under Management (AUM) of WhiteOak Capital ELSS Tax Saver Fund is ₹532.88 Cr."
+  ],
+  [
+   "What is the expense ratio of WhiteOak Capital ELSS Tax Saver Fund?",
+   "The expense ratio of WhiteOak Capital ELSS Tax Saver Fund is 2.61%."
+  ],
+  [
+   "Who is the fund manager of WhiteOak Capital ELSS Tax Saver Fund?",
+   "WhiteOak Capital ELSS Tax Saver Fund is managed by Ashish Agrawal."
+  ],
+  [
+   "What is the minimum SIP amount for WhiteOak Capital ELSS Tax Saver Fund?",
+   "The minimum SIP investment for WhiteOak Capital ELSS Tax Saver Fund is ₹500."
+  ],
+  [
+   "What is the risk level of WhiteOak Capital ELSS Tax Saver Fund?",
+   "As per the SEBI Riskometer, WhiteOak Capital ELSS Tax Saver Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of WhiteOak Capital ELSS Tax Saver Fund?",
+   "WhiteOak Capital ELSS Tax Saver Fund has delivered 6.71% (1Y), 12.36% (3Y) and 0% (5Y) annualised returns as of 2026-12-15."
+  ],
+  [
+   "When was WhiteOak Capital ELSS Tax Saver Fund launched?",
+   "WhiteOak Capital ELSS Tax Saver Fund was launched on 2018-07-03."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

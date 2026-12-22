@@ -1,60 +1,214 @@
 {
  "slug": "quant-momentum-fund",
  "name": "Quant Momentum Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Thematic-Factor-based",
+ "rank": "65",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-15",
+ "nav": "14.28",
+ "aum": "1,231.12 Cr",
+ "expense": "2.87",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": -1.01,
+   "vs": -3.52,
+   "rank": "63"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 9.18,
+   "vs": 2.37,
+   "rank": "1"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 11.88,
+   "vs": 0.91,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Strong 3Y track record vs category",
+  "No lock-in period",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "Higher expense ratio (2.87%)",
+  "1Y category rank outside top 15 (#63)",
+  "Overall rank #65 in category"
+ ],
+ "details": {
+  "ISIN": "INF966L01CW0",
+  "NAV": "₹14.28",
+  "NAV Date": "2026-12-15",
+  "AUM": "₹1,231.12 Cr",
+  "Expense Ratio": "2.87%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹1000",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹5000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1996-04-15"
+ },
+ "objective": "The scheme seeks to achieve long-term capital appreciation for its investors. This objective will be pursued by strategically investing in a diversified portfolio of equity and equity-related instruments. The selection of these instruments will be based on a quantitative model meticulously designed to identify potential investment opportunities that exhibit the potential for significant capital appreciation over the specified investment horizon. There is no assurance that the investment objective of the Scheme will be realized.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Yug Tibrewal",
+  "bio": "B.M.S, CFA L1 Yug is an investment professional with over 2 years of experience in dealing related activities"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Piramal Enterprises Ltd.",
+   "sector": "Healthcare",
+   "value": "149.96",
+   "pct": "9.21"
+  },
+  {
+   "company": "Adani Green Energy Ltd.",
+   "sector": "Capital Goods",
+   "value": "111.05",
+   "pct": "9.02"
+  },
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "100.70",
+   "pct": "8.70"
+  },
+  {
+   "company": "Adani Enterprises Ltd.",
+   "sector": "Services",
+   "value": "104.50",
+   "pct": "8.49"
+  },
+  {
+   "company": "Piramal Finance Ltd.",
+   "sector": "Financial",
+   "value": "103.92",
+   "pct": "8.44"
+  },
+  {
+   "company": "Indus Towers Ltd.",
+   "sector": "Communication",
+   "value": "102.67",
+   "pct": "8.34"
+  },
+  {
+   "company": "Aurobindo Pharma Ltd.",
+   "sector": "Healthcare",
+   "value": "86.63",
+   "pct": "7.04"
+  },
+  {
+   "company": "DLF Ltd.",
+   "sector": "Construction",
+   "value": "91.87",
+   "pct": "6.48"
+  },
+  {
+   "company": "Bharat Heavy Electricals Ltd.",
+   "sector": "Capital Goods",
+   "value": "65.12",
+   "pct": "5.29"
+  },
+  {
+   "company": "Varun Beverages Ltd.",
+   "sector": "Consumer Staples",
+   "value": "68.61",
+   "pct": "5.20"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Quant Multi Asset Allocation Fund",
+   "cat": "Hybrid Multi Asset Allocation",
+   "r3": "14.29%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "Quant BFSI Fund",
+   "cat": "Equity Sectoral-Banking & Financial Services",
+   "r3": "11.33%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "Quant ESG Integration Strategy Fund",
+   "cat": "Equity Thematic-ESG",
+   "r3": "11.29%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Quant Momentum Fund?",
+   "The latest Net Asset Value (NAV) of Quant Momentum Fund is ₹14.28 as of 2026-12-15."
+  ],
+  [
+   "Which category does Quant Momentum Fund belong to?",
+   "Quant Momentum Fund is classified as a Thematic-Factor-based fund."
+  ],
+  [
+   "Which fund house manages Quant Momentum Fund?",
+   "Quant Momentum Fund is managed by Quant Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Quant Momentum Fund?",
+   "The Assets Under Management (AUM) of Quant Momentum Fund is ₹1,231.12 Cr."
+  ],
+  [
+   "What is the expense ratio of Quant Momentum Fund?",
+   "The expense ratio of Quant Momentum Fund is 2.87%."
+  ],
+  [
+   "Who is the fund manager of Quant Momentum Fund?",
+   "Quant Momentum Fund is managed by Yug Tibrewal."
+  ],
+  [
+   "What is the minimum SIP amount for Quant Momentum Fund?",
+   "The minimum SIP investment for Quant Momentum Fund is ₹1,000."
+  ],
+  [
+   "What is the exit load for Quant Momentum Fund?",
+   "The exit load for Quant Momentum Fund is 1%."
+  ],
+  [
+   "What is the risk level of Quant Momentum Fund?",
+   "As per the SEBI Riskometer, Quant Momentum Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Quant Momentum Fund?",
+   "Quant Momentum Fund has delivered -1.01% (1Y), 9.18% (3Y) and 0% (5Y) annualised returns as of 2026-12-15."
+  ],
+  [
+   "When was Quant Momentum Fund launched?",
+   "Quant Momentum Fund was launched on 1996-04-15."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

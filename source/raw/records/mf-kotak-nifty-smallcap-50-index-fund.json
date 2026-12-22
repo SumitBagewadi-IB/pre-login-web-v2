@@ -1,60 +1,209 @@
 {
  "slug": "kotak-nifty-smallcap-50-index-fund",
  "name": "Kotak Nifty Smallcap 50 Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Small Cap",
+ "rank": "18",
+ "rating": "4/5",
+ "nav_date": "2026-12-16",
+ "nav": "22.78",
+ "aum": "269.88 Cr",
+ "expense": "1.02",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 17.24,
+   "vs": 4.48,
+   "rank": "17"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 11.99,
+   "vs": 1.54,
+   "rank": "10"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 25.01,
+   "vs": 8.66,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "Strong 3Y track record vs category",
+  "No lock-in period",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "1Y category rank outside top 15 (#17)",
+  "Overall rank #18 in category"
+ ],
+ "details": {
+  "ISIN": "INF174KA1MY7",
+  "NAV": "₹22.78",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹269.88 Cr",
+  "Expense Ratio": "1.02%",
+  "Risk": "Very High",
+  "Rating": "4 / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1994-08-05"
+ },
+ "objective": "The scheme seeks to replicate the composition of the Nifty Smallcap 50 Index and to generate returns that are commensurate with the performance of the Nifty Small cap 50 Index, subject to tracking errors.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Jeetu Valechha Sonar",
+  "bio": "Mr. Sonar is a Post Graduate Diploma in Management in Finance management Prior to joining Kotak AMC Limited, he has worked as institutional dealer with Kotak Securities Ltd. and is part of Kotak Group since 2014."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Multi Commodity Exchange Of India Ltd.",
+   "sector": "Services",
+   "value": "15.44",
+   "pct": "8.62"
+  },
+  {
+   "company": "Multi Commodity Exchange Of India Ltd.",
+   "sector": "Services",
+   "value": "13.77",
+   "pct": "7.59"
+  },
+  {
+   "company": "Laurus Labs Ltd.",
+   "sector": "Healthcare",
+   "value": "10.35",
+   "pct": "5.78"
+  },
+  {
+   "company": "Sona BLW Precision Forgings Ltd.",
+   "sector": "Automobile",
+   "value": "12.52",
+   "pct": "4.64"
+  },
+  {
+   "company": "Blue Star Ltd.",
+   "sector": "Consumer Discretionary",
+   "value": "4.41",
+   "pct": "4.42"
+  },
+  {
+   "company": "Navin Fluorine International Ltd.",
+   "sector": "Chemicals",
+   "value": "11.59",
+   "pct": "4.29"
+  },
+  {
+   "company": "Ather Energy Ltd.",
+   "sector": "Automobile",
+   "value": "11.52",
+   "pct": "4.27"
+  },
+  {
+   "company": "Karur Vysya Bank Ltd.",
+   "sector": "Financial",
+   "value": "10.06",
+   "pct": "3.73"
+  },
+  {
+   "company": "360 One Wam Ltd.",
+   "sector": "Financial",
+   "value": "3.44",
+   "pct": "3.45"
+  },
+  {
+   "company": "Glenmark Pharmaceuticals Ltd.",
+   "sector": "Healthcare",
+   "value": "3.42",
+   "pct": "3.42"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Kotak Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.17%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Kotak Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.1%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Kotak Silver ETF FoF",
+   "cat": "Commodities Silver",
+   "r3": "23.15%",
+   "rating": "3 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Kotak Nifty Smallcap 50 Index Fund?",
+   "The latest Net Asset Value (NAV) of Kotak Nifty Smallcap 50 Index Fund is ₹22.78 as of 2026-12-16."
+  ],
+  [
+   "Which category does Kotak Nifty Smallcap 50 Index Fund belong to?",
+   "Kotak Nifty Smallcap 50 Index Fund is classified as a Small Cap fund."
+  ],
+  [
+   "Which fund house manages Kotak Nifty Smallcap 50 Index Fund?",
+   "Kotak Nifty Smallcap 50 Index Fund is managed by Kotak Mahindra Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Kotak Nifty Smallcap 50 Index Fund?",
+   "The Assets Under Management (AUM) of Kotak Nifty Smallcap 50 Index Fund is ₹269.88 Cr."
+  ],
+  [
+   "What is the expense ratio of Kotak Nifty Smallcap 50 Index Fund?",
+   "The expense ratio of Kotak Nifty Smallcap 50 Index Fund is 1.02%."
+  ],
+  [
+   "Who is the fund manager of Kotak Nifty Smallcap 50 Index Fund?",
+   "Kotak Nifty Smallcap 50 Index Fund is managed by Jeetu Valechha Sonar."
+  ],
+  [
+   "What is the minimum SIP amount for Kotak Nifty Smallcap 50 Index Fund?",
+   "The minimum SIP investment for Kotak Nifty Smallcap 50 Index Fund is ₹100."
+  ],
+  [
+   "What is the risk level of Kotak Nifty Smallcap 50 Index Fund?",
+   "As per the SEBI Riskometer, Kotak Nifty Smallcap 50 Index Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Kotak Nifty Smallcap 50 Index Fund?",
+   "Kotak Nifty Smallcap 50 Index Fund has delivered 17.24% (1Y), 11.99% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Kotak Nifty Smallcap 50 Index Fund launched?",
+   "Kotak Nifty Smallcap 50 Index Fund was launched on 1994-08-05."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

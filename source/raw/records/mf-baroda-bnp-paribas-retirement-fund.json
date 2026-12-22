@@ -1,60 +1,203 @@
 {
  "slug": "baroda-bnp-paribas-retirement-fund",
- "name": "Baroda Bnp Paribas Retirement Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "Baroda BNP Paribas Retirement Fund",
+ "category": "Aggressive Hybrid",
+ "rank": "20",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "11.93",
+ "aum": "414.61 Cr",
+ "expense": "2.55",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 3.87,
+   "vs": 0.19,
+   "rank": "20"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.14,
+   "vs": -6.26,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Higher expense ratio (2.55%)",
+  "1Y category rank outside top 15 (#20)",
+  "Overall rank #20 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF251K01TH4",
+  "NAV": "₹11.93",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹414.61 Cr",
+  "Expense Ratio": "2.55%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹250",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2004-04-15"
+ },
+ "objective": "The Scheme seeks to generate income and capital appreciation by investing in a diversified portfolio of equity and equity related instruments and fixed income instruments with a view to provide a retirement solution to investors.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Vikram Pamnani",
+  "bio": "Mr. Pamnani holds PGDM in Finance. Prior to joining Baroda BNP Paribas Mutual Fund, he worked with Essel Finance AMC Ltd. as Fund Manager, Canara Robeco AMC Ltd. as Fixed Income Dealer & Deutsche Bank as Process Executive."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "13.48",
+   "pct": "3.25"
+  },
+  {
+   "company": "Divi's Laboratories Ltd.",
+   "sector": "Healthcare",
+   "value": "13.37",
+   "pct": "3.23"
+  },
+  {
+   "company": "Larsen & Toubro Ltd.",
+   "sector": "Construction",
+   "value": "11.55",
+   "pct": "2.79"
+  },
+  {
+   "company": "State Bank of India",
+   "sector": "Financial",
+   "value": "10.48",
+   "pct": "2.53"
+  },
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "10.49",
+   "pct": "2.53"
+  },
+  {
+   "company": "Bharti Airtel Ltd.",
+   "sector": "Communication",
+   "value": "8.91",
+   "pct": "2.15"
+  },
+  {
+   "company": "Multi Commodity Exchange Of India Ltd.",
+   "sector": "Services",
+   "value": "8.80",
+   "pct": "2.12"
+  },
+  {
+   "company": "Bharat Heavy Electricals Ltd.",
+   "sector": "Capital Goods",
+   "value": "8.39",
+   "pct": "2.02"
+  },
+  {
+   "company": "Navin Fluorine International Ltd.",
+   "sector": "Chemicals",
+   "value": "8.31",
+   "pct": "2.00"
+  },
+  {
+   "company": "Titan Company Ltd.",
+   "sector": "Consumer Discretionary",
+   "value": "8.02",
+   "pct": "1.93"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Baroda BNP Paribas Midcap Fund",
+   "cat": "Equity Mid Cap",
+   "r3": "11.48%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Baroda BNP Paribas Multi Asset Allocation Fund",
+   "cat": "Hybrid Multi Asset Allocation",
+   "r3": "10.56%",
+   "rating": "2 /5"
+  },
+  {
+   "name": "Baroda BNP Paribas Multi Cap Fund",
+   "cat": "Equity Multi Cap",
+   "r3": "10.5%",
+   "rating": "3 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Baroda BNP Paribas Retirement Fund?",
+   "The latest Net Asset Value (NAV) of Baroda BNP Paribas Retirement Fund is ₹11.93 as of 2026-12-16."
+  ],
+  [
+   "Which category does Baroda BNP Paribas Retirement Fund belong to?",
+   "Baroda BNP Paribas Retirement Fund is classified as a Aggressive Hybrid fund."
+  ],
+  [
+   "Which fund house manages Baroda BNP Paribas Retirement Fund?",
+   "Baroda BNP Paribas Retirement Fund is managed by Baroda BNP Paribas Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Baroda BNP Paribas Retirement Fund?",
+   "The Assets Under Management (AUM) of Baroda BNP Paribas Retirement Fund is ₹414.61 Cr."
+  ],
+  [
+   "What is the expense ratio of Baroda BNP Paribas Retirement Fund?",
+   "The expense ratio of Baroda BNP Paribas Retirement Fund is 2.55%."
+  ],
+  [
+   "Who is the fund manager of Baroda BNP Paribas Retirement Fund?",
+   "Baroda BNP Paribas Retirement Fund is managed by Vikram Pamnani."
+  ],
+  [
+   "What is the minimum SIP amount for Baroda BNP Paribas Retirement Fund?",
+   "The minimum SIP investment for Baroda BNP Paribas Retirement Fund is ₹250."
+  ],
+  [
+   "What is the risk level of Baroda BNP Paribas Retirement Fund?",
+   "As per the SEBI Riskometer, Baroda BNP Paribas Retirement Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Baroda BNP Paribas Retirement Fund?",
+   "Baroda BNP Paribas Retirement Fund has delivered 3.87% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Baroda BNP Paribas Retirement Fund launched?",
+   "Baroda BNP Paribas Retirement Fund was launched on 2004-04-15."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

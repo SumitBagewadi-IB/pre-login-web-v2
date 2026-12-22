@@ -1,60 +1,153 @@
 {
  "slug": "sbi-crisil-ibx-gilt-index-april-2029-fund",
- "name": "Sbi Crisil Ibx Gilt Index April 2029 Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "SBI CRISIL IBX Gilt Index - April 2029 Fund",
+ "category": "Target Maturity",
+ "rank": "62",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "13.36",
+ "aum": "2,006.91 Cr",
+ "expense": "0.42",
+ "risk": "Low To Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 3.67,
+   "vs": -0.99,
+   "rank": "70"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.8,
+   "vs": -0.02,
+   "rank": "50"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.14,
+   "vs": 0.48,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period",
+  "Low expense ratio (0.42%)",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "1Y category rank outside top 15 (#70)",
+  "Overall rank #62 in category"
+ ],
+ "details": {
+  "ISIN": "INF200KA15Q2",
+  "NAV": "₹13.36",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹2,006.91 Cr",
+  "Expense Ratio": "0.42%",
+  "Risk": "Low To Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1987-06-29"
+ },
+ "objective": "The scheme is seeks to provide returns that closely correspond to the total returns of the securities as represented by the underlying index, subject to tracking error.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.15%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Ranjana Gupta",
+  "bio": "She is a Commerce graduate from Mumbai University Prior to joining SBI Mutaul Fund, She was heading the broking activities at Twentyfirst Century Shares and Securities Ltd from May 1995 to February 2008. She started her career as a dealer in 1995 with OTCEI."
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "SBI Healthcare Opportunities Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "25.3%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "SBI Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.37%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "SBI Children's Fund - Investment Plan",
+   "cat": "Equity Flexi Cap",
+   "r3": "17.55%",
+   "rating": "5 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of SBI CRISIL IBX Gilt Index - April 2029 Fund?",
+   "The latest Net Asset Value (NAV) of SBI CRISIL IBX Gilt Index - April 2029 Fund is ₹13.36 as of 2026-12-16."
+  ],
+  [
+   "Which category does SBI CRISIL IBX Gilt Index - April 2029 Fund belong to?",
+   "SBI CRISIL IBX Gilt Index - April 2029 Fund is classified as a Target Maturity fund."
+  ],
+  [
+   "Which fund house manages SBI CRISIL IBX Gilt Index - April 2029 Fund?",
+   "SBI CRISIL IBX Gilt Index - April 2029 Fund is managed by SBI Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of SBI CRISIL IBX Gilt Index - April 2029 Fund?",
+   "The Assets Under Management (AUM) of SBI CRISIL IBX Gilt Index - April 2029 Fund is ₹2,006.91 Cr."
+  ],
+  [
+   "What is the expense ratio of SBI CRISIL IBX Gilt Index - April 2029 Fund?",
+   "The expense ratio of SBI CRISIL IBX Gilt Index - April 2029 Fund is 0.42%."
+  ],
+  [
+   "Who is the fund manager of SBI CRISIL IBX Gilt Index - April 2029 Fund?",
+   "SBI CRISIL IBX Gilt Index - April 2029 Fund is managed by Ranjana Gupta."
+  ],
+  [
+   "What is the minimum SIP amount for SBI CRISIL IBX Gilt Index - April 2029 Fund?",
+   "The minimum SIP investment for SBI CRISIL IBX Gilt Index - April 2029 Fund is ₹500."
+  ],
+  [
+   "What is the exit load for SBI CRISIL IBX Gilt Index - April 2029 Fund?",
+   "The exit load for SBI CRISIL IBX Gilt Index - April 2029 Fund is 0.15%."
+  ],
+  [
+   "What is the risk level of SBI CRISIL IBX Gilt Index - April 2029 Fund?",
+   "As per the SEBI Riskometer, SBI CRISIL IBX Gilt Index - April 2029 Fund carries a Low To Moderate risk level."
+  ],
+  [
+   "What are the historical returns of SBI CRISIL IBX Gilt Index - April 2029 Fund?",
+   "SBI CRISIL IBX Gilt Index - April 2029 Fund has delivered 3.67% (1Y), 6.8% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was SBI CRISIL IBX Gilt Index - April 2029 Fund launched?",
+   "SBI CRISIL IBX Gilt Index - April 2029 Fund was launched on 1987-06-29."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

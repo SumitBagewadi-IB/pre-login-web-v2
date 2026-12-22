@@ -1,60 +1,204 @@
 {
  "slug": "hsbc-financial-services-fund",
- "name": "Hsbc Financial Services Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "HSBC Financial Services Fund",
+ "category": "Sectoral-Banking & Financial Services",
+ "rank": "42",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "12.87",
+ "aum": "1,007.65 Cr",
+ "expense": "2.37",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 8.54,
+   "vs": -0.08,
+   "rank": "19"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 15.03,
+   "vs": -3.88,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Higher expense ratio (2.37%)",
+  "1Y category rank outside top 15 (#19)",
+  "Overall rank #42 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF336L01RR4",
+  "NAV": "₹12.87",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹1,007.65 Cr",
+  "Expense Ratio": "2.37%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2002-05-27"
+ },
+ "objective": "The scheme seeks to generate long-term capital appreciation from a portfolio that is invested predominantly in equity and equity related securities of companies engaged in financial services businesses.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Dipan S. Parikh",
+  "bio": "Mr. Parikh has done B.Com He has been working with HSBC Mutual Fund since 2006"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "102.96",
+   "pct": "10.22"
+  },
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "100.93",
+   "pct": "10.02"
+  },
+  {
+   "company": "Axis Bank Ltd.",
+   "sector": "Financial",
+   "value": "69.56",
+   "pct": "6.90"
+  },
+  {
+   "company": "Multi Commodity Exchange Of India Ltd.",
+   "sector": "Services",
+   "value": "40.48",
+   "pct": "4.90"
+  },
+  {
+   "company": "State Bank of India",
+   "sector": "Financial",
+   "value": "48.80",
+   "pct": "4.84"
+  },
+  {
+   "company": "Nippon Life India Asset Management Ltd.",
+   "sector": "Financial",
+   "value": "46.00",
+   "pct": "4.57"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "43.30",
+   "pct": "4.30"
+  },
+  {
+   "company": "Billionbrains Garage Ventures Ltd.",
+   "sector": "Financial",
+   "value": "42.31",
+   "pct": "4.20"
+  },
+  {
+   "company": "Shriram Finance Ltd",
+   "sector": "Financial",
+   "value": "41.53",
+   "pct": "4.12"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "33.30",
+   "pct": "4.03"
+  }
+ ],
+ "similar": [
+  {
+   "name": "HSBC Midcap Fund",
+   "cat": "Equity Mid Cap",
+   "r3": "17.93%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "HSBC Asia Pacific (Ex Japan) Dividend Yield Fund",
+   "cat": "Equity International",
+   "r3": "17.64%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "HSBC Global Emerging Markets Fund",
+   "cat": "Equity International",
+   "r3": "16.85%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of HSBC Financial Services Fund?",
+   "The latest Net Asset Value (NAV) of HSBC Financial Services Fund is ₹12.87 as of 2026-12-16."
+  ],
+  [
+   "Which category does HSBC Financial Services Fund belong to?",
+   "HSBC Financial Services Fund is classified as a Sectoral-Banking & Financial Services fund."
+  ],
+  [
+   "Which fund house manages HSBC Financial Services Fund?",
+   "HSBC Financial Services Fund is managed by HSBC Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of HSBC Financial Services Fund?",
+   "The Assets Under Management (AUM) of HSBC Financial Services Fund is ₹1,007.65 Cr."
+  ],
+  [
+   "What is the expense ratio of HSBC Financial Services Fund?",
+   "The expense ratio of HSBC Financial Services Fund is 2.37%."
+  ],
+  [
+   "Who is the fund manager of HSBC Financial Services Fund?",
+   "HSBC Financial Services Fund is managed by Dipan S. Parikh."
+  ],
+  [
+   "What is the minimum SIP amount for HSBC Financial Services Fund?",
+   "The minimum SIP investment for HSBC Financial Services Fund is ₹500."
+  ],
+  [
+   "What is the risk level of HSBC Financial Services Fund?",
+   "As per the SEBI Riskometer, HSBC Financial Services Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of HSBC Financial Services Fund?",
+   "HSBC Financial Services Fund has delivered 8.54% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was HSBC Financial Services Fund launched?",
+   "HSBC Financial Services Fund was launched on 2002-05-27."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

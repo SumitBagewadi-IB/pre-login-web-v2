@@ -1,60 +1,207 @@
 {
  "slug": "tata-nifty500-multicap-india-manufacturing-503020-index-fund",
- "name": "Tata Nifty500 Multicap India Manufacturing 503020 Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "Tata Nifty500 Multicap India Manufacturing 50:30:20 Index Fund",
+ "category": "Thematic-Manufacturing",
+ "rank": "13",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "12.45",
+ "aum": "150.98 Cr",
+ "expense": "1.12",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 8.18,
+   "vs": -3.86,
+   "rank": "12"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 8.66,
+   "vs": -4.48,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period",
+  "Decent 1Y category rank (#12)"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Overall rank #13 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF277KA1BJ7",
+  "NAV": "₹12.45",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹150.98 Cr",
+  "Expense Ratio": "1.12%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1995-06-30"
+ },
+ "objective": "The scheme seeks to provide returns, before expenses, that are in line with the performance of Nifty500 Multicap India Manufacturing 50:30:20 Index (TRI), subject to tracking error.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.25%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Rakeshkumar Madanlal Sharma",
+  "bio": "M.Com, PGDM Prior to joining TATA Mutual Fund Asset Management Ltd., he has worked with Emkay Global Financial Services Ltd. and Dolat Capital Market Pvt."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Reliance Industries Ltd.",
+   "sector": "Energy",
+   "value": "16.33",
+   "pct": "10.81"
+  },
+  {
+   "company": "Mahindra & Mahindra Ltd.",
+   "sector": "Automobile",
+   "value": "9.86",
+   "pct": "6.53"
+  },
+  {
+   "company": "Sun Pharmaceutical Industries Ltd.",
+   "sector": "Healthcare",
+   "value": "6.57",
+   "pct": "4.35"
+  },
+  {
+   "company": "Maruti Suzuki India Ltd.",
+   "sector": "Automobile",
+   "value": "5.69",
+   "pct": "3.77"
+  },
+  {
+   "company": "Divi's Laboratories Ltd.",
+   "sector": "Healthcare",
+   "value": "4.87",
+   "pct": "3.23"
+  },
+  {
+   "company": "Bharat Electronics Ltd.",
+   "sector": "Capital Goods",
+   "value": "4.64",
+   "pct": "3.07"
+  },
+  {
+   "company": "Tata Steel Ltd.",
+   "sector": "Metals & Mining",
+   "value": "4.33",
+   "pct": "2.87"
+  },
+  {
+   "company": "Laurus Labs Ltd.",
+   "sector": "Healthcare",
+   "value": "4.30",
+   "pct": "2.85"
+  },
+  {
+   "company": "Hindalco Industries Ltd.",
+   "sector": "Metals & Mining",
+   "value": "4.23",
+   "pct": "2.80"
+  },
+  {
+   "company": "JSW Steel Ltd.",
+   "sector": "Metals & Mining",
+   "value": "4.04",
+   "pct": "2.68"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Tata India Pharma & Healthcare Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "17.4%",
+   "rating": "2 /5"
+  },
+  {
+   "name": "Tata Quant Fund",
+   "cat": "Equity Thematic-Other",
+   "r3": "12.21%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Tata India Consumer Fund",
+   "cat": "Equity Thematic-Consumption",
+   "r3": "11.22%",
+   "rating": "5 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Tata Nifty500 Multicap India Manufacturing 50:30:20 Index Fund?",
+   "The latest Net Asset Value (NAV) of Tata Nifty500 Multicap India Manufacturing 50:30:20 Index Fund is ₹12.45 as of 2026-12-16."
+  ],
+  [
+   "Which category does Tata Nifty500 Multicap India Manufacturing 50:30:20 Index Fund belong to?",
+   "Tata Nifty500 Multicap India Manufacturing 50:30:20 Index Fund is classified as a Thematic-Manufacturing fund."
+  ],
+  [
+   "Which fund house manages Tata Nifty500 Multicap India Manufacturing 50:30:20 Index Fund?",
+   "Tata Nifty500 Multicap India Manufacturing 50:30:20 Index Fund is managed by Tata Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Tata Nifty500 Multicap India Manufacturing 50:30:20 Index Fund?",
+   "The Assets Under Management (AUM) of Tata Nifty500 Multicap India Manufacturing 50:30:20 Index Fund is ₹150.98 Cr."
+  ],
+  [
+   "What is the expense ratio of Tata Nifty500 Multicap India Manufacturing 50:30:20 Index Fund?",
+   "The expense ratio of Tata Nifty500 Multicap India Manufacturing 50:30:20 Index Fund is 1.12%."
+  ],
+  [
+   "Who is the fund manager of Tata Nifty500 Multicap India Manufacturing 50:30:20 Index Fund?",
+   "Tata Nifty500 Multicap India Manufacturing 50:30:20 Index Fund is managed by Rakeshkumar Madanlal Sharma."
+  ],
+  [
+   "What is the minimum SIP amount for Tata Nifty500 Multicap India Manufacturing 50:30:20 Index Fund?",
+   "The minimum SIP investment for Tata Nifty500 Multicap India Manufacturing 50:30:20 Index Fund is ₹100."
+  ],
+  [
+   "What is the exit load for Tata Nifty500 Multicap India Manufacturing 50:30:20 Index Fund?",
+   "The exit load for Tata Nifty500 Multicap India Manufacturing 50:30:20 Index Fund is 0.25%."
+  ],
+  [
+   "What is the risk level of Tata Nifty500 Multicap India Manufacturing 50:30:20 Index Fund?",
+   "As per the SEBI Riskometer, Tata Nifty500 Multicap India Manufacturing 50:30:20 Index Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Tata Nifty500 Multicap India Manufacturing 50:30:20 Index Fund?",
+   "Tata Nifty500 Multicap India Manufacturing 50:30:20 Index Fund has delivered 8.18% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Tata Nifty500 Multicap India Manufacturing 50:30:20 Index Fund launched?",
+   "Tata Nifty500 Multicap India Manufacturing 50:30:20 Index Fund was launched on 1995-06-30."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

@@ -1,60 +1,191 @@
 {
  "slug": "canara-robeco-banking-and-financial-services-fund",
  "name": "Canara Robeco Banking And Financial Services Fund",
- "category": "Mutual fund",
+ "category": "Sectoral-Banking & Financial Services",
  "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "11.41",
+ "aum": "642.17 Cr",
+ "expense": "2.64",
+ "risk": "Very High",
  "returns": [
   {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 14.1,
+   "vs": -4.81,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Higher expense ratio (2.64%)",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF760K01LM1",
+  "NAV": "₹11.41",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹642.17 Cr",
+  "Expense Ratio": "2.64%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹1000",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No"
+ },
+ "objective": "",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Amit Kadam",
+  "bio": "Mr. Kadam is a BE (Electronics), MMS (Finance) Prior to joining Canara Robeco Asset Management Company Ltd he has worked with LIC Mutual Fund Asset Management Ltd, Sykes and Ray Equities (I) Ltd."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "95.67",
+   "pct": "14.90"
+  },
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "82.52",
+   "pct": "12.85"
+  },
+  {
+   "company": "Axis Bank Ltd.",
+   "sector": "Financial",
+   "value": "59.04",
+   "pct": "9.19"
+  },
+  {
+   "company": "State Bank of India",
+   "sector": "Financial",
+   "value": "46.89",
+   "pct": "7.30"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "43.84",
+   "pct": "6.83"
+  },
+  {
+   "company": "Bajaj Finance Ltd.",
+   "sector": "Financial",
+   "value": "30.34",
+   "pct": "4.73"
+  },
+  {
+   "company": "Ujjivan Small Finance Bank Ltd.",
+   "sector": "Financial",
+   "value": "19.18",
+   "pct": "2.99"
+  },
+  {
+   "company": "One 97 Communications Ltd.",
+   "sector": "Services",
+   "value": "18.37",
+   "pct": "2.86"
+  },
+  {
+   "company": "Cholamandalam Investment and Finance Company Ltd.",
+   "sector": "Financial",
+   "value": "18.02",
+   "pct": "2.81"
+  },
+  {
+   "company": "Multi Commodity Exchange Of India Ltd.",
+   "sector": "Services",
+   "value": "16.69",
+   "pct": "2.60"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Canara Robeco Mid Cap Fund",
+   "cat": "Equity Mid Cap",
+   "r3": "13.13%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Canara Robeco Infrastructure Fund",
+   "cat": "Equity Thematic-Infrastructure",
+   "r3": "12.03%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "Canara Robeco Focused Fund",
+   "cat": "Equity Focused",
+   "r3": "11.13%",
+   "rating": "3 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Canara Robeco Banking And Financial Services Fund?",
+   "The latest Net Asset Value (NAV) of Canara Robeco Banking And Financial Services Fund is ₹11.41 as of 2026-12-16."
+  ],
+  [
+   "Which category does Canara Robeco Banking And Financial Services Fund belong to?",
+   "Canara Robeco Banking And Financial Services Fund is classified as a Sectoral-Banking & Financial Services fund."
+  ],
+  [
+   "Which fund house manages Canara Robeco Banking And Financial Services Fund?",
+   "Canara Robeco Banking And Financial Services Fund is managed by Canara Robeco Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Canara Robeco Banking And Financial Services Fund?",
+   "The Assets Under Management (AUM) of Canara Robeco Banking And Financial Services Fund is ₹642.17 Cr."
+  ],
+  [
+   "What is the expense ratio of Canara Robeco Banking And Financial Services Fund?",
+   "The expense ratio of Canara Robeco Banking And Financial Services Fund is 2.64%."
+  ],
+  [
+   "Who is the fund manager of Canara Robeco Banking And Financial Services Fund?",
+   "Canara Robeco Banking And Financial Services Fund is managed by Amit Kadam."
+  ],
+  [
+   "What is the minimum SIP amount for Canara Robeco Banking And Financial Services Fund?",
+   "The minimum SIP investment for Canara Robeco Banking And Financial Services Fund is ₹1,000."
+  ],
+  [
+   "What is the risk level of Canara Robeco Banking And Financial Services Fund?",
+   "As per the SEBI Riskometer, Canara Robeco Banking And Financial Services Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Canara Robeco Banking And Financial Services Fund?",
+   "Canara Robeco Banking And Financial Services Fund has delivered 0% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

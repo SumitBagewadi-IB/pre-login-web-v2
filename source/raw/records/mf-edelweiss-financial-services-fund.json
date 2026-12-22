@@ -1,60 +1,191 @@
 {
  "slug": "edelweiss-financial-services-fund",
  "name": "Edelweiss Financial Services Fund",
- "category": "Mutual fund",
+ "category": "Sectoral-Banking & Financial Services",
  "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "9.88",
+ "aum": "347.32 Cr",
+ "expense": "2.6",
+ "risk": "Very High",
  "returns": [
   {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": -1.23,
+   "vs": -20.14,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Higher expense ratio (2.6%)",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF754K01WL3",
+  "NAV": "₹9.88",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹347.32 Cr",
+  "Expense Ratio": "2.6%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No"
+ },
+ "objective": "",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Ashish Sood",
+  "bio": "Mr. Sood has done B.Com (Hons), MBA (Finance), CFA (U.S.) Level 3 cleared Prior to joining Edelweiss Mutual Fund, he has worked with InCred Asset Management Private Ltd ((previously Vishuddha Capital), HSBC Gloabal Banking and Markets, Citibank India and Bharti Airtel"
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "52.90",
+   "pct": "15.23"
+  },
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "40.89",
+   "pct": "11.77"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "30.88",
+   "pct": "8.89"
+  },
+  {
+   "company": "State Bank of India",
+   "sector": "Financial",
+   "value": "27.68",
+   "pct": "7.97"
+  },
+  {
+   "company": "Axis Bank Ltd.",
+   "sector": "Financial",
+   "value": "23.34",
+   "pct": "6.72"
+  },
+  {
+   "company": "Shriram Finance Ltd",
+   "sector": "Financial",
+   "value": "14.77",
+   "pct": "4.25"
+  },
+  {
+   "company": "Multi Commodity Exchange Of India Ltd.",
+   "sector": "Services",
+   "value": "11.33",
+   "pct": "3.26"
+  },
+  {
+   "company": "Billionbrains Garage Ventures Ltd.",
+   "sector": "Financial",
+   "value": "10.11",
+   "pct": "2.91"
+  },
+  {
+   "company": "SBI Life Insurance Company Ltd.",
+   "sector": "Insurance",
+   "value": "9.81",
+   "pct": "2.83"
+  },
+  {
+   "company": "City Union Bank Ltd.",
+   "sector": "Financial",
+   "value": "8.88",
+   "pct": "2.56"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Edelweiss Gold and Silver ETF FoF",
+   "cat": "Commodities Gold & Silver",
+   "r3": "24.79%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "20.8%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Edelweiss Emerging Markets Opportunities Equity Offshore Fund",
+   "cat": "Equity International",
+   "r3": "17.92%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Edelweiss Financial Services Fund?",
+   "The latest Net Asset Value (NAV) of Edelweiss Financial Services Fund is ₹9.88 as of 2026-12-16."
+  ],
+  [
+   "Which category does Edelweiss Financial Services Fund belong to?",
+   "Edelweiss Financial Services Fund is classified as a Sectoral-Banking & Financial Services fund."
+  ],
+  [
+   "Which fund house manages Edelweiss Financial Services Fund?",
+   "Edelweiss Financial Services Fund is managed by Edelweiss Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Edelweiss Financial Services Fund?",
+   "The Assets Under Management (AUM) of Edelweiss Financial Services Fund is ₹347.32 Cr."
+  ],
+  [
+   "What is the expense ratio of Edelweiss Financial Services Fund?",
+   "The expense ratio of Edelweiss Financial Services Fund is 2.6%."
+  ],
+  [
+   "Who is the fund manager of Edelweiss Financial Services Fund?",
+   "Edelweiss Financial Services Fund is managed by Ashish Sood."
+  ],
+  [
+   "What is the minimum SIP amount for Edelweiss Financial Services Fund?",
+   "The minimum SIP investment for Edelweiss Financial Services Fund is ₹100."
+  ],
+  [
+   "What is the risk level of Edelweiss Financial Services Fund?",
+   "As per the SEBI Riskometer, Edelweiss Financial Services Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Edelweiss Financial Services Fund?",
+   "Edelweiss Financial Services Fund has delivered 0% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

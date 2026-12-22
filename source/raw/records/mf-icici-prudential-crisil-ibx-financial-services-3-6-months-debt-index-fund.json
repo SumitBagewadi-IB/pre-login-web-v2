@@ -1,60 +1,204 @@
 {
  "slug": "icici-prudential-crisil-ibx-financial-services-3-6-months-debt-index-fund",
- "name": "Icici Prudential Crisil Ibx Financial Services 3 6 Months Debt Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "ICICI Prudential CRISIL-IBX Financial Services 3-6 Months Debt Index Fund",
+ "category": "Ultra Short Term",
+ "rank": "2",
+ "rating": "4/5",
+ "nav_date": "2026-12-15",
+ "nav": "11.23",
+ "aum": "572.73 Cr",
+ "expense": "0.18",
+ "risk": "Low To Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.8,
+   "vs": 0.73,
+   "rank": "2"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.9,
+   "vs": 0.4,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Low expense ratio (0.18%)",
+  "Top-5 ranked in category for 1Y (#2)",
+  "Overall top-10 rank in category (#2)",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "3Y returns below category average"
+ ],
+ "details": {
+  "ISIN": "INF109K1A039",
+  "NAV": "₹11.23",
+  "NAV Date": "2026-12-15",
+  "AUM": "₹572.73 Cr",
+  "Expense Ratio": "0.18%",
+  "Risk": "Low To Moderate",
+  "Rating": "4 / 5",
+  "Min SIP Amount": "₹1000",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹500",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1993-10-12"
+ },
+ "objective": "The scheme seeks to track the CRISIL-IBX Financial Services 3-6 Months Debt Index, subject to tracking errors.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Nikhil Kabra",
+  "bio": "Mr. Kabra is a B.Com and Chartered Accountant. Prior to joining ICICI Prudential AMC from September 25, 2013 he was associated with Sumedha Fiscal Services Limited from October 2012 to September 2013 and Haribhakti & Co. from September 2010 to October 2012."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Bajaj Finance Ltd. 365-D 04/11/2026",
+   "sector": "Financial",
+   "value": "74.09",
+   "pct": "13.89"
+  },
+  {
+   "company": "Bajaj Finance Ltd. 7.9 17/11/2025",
+   "sector": "Financial",
+   "value": "80.27",
+   "pct": "11.53"
+  },
+  {
+   "company": "LIC Housing Finance Ltd. 6.4 30/11/2026",
+   "sector": "Financial",
+   "value": "59.92",
+   "pct": "11.23"
+  },
+  {
+   "company": "Power Finance Corporation Ltd. 7.64 25/08/2026",
+   "sector": "Financial",
+   "value": "49.95",
+   "pct": "11.09"
+  },
+  {
+   "company": "HDFC Bank Ltd. 7.7 18/11/2025",
+   "sector": "Financial",
+   "value": "75.22",
+   "pct": "10.81"
+  },
+  {
+   "company": "L&T Finance Ltd. 364-D 15/05/2026",
+   "sector": "Financial",
+   "value": "49.23",
+   "pct": "10.66"
+  },
+  {
+   "company": "HDB Financial Services Ltd. 26/06/2026",
+   "sector": "Financial",
+   "value": "48.85",
+   "pct": "10.58"
+  },
+  {
+   "company": "LIC Housing Finance Ltd. 7.82 28/11/2025",
+   "sector": "Financial",
+   "value": "70.28",
+   "pct": "10.10"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd. 21/12/2026",
+   "sector": "Financial",
+   "value": "48.47",
+   "pct": "9.66"
+  },
+  {
+   "company": "REC Ltd. 7.71 26/02/2027",
+   "sector": "Financial",
+   "value": "54.93",
+   "pct": "9.59"
+  }
+ ],
+ "similar": [
+  {
+   "name": "ICICI Prudential Strategic Metal and Energy Equity FoF",
+   "cat": "Equity International",
+   "r3": "26.21%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "ICICI Prudential Gold ETF FoF",
+   "cat": "Commodities Gold",
+   "r3": "24.43%",
+   "rating": "2 /5"
+  },
+  {
+   "name": "ICICI Prudential Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.11%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of ICICI Prudential CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "The latest Net Asset Value (NAV) of ICICI Prudential CRISIL-IBX Financial Services 3-6 Months Debt Index Fund is ₹11.23 as of 2026-12-15."
+  ],
+  [
+   "Which category does ICICI Prudential CRISIL-IBX Financial Services 3-6 Months Debt Index Fund belong to?",
+   "ICICI Prudential CRISIL-IBX Financial Services 3-6 Months Debt Index Fund is classified as a Ultra Short Term fund."
+  ],
+  [
+   "Which fund house manages ICICI Prudential CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "ICICI Prudential CRISIL-IBX Financial Services 3-6 Months Debt Index Fund is managed by ICICI Prudential Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of ICICI Prudential CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "The Assets Under Management (AUM) of ICICI Prudential CRISIL-IBX Financial Services 3-6 Months Debt Index Fund is ₹572.73 Cr."
+  ],
+  [
+   "What is the expense ratio of ICICI Prudential CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "The expense ratio of ICICI Prudential CRISIL-IBX Financial Services 3-6 Months Debt Index Fund is 0.18%."
+  ],
+  [
+   "Who is the fund manager of ICICI Prudential CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "ICICI Prudential CRISIL-IBX Financial Services 3-6 Months Debt Index Fund is managed by Nikhil Kabra."
+  ],
+  [
+   "What is the minimum SIP amount for ICICI Prudential CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "The minimum SIP investment for ICICI Prudential CRISIL-IBX Financial Services 3-6 Months Debt Index Fund is ₹1,000."
+  ],
+  [
+   "What is the risk level of ICICI Prudential CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "As per the SEBI Riskometer, ICICI Prudential CRISIL-IBX Financial Services 3-6 Months Debt Index Fund carries a Low To Moderate risk level."
+  ],
+  [
+   "What are the historical returns of ICICI Prudential CRISIL-IBX Financial Services 3-6 Months Debt Index Fund?",
+   "ICICI Prudential CRISIL-IBX Financial Services 3-6 Months Debt Index Fund has delivered 6.8% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-15."
+  ],
+  [
+   "When was ICICI Prudential CRISIL-IBX Financial Services 3-6 Months Debt Index Fund launched?",
+   "ICICI Prudential CRISIL-IBX Financial Services 3-6 Months Debt Index Fund was launched on 1993-10-12."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

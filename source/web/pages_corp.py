@@ -39,7 +39,38 @@ def head(h1, sub, crumbs, extra=''):
     return (f'<header class="ds-hero">{cr}<div class="ds-corp-hd"><h1 class="ds-h1">{h1}</h1>'
             f'<p class="ds-p">{sub}</p>{extra}</div></header>')
 
+_INLINE = {'strong', 'b', 'em', 'i', 'a', 'u', 'span'}
+_BLOCK_END = {'p', 'li', 'ul', 'ol', 'div', 'table', 'tbody', 'thead', 'tr', 'td', 'th', 'details', 'summary', 'section'}
+
+def repair_html(h):
+    """The live FAQ answers contain broken markup (<a_blank' href='...'>, tags never closed, stray closers).
+    Repair it so the answer cannot swallow the rest of the page: normalise the anchors, close open inline tags before a block
+    ends and at the end, and drop closing tags that have no opener."""
+    h = re.sub(r"<a_blank'\s+href='([^']*)'", r'<a target="_blank" href="\1"', h)
+    h = re.sub(r"href='([^']*)'", r'href="\1"', h)
+    out, stack = [], []
+    for tok in re.split(r'(<[^>]+>)', h):
+        m = re.match(r'<(/?)([a-zA-Z][a-zA-Z0-9]*)', tok) if tok.startswith('<') else None
+        if not m:
+            out.append(tok); continue
+        close, tag = m.group(1) == '/', m.group(2).lower()
+        if tag in _INLINE and not tok.endswith('/>'):
+            if not close:
+                stack.append(tag); out.append(tok)
+            elif tag in stack:
+                while stack[-1] != tag: out.append('</%s>' % stack.pop())
+                stack.pop(); out.append(tok)
+        elif close and tag in _BLOCK_END:
+            while stack: out.append('</%s>' % stack.pop())
+            out.append(tok)
+        else:
+            out.append(tok)
+    while stack: out.append('</%s>' % stack.pop())
+    return ''.join(out)
+
+
 def fixhref(h):
+    h = repair_html(h)
     """Point links to indiabullssecurities.com at the local page when it exists; open other sites with rel=noopener."""
     def f(m):
         u = m.group(1)

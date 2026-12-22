@@ -1,60 +1,119 @@
 {
  "slug": "nippon-india-crisil-ibx-sdl-june-2037-index-fund",
- "name": "Nippon India Crisil Ibx Sdl June 2037 Index Fund",
- "category": "Mutual fund",
+ "name": "Nippon India CRISIL - IBX SDL - June 2037 Index Fund",
+ "category": "Target Maturity",
  "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "10.1",
  "aum": "",
  "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "risk": "Moderate",
  "returns": [
   {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 0.95,
+   "vs": -5.71,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF204KC1HZ6",
+  "NAV": "₹10.1",
+  "NAV Date": "2026-12-16",
+  "Risk": "Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No"
+ },
+ "objective": "",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Vivek Sharma",
+  "bio": "Mr. Vivek Sharma is a B.E (Electronics) and PGDM (Finance). He has been associated with Nippon India Mutual Fund since 2006."
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "Nippon India Taiwan Equity Fund",
+   "cat": "Equity International",
+   "r3": "32.75%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Nippon India Nifty Pharma ETF",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "24.4%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Nippon India Gold Savings Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.2%",
+   "rating": "2 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Nippon India CRISIL - IBX SDL - June 2037 Index Fund?",
+   "The latest Net Asset Value (NAV) of Nippon India CRISIL - IBX SDL - June 2037 Index Fund is ₹10.1 as of 2026-12-16."
+  ],
+  [
+   "Which category does Nippon India CRISIL - IBX SDL - June 2037 Index Fund belong to?",
+   "Nippon India CRISIL - IBX SDL - June 2037 Index Fund is classified as a Target Maturity fund."
+  ],
+  [
+   "Which fund house manages Nippon India CRISIL - IBX SDL - June 2037 Index Fund?",
+   "Nippon India CRISIL - IBX SDL - June 2037 Index Fund is managed by Nippon India Mutual Fund."
+  ],
+  [
+   "Who is the fund manager of Nippon India CRISIL - IBX SDL - June 2037 Index Fund?",
+   "Nippon India CRISIL - IBX SDL - June 2037 Index Fund is managed by Vivek Sharma."
+  ],
+  [
+   "What is the minimum SIP amount for Nippon India CRISIL - IBX SDL - June 2037 Index Fund?",
+   "The minimum SIP investment for Nippon India CRISIL - IBX SDL - June 2037 Index Fund is ₹100."
+  ],
+  [
+   "What is the risk level of Nippon India CRISIL - IBX SDL - June 2037 Index Fund?",
+   "As per the SEBI Riskometer, Nippon India CRISIL - IBX SDL - June 2037 Index Fund carries a Moderate risk level."
+  ],
+  [
+   "What are the historical returns of Nippon India CRISIL - IBX SDL - June 2037 Index Fund?",
+   "Nippon India CRISIL - IBX SDL - June 2037 Index Fund has delivered 0% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

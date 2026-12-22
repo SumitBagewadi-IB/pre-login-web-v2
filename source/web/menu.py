@@ -17,7 +17,7 @@ MENU = [
                                  ('Option analytics', '/option-analytics', 'Combined and multi-strike OI'), ('F&O analytics', '/f&o-analytics', 'OI build-up, FII/DII data')]),
     ], promo=('Open a free Demat account', '₹11 flat per executed order across segments*, ₹0 account opening.', 'Open account', 'ONBOARD')),
     dict(label='Markets', kind='dd', match=['/stock/market-movers', '/indices'], cols=[
-        ('Live markets', [('Market movers', '/stock/market-movers', 'Top gainers and losers'), ('Indices', '/indices', 'Nifty 50, sectoral and thematic'),
+        ('Live markets', [('Market movers', '/stock/market-movers', 'Top gainers and losers'), ('IPO dashboard', '/ipo/dashboard', 'Open IPOs, subscription and allotment'), ('Indices', '/indices', 'Nifty 50, sectoral and thematic'),
                           ('Stock screener', '/stock/screener', 'Filter by price, volume, fundamentals'), ('Corporate actions', '/stock/corporate-actions', 'Dividends, splits, bonus'),
                           ('News and events', '/news-and-events', 'Market news and results calendar')]),
         ('Funds and lists', [('Mutual fund screener', '/mutual-fund/screener', 'Shortlist schemes'), ('Scheme comparison', '/mutual-fund/scheme-comparison', 'Compare funds side by side'),
@@ -31,11 +31,12 @@ MENU = [
                    ('Stock average calculator', '/calculators/stock-average-calculator', None)]),
         ('Plan, loans and tax', [('Retirement calculator', '/calculators/retirement-calculator', None), ('Goal planning calculator', '/calculators/goal-planning-calculator', None), ('CAGR calculator', '/calculators/cagr-calculator', None),
                                  ('EMI calculator', '/calculators/emi-calculator', None), ('Income tax calculator', '/calculators/income-tax-calculator', None), ('HRA calculator', '/calculators/hra-calculator', None)]),
-    ], promo=('All 25 calculators', 'Investing, saving, trading, loans and tax in one place.', 'See all calculators', '/calculators')),
+        ('By bank and fund house', [('SIP by fund house', '/calculators#by-bank', 'UTI, SBI, HDFC, Axis and more'), ('FD by bank', '/calculators#by-bank', 'SBI, HDFC, ICICI and more'), ('RD by bank', '/calculators#by-bank', 'Recurring deposits'), ('PPF by bank', '/calculators#by-bank', 'Banks and post office')]),
+    ], promo=('All 94 calculators', 'Investing, saving, trading, loans and tax, plus bank and fund-house versions.', 'See all calculators', '/calculators')),
     dict(label='Pricing', kind='link', path='/pricing', match=['/pricing']),
     dict(label='Learn', kind='dd', match=['/blog'], cols=[
         ('Learn', [('Blog', '/blog', 'Guides, strategies and explainers'), ('Research reports', '/research', 'Market and stock research'), ('Frequently asked questions', '/frequently-asked-questions', 'Accounts, trading, funds')]),
-        ('By topic', [('Stock market basics', '/blog', None), ('Trading strategies', '/blog', None), ('Investment options', '/blog', None), ('Market insights', '/blog', None), ('Financial planning', '/blog', None)]),
+        ('By topic', [('Stock market basics', '/blog?cat=Stock+market+basics', None), ('Trading strategies', '/blog?cat=Trading', None), ('Mutual funds', '/blog?cat=Mutual+funds', None), ('Futures and options', '/blog?cat=Futures+%26+options', None), ('IPO', '/blog?cat=IPO', None), ('Financial planning', '/blog?cat=Financial+planning+101', None)]),
     ], promo=('Talk to a Relationship Manager', 'Guidance on accounts, products and plans.', 'Get support', '/support')),
     dict(label='More', kind='dd', match=[], cols=[
         ('Company', [('About us', '/about-us/overview', None), ('Management team', '/about-us/management-team', None), ('Board of directors', '/about-us/board-of-directors', None), ('Partner with us', '/partner', None)]),

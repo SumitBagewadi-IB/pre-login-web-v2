@@ -1,60 +1,149 @@
 {
  "slug": "bandhan-crisil-ibx-9010-sdl-plus-gilt-september-2027-index-fund",
- "name": "Bandhan Crisil Ibx 9010 Sdl Plus Gilt September 2027 Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "Bandhan CRISIL IBX 90:10 SDL Plus Gilt-September 2027 Index Fund",
+ "category": "Target Maturity",
+ "rank": "19",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "13.19",
+ "aum": "143.72 Cr",
+ "expense": "0.34",
+ "risk": "Low To Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.32,
+   "vs": 0.66,
+   "rank": "18"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.13,
+   "vs": 0.31,
+   "rank": "10"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.06,
+   "vs": 0.4,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "Strong 3Y track record vs category",
+  "No lock-in period",
+  "Low expense ratio (0.34%)",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "1Y category rank outside top 15 (#18)",
+  "Overall rank #19 in category"
+ ],
+ "details": {
+  "ISIN": "INF194KB1FC2",
+  "NAV": "₹13.19",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹143.72 Cr",
+  "Expense Ratio": "0.34%",
+  "Risk": "Low To Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1999-12-20"
+ },
+ "objective": "The scheme seeks to provide investment returns corresponding to the total returns of the securities as represented by the CRISIL IBX 90:10 SDL Plus Gilt Index - September 2027 before expenses, subject to tracking errors.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Gautam Kaul",
+  "bio": "Mr. Kaul is a B.Com (H) and MBA (Finance). Prior to joining Bandhan Mutual Fund(formerly IDFC Mutual Fund), he has worked with Edelweiss AMC, Invesco Mutual Fund, Sahara India Asset Management Company Pvt. Ltd, IDBI AMC. and Mata Securities (India) Pvt. Ltd."
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "Bandhan Small Cap Fund",
+   "cat": "Equity Small Cap",
+   "r3": "16.48%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "Bandhan Transportation and Logistics Fund",
+   "cat": "Equity Sectoral-Auto & Transportation",
+   "r3": "15.28%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Bandhan US specific Equity Active FoF",
+   "cat": "Equity International",
+   "r3": "13.41%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Bandhan CRISIL IBX 90:10 SDL Plus Gilt-September 2027 Index Fund?",
+   "The latest Net Asset Value (NAV) of Bandhan CRISIL IBX 90:10 SDL Plus Gilt-September 2027 Index Fund is ₹13.19 as of 2026-12-16."
+  ],
+  [
+   "Which category does Bandhan CRISIL IBX 90:10 SDL Plus Gilt-September 2027 Index Fund belong to?",
+   "Bandhan CRISIL IBX 90:10 SDL Plus Gilt-September 2027 Index Fund is classified as a Target Maturity fund."
+  ],
+  [
+   "Which fund house manages Bandhan CRISIL IBX 90:10 SDL Plus Gilt-September 2027 Index Fund?",
+   "Bandhan CRISIL IBX 90:10 SDL Plus Gilt-September 2027 Index Fund is managed by Bandhan Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Bandhan CRISIL IBX 90:10 SDL Plus Gilt-September 2027 Index Fund?",
+   "The Assets Under Management (AUM) of Bandhan CRISIL IBX 90:10 SDL Plus Gilt-September 2027 Index Fund is ₹143.72 Cr."
+  ],
+  [
+   "What is the expense ratio of Bandhan CRISIL IBX 90:10 SDL Plus Gilt-September 2027 Index Fund?",
+   "The expense ratio of Bandhan CRISIL IBX 90:10 SDL Plus Gilt-September 2027 Index Fund is 0.34%."
+  ],
+  [
+   "Who is the fund manager of Bandhan CRISIL IBX 90:10 SDL Plus Gilt-September 2027 Index Fund?",
+   "Bandhan CRISIL IBX 90:10 SDL Plus Gilt-September 2027 Index Fund is managed by Gautam Kaul."
+  ],
+  [
+   "What is the minimum SIP amount for Bandhan CRISIL IBX 90:10 SDL Plus Gilt-September 2027 Index Fund?",
+   "The minimum SIP investment for Bandhan CRISIL IBX 90:10 SDL Plus Gilt-September 2027 Index Fund is ₹100."
+  ],
+  [
+   "What is the risk level of Bandhan CRISIL IBX 90:10 SDL Plus Gilt-September 2027 Index Fund?",
+   "As per the SEBI Riskometer, Bandhan CRISIL IBX 90:10 SDL Plus Gilt-September 2027 Index Fund carries a Low To Moderate risk level."
+  ],
+  [
+   "What are the historical returns of Bandhan CRISIL IBX 90:10 SDL Plus Gilt-September 2027 Index Fund?",
+   "Bandhan CRISIL IBX 90:10 SDL Plus Gilt-September 2027 Index Fund has delivered 5.32% (1Y), 7.13% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Bandhan CRISIL IBX 90:10 SDL Plus Gilt-September 2027 Index Fund launched?",
+   "Bandhan CRISIL IBX 90:10 SDL Plus Gilt-September 2027 Index Fund was launched on 1999-12-20."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

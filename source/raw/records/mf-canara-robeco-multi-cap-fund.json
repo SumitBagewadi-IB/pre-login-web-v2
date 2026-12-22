@@ -1,60 +1,214 @@
 {
  "slug": "canara-robeco-multi-cap-fund",
  "name": "Canara Robeco Multi Cap Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Multi Cap",
+ "rank": "22",
+ "rating": "3/5",
+ "nav_date": "2026-12-16",
+ "nav": "15.43",
+ "aum": "6,220.52 Cr",
+ "expense": "1.99",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 4.68,
+   "vs": -3.46,
+   "rank": "23"
   },
   {
    "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 10.34,
+   "vs": -0.76,
+   "rank": "16"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 13.65,
+   "vs": -4.03,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Higher expense ratio (1.99%)",
+  "1Y category rank outside top 15 (#23)",
+  "Overall rank #22 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF760K01KR2",
+  "NAV": "₹15.43",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹6,220.52 Cr",
+  "Expense Ratio": "1.99%",
+  "Risk": "Very High",
+  "Rating": "3 / 5",
+  "Min SIP Amount": "₹1000",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1987-12-19"
+ },
+ "objective": "The scheme is seks to generate long-term capital appreciation through diversifiedinvestments in equity & equity related instruments across large cap, mid cap, and small cap stocks",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "1.00%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Vishal Mishra",
+  "bio": "Mr. Mishra is a B. Com, A.C.A. Presently he is associated with Canara Robeco Mutual Fund. His previous assignment was with Daiwa Asset Mgt (India) Pvt. Ltd, Collins Stewart India Pvt. Ltd. as Asst. Vice President Research. He was also been associated with IL&FS Investment Ltd, Crisil Ltd and Quantum Information Services Ltd."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "332.23",
+   "pct": "5.34"
+  },
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "255.29",
+   "pct": "4.10"
+  },
+  {
+   "company": "Bharti Airtel Ltd.",
+   "sector": "Communication",
+   "value": "176.86",
+   "pct": "2.84"
+  },
+  {
+   "company": "Eternal Ltd.",
+   "sector": "Services",
+   "value": "152.10",
+   "pct": "2.45"
+  },
+  {
+   "company": "Ajanta Pharma Ltd.",
+   "sector": "Healthcare",
+   "value": "109.92",
+   "pct": "1.77"
+  },
+  {
+   "company": "Axis Bank Ltd.",
+   "sector": "Financial",
+   "value": "105.72",
+   "pct": "1.70"
+  },
+  {
+   "company": "Larsen & Toubro Ltd.",
+   "sector": "Construction",
+   "value": "101.52",
+   "pct": "1.63"
+  },
+  {
+   "company": "Torrent Pharmaceuticals Ltd.",
+   "sector": "Healthcare",
+   "value": "101.40",
+   "pct": "1.63"
+  },
+  {
+   "company": "Infosys Ltd.",
+   "sector": "Technology",
+   "value": "101.61",
+   "pct": "1.63"
+  },
+  {
+   "company": "State Bank of India",
+   "sector": "Financial",
+   "value": "98.44",
+   "pct": "1.58"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Canara Robeco Mid Cap Fund",
+   "cat": "Equity Mid Cap",
+   "r3": "13.13%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Canara Robeco Infrastructure Fund",
+   "cat": "Equity Thematic-Infrastructure",
+   "r3": "12.03%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "Canara Robeco Focused Fund",
+   "cat": "Equity Focused",
+   "r3": "11.13%",
+   "rating": "3 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Canara Robeco Multi Cap Fund?",
+   "The latest Net Asset Value (NAV) of Canara Robeco Multi Cap Fund is ₹15.43 as of 2026-12-16."
+  ],
+  [
+   "Which category does Canara Robeco Multi Cap Fund belong to?",
+   "Canara Robeco Multi Cap Fund is classified as a Multi Cap fund."
+  ],
+  [
+   "Which fund house manages Canara Robeco Multi Cap Fund?",
+   "Canara Robeco Multi Cap Fund is managed by Canara Robeco Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Canara Robeco Multi Cap Fund?",
+   "The Assets Under Management (AUM) of Canara Robeco Multi Cap Fund is ₹6,220.52 Cr."
+  ],
+  [
+   "What is the expense ratio of Canara Robeco Multi Cap Fund?",
+   "The expense ratio of Canara Robeco Multi Cap Fund is 1.99%."
+  ],
+  [
+   "Who is the fund manager of Canara Robeco Multi Cap Fund?",
+   "Canara Robeco Multi Cap Fund is managed by Vishal Mishra."
+  ],
+  [
+   "What is the minimum SIP amount for Canara Robeco Multi Cap Fund?",
+   "The minimum SIP investment for Canara Robeco Multi Cap Fund is ₹1,000."
+  ],
+  [
+   "What is the exit load for Canara Robeco Multi Cap Fund?",
+   "The exit load for Canara Robeco Multi Cap Fund is 1%."
+  ],
+  [
+   "What is the risk level of Canara Robeco Multi Cap Fund?",
+   "As per the SEBI Riskometer, Canara Robeco Multi Cap Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Canara Robeco Multi Cap Fund?",
+   "Canara Robeco Multi Cap Fund has delivered 4.68% (1Y), 10.34% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Canara Robeco Multi Cap Fund launched?",
+   "Canara Robeco Multi Cap Fund was launched on 1987-12-19."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

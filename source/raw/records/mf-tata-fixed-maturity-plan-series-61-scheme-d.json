@@ -1,60 +1,185 @@
 {
  "slug": "tata-fixed-maturity-plan-series-61-scheme-d",
  "name": "Tata Fixed Maturity Plan Series 61 Scheme D",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
+ "category": "Fixed Maturity",
+ "rank": "63",
+ "rating": "Not Rated",
+ "nav_date": "2025-03-05",
+ "nav": "10.18",
+ "aum": "212.22 Cr",
  "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "risk": "Low To Moderate",
  "returns": [
   {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 1.75,
+   "vs": -5.03,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Overall rank #63 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF277KA1DG9",
+  "NAV": "₹10.18",
+  "NAV Date": "2025-03-05",
+  "AUM": "₹212.22 Cr",
+  "Risk": "Low To Moderate",
+  "Rating": "Not Rated / 5",
+  "Min Additional Inv.": "₹5000",
+  "SIP Allowed": "No",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1995-06-30"
+ },
+ "objective": "The scheme seeks to generate income and / or capital appreciation by investing in Fixed Income Instruments having maturity in line with the maturity of the scheme.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Akhil Mittal",
+  "bio": "Mr. Mittal is B.Com (H) and MBA from University Business School. Prior to joining Tata AMC, he has worked with Canara Robeco AMC, Principal Asset Management Company, Edelweiss Securities Ltd. and Rallis India Ltd."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Punjab National Bank 25/02/2025",
+   "sector": "Financial",
+   "value": "19.90",
+   "pct": "9.43"
+  },
+  {
+   "company": "Axis Bank Ltd. 27/02/2025",
+   "sector": "Financial",
+   "value": "19.90",
+   "pct": "9.43"
+  },
+  {
+   "company": "Union Bank of India 27/02/2025",
+   "sector": "Financial",
+   "value": "19.90",
+   "pct": "9.43"
+  },
+  {
+   "company": "HDFC Bank Ltd. 06/03/2025",
+   "sector": "Financial",
+   "value": "19.98",
+   "pct": "9.42"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd. 05/03/2025",
+   "sector": "Financial",
+   "value": "19.98",
+   "pct": "9.42"
+  },
+  {
+   "company": "Canara Bank 06/03/2025",
+   "sector": "Financial",
+   "value": "19.98",
+   "pct": "9.42"
+  },
+  {
+   "company": "Bank Of Baroda 06/03/2025",
+   "sector": "Financial",
+   "value": "19.98",
+   "pct": "9.42"
+  },
+  {
+   "company": "Union Bank of India 05/03/2025",
+   "sector": "Financial",
+   "value": "19.98",
+   "pct": "9.42"
+  },
+  {
+   "company": "Indian Bank 06/03/2025",
+   "sector": "Financial",
+   "value": "19.98",
+   "pct": "9.42"
+  },
+  {
+   "company": "Axis Bank Ltd. 05/03/2025",
+   "sector": "Financial",
+   "value": "19.98",
+   "pct": "9.42"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Tata India Pharma & Healthcare Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "17.4%",
+   "rating": "2 /5"
+  },
+  {
+   "name": "Tata Quant Fund",
+   "cat": "Equity Thematic-Other",
+   "r3": "12.21%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Tata India Consumer Fund",
+   "cat": "Equity Thematic-Consumption",
+   "r3": "11.22%",
+   "rating": "5 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Tata Fixed Maturity Plan Series 61 Scheme D?",
+   "The latest Net Asset Value (NAV) of Tata Fixed Maturity Plan Series 61 Scheme D is ₹10.18 as of 2025-03-05."
+  ],
+  [
+   "Which category does Tata Fixed Maturity Plan Series 61 Scheme D belong to?",
+   "Tata Fixed Maturity Plan Series 61 Scheme D is classified as a Fixed Maturity fund."
+  ],
+  [
+   "Which fund house manages Tata Fixed Maturity Plan Series 61 Scheme D?",
+   "Tata Fixed Maturity Plan Series 61 Scheme D is managed by Tata Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Tata Fixed Maturity Plan Series 61 Scheme D?",
+   "The Assets Under Management (AUM) of Tata Fixed Maturity Plan Series 61 Scheme D is ₹212.22 Cr."
+  ],
+  [
+   "Who is the fund manager of Tata Fixed Maturity Plan Series 61 Scheme D?",
+   "Tata Fixed Maturity Plan Series 61 Scheme D is managed by Akhil Mittal."
+  ],
+  [
+   "What is the risk level of Tata Fixed Maturity Plan Series 61 Scheme D?",
+   "As per the SEBI Riskometer, Tata Fixed Maturity Plan Series 61 Scheme D carries a Low To Moderate risk level."
+  ],
+  [
+   "What are the historical returns of Tata Fixed Maturity Plan Series 61 Scheme D?",
+   "Tata Fixed Maturity Plan Series 61 Scheme D has delivered 0% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2025-03-05."
+  ],
+  [
+   "When was Tata Fixed Maturity Plan Series 61 Scheme D launched?",
+   "Tata Fixed Maturity Plan Series 61 Scheme D was launched on 1995-06-30."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

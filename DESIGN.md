@@ -1,6 +1,6 @@
 # Indiabulls Securities design guide
 
-**Version:** v8.2, 09 Dec 2026. Ready for development.
+**Version:** v8.6, 16 Dec 2026. Ready for development.
 **Scope:** the Reliance stock page (5 pages: Overview, Technicals, F&O, News, Events), the 10 marketing pages in `web-pages/` (section 13), and every future Indiabulls page or project.
 
 | You need | Open |
@@ -297,6 +297,10 @@ Set `data-theme="light"` or `data-theme="dark"` on `<html>`. The pages pick the 
 ## 12. Change log
 
 - **v8.3 (10 Dec 2026):** complete frontend template rebuild: 568 generated pages in `web-pages/` across blogs and 405 articles, calculators and variants, company and legal pages, investor relations, product pages, screeners and A–Z directories. Shared module registry and per-family CSS/JS partials added. The 5 Reliance stock views in `stock-page/` use the shared header, footer and theme; sticky offsets were verified. Automated overflow and JS checks cover phone and desktop widths in light and dark themes.
+- **v8.6 (16 Dec 2026):** IPO dashboard redesigned (see "IPO dashboard v2" below). No new tokens.
+- **v8.5 (16 Dec 2026):** IPO dashboard page added (`/ipo/dashboard`), linked from the IPO list, the Markets menu and search. No grey market premium.
+- **v8.4 (16 Dec 2026):** fund screener, stock screener and fund comparison rebuilt on one engine (`js/screener.js`): sticky filter panel and phone sheet, faceted counts, quick filters, URL state, table that becomes cards, compare tray. `js/sample.js` gives labelled, deterministic sample data. See Screeners and comparison.
+- **v8.3 (16 Dec 2026):** header search gets category chips (All, Stocks, F&O, Mutual funds, Commodity, Currency), category-aware results, on-demand stock and fund datasets and ranked group order. The five Reliance pages now use the shared header, footer and search, and are exported into `web-pages/`. Other stock pages use `pages_stock.py` (snapshot, trade options, sector peers, FAQ). See Header, navigation and search.
 - **v8.2 (09 Dec 2026):** three detail-page templates added to `web-pages/`: mutual fund scheme (`mf-hdfc-aggressive-hybrid-fund.html`), IPO (`ipo-lalbaba-engineering-ltd.html`) and index (`index-nifty-50.html`). Each is built from one real record (`source/raw/web/*.json`, fetched by `source/web/fetch_live.py`) so a generator can loop over every scheme, IPO and index. New CSS section 13: `.ds-detail` (main column plus 360px sticky open-account rail from 1025px), `.ds-rail`, `.ds-only-m`, `.ds-tags`, `.ds-quote`, `.ds-hd2`, `.ds-rng`, `.ds-rows`, `.ds-lines`, `.ds-prc`. `.ds-co small` is now 12px (was 11.67px from the browser default). Consistency audit added (see section 13).
 - **v8.1 (09 Dec 2026):** header on all 10 marketing pages gets search (⌘K / Ctrl K, grouped results, keyboard navigation) and dropdown navigation (Products, Markets, Calculators, Learn, More; accordion on mobile). Menu structure follows an audit of the live site (section 13). New component CSS in `design-system.css` section 12.
 - **v8.0 (09 Dec 2026):** 10 marketing pages (`web-pages/`) built on the system: Home, Pricing, Calculators hub, SIP calculator, Equity, F&O, Mutual funds, IPO, Market movers, Indices. New components in `design-system.css` section 11 (header, hero, lead card, trust strip, feature cards, steps, CTA band, FAQ, calculator controls, index tiles, company cell, sticky CTA, footer). New tokens `--fs-hero`, `--wrap`. Spec in section 13.
@@ -349,9 +353,12 @@ Ten pre-login pages rebuilt on the same system: **Home, Pricing, Calculators hub
 
 **Search** (`.ds-sh`, index in `assets/search-index.js`, built from `data.py` and `menu.py`).
 - Inline in the header from 1280px (220px wide, kbd hint); below that an icon button opens a full-width bar under the header.
-- Results are grouped (Stocks, Indices, IPOs, Calculators, Pages, Articles), ranked by title match, up to 12. An empty box shows Popular suggestions. No match shows a message plus Popular.
+- **Category chips** above the results: All, Stocks, F&O, Mutual funds, Commodity, Currency (`.ds-sf` holding a `.ds-chips.ds-filter` group, `data-chips="search-cat"`). The placeholder follows the chip ("Search all", "Search stocks", "Search F&O" and so on). A chip tap puts the cursor back in the box; a key press keeps focus on the chip. Desktop menu is 520px so all six fit; on phones the row scrolls sideways inside the menu (44px tap areas come from the chip's `::after`).
+- Each result carries categories (`c`). Stocks: stocks, ETFs, IPOs and indices. F&O: indices, F&O-eligible stocks, every `-nse-option-chain` page, the F&O pages and the Greeks, margin and brokerage calculators. Mutual funds: every scheme, MF pages and the SIP, lump sum, SWP, step-up and goal calculators. Commodity: the commodity page and each MCX contract. Currency: the currency pages and the four INR pairs. Tagging lives in `source/web/searchdata.py`.
+- **Two datasets load on demand** the first time the search opens (`assets/search-stocks.js`, about 7,800 stocks plus 218 option-chain pages, and `assets/search-funds.js`, about 1,440 schemes) so every page stays light. The small base index (`assets/search-index.js`) always loads. On the Reliance pages (`stock-page/`), `window.IB_URLBASE='../web-pages/'` prefixes the links.
+- Results are grouped (Stocks, F&O, Indices, IPOs, Mutual funds, Commodity, Currency, Calculators, Tools, Pages, Company, Investors, Articles). The group with the best match comes first; inside a group an exact symbol ranks first, then a title that starts with the word, then a word match. All: 3 per group, up to 15. One chip: 8 per group, up to 20. An empty box shows Popular suggestions for that chip. No match names the chip ("No results for “x” in Currency") and offers a Search all button.
 - Keyboard: ⌘K or Ctrl K focuses it, Up/Down moves (`aria-activedescendant`), Enter opens, Esc clears then closes.
-- **The stock index holds only the 10 stocks captured from the live site.** Connect the stock search feed before launch; every other group is complete for the pages built.
+- **Stocks and funds come from the site's own lists** (A to Z lists, screener set, sitemap pages). Names for stocks that are only in the sitemap are worked out from the page slug. Connect the live stock and scheme search feed before launch for names, symbols and prices.
 
 **Site audit (167 URLs in the live pages sitemap, 09 Dec 2026)** and what the menu does about it:
 - 95 URLs (57%) are calculators, mostly bank-specific SIP/FD/RD/PPF variants. The menu lists the 17 that matter and links "All 25 calculators".
@@ -412,6 +419,33 @@ Rules:
 ### Consistency audit
 
 `source/web/tests/audit.js` (Playwright) checks all 13 pages at 390 and 1280: one H1 at 32 (48 from 1025px), H2 18 (22), section gap 40 (64), card radius 14, identical footer, identical header (only `aria-current` differs), no inline colours, no sideways scroll, no JS errors. Chip height 28/36 and input height 40 are visual sizes inside 44px hit areas. Font sizes outside the 12/14/16/18/24/32 scale are limited to: 11px SVG chart axis text, 13px web chips, 15px web tabs, 22px and 48px desktop headings. Known gap: the 5 `stock-page/` Reliance pages still use the legacy header and footer (`app.css`, `app.js`).
+
+### Screeners and comparison (v8.4)
+
+Fund screener, stock screener and fund comparison share one engine (`js/screener.js`, styles in `css/scr.css`, class prefix `ds-scr-`). Each screener is a config file (`js/mfs.js`, `js/sts.js`); the comparison page is `js/mfc.js` (`ds-cmp-`).
+
+- **Layout.** From 1025px a sticky filter panel (256px) sits left of the results. Below that the panel becomes a full-screen sheet opened by a Filters button (focus trap, Esc closes, focus returns, the footer button shows the live count: "Show 312 funds"). The toolbar (search, Filters, sort) sticks under the header on phones.
+- **Results.** A table from 1200px (sticky header, sortable columns with `aria-sort`, numeric columns right-aligned). Below 1200px every row becomes a card with labelled values. One markup, two layouts: rows use ARIA table roles and CSS grid. "Show 20 more" appends rows and moves focus into them.
+- **Filters.** Tree (category and sub-category, tri-state), check lists with counts, single-choice pills, toggles, price-style ranges. Counts are faceted: each group counts what is left after the other filters, so no choice leads to zero results unannounced. Quick filter pills set facets; a pill is on when its facets match. Active filters show as removable chips with Clear all; the URL holds the state, so a list can be shared (Copy link).
+- **Empty state.** Names the problem and offers the three removals that bring back the most results.
+- **Compare tray (funds).** Tick up to 4; a fixed bar lists them, with Compare (needs 2) and Clear. The selection lives in `localStorage ib-cmp-mf` and in `?ids=` on the comparison page. A fifth fund is refused with a message. The tray hides the sticky mobile CTA.
+- **Comparison page.** Search-to-add combobox, quick starts (top 3 of a category), up to 4 slots, returns bars, a table with sticky labels, "Best" tags, "Show only differences", Copy link. Portfolio overlap is a sample and says so.
+- **Honest data.** Real: the fund snapshot (NAV, returns, risk, rating, size, cost) and stock last-session prices, market cap, sector, F&O and MTF flags. Sample (tagged **Sample** in the column header, the filter label and the chip): 1-year return, P/E, dividend yield and ROE of stocks, from `js/sample.js`, which is deterministic per stock.
+
+### IPO dashboard (v8.5)
+
+`/ipo/dashboard` (`pages_ipod.py`, `js/ipod.js`, `css/ipod.css`, class prefix `ds-ipd-`) was built from the "IPO 2026" draft. Status tabs with counts (Open now, Upcoming, Allotment out, Recently listed, All), segment chips, filter pills, search and sort over a table that becomes cards below 1200px (a Table or Cards switch from 1200px). An IPO name opens a detail drawer (a bottom sheet on phones): price band, lot, issue size, fresh issue and OFS, registrar, a five-date timeline, subscription by category (QIB, NII, retail), valuation against listed peers and broker views, with Apply in the account, Check allotment and Offer document. Also: an allotment helper (PAN format check in the browser, nothing sent; it points to the registrar), a lots and amount calculator with the SEBI category rule (retail up to ₹2 lakh, sNII to ₹10 lakh, bNII above), a what-if listing gain calculator with 20% short-term tax, a 7-day calendar, a listing tracker, and an investor guide with FAQ.
+- **Left out on purpose:** grey market premium and kostak rates. Indiabulls Securities does not offer them. The draft's "bid at cut-off to improve allotment chances" claim was rewritten (cut-off only keeps the bid valid), and the mainboard "minimum ₹10 crore capital" row was dropped as unverified.
+- **Sample data:** the IPOs, subscription, broker views, news and listing prices are sample data, labelled on the page. Dates follow the T+3 timeline from a fixed sample date (16 Dec 2026), so the page looks the same every day.
+
+#### IPO dashboard v2 (v8.6)
+
+Why: the list sat about 800px down, under a notice card, a stats strip and the alert band, and the table cells wrapped badly.
+- **Order:** title, one-line Sample snapshot note (no card), four KPI tiles, then the tabs and list straight away. The alert band, calculators, calendar and listing tracker follow. The duplicate "Open a free Demat account" section and the standalone "What is an IPO?" block were removed (merged into "IPO basics").
+- **KPI tiles are filters:** Open now, Upcoming, Closing today, Subscribed 10x or more. Each sets the tab and chip, shows `aria-pressed`, and scrolls to the list.
+- **Toolbar:** search + segment chips + pills in one scrollable row (fade on phones). The count, Sort by and Table/Cards sit on the line below. Sort labels are short (Subscription, Closing soonest...) so they never truncate.
+- **Table (1280px and up) / cards (below, or by choice):** Offer window with live status text (Closes today, 5 pm / Opens in 1 day), Price band with the one-lot cost, Subscription with Retail / NII / QIB in a three-column grid, Issue size, Broker views ("11 of 13 apply" + bar, Sample), one full-width action. The whole row opens the detail panel. Cards put Apply and Details side by side at 44px.
+- **Calendar:** always seven equal days from the sample date, weekends muted ("Weekend, markets closed"), one row per day on tablet and phone.
 
 ### Content rules for these pages
 

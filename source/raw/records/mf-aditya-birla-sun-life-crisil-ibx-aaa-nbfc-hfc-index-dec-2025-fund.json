@@ -1,60 +1,198 @@
 {
  "slug": "aditya-birla-sun-life-crisil-ibx-aaa-nbfc-hfc-index-dec-2025-fund",
- "name": "Aditya Birla Sun Life Crisil Ibx Aaa Nbfc Hfc Index Dec 2025 Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
+ "name": "Aditya Birla Sun Life CRISIL-IBX AAA NBFC-HFC Index-Dec 2025 Fund",
+ "category": "Target Maturity",
+ "rank": "76",
+ "rating": "Not Rated",
+ "nav_date": "2025-12-31",
+ "nav": "10.87",
+ "aum": "146.03 Cr",
  "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "risk": "Low To Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.19,
+   "vs": 2.53,
+   "rank": "76"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 7.15,
+   "vs": 0.49,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "1Y category rank outside top 15 (#76)",
+  "Overall rank #76 in category"
+ ],
+ "details": {
+  "ISIN": "INF209KC1274",
+  "NAV": "₹10.87",
+  "NAV Date": "2025-12-31",
+  "AUM": "₹146.03 Cr",
+  "Risk": "Low To Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹1000",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1994-12-23"
+ },
+ "objective": "The scheme seeks to generate returns corresponding to the total returns of the securities as represented by the CRISIL-IBX AAA NBFC-HFC Index  Dec 2025 before expenses, subject to tracking errors.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Mohit Sharma",
+  "bio": "Mr. Sharma is B Tech (IIT - Madras) and PGDCM (IIM Calcutta). Prior to joining Aditya Birla Sun Life AMC, he ran his own healthcare-tech business (June 2012 - May 2015). he has also worked as an Interest Rates Trader in Standard Chartered Bank (May 2007 - June 2011) and ICICI Bank Ltd (June 2006 - April 2007). He started his career in the Equity Research in Irevna Ltd (June 2005 - June 2006)."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "L&T Finance Ltd. 7.53 28/11/2025",
+   "sector": "Financial",
+   "value": "40.03",
+   "pct": "14.68"
+  },
+  {
+   "company": "Sundaram Finance Ltd. 7.91 18/11/2025",
+   "sector": "Financial",
+   "value": "38.02",
+   "pct": "13.94"
+  },
+  {
+   "company": "Bajaj Finance Ltd. 7.9 17/11/2025",
+   "sector": "Financial",
+   "value": "30.01",
+   "pct": "11.01"
+  },
+  {
+   "company": "Bajaj Housing Finance Ltd. 7.83 12/12/2025",
+   "sector": "Financial",
+   "value": "25.01",
+   "pct": "9.04"
+  },
+  {
+   "company": "LIC Housing Finance Ltd. 7.82 28/11/2025",
+   "sector": "Financial",
+   "value": "14.01",
+   "pct": "5.14"
+  },
+  {
+   "company": "HDFC Bank Ltd. 7.7 18/11/2025",
+   "sector": "Financial",
+   "value": "14.97",
+   "pct": "3.69"
+  },
+  {
+   "company": "Sundaram Finance Ltd. 6.03 27/11/2025",
+   "sector": "Financial",
+   "value": "14.85",
+   "pct": "3.65"
+  },
+  {
+   "company": "Mahindra & Mahindra Financial Services Ltd. 8.75 09/10/2025",
+   "sector": "Financial",
+   "value": "5.00",
+   "pct": "1.76"
+  },
+  {
+   "company": "Bajaj Finance Ltd. 24/12/2025",
+   "sector": "Financial",
+   "value": "4.00",
+   "pct": "1.45"
+  },
+  {
+   "company": "HDFC Bank Ltd. 6.43 29/09/2025",
+   "sector": "Financial",
+   "value": "4.99",
+   "pct": "1.42"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Aditya Birla Sun Life Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.21%",
+   "rating": "2 /5"
+  },
+  {
+   "name": "Aditya Birla Sun Life Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.2%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Aditya Birla Sun Life Nifty Healthcare ETF",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "22.83%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Aditya Birla Sun Life CRISIL-IBX AAA NBFC-HFC Index-Dec 2025 Fund?",
+   "The latest Net Asset Value (NAV) of Aditya Birla Sun Life CRISIL-IBX AAA NBFC-HFC Index-Dec 2025 Fund is ₹10.87 as of 2025-12-31."
+  ],
+  [
+   "Which category does Aditya Birla Sun Life CRISIL-IBX AAA NBFC-HFC Index-Dec 2025 Fund belong to?",
+   "Aditya Birla Sun Life CRISIL-IBX AAA NBFC-HFC Index-Dec 2025 Fund is classified as a Target Maturity fund."
+  ],
+  [
+   "Which fund house manages Aditya Birla Sun Life CRISIL-IBX AAA NBFC-HFC Index-Dec 2025 Fund?",
+   "Aditya Birla Sun Life CRISIL-IBX AAA NBFC-HFC Index-Dec 2025 Fund is managed by Aditya Birla Sun Life Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Aditya Birla Sun Life CRISIL-IBX AAA NBFC-HFC Index-Dec 2025 Fund?",
+   "The Assets Under Management (AUM) of Aditya Birla Sun Life CRISIL-IBX AAA NBFC-HFC Index-Dec 2025 Fund is ₹146.03 Cr."
+  ],
+  [
+   "Who is the fund manager of Aditya Birla Sun Life CRISIL-IBX AAA NBFC-HFC Index-Dec 2025 Fund?",
+   "Aditya Birla Sun Life CRISIL-IBX AAA NBFC-HFC Index-Dec 2025 Fund is managed by Mohit Sharma."
+  ],
+  [
+   "What is the minimum SIP amount for Aditya Birla Sun Life CRISIL-IBX AAA NBFC-HFC Index-Dec 2025 Fund?",
+   "The minimum SIP investment for Aditya Birla Sun Life CRISIL-IBX AAA NBFC-HFC Index-Dec 2025 Fund is ₹1,000."
+  ],
+  [
+   "What is the risk level of Aditya Birla Sun Life CRISIL-IBX AAA NBFC-HFC Index-Dec 2025 Fund?",
+   "As per the SEBI Riskometer, Aditya Birla Sun Life CRISIL-IBX AAA NBFC-HFC Index-Dec 2025 Fund carries a Low To Moderate risk level."
+  ],
+  [
+   "What are the historical returns of Aditya Birla Sun Life CRISIL-IBX AAA NBFC-HFC Index-Dec 2025 Fund?",
+   "Aditya Birla Sun Life CRISIL-IBX AAA NBFC-HFC Index-Dec 2025 Fund has delivered 7.19% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2025-12-31."
+  ],
+  [
+   "When was Aditya Birla Sun Life CRISIL-IBX AAA NBFC-HFC Index-Dec 2025 Fund launched?",
+   "Aditya Birla Sun Life CRISIL-IBX AAA NBFC-HFC Index-Dec 2025 Fund was launched on 1994-12-23."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

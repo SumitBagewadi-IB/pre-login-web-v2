@@ -1,60 +1,139 @@
 {
  "slug": "edelweiss-silver-etf-fof",
- "name": "Edelweiss Silver Etf Fof",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "Edelweiss Silver ETF FoF",
+ "category": "Silver",
+ "rank": "26",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "6.33",
+ "aum": "76.98 Cr",
+ "expense": "0.56",
+ "risk": "Very High",
  "returns": [
   {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": -36.67,
+   "vs": -55.01,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Overall rank #26 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF754K01WD0",
+  "NAV": "₹6.33",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹76.98 Cr",
+  "Expense Ratio": "0.56%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "2008-04-30"
+ },
+ "objective": "The scheme seeks to generate returns by investing in units of Edelweiss Silver ETF.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.10%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Bhavesh Jain",
+  "bio": "Mr. Jain is a MMS (Finance) from Mumbai University. Prior to joining Edelweiss Mutual Fund he was previously associated with Edelweiss Securities Limited as SGX Nifty Arbitrage Trader."
  },
- "similar": [],
- "faq": []
+ "holdings": [],
+ "similar": [
+  {
+   "name": "Edelweiss Gold and Silver ETF FoF",
+   "cat": "Commodities Gold & Silver",
+   "r3": "24.79%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "20.8%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Edelweiss Emerging Markets Opportunities Equity Offshore Fund",
+   "cat": "Equity International",
+   "r3": "17.92%",
+   "rating": "Not Rated"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Edelweiss Silver ETF FoF?",
+   "The latest Net Asset Value (NAV) of Edelweiss Silver ETF FoF is ₹6.33 as of 2026-12-16."
+  ],
+  [
+   "Which category does Edelweiss Silver ETF FoF belong to?",
+   "Edelweiss Silver ETF FoF is classified as a Silver fund."
+  ],
+  [
+   "Which fund house manages Edelweiss Silver ETF FoF?",
+   "Edelweiss Silver ETF FoF is managed by Edelweiss Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Edelweiss Silver ETF FoF?",
+   "The Assets Under Management (AUM) of Edelweiss Silver ETF FoF is ₹76.98 Cr."
+  ],
+  [
+   "What is the expense ratio of Edelweiss Silver ETF FoF?",
+   "The expense ratio of Edelweiss Silver ETF FoF is 0.56%."
+  ],
+  [
+   "Who is the fund manager of Edelweiss Silver ETF FoF?",
+   "Edelweiss Silver ETF FoF is managed by Bhavesh Jain."
+  ],
+  [
+   "What is the minimum SIP amount for Edelweiss Silver ETF FoF?",
+   "The minimum SIP investment for Edelweiss Silver ETF FoF is ₹100."
+  ],
+  [
+   "What is the exit load for Edelweiss Silver ETF FoF?",
+   "The exit load for Edelweiss Silver ETF FoF is 0.1%."
+  ],
+  [
+   "What is the risk level of Edelweiss Silver ETF FoF?",
+   "As per the SEBI Riskometer, Edelweiss Silver ETF FoF carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Edelweiss Silver ETF FoF?",
+   "Edelweiss Silver ETF FoF has delivered 0% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Edelweiss Silver ETF FoF launched?",
+   "Edelweiss Silver ETF FoF was launched on 2008-04-30."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

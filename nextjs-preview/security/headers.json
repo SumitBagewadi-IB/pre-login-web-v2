@@ -1,0 +1,12 @@
+{
+  "_note": "Single source for the HTTP security headers. scripts/gen_headers.py writes public/_headers (Cloudflare) and vercel.json (Vercel) from this file.",
+  "all": {
+    "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://image.indiabullssecurities.com https://image.ibullssecurities.com; font-src 'self'; connect-src 'self'; frame-src 'self'; frame-ancestors 'self'; form-action 'self' https://stocks-onboarding.indiabullssecurities.com; base-uri 'self'; object-src 'none'; manifest-src 'self'; upgrade-insecure-requests",
+    "X-Content-Type-Options": "nosniff",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()",
+    "Cross-Origin-Opener-Policy": "same-origin",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload"
+  },
+  "immutable": ["/_next/static/*", "/dist/fonts/*"]
+}

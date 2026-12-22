@@ -1,60 +1,208 @@
 {
  "slug": "kotak-active-momentum-fund",
  "name": "Kotak Active Momentum Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "category": "Thematic-Factor-based",
+ "rank": "38",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "10.73",
+ "aum": "1,664.01 Cr",
+ "expense": "2.85",
+ "risk": "Very High",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 4.37,
+   "vs": 1.86,
+   "rank": "20"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.43,
+   "vs": -5.54,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "Higher expense ratio (2.85%)",
+  "1Y category rank outside top 15 (#20)",
+  "Overall rank #38 in category",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF174KA1XD8",
+  "NAV": "₹10.73",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹1,664.01 Cr",
+  "Expense Ratio": "2.85%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹500",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1994-08-05"
+ },
+ "objective": "The scheme seek to generate long term capital appreciation by investing predominantly in equity and equity related securities selected based on momentum theme, following an in-house model i.e. enhanced earnings factor model.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "0.50%",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Abhishek Bisen",
+  "bio": "Mr. Bisen is a BA and MBA in Finance. Prior to joining Kotak AMC, he was working with Securities Trading Corporation Of India Ltd where he was looking at Sales & Trading of Fixed Income Products apart from doing Portfolio Advisory. His earlier assignments also include 2 years of merchant banking experience with a leading merchant banking firm."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Laurus Labs Ltd.",
+   "sector": "Healthcare",
+   "value": "88.13",
+   "pct": "5.30"
+  },
+  {
+   "company": "Muthoot Finance Ltd.",
+   "sector": "Financial",
+   "value": "50.43",
+   "pct": "3.76"
+  },
+  {
+   "company": "The Federal Bank Ltd.",
+   "sector": "Financial",
+   "value": "57.67",
+   "pct": "3.47"
+  },
+  {
+   "company": "Sona BLW Precision Forgings Ltd.",
+   "sector": "Automobile",
+   "value": "51.80",
+   "pct": "3.11"
+  },
+  {
+   "company": "Navin Fluorine International Ltd.",
+   "sector": "Chemicals",
+   "value": "50.26",
+   "pct": "3.02"
+  },
+  {
+   "company": "One 97 Communications Ltd.",
+   "sector": "Services",
+   "value": "39.42",
+   "pct": "2.94"
+  },
+  {
+   "company": "Coforge Ltd.",
+   "sector": "Technology",
+   "value": "47.48",
+   "pct": "2.92"
+  },
+  {
+   "company": "Shriram Finance Ltd",
+   "sector": "Financial",
+   "value": "47.06",
+   "pct": "2.83"
+  },
+  {
+   "company": "Bank of Maharashtra",
+   "sector": "Financial",
+   "value": "46.89",
+   "pct": "2.82"
+  },
+  {
+   "company": "FSN E-Commerce Ventures Ltd.",
+   "sector": "Services",
+   "value": "43.25",
+   "pct": "2.77"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Kotak Gold Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.17%",
+   "rating": "3 /5"
+  },
+  {
+   "name": "Kotak Silver ETF",
+   "cat": "Commodities Silver",
+   "r3": "24.1%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Kotak Silver ETF FoF",
+   "cat": "Commodities Silver",
+   "r3": "23.15%",
+   "rating": "3 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Kotak Active Momentum Fund?",
+   "The latest Net Asset Value (NAV) of Kotak Active Momentum Fund is ₹10.73 as of 2026-12-16."
+  ],
+  [
+   "Which category does Kotak Active Momentum Fund belong to?",
+   "Kotak Active Momentum Fund is classified as a Thematic-Factor-based fund."
+  ],
+  [
+   "Which fund house manages Kotak Active Momentum Fund?",
+   "Kotak Active Momentum Fund is managed by Kotak Mahindra Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Kotak Active Momentum Fund?",
+   "The Assets Under Management (AUM) of Kotak Active Momentum Fund is ₹1,664.01 Cr."
+  ],
+  [
+   "What is the expense ratio of Kotak Active Momentum Fund?",
+   "The expense ratio of Kotak Active Momentum Fund is 2.85%."
+  ],
+  [
+   "Who is the fund manager of Kotak Active Momentum Fund?",
+   "Kotak Active Momentum Fund is managed by Abhishek Bisen."
+  ],
+  [
+   "What is the minimum SIP amount for Kotak Active Momentum Fund?",
+   "The minimum SIP investment for Kotak Active Momentum Fund is ₹500."
+  ],
+  [
+   "What is the exit load for Kotak Active Momentum Fund?",
+   "The exit load for Kotak Active Momentum Fund is 0.5%."
+  ],
+  [
+   "What is the risk level of Kotak Active Momentum Fund?",
+   "As per the SEBI Riskometer, Kotak Active Momentum Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Kotak Active Momentum Fund?",
+   "Kotak Active Momentum Fund has delivered 4.37% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Kotak Active Momentum Fund launched?",
+   "Kotak Active Momentum Fund was launched on 1994-08-05."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

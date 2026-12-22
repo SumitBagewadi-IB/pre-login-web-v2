@@ -1,60 +1,190 @@
 {
  "slug": "invesco-india-bse-sensex-index-fund",
- "name": "Invesco India Bse Sensex Index Fund",
- "category": "Mutual fund",
+ "name": "Invesco India BSE Sensex Index Fund",
+ "category": "Large Cap",
  "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "10.92",
+ "aum": "14.84 Cr",
+ "expense": "1.15",
+ "risk": "Very High",
  "returns": [
   {
-   "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 9.17,
+   "vs": -6.34,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "No lock-in period"
+ ],
+ "cons": [
+  "1Y returns trail category average",
+  "3Y returns below category average",
+  "Returns since launch below category avg"
+ ],
+ "details": {
+  "ISIN": "INF205KA1BL0",
+  "NAV": "₹10.92",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹14.84 Cr",
+  "Expense Ratio": "1.15%",
+  "Risk": "Very High",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹100",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No"
+ },
+ "objective": "",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "If you redeem within one year, your returns will be taxed at 20%. For redemptions after one year, returns exceeding ₹1.25 lakh in a financial year will be taxed at 12.5%."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Abhisek Bahinipati",
+  "bio": "B.Sc., MBA Finance Prior to joining the Invesco MF, he was associated with Mirae Asset Capital Markets (India) Pvt. Ltd, DHFL Pramerica Asset Managers Pvt. Ltd."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "HDFC Bank Ltd.",
+   "sector": "Financial",
+   "value": "1.96",
+   "pct": "13.23"
+  },
+  {
+   "company": "ICICI Bank Ltd.",
+   "sector": "Financial",
+   "value": "1.76",
+   "pct": "11.85"
+  },
+  {
+   "company": "Reliance Industries Ltd.",
+   "sector": "Energy",
+   "value": "1.35",
+   "pct": "9.11"
+  },
+  {
+   "company": "Bharti Airtel Ltd.",
+   "sector": "Communication",
+   "value": "0.97",
+   "pct": "6.53"
+  },
+  {
+   "company": "Larsen & Toubro Ltd.",
+   "sector": "Construction",
+   "value": "0.72",
+   "pct": "4.83"
+  },
+  {
+   "company": "State Bank of India",
+   "sector": "Financial",
+   "value": "0.71",
+   "pct": "4.77"
+  },
+  {
+   "company": "Infosys Ltd.",
+   "sector": "Technology",
+   "value": "0.61",
+   "pct": "4.14"
+  },
+  {
+   "company": "Axis Bank Ltd.",
+   "sector": "Financial",
+   "value": "0.58",
+   "pct": "3.94"
+  },
+  {
+   "company": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial",
+   "value": "0.55",
+   "pct": "3.72"
+  },
+  {
+   "company": "Mahindra & Mahindra Ltd.",
+   "sector": "Automobile",
+   "value": "0.46",
+   "pct": "3.09"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Invesco India Gold ETF FoF",
+   "cat": "Commodities Gold",
+   "r3": "24.37%",
+   "rating": "4 /5"
+  },
+  {
+   "name": "Invesco India Mid Cap Fund",
+   "cat": "Equity Mid Cap",
+   "r3": "21.38%",
+   "rating": "5 /5"
+  },
+  {
+   "name": "Invesco India Large & Mid Cap Fund",
+   "cat": "Equity Large & MidCap",
+   "r3": "20.61%",
+   "rating": "5 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Invesco India BSE Sensex Index Fund?",
+   "The latest Net Asset Value (NAV) of Invesco India BSE Sensex Index Fund is ₹10.92 as of 2026-12-16."
+  ],
+  [
+   "Which category does Invesco India BSE Sensex Index Fund belong to?",
+   "Invesco India BSE Sensex Index Fund is classified as a Large Cap fund."
+  ],
+  [
+   "Which fund house manages Invesco India BSE Sensex Index Fund?",
+   "Invesco India BSE Sensex Index Fund is managed by Invesco Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Invesco India BSE Sensex Index Fund?",
+   "The Assets Under Management (AUM) of Invesco India BSE Sensex Index Fund is ₹14.84 Cr."
+  ],
+  [
+   "What is the expense ratio of Invesco India BSE Sensex Index Fund?",
+   "The expense ratio of Invesco India BSE Sensex Index Fund is 1.15%."
+  ],
+  [
+   "Who is the fund manager of Invesco India BSE Sensex Index Fund?",
+   "Invesco India BSE Sensex Index Fund is managed by Abhisek Bahinipati."
+  ],
+  [
+   "What is the minimum SIP amount for Invesco India BSE Sensex Index Fund?",
+   "The minimum SIP investment for Invesco India BSE Sensex Index Fund is ₹100."
+  ],
+  [
+   "What is the risk level of Invesco India BSE Sensex Index Fund?",
+   "As per the SEBI Riskometer, Invesco India BSE Sensex Index Fund carries a Very High risk level."
+  ],
+  [
+   "What are the historical returns of Invesco India BSE Sensex Index Fund?",
+   "Invesco India BSE Sensex Index Fund has delivered 0% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }

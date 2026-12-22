@@ -1,60 +1,204 @@
 {
  "slug": "nippon-india-crisil-ibx-aaa-financial-services-jan-2028-index-fund",
- "name": "Nippon India Crisil Ibx Aaa Financial Services Jan 2028 Index Fund",
- "category": "Mutual fund",
- "rank": "",
- "rating": "",
- "nav_date": "",
- "nav": "",
- "aum": "",
- "expense": "",
- "risk": "",
- "details": {
-  "Plan Type": "Growth",
-  "Plan Option": "Growth",
-  "Min SIP Amount": "₹100",
-  "Min Additional Inv.": "₹100",
-  "SIP Allowed": "Yes",
-  "ISIN": ""
- },
+ "name": "Nippon India CRISIL IBX AAA Financial Services - Jan 2028 Index Fund",
+ "category": "Target Maturity",
+ "rank": "20",
+ "rating": "Not Rated",
+ "nav_date": "2026-12-16",
+ "nav": "11.53",
+ "aum": "116.78 Cr",
+ "expense": "0.36",
+ "risk": "Low To Moderate",
  "returns": [
   {
    "period": "1 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "3 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
-  },
-  {
-   "period": "5 Year",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 5.35,
+   "vs": 0.69,
+   "rank": "16"
   },
   {
    "period": "Since Launch",
-   "ret": 0,
-   "vs": 0,
-   "rank": ""
+   "ret": 6.89,
+   "vs": 0.23,
+   "rank": null
   }
  ],
- "pros": [],
- "cons": [],
- "holdings": [],
- "objective": "Read the scheme documents for the investment objective.",
+ "pros": [
+  "Outperforms category avg on 1Y returns",
+  "No lock-in period",
+  "Low expense ratio (0.36%)",
+  "Outperforms category avg since launch"
+ ],
+ "cons": [
+  "3Y returns below category average",
+  "1Y category rank outside top 15 (#16)",
+  "Overall rank #20 in category"
+ ],
+ "details": {
+  "ISIN": "INF204KC1DP6",
+  "NAV": "₹11.53",
+  "NAV Date": "2026-12-16",
+  "AUM": "₹116.78 Cr",
+  "Expense Ratio": "0.36%",
+  "Risk": "Low To Moderate",
+  "Rating": "Not Rated / 5",
+  "Min SIP Amount": "₹100",
+  "Max SIP Amount": "₹999999999",
+  "Min Additional Inv.": "₹1000",
+  "SIP Allowed": "Yes",
+  "Plan Type": "Regular",
+  "Plan Option": "Growth",
+  "Is NFO": "No",
+  "Fund House Incorp.": "1995-06-30"
+ },
+ "objective": "The scheme seeks to provide investment returns that are commensurate with the total returns of the securities as represented by the CRISIL-IBX AAA Financial Services Index - Jan 2028 before expenses, subject to tracking errors. There is no assurance that the investment objective of the Scheme will be achieved.",
  "exit": {
-  "Exit Load": "Check the scheme documents",
-  "Tax implications": "Tax rules change. Check with your tax adviser."
+  "Exit Load": "--",
+  "Stamp duty on investment": "0.005% (from July 1st, 2020)",
+  "Tax implications": "Returns are taxed as per your income tax slab."
  },
  "manager": {
-  "name": "Not published",
-  "bio": "Read the scheme documents for fund-management details."
+  "name": "Vivek Sharma",
+  "bio": "Mr. Vivek Sharma is a B.E (Electronics) and PGDM (Finance). He has been associated with Nippon India Mutual Fund since 2006."
  },
- "similar": [],
- "faq": []
+ "holdings": [
+  {
+   "company": "Mahindra & Mahindra Financial Services Ltd. 24/12/2027",
+   "sector": "Financial",
+   "value": "9.94",
+   "pct": "8.51"
+  },
+  {
+   "company": "LIC Housing Finance Ltd. 7.95 29/01/2028",
+   "sector": "Financial",
+   "value": "9.94",
+   "pct": "8.51"
+  },
+  {
+   "company": "HDB Financial Services Ltd. 7.96 05/01/2028",
+   "sector": "Financial",
+   "value": "7.45",
+   "pct": "6.38"
+  },
+  {
+   "company": "Power Finance Corporation Ltd. 7.74 29/01/2028",
+   "sector": "Financial",
+   "value": "6.65",
+   "pct": "5.70"
+  },
+  {
+   "company": "REC Ltd. 7.56 31/08/2027",
+   "sector": "Financial",
+   "value": "5.07",
+   "pct": "4.59"
+  },
+  {
+   "company": "Bajaj Finance Ltd. 8.12 10/09/2027",
+   "sector": "Financial",
+   "value": "4.97",
+   "pct": "4.26"
+  },
+  {
+   "company": "Bajaj Housing Finance Ltd. 7.98 18/11/2027",
+   "sector": "Financial",
+   "value": "4.97",
+   "pct": "4.26"
+  },
+  {
+   "company": "Indian Railway Finance Corporation Ltd. 7.54 31/10/2027",
+   "sector": "Financial",
+   "value": "4.97",
+   "pct": "4.25"
+  },
+  {
+   "company": "REC Ltd. 6.52 31/01/2028",
+   "sector": "Financial",
+   "value": "4.90",
+   "pct": "4.19"
+  },
+  {
+   "company": "Power Finance Corporation Ltd. 7.59 17/01/2028",
+   "sector": "Financial",
+   "value": "2.48",
+   "pct": "2.12"
+  }
+ ],
+ "similar": [
+  {
+   "name": "Nippon India Taiwan Equity Fund",
+   "cat": "Equity International",
+   "r3": "32.75%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Nippon India Nifty Pharma ETF",
+   "cat": "Equity Sectoral-Pharma",
+   "r3": "24.4%",
+   "rating": "Not Rated"
+  },
+  {
+   "name": "Nippon India Gold Savings Fund",
+   "cat": "Commodities Gold",
+   "r3": "24.2%",
+   "rating": "2 /5"
+  }
+ ],
+ "faq": [
+  [
+   "What is the latest NAV of Nippon India CRISIL IBX AAA Financial Services - Jan 2028 Index Fund?",
+   "The latest Net Asset Value (NAV) of Nippon India CRISIL IBX AAA Financial Services - Jan 2028 Index Fund is ₹11.53 as of 2026-12-16."
+  ],
+  [
+   "Which category does Nippon India CRISIL IBX AAA Financial Services - Jan 2028 Index Fund belong to?",
+   "Nippon India CRISIL IBX AAA Financial Services - Jan 2028 Index Fund is classified as a Target Maturity fund."
+  ],
+  [
+   "Which fund house manages Nippon India CRISIL IBX AAA Financial Services - Jan 2028 Index Fund?",
+   "Nippon India CRISIL IBX AAA Financial Services - Jan 2028 Index Fund is managed by Nippon India Mutual Fund."
+  ],
+  [
+   "What is the AUM (fund size) of Nippon India CRISIL IBX AAA Financial Services - Jan 2028 Index Fund?",
+   "The Assets Under Management (AUM) of Nippon India CRISIL IBX AAA Financial Services - Jan 2028 Index Fund is ₹116.78 Cr."
+  ],
+  [
+   "What is the expense ratio of Nippon India CRISIL IBX AAA Financial Services - Jan 2028 Index Fund?",
+   "The expense ratio of Nippon India CRISIL IBX AAA Financial Services - Jan 2028 Index Fund is 0.36%."
+  ],
+  [
+   "Who is the fund manager of Nippon India CRISIL IBX AAA Financial Services - Jan 2028 Index Fund?",
+   "Nippon India CRISIL IBX AAA Financial Services - Jan 2028 Index Fund is managed by Vivek Sharma."
+  ],
+  [
+   "What is the minimum SIP amount for Nippon India CRISIL IBX AAA Financial Services - Jan 2028 Index Fund?",
+   "The minimum SIP investment for Nippon India CRISIL IBX AAA Financial Services - Jan 2028 Index Fund is ₹100."
+  ],
+  [
+   "What is the risk level of Nippon India CRISIL IBX AAA Financial Services - Jan 2028 Index Fund?",
+   "As per the SEBI Riskometer, Nippon India CRISIL IBX AAA Financial Services - Jan 2028 Index Fund carries a Low To Moderate risk level."
+  ],
+  [
+   "What are the historical returns of Nippon India CRISIL IBX AAA Financial Services - Jan 2028 Index Fund?",
+   "Nippon India CRISIL IBX AAA Financial Services - Jan 2028 Index Fund has delivered 5.35% (1Y), 0% (3Y) and 0% (5Y) annualised returns as of 2026-12-16."
+  ],
+  [
+   "When was Nippon India CRISIL IBX AAA Financial Services - Jan 2028 Index Fund launched?",
+   "Nippon India CRISIL IBX AAA Financial Services - Jan 2028 Index Fund was launched on 1995-06-30."
+  ],
+  [
+   "How can I invest in this mutual fund?",
+   "Open an account with Indiabulls Securities, complete your KYC, and invest via SIP or a one-time lumpsum through our platform."
+  ],
+  [
+   "What is a SIP?",
+   "A Systematic Investment Plan (SIP) lets you invest a fixed amount at regular intervals (e.g., monthly) instead of a single lumpsum."
+  ],
+  [
+   "What charges apply?",
+   "There is no separate brokerage on mutual fund units. The AMC charges an expense ratio, which is already reflected in the NAV. An exit load may apply if you redeem before the specified period."
+  ],
+  [
+   "When is the NAV updated?",
+   "Mutual fund NAVs are declared once per business day after market close, in line with SEBI norms."
+  ]
+ ]
 }
