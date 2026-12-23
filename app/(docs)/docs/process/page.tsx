@@ -1,4 +1,4 @@
-import type { Metadata, Viewport } from 'next';
+import type { Metadata } from 'next';
 import { PageScripts } from '@/components/PageScripts';
 
 export const metadata: Metadata = {
@@ -223,7 +223,7 @@ export default function Page() {
             <li>
               [ ]
               {' '}
-              <strong>Do and don't:</strong>
+              <strong>Do and don&apos;t:</strong>
               {' '}
               at least three each, with pictures.
             </li>

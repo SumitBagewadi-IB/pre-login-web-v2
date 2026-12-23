@@ -117,7 +117,7 @@ export default function Page() {
                     <span className="ds-price-block-per" data-q="per">24K · per 10 grams</span>
                   </div>
                   <p className="ds-price-block-lead">
-                    Today's benchmark gold price in India, set in Mumbai, is
+                    Today&apos;s benchmark gold price in India, set in Mumbai, is
                     {' '}
                     <b>₹12,775</b>
                     {' '}
@@ -271,7 +271,7 @@ export default function Page() {
               </div>
             </div>
             <section className="ds-section" id="india-overview">
-              <h2>Today's Gold Rate in India at a Glance</h2>
+              <h2>Today&apos;s Gold Rate in India at a Glance</h2>
               <div className="ds-prose ds-prose--full">
                 <p>
                   The
@@ -291,7 +291,7 @@ export default function Page() {
                 <ul>
                   <li>Across 15 major cities, 24K gold runs from ₹12,775 to ₹12,845 per gram.</li>
                   <li>
-                    A jeweller's bill adds 3% GST, making charges, wastage and the hallmarking fee to these rates:
+                    A jeweller&apos;s bill adds 3% GST, making charges, wastage and the hallmarking fee to these rates:
                     {' '}
                     <a href="/gold-rates/gold-rate-today-in-mumbai/calculator#cost-calculator">work out the total</a>
                     .
@@ -1309,7 +1309,7 @@ export default function Page() {
             <section className="ds-section" id="why-rates-change">
               <h2>What Moves the Gold Rate in Mumbai?</h2>
               <p className="ds-prose ds-prose--full">
-                Mumbai's Zaveri Bazar is where India's benchmark gold rate is set. The IBJA publishes it twice a day, and jewellers across the city follow it. It moves with six things.
+                Mumbai&apos;s Zaveri Bazar is where India&apos;s benchmark gold rate is set. The IBJA publishes it twice a day, and jewellers across the city follow it. It moves with six things.
               </p>
               <ul className="ds-features ds-features--web-2">
                 <li>
@@ -1422,7 +1422,7 @@ export default function Page() {
             </section>
             <section className="ds-section" id="faq">
               <h2>Gold Rate in India: Frequently Asked Questions</h2>
-              <p className="ds-prose ds-prose--full">What people ask about today's rate, using the figures on this page.</p>
+              <p className="ds-prose ds-prose--full">What people ask about today&apos;s rate, using the figures on this page.</p>
               <div>
                 <details className="ds-accordion" name="faq" open>
                   <summary>What is the gold rate in India today?</summary>
@@ -1444,7 +1444,7 @@ export default function Page() {
                   <summary>Why is the gold rate different in different cities?</summary>
                   <div className="ds-accordion-body">
                     <p>
-                      Local taxes and levies, transport and insurance, local demand and dealers' margins all differ a little from city to city.
+                      Local taxes and levies, transport and insurance, local demand and dealers&apos; margins all differ a little from city to city.
                     </p>
                   </div>
                 </details>
@@ -1452,7 +1452,7 @@ export default function Page() {
                   <summary>How is the gold price decided in India?</summary>
                   <div className="ds-accordion-body">
                     <p>
-                      The benchmark is set from the international gold price, the dollar-rupee rate and import duty, and published by the India Bullion and Jewellers Association (IBJA), whose market is Mumbai's Zaveri Bazar. Jewellers and dealers add their own margin on top.
+                      The benchmark is set from the international gold price, the dollar-rupee rate and import duty, and published by the India Bullion and Jewellers Association (IBJA), whose market is Mumbai&apos;s Zaveri Bazar. Jewellers and dealers add their own margin on top.
                     </p>
                   </div>
                 </details>
@@ -1476,7 +1476,7 @@ export default function Page() {
             </section>
             <section className="ds-section" id="other-cities">
               <h2>Gold Rate Today in Every City</h2>
-              <p className="ds-prose ds-prose--full">Today's gold rate in every city we cover. Open a state for its cities.</p>
+              <p className="ds-prose ds-prose--full">Today&apos;s gold rate in every city we cover. Open a state for its cities.</p>
               <div>
                 <details className="ds-accordion" name="places" open>
                   <summary>Maharashtra · 26 cities</summary>

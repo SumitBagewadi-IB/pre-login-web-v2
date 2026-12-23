@@ -125,7 +125,7 @@ export default function Page() {
                     <span className="ds-price-block-per" data-q="per">999 · per kg</span>
                   </div>
                   <p className="ds-price-block-lead">
-                    Today's silver price in Mumbai is
+                    Today&apos;s silver price in Mumbai is
                     {' '}
                     <b>₹165.00</b>
                     {' '}
@@ -312,7 +312,7 @@ export default function Page() {
               <div className="ds-card ds-card--flush">
                 <div className="ds-table ds-table--compact ds-table--even" role="region" aria-label="Silver weight units in grams, with the 999 value at today's rate" tabIndex={0}>
                   <table>
-                    <caption className="ds-sr-only">Silver weight units in grams, with the 999 value at today's rate</caption>
+                    <caption className="ds-sr-only">Silver weight units in grams, with the 999 value at today&apos;s rate</caption>
                     <thead>
                       <tr>
                         <th scope="col">Unit</th>
@@ -356,7 +356,7 @@ export default function Page() {
                       <tr>
                         <th scope="row">
                           Kilogram
-                          <small>The unit a day's rate is quoted in</small>
+                          <small>The unit a day&apos;s rate is quoted in</small>
                         </th>
                         <td>1,000 g</td>
                         <td>₹1,65,000</td>
@@ -492,7 +492,7 @@ export default function Page() {
               <div className="ds-prose ds-prose--full">
                 <ul>
                   <li>
-                    Compare the shop's rate for the day with the rate on this page, and ask which benchmark it follows.
+                    Compare the shop&apos;s rate for the day with the rate on this page, and ask which benchmark it follows.
                   </li>
                   <li>
                     Ask for the making charge and wastage in writing, as a percentage and as an amount.
@@ -589,7 +589,7 @@ export default function Page() {
               <h2>Silver in Mumbai: the Benchmark Rate</h2>
               <div className="ds-prose ds-prose--full">
                 <p>
-                  Mumbai is where India's benchmark bullion rates are published, and its Zaveri Bazar is the old market for gold and silver. Most shops in India price their stock from a benchmark like it, then add their own margin.
+                  Mumbai is where India&apos;s benchmark bullion rates are published, and its Zaveri Bazar is the old market for gold and silver. Most shops in India price their stock from a benchmark like it, then add their own margin.
                 </p>
                 <p>
                   That is why a shop in Mumbai, a shop in Navi Mumbai and an online price can differ by a few paise a gram on the same morning, and why a bill can differ by far more once making charges and GST are added. Read the rate and the charges as two separate lines.
@@ -629,7 +629,7 @@ export default function Page() {
             <section className="ds-section" id="other-cities">
               <h2>Silver Rate Today in Other Cities and States</h2>
               <p className="ds-prose ds-prose--full">
-                Today's 999, 925 and 800 silver rate in 14 other major cities and in 35 states and union territories. Rates differ a little from city to city with local transport costs and demand.
+                Today&apos;s 999, 925 and 800 silver rate in 14 other major cities and in 35 states and union territories. Rates differ a little from city to city with local transport costs and demand.
               </p>
               <h3>Silver rate near Mumbai</h3>
               <nav className="ds-link-list ds-link-list--pills" aria-label="Silver rate near Mumbai">

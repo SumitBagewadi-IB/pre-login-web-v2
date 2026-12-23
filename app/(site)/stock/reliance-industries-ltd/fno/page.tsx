@@ -63,7 +63,7 @@ export default function Page() {
       <a className="ds-skip" href="#main">Skip to main content</a>
       <Header results={
         <>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/reliance-industries-ltd">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">R</span>
             <span>
@@ -72,7 +72,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/indian-oil-corp-ltd">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">I</span>
             <span>
@@ -81,7 +81,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/bharat-petroleum-corp-lt">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">B</span>
             <span>
@@ -90,7 +90,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/hindustan-petroleum-corp">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">H</span>
             <span>
@@ -99,7 +99,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/mrpl">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">M</span>
             <span>
@@ -108,7 +108,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/chennai-petroleum-corp-lt">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">C</span>
             <span>
@@ -117,7 +117,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/gandhar-oil-refine-ind-l">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">G</span>
             <span>
@@ -126,7 +126,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/kotyark-industries-ltd">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">K</span>
             <span>
@@ -135,7 +135,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/rajputana-biodiesel-ltd">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">R</span>
             <span>
@@ -362,7 +362,7 @@ export default function Page() {
               <dl className="ds-stats ds-stats--web-3">
                 <div className="ds-stat">
                   <dt>Expiry</dt>
-                  <dd>29 Dec '26</dd>
+                  <dd>29 Dec &apos;26</dd>
                 </div>
                 <div className="ds-stat">
                   <dt>Lot size</dt>
@@ -399,7 +399,7 @@ export default function Page() {
                 <div className="ds-contract">
                   <div>
                     <b>RELIANCE Fut</b>
-                    <small>29 Dec '26</small>
+                    <small>29 Dec &apos;26</small>
                     <small>Lot 500 · Value ₹6.70L</small>
                   </div>
                   <div>
@@ -413,7 +413,7 @@ export default function Page() {
                 <div className="ds-contract">
                   <div>
                     <b>RELIANCE Fut</b>
-                    <small>25 Jan '27</small>
+                    <small>25 Jan &apos;27</small>
                     <small>Lot 500 · Value ₹6.74L</small>
                   </div>
                   <div>
@@ -430,7 +430,7 @@ export default function Page() {
             <section className="ds-section" id="chain">
               <h2>Reliance option chain</h2>
               <p className="ds-asof">
-                Expiry 29 Dec '26. Strikes around the current price; bars show open interest and shaded cells are in the money.
+                Expiry 29 Dec &apos;26. Strikes around the current price; bars show open interest and shaded cells are in the money.
               </p>
               <div className="ds-card ds-card--flush ds-chain" data-ds-collapse="">
                 <ul className="ds-chain-key">
@@ -952,7 +952,7 @@ export default function Page() {
                             {' '}
                           </span>
                           1320 Call
-                          <small>29 Dec '26</small>
+                          <small>29 Dec &apos;26</small>
                         </td>
                         <td>
                           ₹43.65
@@ -979,7 +979,7 @@ export default function Page() {
                             {' '}
                           </span>
                           1340 Put
-                          <small>29 Dec '26</small>
+                          <small>29 Dec &apos;26</small>
                         </td>
                         <td>
                           ₹31.90
@@ -1006,7 +1006,7 @@ export default function Page() {
                             {' '}
                           </span>
                           1350 Call
-                          <small>29 Dec '26</small>
+                          <small>29 Dec &apos;26</small>
                         </td>
                         <td>
                           ₹28.30
@@ -1033,7 +1033,7 @@ export default function Page() {
                             {' '}
                           </span>
                           1340 Call
-                          <small>29 Dec '26</small>
+                          <small>29 Dec &apos;26</small>
                         </td>
                         <td>
                           ₹32.55
@@ -1060,7 +1060,7 @@ export default function Page() {
                             {' '}
                           </span>
                           1320 Put
-                          <small>29 Dec '26</small>
+                          <small>29 Dec &apos;26</small>
                         </td>
                         <td>
                           ₹23.10
@@ -1087,7 +1087,7 @@ export default function Page() {
                             {' '}
                           </span>
                           1310 Put
-                          <small>29 Dec '26</small>
+                          <small>29 Dec &apos;26</small>
                         </td>
                         <td>
                           ₹19.55
@@ -1114,7 +1114,7 @@ export default function Page() {
                             {' '}
                           </span>
                           1330 Put
-                          <small>29 Dec '26</small>
+                          <small>29 Dec &apos;26</small>
                         </td>
                         <td>
                           ₹27.05
@@ -1141,7 +1141,7 @@ export default function Page() {
                             {' '}
                           </span>
                           1310 Call
-                          <small>29 Dec '26</small>
+                          <small>29 Dec &apos;26</small>
                         </td>
                         <td>
                           ₹50.10
@@ -1168,7 +1168,7 @@ export default function Page() {
                             {' '}
                           </span>
                           1370 Put
-                          <small>29 Dec '26</small>
+                          <small>29 Dec &apos;26</small>
                         </td>
                         <td>
                           ₹50.30
@@ -1195,7 +1195,7 @@ export default function Page() {
                             {' '}
                           </span>
                           1290 Put
-                          <small>29 Dec '26</small>
+                          <small>29 Dec &apos;26</small>
                         </td>
                         <td>
                           ₹13.75
@@ -1282,7 +1282,7 @@ export default function Page() {
                   <summary>When do Reliance options expire?</summary>
                   <div className="ds-accordion-body">
                     <p>
-                      Reliance stock options and futures expire on the last Tuesday of the month on the NSE. The nearest expiry shown here is 29 Dec '26. If that day is a holiday, expiry moves to the previous trading day.
+                      Reliance stock options and futures expire on the last Tuesday of the month on the NSE. The nearest expiry shown here is 29 Dec &apos;26. If that day is a holiday, expiry moves to the previous trading day.
                     </p>
                   </div>
                 </details>

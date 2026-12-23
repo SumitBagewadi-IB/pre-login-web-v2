@@ -63,7 +63,7 @@ export default function Page() {
       <a className="ds-skip" href="#main">Skip to main content</a>
       <Header results={
         <>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/reliance-industries-ltd">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">R</span>
             <span>
@@ -72,7 +72,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/indian-oil-corp-ltd">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">I</span>
             <span>
@@ -81,7 +81,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/bharat-petroleum-corp-lt">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">B</span>
             <span>
@@ -90,7 +90,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/hindustan-petroleum-corp">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">H</span>
             <span>
@@ -99,7 +99,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/mrpl">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">M</span>
             <span>
@@ -108,7 +108,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/chennai-petroleum-corp-lt">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">C</span>
             <span>
@@ -117,7 +117,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/gandhar-oil-refine-ind-l">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">G</span>
             <span>
@@ -126,7 +126,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/kotyark-industries-ltd">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">K</span>
             <span>
@@ -135,7 +135,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/rajputana-biodiesel-ltd">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">R</span>
             <span>
@@ -327,7 +327,7 @@ export default function Page() {
                   <button type="button" aria-label="About share price performance" aria-expanded="false" aria-describedby="tip1">
                     <i className="ds-icon ds-icon--info" aria-hidden="true"></i>
                   </button>
-                  <span className="ds-info-tip" role="tooltip" id="tip1">Today's range, the 52-week range and volume</span>
+                  <span className="ds-info-tip" role="tooltip" id="tip1">Today&apos;s range, the 52-week range and volume</span>
                 </span>
               </h2>
               <div className="ds-scale" style={{"--p": "50.2%"}}>
@@ -1090,11 +1090,11 @@ export default function Page() {
             <section className="ds-section" id="shareholding">
               <h2>Reliance shareholding pattern</h2>
               <div className="ds-chips" data-ds-switch="" role="group" aria-label="Quarter">
-                <button type="button" aria-pressed="true" aria-controls="sh-0" data-value="Sep '26">Sep '26</button>
-                <button type="button" aria-pressed="false" aria-controls="sh-1" data-value="Jun '26">Jun '26</button>
-                <button type="button" aria-pressed="false" aria-controls="sh-2" data-value="Mar '26">Mar '26</button>
-                <button type="button" aria-pressed="false" aria-controls="sh-3" data-value="Dec '25">Dec '25</button>
-                <button type="button" aria-pressed="false" aria-controls="sh-4" data-value="Sep '25">Sep '25</button>
+                <button type="button" aria-pressed="true" aria-controls="sh-0" data-value="Sep '26">Sep &apos;26</button>
+                <button type="button" aria-pressed="false" aria-controls="sh-1" data-value="Jun '26">Jun &apos;26</button>
+                <button type="button" aria-pressed="false" aria-controls="sh-2" data-value="Mar '26">Mar &apos;26</button>
+                <button type="button" aria-pressed="false" aria-controls="sh-3" data-value="Dec '25">Dec &apos;25</button>
+                <button type="button" aria-pressed="false" aria-controls="sh-4" data-value="Sep '25">Sep &apos;25</button>
               </div>
               <div id="sh-0">
                 <div className="ds-card ds-legend-card" data-ds-linked="" data-reveal="">
@@ -1146,7 +1146,7 @@ export default function Page() {
                     </li>
                   </ul>
                 </div>
-                <p className="ds-asof">Quarter ended Sep '26 · Data as per latest exchange filings.</p>
+                <p className="ds-asof">Quarter ended Sep &apos;26 · Data as per latest exchange filings.</p>
               </div>
               <div id="sh-1" hidden>
                 <div className="ds-card ds-legend-card" data-ds-linked="" data-reveal="">
@@ -1198,7 +1198,7 @@ export default function Page() {
                     </li>
                   </ul>
                 </div>
-                <p className="ds-asof">Quarter ended Jun '26 · Data as per latest exchange filings.</p>
+                <p className="ds-asof">Quarter ended Jun &apos;26 · Data as per latest exchange filings.</p>
               </div>
               <div id="sh-2" hidden>
                 <div className="ds-card ds-legend-card" data-ds-linked="" data-reveal="">
@@ -1250,7 +1250,7 @@ export default function Page() {
                     </li>
                   </ul>
                 </div>
-                <p className="ds-asof">Quarter ended Mar '26 · Data as per latest exchange filings.</p>
+                <p className="ds-asof">Quarter ended Mar &apos;26 · Data as per latest exchange filings.</p>
               </div>
               <div id="sh-3" hidden>
                 <div className="ds-card ds-legend-card" data-ds-linked="" data-reveal="">
@@ -1302,7 +1302,7 @@ export default function Page() {
                     </li>
                   </ul>
                 </div>
-                <p className="ds-asof">Quarter ended Dec '25 · Data as per latest exchange filings.</p>
+                <p className="ds-asof">Quarter ended Dec &apos;25 · Data as per latest exchange filings.</p>
               </div>
               <div id="sh-4" hidden>
                 <div className="ds-card ds-legend-card" data-ds-linked="" data-reveal="">
@@ -1350,7 +1350,7 @@ export default function Page() {
                     </li>
                   </ul>
                 </div>
-                <p className="ds-asof">Quarter ended Sep '25 · Data as per latest exchange filings.</p>
+                <p className="ds-asof">Quarter ended Sep &apos;25 · Data as per latest exchange filings.</p>
               </div>
               <p className="ds-asof">
                 DII and FII split is a sample: the filing gives one figure for non-promoter institutions.
@@ -1824,7 +1824,7 @@ export default function Page() {
                   <li>
                     FY25 consolidated revenue was ₹9,97,795 Cr (+8.2% year on year) and profit ₹80,787 Cr (+2.7%).
                   </li>
-                  <li>Promoters held 49.62% in Sep '26; dividend yield is 0.44%.</li>
+                  <li>Promoters held 49.62% in Sep &apos;26; dividend yield is 0.44%.</li>
                 </ul>
                 <p>
                   Reliance Industries (NSE: RELIANCE, BSE: 500325) is trading at

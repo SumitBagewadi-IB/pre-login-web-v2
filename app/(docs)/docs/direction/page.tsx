@@ -1,4 +1,4 @@
-import type { Metadata, Viewport } from 'next';
+import type { Metadata } from 'next';
 import { PageScripts } from '@/components/PageScripts';
 
 export const metadata: Metadata = {
@@ -115,7 +115,7 @@ export default function Page() {
           <p>
             <strong>Status: approved 09 Dec 2026</strong>
             {' '}
-            on the owner's instruction: the new pages must give the same output as the pages built before, and the design system must be organised like the top design systems. So every decision below is
+            on the owner&apos;s instruction: the new pages must give the same output as the pages built before, and the design system must be organised like the top design systems. So every decision below is
             {' '}
             <strong>keep</strong>
             , and the visual reference is the old site (baseline screenshots in
@@ -135,10 +135,10 @@ export default function Page() {
             Calm, exact, trustworthy. Numbers lead; chrome stays quiet. Looks like a modern broker app (Groww, Zerodha, Kite) rather than a marketing site.
           </p>
           <h2 id="owner-instruction-09-dec-2026-later-the-previous-version-s-pages-are-the-design-reference">
-            Owner instruction, 09 Dec 2026 (later): the previous version's pages are the design reference
+            Owner instruction, 09 Dec 2026 (later): the previous version&apos;s pages are the design reference
           </h2>
           <p>
-            "Take the design inspiration from our pages built in the previous version, for design and responsiveness." The components in v2 had been simplified toward a Groww look (soft fills, no borders, plain numbers, no chart axes) and the owner found them worse than the earlier version and not good enough on mobile and web.
+            &quot;Take the design inspiration from our pages built in the previous version, for design and responsiveness.&quot; The components in v2 had been simplified toward a Groww look (soft fills, no borders, plain numbers, no chart axes) and the owner found them worse than the earlier version and not good enough on mobile and web.
             {' '}
             <strong>This instruction outranks the Simplicity rule below wherever the two differ.</strong>
             {' '}
@@ -158,7 +158,7 @@ export default function Page() {
             <li>
               <strong>Restore:</strong>
               {' '}
-              the large price coloured by direction with its change; outlined round icon buttons; bordered tiles and cards (returns, growth, quick read); the chart axis with two price ticks, faint dashed gridlines and an end-point dot; avatar tiles in tables; a card-style call-to-action with an icon and a divider; green bullets in the takeaways; "See more" with a chevron; the shortcut badge on search; the period row on one line on a phone (3M and 3Y hide) with the line/candle switch beside it.
+              the large price coloured by direction with its change; outlined round icon buttons; bordered tiles and cards (returns, growth, quick read); the chart axis with two price ticks, faint dashed gridlines and an end-point dot; avatar tiles in tables; a card-style call-to-action with an icon and a divider; green bullets in the takeaways; &quot;See more&quot; with a chevron; the shortcut badge on search; the period row on one line on a phone (3M and 3Y hide) with the line/candle switch beside it.
             </li>
             <li>
               <strong>Keep from the Simplicity rule only what the old page also did:</strong>
@@ -166,20 +166,20 @@ export default function Page() {
               one accent, whitespace before lines, no card inside a card.
             </li>
             <li>
-              Responsiveness is judged against the old page's behaviour, not only by the overflow gate.
+              Responsiveness is judged against the old page&apos;s behaviour, not only by the overflow gate.
             </li>
           </ul>
           <h2 id="simplicity-rule-owner-instruction-09-dec-2026">Simplicity rule (owner instruction, 09 Dec 2026)</h2>
           <p>
             <strong>Less clutter, simple and neat, like Groww.</strong>
             {' '}
-            This outranks "keep the old look" wherever the two differ; list each change under "improvements" in the page acceptance. In practice:
+            This outranks &quot;keep the old look&quot; wherever the two differ; list each change under &quot;improvements&quot; in the page acceptance. In practice:
           </p>
           <ul>
             <li>
               <strong>Soft fills, not outlines.</strong>
               {' '}
-              Controls (secondary button, search, tiles, icon buttons) sit on a quiet grey fill with no border. A border is only for the card and for a table's row lines.
+              Controls (secondary button, search, tiles, icon buttons) sit on a quiet grey fill with no border. A border is only for the card and for a table&apos;s row lines.
             </li>
             <li>
               <strong>Fewer variants.</strong>
@@ -208,21 +208,21 @@ export default function Page() {
             </li>
           </ul>
           <h2 id="where-we-are-better-owner-question-09-dec-2026-do-not-copy-groww-be-better">
-            Where we are better (owner question, 09 Dec 2026: "do not copy Groww, be better")
+            Where we are better (owner question, 09 Dec 2026: &quot;do not copy Groww, be better&quot;)
           </h2>
           <p>
-            Clean and simple is the minimum, not the difference. We do not copy another broker's layouts, colours or illustrations. We win on five things, and each one is checked, not just claimed:
+            Clean and simple is the minimum, not the difference. We do not copy another broker&apos;s layouts, colours or illustrations. We win on five things, and each one is checked, not just claimed:
           </p>
           <ol>
             <li>
               <strong>Honest data.</strong>
               {' '}
-              Every data block shows its source and update time in the same place ("As of 1:24 PM IST, NSE, delayed 15 min"). Missing data says "Not available", never 0. No generated or sample numbers on a live page.
+              Every data block shows its source and update time in the same place (&quot;As of 1:24 PM IST, NSE, delayed 15 min&quot;). Missing data says &quot;Not available&quot;, never 0. No generated or sample numbers on a live page.
             </li>
             <li>
               <strong>Meaning next to the number.</strong>
               {' '}
-              Key ratios carry one plain sentence that compares, never advises: "P/E 18.89, higher than the industry's 15.10".
+              Key ratios carry one plain sentence that compares, never advises: &quot;P/E 18.89, higher than the industry&apos;s 15.10&quot;.
             </li>
             <li>
               <strong>Speed.</strong>
@@ -237,7 +237,7 @@ export default function Page() {
             <li>
               <strong>Cost where the decision happens.</strong>
               {' '}
-              Next to Buy: "100 shares, about ₹1,33,510 + ₹11 brokerage + statutory charges".
+              Next to Buy: &quot;100 shares, about ₹1,33,510 + ₹11 brokerage + statutory charges&quot;.
             </li>
             <li>
               <strong>One signature element of our own</strong>
@@ -246,7 +246,7 @@ export default function Page() {
             </li>
           </ol>
           <p>
-            Not doing: copying Groww's look, and decorative extras (badges, hints) that only make the page look rich.
+            Not doing: copying Groww&apos;s look, and decorative extras (badges, hints) that only make the page look rich.
           </p>
           <p>
             <strong>Signature features kept from the old pages (owner, 09 Dec 2026):</strong>
@@ -276,7 +276,7 @@ export default function Page() {
             {' '}
             <strong>Exception: the range scale.</strong>
             {' '}
-            The red to amber to green track on today's and 52-week range is kept from the old pages (owner decision, 09 Dec 2026): colour shows position there, with the numbers written beside it.
+            The red to amber to green track on today&apos;s and 52-week range is kept from the old pages (owner decision, 09 Dec 2026): colour shows position there, with the numbers written beside it.
           </p>
           <ol>
             <li>
@@ -310,7 +310,7 @@ export default function Page() {
             <li>
               <strong>Visual parity:</strong>
               {' '}
-              a rebuilt page is accepted only when it matches the old page's screenshots (same layout, spacing, type, colour, content) at 390px and 1280px in light and dark. Differences must be improvements we list, not accidents.
+              a rebuilt page is accepted only when it matches the old page&apos;s screenshots (same layout, spacing, type, colour, content) at 390px and 1280px in light and dark. Differences must be improvements we list, not accidents.
             </li>
             <li>
               <strong>Top-system structure:</strong>
@@ -373,7 +373,7 @@ export default function Page() {
                 <tr>
                   <td>7</td>
                   <td>Anything in the current look you do not want carried over?</td>
-                  <td>Tell me; I will list it under "drop"</td>
+                  <td>Tell me; I will list it under &quot;drop&quot;</td>
                 </tr>
               </tbody>
             </table>

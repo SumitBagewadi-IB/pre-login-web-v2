@@ -125,7 +125,7 @@ export default function Page() {
                     <span className="ds-price-block-per" data-q="per">24K · per 10 grams</span>
                   </div>
                   <p className="ds-price-block-lead">
-                    Today's gold price in Mumbai is
+                    Today&apos;s gold price in Mumbai is
                     {' '}
                     <b>₹12,775</b>
                     {' '}
@@ -1460,7 +1460,7 @@ export default function Page() {
             <section className="ds-section" id="why-rates-change">
               <h2>What Moves the Gold Rate in Mumbai?</h2>
               <p className="ds-prose ds-prose--full">
-                Mumbai's Zaveri Bazar is where India's benchmark gold rate is set. The IBJA publishes it twice a day, and jewellers across the city follow it. It moves with six things.
+                Mumbai&apos;s Zaveri Bazar is where India&apos;s benchmark gold rate is set. The IBJA publishes it twice a day, and jewellers across the city follow it. It moves with six things.
               </p>
               <ul className="ds-features ds-features--web-2">
                 <li>
@@ -1579,7 +1579,7 @@ export default function Page() {
                   <summary>Does the gold rate in Mumbai change every day?</summary>
                   <div className="ds-accordion-body">
                     <p>
-                      Yes. Bullion follows the international gold price and the dollar-rupee rate through the day, and the IBJA benchmark that Mumbai jewellers go by is published twice a day, a morning and an evening rate. This page shows one dated rate (16 Dec 2026); your jeweller's rate at the time you buy is the one that applies.
+                      Yes. Bullion follows the international gold price and the dollar-rupee rate through the day, and the IBJA benchmark that Mumbai jewellers go by is published twice a day, a morning and an evening rate. This page shows one dated rate (16 Dec 2026); your jeweller&apos;s rate at the time you buy is the one that applies.
                     </p>
                   </div>
                 </details>
@@ -1587,7 +1587,7 @@ export default function Page() {
                   <summary>How is the gold price decided in Mumbai?</summary>
                   <div className="ds-accordion-body">
                     <p>
-                      The benchmark is set from the international gold price, the dollar-rupee rate and import duty, and published by the India Bullion and Jewellers Association (IBJA), whose market is Mumbai's Zaveri Bazar. Jewellers and dealers add their own margin on top.
+                      The benchmark is set from the international gold price, the dollar-rupee rate and import duty, and published by the India Bullion and Jewellers Association (IBJA), whose market is Mumbai&apos;s Zaveri Bazar. Jewellers and dealers add their own margin on top.
                     </p>
                   </div>
                 </details>
@@ -1603,7 +1603,7 @@ export default function Page() {
                   <summary>What was the highest gold rate in Mumbai in the last 10 days?</summary>
                   <div className="ds-accordion-body">
                     <p>
-                      24K gold touched ₹1,31,180 per 10 grams on 10 Dec 2026. The lowest in the same period is today's ₹1,27,750.
+                      24K gold touched ₹1,31,180 per 10 grams on 10 Dec 2026. The lowest in the same period is today&apos;s ₹1,27,750.
                     </p>
                   </div>
                 </details>
@@ -1611,7 +1611,7 @@ export default function Page() {
                   <summary>How much has the gold rate fallen in the last 3 months?</summary>
                   <div className="ds-accordion-body">
                     <p>
-                      24K gold was ₹15,120 per gram on 16 September and is ₹12,775 today, a change of −15.51%. The monthly table on this page shows each month's first and last day, high and low.
+                      24K gold was ₹15,120 per gram on 16 September and is ₹12,775 today, a change of −15.51%. The monthly table on this page shows each month&apos;s first and last day, high and low.
                     </p>
                   </div>
                 </details>
@@ -1628,7 +1628,7 @@ export default function Page() {
             <section className="ds-section" id="other-cities">
               <h2>Gold Rate Today in Other Cities and States</h2>
               <p className="ds-prose ds-prose--full">
-                Today's 24K, 22K and 18K gold rate in Maharashtra and 14 other major cities, and in 35 states and union territories. Rates differ a little from city to city with local transport costs, demand and the rate set by each city's jewellers' association.
+                Today&apos;s 24K, 22K and 18K gold rate in Maharashtra and 14 other major cities, and in 35 states and union territories. Rates differ a little from city to city with local transport costs, demand and the rate set by each city&apos;s jewellers&apos; association.
               </p>
               <h3>Gold rate near Mumbai</h3>
               <nav className="ds-link-list ds-link-list--pills" aria-label="Gold rate near Mumbai">

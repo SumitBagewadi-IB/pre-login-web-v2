@@ -63,7 +63,7 @@ export default function Page() {
       <a className="ds-skip" href="#main">Skip to main content</a>
       <Header results={
         <>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/reliance-industries-ltd">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">R</span>
             <span>
@@ -72,7 +72,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/indian-oil-corp-ltd">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">I</span>
             <span>
@@ -81,7 +81,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/bharat-petroleum-corp-lt">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">B</span>
             <span>
@@ -90,7 +90,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/hindustan-petroleum-corp">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">H</span>
             <span>
@@ -99,7 +99,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/mrpl">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">M</span>
             <span>
@@ -108,7 +108,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/chennai-petroleum-corp-lt">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">C</span>
             <span>
@@ -117,7 +117,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/gandhar-oil-refine-ind-l">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">G</span>
             <span>
@@ -126,7 +126,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/kotyark-industries-ltd">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">K</span>
             <span>
@@ -135,7 +135,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/rajputana-biodiesel-ltd">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">R</span>
             <span>
@@ -1571,7 +1571,7 @@ export default function Page() {
                     <i className="ds-icon ds-icon--info" aria-hidden="true"></i>
                   </button>
                   <span className="ds-info-tip" role="tooltip" id="tip14">
-                    Support and resistance levels worked out from the previous session's open, high, low and close
+                    Support and resistance levels worked out from the previous session&apos;s open, high, low and close
                   </span>
                 </span>
               </h2>
@@ -2083,7 +2083,7 @@ export default function Page() {
                       <li>Latest delivery percentage of 53.7% is above the 5-session average of 53.1%.</li>
                       <li>Highest volume in the last 5 sessions was 2,58,38,580 shares on 3 Dec.</li>
                       <li>
-                        Today's volume so far is 1,21,39,915 shares, 31% below the 5-session average of 1,76,26,134.
+                        Today&apos;s volume so far is 1,21,39,915 shares, 31% below the 5-session average of 1,76,26,134.
                       </li>
                     </ul>
                   </div>

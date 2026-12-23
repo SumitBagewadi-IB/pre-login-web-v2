@@ -5,7 +5,7 @@ import type { ReactNode } from 'react';
 function DefaultResults() {
   return (
     <>
-    <li role="option">
+    <li role="option" aria-selected="false">
       <a href="/stock/reliance-industries-ltd">
         <span className="ds-avatar ds-avatar--sm" aria-hidden="true">R</span>
         <span>
@@ -14,7 +14,7 @@ function DefaultResults() {
         </span>
       </a>
     </li>
-    <li role="option">
+    <li role="option" aria-selected="false">
       <a href="/indices/nifty-50">
         <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
         <span>

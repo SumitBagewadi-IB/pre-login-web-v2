@@ -120,7 +120,7 @@ export default function Page() {
                     <span className="ds-price-block-per" data-q="per">24K · per 10 grams</span>
                   </div>
                   <p className="ds-price-block-lead">
-                    Today's gold price in Goa is
+                    Today&apos;s gold price in Goa is
                     {' '}
                     <b>₹12,764</b>
                     {' '}
@@ -271,7 +271,7 @@ export default function Page() {
               </div>
             </div>
             <section className="ds-section" id="state-overview">
-              <h2>Today's Gold Rate in Goa at a Glance</h2>
+              <h2>Today&apos;s Gold Rate in Goa at a Glance</h2>
               <div className="ds-prose ds-prose--full">
                 <p>
                   The
@@ -290,7 +290,7 @@ export default function Page() {
                 </p>
                 <ul>
                   <li>
-                    A jeweller's bill adds 3% GST, making charges, wastage and the hallmarking fee to these rates:
+                    A jeweller&apos;s bill adds 3% GST, making charges, wastage and the hallmarking fee to these rates:
                     {' '}
                     <a href="/gold-rates/gold-rate-today-in-pune/calculator#cost-calculator">work out the total</a>
                     .
@@ -372,7 +372,7 @@ export default function Page() {
             </section>
             <section className="ds-section" id="faq">
               <h2>Gold Rate in Goa: Frequently Asked Questions</h2>
-              <p className="ds-prose ds-prose--full">What people ask about today's rate, using the figures on this page.</p>
+              <p className="ds-prose ds-prose--full">What people ask about today&apos;s rate, using the figures on this page.</p>
               <div>
                 <details className="ds-accordion" name="faq" open>
                   <summary>What is the gold rate in Goa today?</summary>
@@ -394,7 +394,7 @@ export default function Page() {
                   <summary>Is the gold rate the same in every city of Goa?</summary>
                   <div className="ds-accordion-body">
                     <p>
-                      Local taxes and levies, transport and insurance, local demand and dealers' margins all differ a little from city to city, so check the city page for your jeweller's market.
+                      Local taxes and levies, transport and insurance, local demand and dealers&apos; margins all differ a little from city to city, so check the city page for your jeweller&apos;s market.
                     </p>
                   </div>
                 </details>
@@ -409,7 +409,7 @@ export default function Page() {
                 <details className="ds-accordion" name="faq">
                   <summary>How much did the gold rate change today in Goa?</summary>
                   <div className="ds-accordion-body">
-                    <p>24K gold fell ₹16 per gram (0.13%) from yesterday's ₹12,780, to ₹12,764.</p>
+                    <p>24K gold fell ₹16 per gram (0.13%) from yesterday&apos;s ₹12,780, to ₹12,764.</p>
                   </div>
                 </details>
               </div>

@@ -1,4 +1,4 @@
-import type { Metadata, Viewport } from 'next';
+import type { Metadata } from 'next';
 import { LogoImg } from '@/components/LogoImg';
 import { PageScripts } from '@/components/PageScripts';
 
@@ -591,7 +591,7 @@ export default function Page() {
                     <i className="ds-icon ds-icon--close" aria-hidden="true"></i>
                   </button>
                   <ul className="ds-search-results" id="sr-hdr" role="listbox" aria-label="Matching stocks" data-ds-filter="" hidden>
-                    <li role="option">
+                    <li role="option" aria-selected="false">
                       <a href="/stock/reliance-industries-ltd">
                         <span className="ds-avatar ds-avatar--sm" aria-hidden="true">R</span>
                         <span>
@@ -600,7 +600,7 @@ export default function Page() {
                         </span>
                       </a>
                     </li>
-                    <li role="option">
+                    <li role="option" aria-selected="false">
                       <a href="/indices/nifty-50">
                         <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
                         <span>
@@ -1068,7 +1068,7 @@ export default function Page() {
               </div>
             </div>
             <h3>
-              Gold rate (Mumbai page, 16 Dec 2026): an "Au" tile, a quote that follows purity and weight, a city select, and the chart (10D, 1M, 3M) rescaled to the choice
+              Gold rate (Mumbai page, 16 Dec 2026): an &quot;Au&quot; tile, a quote that follows purity and weight, a city select, and the chart (10D, 1M, 3M) rescaled to the choice
             </h3>
             <div className="doc-inset">
               <div className="doc-card">
@@ -1116,7 +1116,7 @@ export default function Page() {
                         </div>
                         <p className="ds-asof">Last updated: 16 Dec 2026</p>
                         <p className="ds-price-block-lead">
-                          Today's gold price in Mumbai is
+                          Today&apos;s gold price in Mumbai is
                           {' '}
                           <b>₹12,775</b>
                           {' '}
@@ -1296,7 +1296,7 @@ export default function Page() {
                           <span className="ds-price-block-per" data-q="per">24K · per 10 grams</span>
                         </div>
                         <p className="ds-price-block-lead">
-                          Today's gold price in Mumbai is
+                          Today&apos;s gold price in Mumbai is
                           {' '}
                           <b>₹12,775</b>
                           {' '}
@@ -1496,7 +1496,7 @@ export default function Page() {
             <div className="ds-wrap">
               <section className="ds-section" id="sn-a">
                 <h2>Performance</h2>
-                <p className="ds-prose">Today's range, 52-week range and trading details sit here.</p>
+                <p className="ds-prose">Today&apos;s range, 52-week range and trading details sit here.</p>
                 <p className="ds-prose">Prices are delayed by 15 minutes.</p>
                 <p className="ds-prose">The bar above stays under the header once the page tabs have scrolled away.</p>
               </section>

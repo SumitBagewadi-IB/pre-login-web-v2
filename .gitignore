@@ -3,3 +3,10 @@ node_modules
 out
 next-env.d.ts
 *.tsbuildinfo
+
+# env files, OS and host folders
+.env*
+!.env.example
+.DS_Store
+.vercel
+.wrangler

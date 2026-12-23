@@ -427,7 +427,7 @@ export default function Page() {
                 </div>
               </div>
               <p className="ds-asof">
-                The "extra paid" column compares the flat quote with the same number as a reducing rate. It is the cost of the flat basis, before any fees.
+                The &quot;extra paid&quot; column compares the flat quote with the same number as a reducing rate. It is the cost of the flat basis, before any fees.
               </p>
             </section>
             <section className="ds-section" id="table">

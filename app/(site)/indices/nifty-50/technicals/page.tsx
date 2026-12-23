@@ -55,7 +55,7 @@ export default function Page() {
       <a className="ds-skip" href="#main">Skip to main content</a>
       <Header results={
         <>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-50">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -64,7 +64,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/bse-sensex">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">B</span>
             <span>
@@ -73,7 +73,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-bank">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -82,7 +82,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/india-vix">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">I</span>
             <span>
@@ -91,7 +91,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/bse-bankex">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">B</span>
             <span>
@@ -100,7 +100,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-100">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -109,7 +109,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-cpse">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -118,7 +118,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-fmcg">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -127,7 +127,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-it">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -136,7 +136,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-midcap-100">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -145,7 +145,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-midcap-select">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -154,7 +154,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-pse">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -163,7 +163,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-psu-bank">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -172,7 +172,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-pharma">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -181,7 +181,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-smallcap-100">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -190,7 +190,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-smallcap-50">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -199,7 +199,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-total-market">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -208,7 +208,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/reliance-industries-ltd">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">R</span>
             <span>
@@ -1623,7 +1623,7 @@ export default function Page() {
                     <i className="ds-icon ds-icon--info" aria-hidden="true"></i>
                   </button>
                   <span className="ds-info-tip" role="tooltip" id="tip3">
-                    Support and resistance levels worked out from the previous session's open, high, low and close
+                    Support and resistance levels worked out from the previous session&apos;s open, high, low and close
                   </span>
                 </span>
               </h2>

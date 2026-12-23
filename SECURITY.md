@@ -25,7 +25,7 @@ What remains is browser-side: XSS, clickjacking, mixed content, third-party cont
 | 10 | CSP weakness | `script-src` and `style-src` need `'unsafe-inline'`: the static export writes inline bootstrap data, the theme script and JSON-LD into every page, and the design system sets inline styles. A nonce or hash policy needs a server (middleware) or a per-page hash step. | Open (medium-low; mitigated by finding 2 and no user-controlled input reaching the DOM) |
 | 11 | QA tooling in production | `public/tools/audit.js` is loaded by the docs pages when `?audit` is in the URL. It is a same-origin fixed path (not injectable) but it is a developer tool. | Recommend: do not publish `docs/` and `tools/` on the production host (or remove `?audit`). |
 | 12 | `?theme=` parameter (docs pages) | Value is only compared against fixed theme names before being set as `data-theme`. | Pass |
-| 13 | Preview `noindex` | The preview sends `X-Robots-Tag: noindex` from its host. That is not in this project. Decide indexing when hosting is chosen. | Note |
+| 13 | Search-engine indexing | Closed on purpose, like the preview: `Disallow: /` in `app/robots.ts` and `X-Robots-Tag: noindex` in `security/headers.json`. At launch remove both. | Note |
 | 14 | Dead links | About 20 distinct link targets are not pages of the preview (`/blog`, `/stock`, `/support`, `/partner`, `/sitemap`, ...). They are kept as in the preview and 404 there too. Not a vulnerability; a content gap. | Note |
 
 ## What the headers file needs from the host
@@ -33,7 +33,7 @@ What remains is browser-side: XSS, clickjacking, mixed content, third-party cont
 - Cloudflare (Workers static assets or Pages): `public/_headers` is picked up automatically at deploy.
 - Vercel: `vercel.json` is picked up automatically.
 - HSTS (`preload`) must only be sent from the final production domain over HTTPS; remove `preload` if the domain is not meant to be on the preload list.
-- Re-run `python3 scripts/gen_headers.py` after changing `security/headers.json`.
+- Re-run `npm run headers` after changing `security/headers.json`.
 
 ## QA results (all 159 pages)
 

@@ -125,7 +125,7 @@ export default function Page() {
                     <span className="ds-price-block-per" data-q="per">999 · per kg</span>
                   </div>
                   <p className="ds-price-block-lead">
-                    Today's silver price in Mumbai is
+                    Today&apos;s silver price in Mumbai is
                     {' '}
                     <b>₹165.00</b>
                     {' '}
@@ -301,7 +301,7 @@ export default function Page() {
             <section className="ds-section" id="cost-calculator">
               <h2>Silver Price Calculator: Making Charges, GST and Silver ETF Cost</h2>
               <p className="ds-prose ds-prose--full">
-                Enter the weight, the purity and the shop's making charge to see what a piece really costs, next to buying the same weight of silver as an ETF.
+                Enter the weight, the purity and the shop&apos;s making charge to see what a piece really costs, next to buying the same weight of silver as an ETF.
               </p>
               <div className="ds-calc" data-ds-calc="cost">
                 <div className="ds-calc-in ds-calc-in--3">
@@ -490,7 +490,7 @@ export default function Page() {
               </p>
             </section>
             <section className="ds-section" id="bill-steps">
-              <h2>How a Shop's Silver Bill Is Worked Out</h2>
+              <h2>How a Shop&apos;s Silver Bill Is Worked Out</h2>
               <p className="ds-prose ds-prose--full">
                 Two shops can quote the same rate and still send different bills. Ask for each of these lines, in this order, before you compare.
               </p>
@@ -498,7 +498,7 @@ export default function Page() {
                 <ol className="ds-steps">
                   <li>
                     <div>
-                      <b>Net silver weight × the day's rate</b>
+                      <b>Net silver weight × the day&apos;s rate</b>
                       <p>
                         The weight of the silver alone, times the rate for its purity on the day you pay.
                       </p>
@@ -591,7 +591,7 @@ export default function Page() {
                   <summary>How are making charges and 3% GST calculated on silver jewellery?</summary>
                   <div className="ds-accordion-body">
                     <p>
-                      The shop multiplies the weight by the day's rate, adds making charges and wastage as a percentage of that value, and charges 3% GST on the total. Silver ETFs bought on NSE or BSE carry no making charge or wastage.
+                      The shop multiplies the weight by the day&apos;s rate, adds making charges and wastage as a percentage of that value, and charges 3% GST on the total. Silver ETFs bought on NSE or BSE carry no making charge or wastage.
                     </p>
                   </div>
                 </details>
@@ -600,7 +600,7 @@ export default function Page() {
             <section className="ds-section" id="other-cities">
               <h2>Silver Rate Today in Other Cities and States</h2>
               <p className="ds-prose ds-prose--full">
-                Today's 999, 925 and 800 silver rate in 14 other major cities and in 35 states and union territories. Rates differ a little from city to city with local transport costs and demand.
+                Today&apos;s 999, 925 and 800 silver rate in 14 other major cities and in 35 states and union territories. Rates differ a little from city to city with local transport costs and demand.
               </p>
               <h3>Silver rate near Mumbai</h3>
               <nav className="ds-link-list ds-link-list--pills" aria-label="Silver rate near Mumbai">

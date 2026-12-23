@@ -125,7 +125,7 @@ export default function Page() {
                     <span className="ds-price-block-per" data-q="per">24K · per 10 grams</span>
                   </div>
                   <p className="ds-price-block-lead">
-                    Today's gold price in Mumbai is
+                    Today&apos;s gold price in Mumbai is
                     {' '}
                     <b>₹12,775</b>
                     {' '}
@@ -301,7 +301,7 @@ export default function Page() {
             <section className="ds-section" id="cost-calculator">
               <h2>Gold Price Calculator: Making Charges, GST and Gold ETF Cost</h2>
               <p className="ds-prose ds-prose--full">
-                Enter the weight, the purity and the jeweller's making charge to see what a piece really costs, next to buying the same weight of gold as an ETF.
+                Enter the weight, the purity and the jeweller&apos;s making charge to see what a piece really costs, next to buying the same weight of gold as an ETF.
               </p>
               <div className="ds-calc" data-ds-calc="cost">
                 <div className="ds-calc-in ds-calc-in--3">
@@ -505,7 +505,7 @@ export default function Page() {
               </p>
             </section>
             <section className="ds-section" id="bill-steps">
-              <h2>How a Jeweller's Gold Bill Is Worked Out</h2>
+              <h2>How a Jeweller&apos;s Gold Bill Is Worked Out</h2>
               <p className="ds-prose ds-prose--full">
                 Two jewellers can quote the same rate and still send different bills. Ask for each of these lines, in this order, before you compare.
               </p>
@@ -513,7 +513,7 @@ export default function Page() {
                 <ol className="ds-steps">
                   <li>
                     <div>
-                      <b>Net gold weight × the day's rate</b>
+                      <b>Net gold weight × the day&apos;s rate</b>
                       <p>The weight of the gold alone, times the rate for its purity on the day you pay.</p>
                     </div>
                   </li>
@@ -655,7 +655,7 @@ export default function Page() {
                   <div>
                     <h3>Loan to value</h3>
                     <p>
-                      The share of the gold's value you can borrow. Lenders set their own limit, so the same gold can fetch different amounts.
+                      The share of the gold&apos;s value you can borrow. Lenders set their own limit, so the same gold can fetch different amounts.
                     </p>
                   </div>
                 </li>
@@ -692,7 +692,7 @@ export default function Page() {
                   <summary>How are making charges and 3% GST calculated on gold jewellery?</summary>
                   <div className="ds-accordion-body">
                     <p>
-                      The jeweller multiplies the weight by the day's rate, adds making charges and wastage as a percentage of that value, and charges 3% GST on the total, plus a small hallmarking fee. Gold ETFs bought on NSE or BSE carry no making charge or wastage.
+                      The jeweller multiplies the weight by the day&apos;s rate, adds making charges and wastage as a percentage of that value, and charges 3% GST on the total, plus a small hallmarking fee. Gold ETFs bought on NSE or BSE carry no making charge or wastage.
                     </p>
                   </div>
                 </details>
@@ -725,7 +725,7 @@ export default function Page() {
             <section className="ds-section" id="other-cities">
               <h2>Gold Rate Today in Other Cities and States</h2>
               <p className="ds-prose ds-prose--full">
-                Today's 24K, 22K and 18K gold rate in Maharashtra and 14 other major cities, and in 35 states and union territories. Rates differ a little from city to city with local transport costs, demand and the rate set by each city's jewellers' association.
+                Today&apos;s 24K, 22K and 18K gold rate in Maharashtra and 14 other major cities, and in 35 states and union territories. Rates differ a little from city to city with local transport costs, demand and the rate set by each city&apos;s jewellers&apos; association.
               </p>
               <h3>Gold rate near Mumbai</h3>
               <nav className="ds-link-list ds-link-list--pills" aria-label="Gold rate near Mumbai">

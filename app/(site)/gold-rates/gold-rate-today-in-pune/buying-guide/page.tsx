@@ -125,7 +125,7 @@ export default function Page() {
                     <span className="ds-price-block-per" data-q="per">24K · per 10 grams</span>
                   </div>
                   <p className="ds-price-block-lead">
-                    Today's gold price in Pune is
+                    Today&apos;s gold price in Pune is
                     {' '}
                     <b>₹12,775</b>
                     {' '}
@@ -311,7 +311,7 @@ export default function Page() {
               <div className="ds-card ds-card--flush">
                 <div className="ds-table ds-table--compact ds-table--even" role="region" aria-label="Gold weight units in grams, with the 24K value at today's rate" tabIndex={0}>
                   <table>
-                    <caption className="ds-sr-only">Gold weight units in grams, with the 24K value at today's rate</caption>
+                    <caption className="ds-sr-only">Gold weight units in grams, with the 24K value at today&apos;s rate</caption>
                     <thead>
                       <tr>
                         <th scope="col">Unit</th>
@@ -339,7 +339,7 @@ export default function Page() {
                       <tr>
                         <th scope="row">
                           10 grams
-                          <small>The usual unit for a day's rate</small>
+                          <small>The usual unit for a day&apos;s rate</small>
                         </th>
                         <td>10 g</td>
                         <td>₹1,27,750</td>
@@ -486,7 +486,7 @@ export default function Page() {
               <div className="ds-prose ds-prose--full">
                 <ul>
                   <li>
-                    Compare the jeweller's rate for the day with the rate on this page, and ask which of the two daily benchmark rates they follow.
+                    Compare the jeweller&apos;s rate for the day with the rate on this page, and ask which of the two daily benchmark rates they follow.
                   </li>
                   <li>
                     Ask for the making charge and wastage in writing, as a percentage and as an amount.
@@ -615,7 +615,7 @@ export default function Page() {
               <h2>Gold in Pune: How the Local Rate Is Set</h2>
               <div className="ds-prose ds-prose--full">
                 <p>
-                  India's benchmark gold rate is published twice a day by the IBJA from Mumbai's Zaveri Bazar. Jewellers in Pune price from it and add the local difference, which covers transport, insurance, taxes and levies and local demand. 24K gold in Pune matches the Mumbai benchmark today.
+                  India&apos;s benchmark gold rate is published twice a day by the IBJA from Mumbai&apos;s Zaveri Bazar. Jewellers in Pune price from it and add the local difference, which covers transport, insurance, taxes and levies and local demand. 24K gold in Pune matches the Mumbai benchmark today.
                 </p>
                 <p>
                   That is why a shop in Pune, a shop in Mumbai and an online price can differ by a few rupees a gram on the same morning, and why a bill can differ by far more once making charges and GST are added. Read the rate and the charges as two separate lines.
@@ -654,7 +654,7 @@ export default function Page() {
                   <summary>What should I check before buying gold in Pune?</summary>
                   <div className="ds-accordion-body">
                     <p>
-                      Compare the day's rate with the jeweller's, ask for the making charge in writing, look for the BIS mark, the purity grade and the HUID on the piece, ask for an itemised bill showing weight, purity and GST, and understand the buyback terms. PAN is needed for purchases above ₹2 lakh.
+                      Compare the day&apos;s rate with the jeweller&apos;s, ask for the making charge in writing, look for the BIS mark, the purity grade and the HUID on the piece, ask for an itemised bill showing weight, purity and GST, and understand the buyback terms. PAN is needed for purchases above ₹2 lakh.
                     </p>
                   </div>
                 </details>
@@ -687,7 +687,7 @@ export default function Page() {
             <section className="ds-section" id="other-cities">
               <h2>Gold Rate Today in Other Cities and States</h2>
               <p className="ds-prose ds-prose--full">
-                Today's 24K, 22K and 18K gold rate in Maharashtra and 14 other major cities, and in 35 states and union territories. Rates differ a little from city to city with local transport costs, demand and the rate set by each city's jewellers' association.
+                Today&apos;s 24K, 22K and 18K gold rate in Maharashtra and 14 other major cities, and in 35 states and union territories. Rates differ a little from city to city with local transport costs, demand and the rate set by each city&apos;s jewellers&apos; association.
               </p>
               <h3>Gold rate near Pune</h3>
               <nav className="ds-link-list ds-link-list--pills" aria-label="Gold rate near Pune">

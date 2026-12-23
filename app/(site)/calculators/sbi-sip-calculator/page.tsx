@@ -471,7 +471,7 @@ export default function Page() {
                   </dd>
                 </div>
                 <div className="ds-stat">
-                  <dt data-o="i-l-3">In today's money</dt>
+                  <dt data-o="i-l-3">In today&apos;s money</dt>
                   <dd>
                     <span data-o="i-v-3">₹31,27,512</span>
                     <small data-o="i-n-3">what ₹56,00,897 buys after 10 years of 6% inflation</small>

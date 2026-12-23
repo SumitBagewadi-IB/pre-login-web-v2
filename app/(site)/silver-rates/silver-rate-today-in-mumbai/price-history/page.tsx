@@ -125,7 +125,7 @@ export default function Page() {
                     <span className="ds-price-block-per" data-q="per">999 · per kg</span>
                   </div>
                   <p className="ds-price-block-lead">
-                    Today's silver price in Mumbai is
+                    Today&apos;s silver price in Mumbai is
                     {' '}
                     <b>₹165.00</b>
                     {' '}
@@ -919,7 +919,7 @@ export default function Page() {
             <section className="ds-section" id="other-cities">
               <h2>Silver Rate Today in Other Cities and States</h2>
               <p className="ds-prose ds-prose--full">
-                Today's 999, 925 and 800 silver rate in 14 other major cities and in 35 states and union territories. Rates differ a little from city to city with local transport costs and demand.
+                Today&apos;s 999, 925 and 800 silver rate in 14 other major cities and in 35 states and union territories. Rates differ a little from city to city with local transport costs and demand.
               </p>
               <h3>Silver rate near Mumbai</h3>
               <nav className="ds-link-list ds-link-list--pills" aria-label="Silver rate near Mumbai">

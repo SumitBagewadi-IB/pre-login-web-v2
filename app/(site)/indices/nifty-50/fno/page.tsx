@@ -55,7 +55,7 @@ export default function Page() {
       <a className="ds-skip" href="#main">Skip to main content</a>
       <Header results={
         <>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-50">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -64,7 +64,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/bse-sensex">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">B</span>
             <span>
@@ -73,7 +73,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-bank">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -82,7 +82,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/india-vix">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">I</span>
             <span>
@@ -91,7 +91,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/bse-bankex">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">B</span>
             <span>
@@ -100,7 +100,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-100">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -109,7 +109,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-cpse">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -118,7 +118,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-fmcg">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -127,7 +127,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-it">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -136,7 +136,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-midcap-100">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -145,7 +145,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-midcap-select">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -154,7 +154,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-pse">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -163,7 +163,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-psu-bank">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -172,7 +172,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-pharma">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -181,7 +181,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-smallcap-100">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -190,7 +190,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-smallcap-50">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -199,7 +199,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-total-market">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -208,7 +208,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/reliance-industries-ltd">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">R</span>
             <span>
@@ -425,7 +425,7 @@ export default function Page() {
               <dl className="ds-stats ds-stats--web-4">
                 <div className="ds-stat">
                   <dt>Near expiry</dt>
-                  <dd>29 Dec '26</dd>
+                  <dd>29 Dec &apos;26</dd>
                 </div>
                 <div className="ds-stat">
                   <dt>Near futures</dt>
@@ -448,7 +448,7 @@ export default function Page() {
                 <div className="ds-contract">
                   <div>
                     <b>NIFTY Dec Fut</b>
-                    <small>29 Dec '26</small>
+                    <small>29 Dec &apos;26</small>
                   </div>
                   <div>
                     <b>₹25,979.48</b>
@@ -461,7 +461,7 @@ export default function Page() {
                 <div className="ds-contract">
                   <div>
                     <b>NIFTY Jan Fut</b>
-                    <small>25 Jan '27</small>
+                    <small>25 Jan &apos;27</small>
                   </div>
                   <div>
                     <b>₹26,115.58</b>
@@ -474,7 +474,7 @@ export default function Page() {
                 <div className="ds-contract">
                   <div>
                     <b>NIFTY Feb Fut</b>
-                    <small>23 Feb '27</small>
+                    <small>23 Feb &apos;27</small>
                   </div>
                   <div>
                     <b>₹26,247.86</b>
@@ -521,7 +521,7 @@ export default function Page() {
                             {' '}
                           </span>
                           25,900 Call
-                          <small>29 Dec '26</small>
+                          <small>29 Dec &apos;26</small>
                         </td>
                         <td>
                           ₹238.10
@@ -548,7 +548,7 @@ export default function Page() {
                             {' '}
                           </span>
                           26,500 Call
-                          <small>29 Dec '26</small>
+                          <small>29 Dec &apos;26</small>
                         </td>
                         <td>
                           ₹31.20
@@ -575,7 +575,7 @@ export default function Page() {
                             {' '}
                           </span>
                           26,000 Put
-                          <small>29 Dec '26</small>
+                          <small>29 Dec &apos;26</small>
                         </td>
                         <td>
                           ₹214.65
@@ -602,7 +602,7 @@ export default function Page() {
                             {' '}
                           </span>
                           25,500 Put
-                          <small>29 Dec '26</small>
+                          <small>29 Dec &apos;26</small>
                         </td>
                         <td>
                           ₹58.75
@@ -629,7 +629,7 @@ export default function Page() {
                             {' '}
                           </span>
                           26,200 Call
-                          <small>29 Dec '26</small>
+                          <small>29 Dec &apos;26</small>
                         </td>
                         <td>
                           ₹96.55
@@ -656,7 +656,7 @@ export default function Page() {
                             {' '}
                           </span>
                           26,000 Call
-                          <small>29 Dec '26</small>
+                          <small>29 Dec &apos;26</small>
                         </td>
                         <td>
                           ₹182.40
@@ -683,7 +683,7 @@ export default function Page() {
                             {' '}
                           </span>
                           25,800 Put
-                          <small>29 Dec '26</small>
+                          <small>29 Dec &apos;26</small>
                         </td>
                         <td>
                           ₹128.90
@@ -710,7 +710,7 @@ export default function Page() {
                             {' '}
                           </span>
                           25,900 Put
-                          <small>29 Dec '26</small>
+                          <small>29 Dec &apos;26</small>
                         </td>
                         <td>
                           ₹168.30

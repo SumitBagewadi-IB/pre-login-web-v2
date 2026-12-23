@@ -120,7 +120,7 @@ export default function Page() {
                     <span className="ds-price-block-per" data-q="per">24K · per 10 grams</span>
                   </div>
                   <p className="ds-price-block-lead">
-                    Today's gold price in Maharashtra, shown for Mumbai, is
+                    Today&apos;s gold price in Maharashtra, shown for Mumbai, is
                     {' '}
                     <b>₹12,775</b>
                     {' '}
@@ -272,7 +272,7 @@ export default function Page() {
               </div>
             </div>
             <section className="ds-section" id="state-overview">
-              <h2>Today's Gold Rate in Maharashtra at a Glance</h2>
+              <h2>Today&apos;s Gold Rate in Maharashtra at a Glance</h2>
               <div className="ds-prose ds-prose--full">
                 <p>
                   The
@@ -294,7 +294,7 @@ export default function Page() {
                     Amravati is the cheapest of the 26 cities at ₹12,764 per gram and Nanded the dearest at ₹12,786, a gap of ₹22 per gram.
                   </li>
                   <li>
-                    A jeweller's bill adds 3% GST, making charges, wastage and the hallmarking fee to these rates:
+                    A jeweller&apos;s bill adds 3% GST, making charges, wastage and the hallmarking fee to these rates:
                     {' '}
                     <a href="/gold-rates/gold-rate-today-in-mumbai/calculator#cost-calculator">work out the total</a>
                     .
@@ -632,12 +632,12 @@ export default function Page() {
                 </li>
               </ul>
               <p className="ds-asof">
-                Compare the day's rate with your jeweller's, and read the rate and the charges as two separate lines.
+                Compare the day&apos;s rate with your jeweller&apos;s, and read the rate and the charges as two separate lines.
               </p>
             </section>
             <section className="ds-section" id="faq">
               <h2>Gold Rate in Maharashtra: Frequently Asked Questions</h2>
-              <p className="ds-prose ds-prose--full">What people ask about today's rate, using the figures on this page.</p>
+              <p className="ds-prose ds-prose--full">What people ask about today&apos;s rate, using the figures on this page.</p>
               <div>
                 <details className="ds-accordion" name="faq" open>
                   <summary>What is the gold rate in Maharashtra today?</summary>
@@ -659,7 +659,7 @@ export default function Page() {
                   <summary>Is the gold rate the same in every city of Maharashtra?</summary>
                   <div className="ds-accordion-body">
                     <p>
-                      Amravati is the cheapest of the 26 cities at ₹12,764 per gram and Nanded the dearest at ₹12,786, a gap of ₹22 per gram. Local taxes and levies, transport and insurance, local demand and dealers' margins all differ a little from city to city, so check the city page for your jeweller's market.
+                      Amravati is the cheapest of the 26 cities at ₹12,764 per gram and Nanded the dearest at ₹12,786, a gap of ₹22 per gram. Local taxes and levies, transport and insurance, local demand and dealers&apos; margins all differ a little from city to city, so check the city page for your jeweller&apos;s market.
                     </p>
                   </div>
                 </details>
@@ -674,7 +674,7 @@ export default function Page() {
                 <details className="ds-accordion" name="faq">
                   <summary>How much did the gold rate change today in Maharashtra?</summary>
                   <div className="ds-accordion-body">
-                    <p>24K gold fell ₹16 per gram (0.13%) from yesterday's ₹12,791, to ₹12,775.</p>
+                    <p>24K gold fell ₹16 per gram (0.13%) from yesterday&apos;s ₹12,791, to ₹12,775.</p>
                   </div>
                 </details>
               </div>

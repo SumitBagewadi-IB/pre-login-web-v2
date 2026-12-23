@@ -151,7 +151,7 @@ export default function Page() {
                         </ul>
                       </div>
                       <p className="ds-calculator-sum">
-                        <span>What today's amount buys then</span>
+                        <span>What today&apos;s amount buys then</span>
                         <b data-o="sum">₹55,839</b>
                       </p>
                     </div>

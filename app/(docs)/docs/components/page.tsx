@@ -1,4 +1,4 @@
-import type { Metadata, Viewport } from 'next';
+import type { Metadata } from 'next';
 import { LogoImg } from '@/components/LogoImg';
 import { PageScripts } from '@/components/PageScripts';
 
@@ -193,7 +193,7 @@ export default function Page() {
                 </div>
               </details>
             </div>
-            <h3>Card (a section's expander, with a sub-line)</h3>
+            <h3>Card (a section&apos;s expander, with a sub-line)</h3>
             <details className="ds-accordion ds-accordion--card">
               <summary>
                 <span>
@@ -701,7 +701,7 @@ export default function Page() {
             <h3>
               Two fields on one line (
               <code>ds-calc-in--2</code>
-              : the gold page's Purity chips and Weight select under the price; half the row each on a phone, 240px each on web)
+              : the gold page&apos;s Purity chips and Weight select under the price; half the row each on a phone, 240px each on web)
             </h3>
             <div className="doc-stack">
               <div className="ds-calc-in ds-calc-in--2">
@@ -735,7 +735,7 @@ export default function Page() {
               </div>
             </div>
             <h3>
-              A calculator: inputs with quick-pick chips, then a result table (gold cost; the rates come from the page's data block)
+              A calculator: inputs with quick-pick chips, then a result table (gold cost; the rates come from the page&apos;s data block)
             </h3>
             <script type="application/json" data-ds-rates="" dangerouslySetInnerHTML={{ __html: "{\"rates\":{\"24\":12775,\"22\":11710,\"18\":9581},\"prev\":{\"24\":12791,\"22\":11725,\"18\":9593},\"per\":{\"1\":\"per gram\",\"8\":\"per 8 grams (1 sovereign)\",\"10\":\"per 10 grams\",\"12\":\"per 12 grams (1 tola)\",\"100\":\"per 100 grams\"},\"names\":{\"24\":\"24K · 99.9% pure\",\"22\":\"22K · 91.6% hallmark\",\"18\":\"18K · 75% pure\"},\"gst\":0.03,\"hallmark\":45,\"etf_fee\":0.001}" }} />
             <div className="ds-calc" data-ds-calc="cost">
@@ -2192,7 +2192,7 @@ export default function Page() {
               <script type="application/json" data-ds-calc-spec="" dangerouslySetInnerHTML={{ __html: "{\"kind\":\"gst\",\"inputs\":[{\"k\":\"mode\",\"t\":\"seg\",\"val\":\"add\"},{\"k\":\"amt\",\"f\":\"inr\",\"min\":100,\"max\":10000000,\"val\":10000},{\"k\":\"rate\",\"f\":\"pct\",\"min\":0,\"max\":40,\"val\":18}],\"head\":\"{hl}\",\"hf\":\"inr2\",\"sentence\":\"{amt} plus GST at {rate} comes to {tot}. The GST is {gst}: {half} central (CGST) and {half} state or union territory (SGST or UTGST), or {gst} as IGST on a sale between states.\",\"alt\":\"{amt} includes GST at {rate}. The price before GST is {net} and the GST in it is {gst}: {half} CGST and {half} SGST or UTGST, or {gst} as IGST on a sale between states.\"}" }} />
             </div>
             <h3>
-              A statement card with grouped inputs (income tax: the choices and the main income stay in view, the rest sit in accordions inside the inputs, "Your income" open and the deductions and tax already paid closed; the figures on the panel list both regimes)
+              A statement card with grouped inputs (income tax: the choices and the main income stay in view, the rest sit in accordions inside the inputs, &quot;Your income&quot; open and the deductions and tax already paid closed; the figures on the panel list both regimes)
             </h3>
             <div className="ds-card ds-calculator is-cost" data-ds-calculator="tax">
               <div className="ds-calculator-body">
@@ -2776,7 +2776,7 @@ export default function Page() {
               <script type="application/json" data-ds-calc-spec="" dangerouslySetInnerHTML={{ __html: "{\"kind\":\"roi\",\"inputs\":[{\"k\":\"amt\",\"f\":\"inr\",\"min\":1000,\"max\":100000000,\"val\":100000},{\"k\":\"fin\",\"f\":\"inr\",\"min\":1000,\"max\":200000000,\"val\":150000},{\"k\":\"yrs\",\"f\":\"yr\",\"min\":1,\"max\":50,\"val\":3}],\"head\":\"{hl}\",\"hf\":\"spct\",\"sentence\":\"An investment of {amt} that became {fin} after {yrs} is a {gl} of {pabs}. That is a return on investment of {head}, or {cagr} a year.\"}" }} />
             </div>
             <h3>
-              The "what if" cards under a SIP (read by the same script, set from the numbers above)
+              The &quot;what if&quot; cards under a SIP (read by the same script, set from the numbers above)
             </h3>
             <dl className="ds-stats ds-stats--tiles ds-stats--read ds-stats--phone-1 ds-stats--web-4">
               <div className="ds-stat">
@@ -2801,7 +2801,7 @@ export default function Page() {
                 </dd>
               </div>
               <div className="ds-stat">
-                <dt data-o="i-l-3">In today's money</dt>
+                <dt data-o="i-l-3">In today&apos;s money</dt>
                 <dd>
                   <span data-o="i-v-3">₹31,27,512</span>
                   <small data-o="i-n-3">what ₹56,00,897 buys after 10 years of 6% inflation</small>
@@ -2890,7 +2890,7 @@ export default function Page() {
               </li>
             </ul>
             <h3>
-              The side cards of calculators: Popular Calculators and the calculator's own topic
+              The side cards of calculators: Popular Calculators and the calculator&apos;s own topic
             </h3>
             <div className="ds-card ds-card--flush">
               <div className="ds-card-head">
@@ -3268,11 +3268,11 @@ export default function Page() {
             </div>
             <h3>Shareholding quarters (links)</h3>
             <div className="ds-chips" role="group" aria-label="Quarter">
-              <a href="#" aria-current="true">Sep '26</a>
-              <a href="#">Jun '26</a>
-              <a href="#">Mar '26</a>
-              <a href="#">Dec '25</a>
-              <a href="#">Sep '25</a>
+              <a href="#" aria-current="true">Sep &apos;26</a>
+              <a href="#">Jun &apos;26</a>
+              <a href="#">Mar &apos;26</a>
+              <a href="#">Dec &apos;25</a>
+              <a href="#">Sep &apos;25</a>
             </div>
             <h3>States: focus, disabled</h3>
             <div className="ds-chips doc-focus-chip" role="group" aria-label="States">
@@ -3317,7 +3317,7 @@ export default function Page() {
                           {' '}
                         </span>
                         25,900 Call
-                        <small>29 Dec '26</small>
+                        <small>29 Dec &apos;26</small>
                       </td>
                       <td>
                         ₹238.10
@@ -3344,7 +3344,7 @@ export default function Page() {
                           {' '}
                         </span>
                         26,500 Call
-                        <small>29 Dec '26</small>
+                        <small>29 Dec &apos;26</small>
                       </td>
                       <td>
                         ₹31.20
@@ -3371,7 +3371,7 @@ export default function Page() {
                           {' '}
                         </span>
                         26,000 Put
-                        <small>29 Dec '26</small>
+                        <small>29 Dec &apos;26</small>
                       </td>
                       <td>
                         ₹214.65
@@ -3398,7 +3398,7 @@ export default function Page() {
                           {' '}
                         </span>
                         25,500 Put
-                        <small>29 Dec '26</small>
+                        <small>29 Dec &apos;26</small>
                       </td>
                       <td>
                         ₹58.75
@@ -3425,7 +3425,7 @@ export default function Page() {
                           {' '}
                         </span>
                         26,200 Call
-                        <small>29 Dec '26</small>
+                        <small>29 Dec &apos;26</small>
                       </td>
                       <td>
                         ₹96.55
@@ -3452,7 +3452,7 @@ export default function Page() {
                           {' '}
                         </span>
                         26,000 Call
-                        <small>29 Dec '26</small>
+                        <small>29 Dec &apos;26</small>
                       </td>
                       <td>
                         ₹182.40
@@ -3479,7 +3479,7 @@ export default function Page() {
                           {' '}
                         </span>
                         25,800 Put
-                        <small>29 Dec '26</small>
+                        <small>29 Dec &apos;26</small>
                       </td>
                       <td>
                         ₹128.90
@@ -3506,7 +3506,7 @@ export default function Page() {
                           {' '}
                         </span>
                         25,900 Put
-                        <small>29 Dec '26</small>
+                        <small>29 Dec &apos;26</small>
                       </td>
                       <td>
                         ₹168.30
@@ -4102,7 +4102,7 @@ export default function Page() {
               <div className="ds-contract">
                 <div>
                   <b>RELIANCE Fut</b>
-                  <small>29 Dec '26</small>
+                  <small>29 Dec &apos;26</small>
                   <small>Lot 500 · Value ₹6.70L</small>
                 </div>
                 <div>
@@ -4116,7 +4116,7 @@ export default function Page() {
               <div className="ds-contract">
                 <div>
                   <b>RELIANCE Fut</b>
-                  <small>25 Jan '27</small>
+                  <small>25 Jan &apos;27</small>
                   <small>Lot 500 · Value ₹6.74L</small>
                 </div>
                 <div>
@@ -4187,7 +4187,7 @@ export default function Page() {
               <a className="ds-button ds-button--primary" href="#">Open a Demat account</a>
             </aside>
             <h3>
-              Closing band (end of a full-width page: a tinted panel with the page's last call to action)
+              Closing band (end of a full-width page: a tinted panel with the page&apos;s last call to action)
             </h3>
             <section className="ds-section">
               <aside className="ds-cta ds-cta--inline ds-cta--band" aria-label="Open a demat account">
@@ -4871,7 +4871,7 @@ export default function Page() {
                 <span>NFOs</span>
               </li>
             </ul>
-            <h3>Three across with a "tune" icon (gold page: what moves the rate)</h3>
+            <h3>Three across with a &quot;tune&quot; icon (gold page: what moves the rate)</h3>
             <ul className="ds-features ds-features--web-3">
               <li>
                 <span className="ds-features-icon" aria-hidden="true">
@@ -5286,7 +5286,7 @@ export default function Page() {
           </h2>
           <div data-reveal="">
             <h3>
-              Global markets on the globe, the selected market and the regions (19 markets, the old pages' feed). Drag to turn it, tap a marker or a region
+              Global markets on the globe, the selected market and the regions (19 markets, the old pages&apos; feed). Drag to turn it, tap a marker or a region
             </h3>
             <div className="ds-globe-panel">
               <div className="ds-chips" id="glb-chips" role="group" aria-label="Filter global indices by region">
@@ -6002,7 +6002,7 @@ export default function Page() {
               <a className="ds-link ds-link--arrow" href="#">Nifty 50 option chain</a>
             </section>
             <h3>
-              Pill links (many short links of one kind: the gold page's city and state links, under an h3 each; they wrap, 36px pills with a 44px tap)
+              Pill links (many short links of one kind: the gold page&apos;s city and state links, under an h3 each; they wrap, 36px pills with a 44px tap)
             </h3>
             <nav className="ds-link-list ds-link-list--pills" aria-label="Gold rate in other Maharashtra cities">
               <a href="/gold-rates/gold-rate-today-in-ahmednagar">Ahmednagar</a>
@@ -6290,7 +6290,7 @@ export default function Page() {
             </small>
           </h2>
           <div data-reveal="">
-            <h3>Option chain around the spot price (29 Dec '26)</h3>
+            <h3>Option chain around the spot price (29 Dec &apos;26)</h3>
             <div className="ds-card ds-card--flush ds-chain" data-ds-collapse="">
               <ul className="ds-chain-key">
                 <li>Call open interest</li>
@@ -6954,7 +6954,7 @@ export default function Page() {
               <ul>
                 <li>24K gold fell ₹16 per gram since yesterday; 22K fell ₹15 and 18K ₹12.</li>
                 <li>
-                  A jeweller's bill adds 3% GST, making charges, wastage and the hallmarking fee to these rates.
+                  A jeweller&apos;s bill adds 3% GST, making charges, wastage and the hallmarking fee to these rates.
                 </li>
               </ul>
             </div>
@@ -7001,17 +7001,17 @@ export default function Page() {
           </h2>
           <div data-reveal="">
             <h3>
-              Today's range and 52-week range (the pointer sits at the price; the value is written as text)
+              Today&apos;s range and 52-week range (the pointer sits at the price; the value is written as text)
             </h3>
             <div className="doc-stack">
               <div className="ds-scale" style={{"--p": "51.9%"}}>
                 <div className="ds-scale-ends">
                   <div>
-                    <span>Today's low</span>
+                    <span>Today&apos;s low</span>
                     <b>1,322.60</b>
                   </div>
                   <div>
-                    <span>Today's high</span>
+                    <span>Today&apos;s high</span>
                     <b>1,346.70</b>
                   </div>
                 </div>
@@ -7075,7 +7075,7 @@ export default function Page() {
               </div>
             </div>
             <p className="doc-text">
-              The sentence beside it carries the meaning: "17.2% below the 52-week high, 15.8% above the 52-week low."
+              The sentence beside it carries the meaning: &quot;17.2% below the 52-week high, 15.8% above the 52-week low.&quot;
             </p>
           </div>
         </section>
@@ -7121,7 +7121,7 @@ export default function Page() {
               </div>
             </div>
             <h3>
-              With a results list (type "re", "bha" or "xyz"; arrows, Enter and Escape work; on web press / or Ctrl+K)
+              With a results list (type &quot;re&quot;, &quot;bha&quot; or &quot;xyz&quot;; arrows, Enter and Escape work; on web press / or Ctrl+K)
             </h3>
             <div className="doc-stack doc-room">
               <div className="ds-search" role="search">
@@ -7132,7 +7132,7 @@ export default function Page() {
                   <i className="ds-icon ds-icon--close" aria-hidden="true"></i>
                 </button>
                 <ul className="ds-search-results" id="sr-demo" role="listbox" aria-label="Matching stocks" data-ds-filter="" hidden>
-                  <li role="option">
+                  <li role="option" aria-selected="false">
                     <a href="#">
                       <span className="ds-avatar ds-avatar--sm" aria-hidden="true">R</span>
                       <span>
@@ -7141,7 +7141,7 @@ export default function Page() {
                       </span>
                     </a>
                   </li>
-                  <li role="option">
+                  <li role="option" aria-selected="false">
                     <a href="#">
                       <span className="ds-avatar ds-avatar--sm" aria-hidden="true">B</span>
                       <span>
@@ -7150,7 +7150,7 @@ export default function Page() {
                       </span>
                     </a>
                   </li>
-                  <li role="option">
+                  <li role="option" aria-selected="false">
                     <a href="#">
                       <span className="ds-avatar ds-avatar--sm" aria-hidden="true">I</span>
                       <span>
@@ -7159,7 +7159,7 @@ export default function Page() {
                       </span>
                     </a>
                   </li>
-                  <li role="option">
+                  <li role="option" aria-selected="false">
                     <a href="#">
                       <span className="ds-avatar ds-avatar--sm" aria-hidden="true">H</span>
                       <span>
@@ -7320,7 +7320,7 @@ export default function Page() {
                 <dt>P/E (TTM)</dt>
                 <dd>
                   18.89
-                  <small>Higher than the industry's 15.10</small>
+                  <small>Higher than the industry&apos;s 15.10</small>
                 </dd>
               </div>
               <div className="ds-stat">
@@ -7746,7 +7746,7 @@ export default function Page() {
                 <div>
                   <b>The depository settles it</b>
                   <p>
-                    On the next working day (T+1) NSDL or CDSL moves the shares to the buyer's Demat account.
+                    On the next working day (T+1) NSDL or CDSL moves the shares to the buyer&apos;s Demat account.
                   </p>
                 </div>
               </li>
@@ -8528,7 +8528,7 @@ export default function Page() {
               <button className="ds-card-foot" type="button" data-ds-more-btn="">See more</button>
             </div>
             <h3>
-              Wide text comparison (the gold page's ways to own gold; on a phone the columns keep 128px and scroll under the first)
+              Wide text comparison (the gold page&apos;s ways to own gold; on a phone the columns keep 128px and scroll under the first)
             </h3>
             <div className="ds-card ds-card--flush">
               <div className="ds-table ds-table--text ds-table--wide" role="region" aria-label="Ways to own gold compared" tabIndex={0}>
@@ -8598,7 +8598,7 @@ export default function Page() {
               </div>
             </div>
             <h3>
-              Prose columns (ds-table--prose: the calculator pages' tables of words; on a phone each column keeps 288px and the table scrolls under the first)
+              Prose columns (ds-table--prose: the calculator pages&apos; tables of words; on a phone each column keeps 288px and the table scrolls under the first)
             </h3>
             <div className="ds-card ds-card--flush">
               <div className="ds-table ds-table--text ds-table--compact ds-table--prose" role="region" aria-label="What each field means" tabIndex={0}>
@@ -8636,7 +8636,7 @@ export default function Page() {
               </div>
             </div>
             <h3>
-              Even columns (ds-table--even: the gold page's today vs yesterday; on web the number columns share the width equally, on a phone the widths are automatic)
+              Even columns (ds-table--even: the gold page&apos;s today vs yesterday; on web the number columns share the width equally, on a phone the widths are automatic)
             </h3>
             <div className="ds-card ds-card--flush">
               <div className="ds-table ds-table--compact ds-table--even" role="region" aria-label="Gold rate in Mumbai today and yesterday, per gram" tabIndex={0}>
@@ -8796,7 +8796,7 @@ export default function Page() {
             <p className="ds-asof">
               The message appears at the bottom of the screen for about three seconds. From script:
               {' '}
-              <code>DS.toast("Added to watchlist")</code>
+              <code>DS.toast(&quot;Added to watchlist&quot;)</code>
               .
             </p>
           </div>

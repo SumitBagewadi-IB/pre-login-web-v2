@@ -56,7 +56,7 @@ export default function Page() {
       <a className="ds-skip" href="#main">Skip to main content</a>
       <Header results={
         <>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-50">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -65,7 +65,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/bse-sensex">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">B</span>
             <span>
@@ -74,7 +74,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-bank">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -83,7 +83,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/india-vix">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">I</span>
             <span>
@@ -92,7 +92,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/bse-bankex">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">B</span>
             <span>
@@ -101,7 +101,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-100">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -110,7 +110,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-cpse">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -119,7 +119,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-fmcg">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -128,7 +128,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-it">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -137,7 +137,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-midcap-100">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -146,7 +146,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-midcap-select">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -155,7 +155,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-pse">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -164,7 +164,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-psu-bank">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -173,7 +173,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-pharma">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -182,7 +182,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-smallcap-100">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -191,7 +191,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-smallcap-50">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -200,7 +200,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/indices/nifty-total-market">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">N</span>
             <span>
@@ -209,7 +209,7 @@ export default function Page() {
             </span>
           </a>
         </li>
-        <li role="option">
+        <li role="option" aria-selected="false">
           <a href="/stock/reliance-industries-ltd">
             <span className="ds-avatar ds-avatar--sm" aria-hidden="true">R</span>
             <span>
@@ -1771,7 +1771,7 @@ export default function Page() {
                               <LogoImg fallback="D" src="https://image.ibullssecurities.com/company-logos/80/drreddy.webp" alt="" width="32" height="32" loading="lazy" />
                             </span>
                             <span>
-                              Dr. Reddy's Laboratories
+                              Dr. Reddy&apos;s Laboratories
                               <small>DRREDDY</small>
                             </span>
                           </span>
@@ -2718,7 +2718,7 @@ export default function Page() {
                   <summary>What is the full form of Nifty?</summary>
                   <div className="ds-accordion-body">
                     <p>
-                      Nifty comes from "National Stock Exchange" and "Fifty". The Nifty 50 is the NSE index of 50 large companies.
+                      Nifty comes from &quot;National Stock Exchange&quot; and &quot;Fifty&quot;. The Nifty 50 is the NSE index of 50 large companies.
                     </p>
                   </div>
                 </details>

@@ -125,7 +125,7 @@ export default function Page() {
                     <span className="ds-price-block-per" data-q="per">24K · per 10 grams</span>
                   </div>
                   <p className="ds-price-block-lead">
-                    Today's gold price in Mumbai is
+                    Today&apos;s gold price in Mumbai is
                     {' '}
                     <b>₹12,775</b>
                     {' '}
@@ -483,7 +483,7 @@ export default function Page() {
               </div>
               <h3>Gold mutual funds</h3>
               <p className="ds-prose ds-prose--full">
-                A gold mutual fund (a fund of funds) puts your money into a Gold ETF, so you can start a SIP without a Demat account. Its expense ratio comes on top of the ETF's.
+                A gold mutual fund (a fund of funds) puts your money into a Gold ETF, so you can start a SIP without a Demat account. Its expense ratio comes on top of the ETF&apos;s.
               </p>
               <div className="ds-card ds-card--flush">
                 <div className="ds-table ds-table--compact ds-table--even" role="region" aria-label="Gold mutual funds, with returns" tabIndex={0}>
@@ -608,7 +608,7 @@ export default function Page() {
                     <div>
                       <b>Find the Gold ETF</b>
                       <p>
-                        Search by its NSE symbol, such as GOLDBEES or HDFCGOLD, and read the fund's factsheet.
+                        Search by its NSE symbol, such as GOLDBEES or HDFCGOLD, and read the fund&apos;s factsheet.
                       </p>
                     </div>
                   </li>
@@ -834,7 +834,7 @@ export default function Page() {
             <section className="ds-section" id="other-cities">
               <h2>Gold Rate Today in Other Cities and States</h2>
               <p className="ds-prose ds-prose--full">
-                Today's 24K, 22K and 18K gold rate in Maharashtra and 14 other major cities, and in 35 states and union territories. Rates differ a little from city to city with local transport costs, demand and the rate set by each city's jewellers' association.
+                Today&apos;s 24K, 22K and 18K gold rate in Maharashtra and 14 other major cities, and in 35 states and union territories. Rates differ a little from city to city with local transport costs, demand and the rate set by each city&apos;s jewellers&apos; association.
               </p>
               <h3>Gold rate near Mumbai</h3>
               <nav className="ds-link-list ds-link-list--pills" aria-label="Gold rate near Mumbai">

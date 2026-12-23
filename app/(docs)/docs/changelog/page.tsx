@@ -1,4 +1,4 @@
-import type { Metadata, Viewport } from 'next';
+import type { Metadata } from 'next';
 import { PageScripts } from '@/components/PageScripts';
 
 export const metadata: Metadata = {
@@ -117,9 +117,9 @@ export default function Page() {
             <li>
               <strong>70 calculator pages:</strong>
               {' '}
-              FD, RD and PPF for 22 banks and the Post Office (60) and a SIP calculator for ten fund houses. Each is the base calculator with the brand in its title, heading, lead, section titles and FAQs, a "what to check before you invest" section and its own FAQs (
+              FD, RD and PPF for 22 banks and the Post Office (60) and a SIP calculator for ten fund houses. Each is the base calculator with the brand in its title, heading, lead, section titles and FAQs, a &quot;what to check before you invest&quot; section and its own FAQs (
               <code>src/calc_brands.py</code>
-              ). The arithmetic is the base calculator's;
+              ). The arithmetic is the base calculator&apos;s;
               {' '}
               <code>tools/calcverify.py</code>
               {' '}
@@ -128,12 +128,12 @@ export default function Page() {
             <li>
               **Published rates, dated and sourced (
               <code>src/bank_rates.py</code>
-              ):** FD tables for SBI, HDFC Bank, Axis Bank, Kotak, PNB, Bank of Baroda and the Post Office; RD tables for HDFC Bank, ICICI, Kotak and the Post Office (SBI's RD page points to its term deposit table); the Government's PPF rate. Each was read from the bank's own site, with the date the bank gives, the day it was read and a link. The calculator starts at the bank's own rate for 5 years. Left out because the bank's own pages were unclear: ICICI FD (page and data file disagree), Axis RD (dated Dec 2025), PNB RD and Bank of Baroda RD (no table); those pages say "enter your rate". Every other bank keeps "enter your rate".
+              ):** FD tables for SBI, HDFC Bank, Axis Bank, Kotak, PNB, Bank of Baroda and the Post Office; RD tables for HDFC Bank, ICICI, Kotak and the Post Office (SBI&apos;s RD page points to its term deposit table); the Government&apos;s PPF rate. Each was read from the bank&apos;s own site, with the date the bank gives, the day it was read and a link. The calculator starts at the bank&apos;s own rate for 5 years. Left out because the bank&apos;s own pages were unclear: ICICI FD (page and data file disagree), Axis RD (dated Dec 2025), PNB RD and Bank of Baroda RD (no table); those pages say &quot;enter your rate&quot;. Every other bank keeps &quot;enter your rate&quot;.
             </li>
             <li>
               <strong>Search:</strong>
               {' '}
-              titles within 60 characters and descriptions within 160, the brand in the how-to and formula headings, "a" or "an" by sound, questions people search (rate, senior citizen rate, highest-rate tenure, what a deposit becomes), links between the FD, RD and PPF pages of a bank and from the main calculators to the bank pages.
+              titles within 60 characters and descriptions within 160, the brand in the how-to and formula headings, &quot;a&quot; or &quot;an&quot; by sound, questions people search (rate, senior citizen rate, highest-rate tenure, what a deposit becomes), links between the FD, RD and PPF pages of a bank and from the main calculators to the bank pages.
               {' '}
               <code>tools/sitemap.py</code>
               {' '}
@@ -202,12 +202,12 @@ export default function Page() {
               now holds only the built pages, one folder for each address. Run a generator with
               {' '}
               <code>{"python3 src/<name>.py"}</code>
-              . Every built page, the CSS and the build checks are byte for byte the same as before the move; the README's folder table and the paths in the docs, specs and comments were updated.
+              . Every built page, the CSS and the build checks are byte for byte the same as before the move; the README&apos;s folder table and the paths in the docs, specs and comments were updated.
             </li>
             <li>
               <strong>Advanced income tax calculator:</strong>
               {' '}
-              the income tax calculator is now the full estimator, not the four-field one: salaried or business income, age (below 60, 60 to 79, 80 or above), basic pay, rent received, interest and other income, savings interest, short- and long-term gains on shares and equity funds, the old regime's deductions (savings such as PPF and ELSS, own and employer NPS, health insurance for self and parents, home loan interest, education loan interest, HRA, others) and tax already paid. It works out both regimes side by side (slab tax, rebate and marginal relief, tax on capital gains, surcharge, cess), names the better one, shows the tax saved, and the tax still to pay or the refund. Inputs sit in accordions inside the card (
+              the income tax calculator is now the full estimator, not the four-field one: salaried or business income, age (below 60, 60 to 79, 80 or above), basic pay, rent received, interest and other income, savings interest, short- and long-term gains on shares and equity funds, the old regime&apos;s deductions (savings such as PPF and ELSS, own and employer NPS, health insurance for self and parents, home loan interest, education loan interest, HRA, others) and tax already paid. It works out both regimes side by side (slab tax, rebate and marginal relief, tax on capital gains, surcharge, cess), names the better one, shows the tax saved, and the tax still to pay or the refund. Inputs sit in accordions inside the card (
               <code>ds-accordion</code>
               {' '}
               inside
@@ -225,7 +225,7 @@ export default function Page() {
               {' '}
               <code>tools/calcverify.py</code>
               {' '}
-              with no differences. Rates and limits are those of FY 2026-27 as the owner's compliance team must confirm; capital gains at 20% (short-term) and 12.5% above 1,25,000 (long-term) are not yet verified.
+              with no differences. Rates and limits are those of FY 2026-27 as the owner&apos;s compliance team must confirm; capital gains at 20% (short-term) and 12.5% above 1,25,000 (long-term) are not yet verified.
             </li>
             <li>
               **Selected state of every input (field 1.3.0, search, the calculator slider; tokens
@@ -240,7 +240,7 @@ export default function Page() {
               ,
               {' '}
               <code>--shadow-focus-danger</code>
-              ):** a selected field used to show a 1px brand edge and, 2px away from it, a second ring, which read as two borders. It is now one 2px ring on the box's own edge with a soft 4px glow (the search box uses the same), the prefix and suffix cells, their divider and the caret take the brand colour, a number selected on focus has a brand tint instead of the browser's blue, an invalid field that is selected shows the danger ring, and a disabled field is filled with a quiet edge. The slider's focus is a glow round the handle (it was a box round the whole 44px track), and the handle glows while it is held. A transparent outline keeps a ring in forced-colour modes. Smoke: a typed field has no track, so the calculator check skips it.
+              ):** a selected field used to show a 1px brand edge and, 2px away from it, a second ring, which read as two borders. It is now one 2px ring on the box&apos;s own edge with a soft 4px glow (the search box uses the same), the prefix and suffix cells, their divider and the caret take the brand colour, a number selected on focus has a brand tint instead of the browser&apos;s blue, an invalid field that is selected shows the danger ring, and a disabled field is filled with a quiet edge. The slider&apos;s focus is a glow round the handle (it was a box round the whole 44px track), and the handle glows while it is held. A transparent outline keeps a ring in forced-colour modes. Smoke: a typed field has no track, so the calculator check skips it.
             </li>
             <li>
               <strong>Income tax result redesigned (calculator 1.4.0):</strong>
@@ -265,7 +265,7 @@ export default function Page() {
             <li>
               <strong>Alignment inside the calculator card (calculator 1.4.1, field 1.3.1):</strong>
               {' '}
-              fields in a folded group (income tax: Your income, Deductions, Tax already paid) sat 28px apart on a phone and 36px on web because the accordion's own 12px between children was added to the grid gap; they now sit 16px and 24px apart, which also shortens the card. The chevron's drawn edge lines up with the boxes below it. The divider beside a unit (₹, %, Yr) was a full-height grey line that cut into the box outline; it is now a short line inside the box.
+              fields in a folded group (income tax: Your income, Deductions, Tax already paid) sat 28px apart on a phone and 36px on web because the accordion&apos;s own 12px between children was added to the grid gap; they now sit 16px and 24px apart, which also shortens the card. The chevron&apos;s drawn edge lines up with the boxes below it. The divider beside a unit (₹, %, Yr) was a full-height grey line that cut into the box outline; it is now a short line inside the box.
             </li>
             <li>
               <strong>Segmented controls (chips 1.1.1):</strong>
@@ -274,7 +274,7 @@ export default function Page() {
               {' '}
               <code>--fill</code>
               {' '}
-              chip is never narrower than its label. Three controls had a label wider than half the row on a phone (SCSS tenure "8 years (with the extension)", margin "Futures or sold option", in-hand salary "On the ₹15,000 ceiling"); the text ran against the edge of the track.
+              chip is never narrower than its label. Three controls had a label wider than half the row on a phone (SCSS tenure &quot;8 years (with the extension)&quot;, margin &quot;Futures or sold option&quot;, in-hand salary &quot;On the ₹15,000 ceiling&quot;); the text ran against the edge of the track.
             </li>
             <li>
               <strong>Section title and its intro (layout 1.6.3, spacious pages):</strong>
@@ -300,7 +300,7 @@ export default function Page() {
             <li>
               <strong>Calculator page, shorter first screen and shorter card:</strong>
               {' '}
-              the page opens with the title, the related-calculator tabs and then the card (the one-sentence lead moved from above the card to just under it, in the same section, so the text and its keywords stay on the page and now sit before "What is"); on a phone the card starts 92px higher and the first sliders are in view. The answer sentence is 14px (it was 15px on web). On a phone the sentence now follows the sliders and the pinned answer stays above them. Income tax: only the salary has a slider, every other amount is a typed number box (no track), the basic pay sits with the employer NPS field it limits and labels are shorter, so the card is 270px shorter on a phone (2,210px to 1,938px with the extra figures) and 280px on web. Structured data: the page names the calculator as its main entity and the application carries the lead as its description.
+              the page opens with the title, the related-calculator tabs and then the card (the one-sentence lead moved from above the card to just under it, in the same section, so the text and its keywords stay on the page and now sit before &quot;What is&quot;); on a phone the card starts 92px higher and the first sliders are in view. The answer sentence is 14px (it was 15px on web). On a phone the sentence now follows the sliders and the pinned answer stays above them. Income tax: only the salary has a slider, every other amount is a typed number box (no track), the basic pay sits with the employer NPS field it limits and labels are shorter, so the card is 270px shorter on a phone (2,210px to 1,938px with the extra figures) and 280px on web. Structured data: the page names the calculator as its main entity and the application carries the lead as its description.
             </li>
             <li>
               **Income tax calculator, second pass (from the reference screens in
@@ -314,7 +314,7 @@ export default function Page() {
             <code>/calculators</code>
             ) and nine calculator pages (
             <code>{"/calculators/<name>"}</code>
-            ): SIP, step-up SIP, lumpsum, SWP, FD, RD, PPF, EMI and CAGR. Built from the reference pages the owner supplied (Groww, Bajaj Broking, Kotak Neo, SBI Securities, ICICI Bank, Sipculator) by taking what served the visitor best in each, in our own words, our own figures and our design system. The live site's 25 calculators are the hub's list; a calculator without a page here keeps its address on the live site.
+            ): SIP, step-up SIP, lumpsum, SWP, FD, RD, PPF, EMI and CAGR. Built from the reference pages the owner supplied (Groww, Bajaj Broking, Kotak Neo, SBI Securities, ICICI Bank, Sipculator) by taking what served the visitor best in each, in our own words, our own figures and our design system. The live site&apos;s 25 calculators are the hub&apos;s list; a calculator without a page here keeps its address on the live site.
           </p>
           <ul>
             <li>
@@ -342,12 +342,12 @@ export default function Page() {
               {' '}
               <code>tools/calcverify.py</code>
               {' '}
-              opens every page in Chrome with seven input sets each (the defaults, every minimum, every maximum, two in between, far above the maximum, below the minimum) and compares every printed number, the donut, the columns and the year table with the page's own; it joins the build as a gate. 63 input sets, no difference. Conventions are stated on each page (SIP converts the yearly return to the monthly rate that compounds to exactly it, not r ÷ 12; FD compounds quarterly; PPF yearly on a deposit at the start of the year; EMI on a reducing balance). The SIP default (₹25,000 a month, 10 years, 12%) gives ₹56,00,897, the figure the reference calculators that use the same convention give.
+              opens every page in Chrome with seven input sets each (the defaults, every minimum, every maximum, two in between, far above the maximum, below the minimum) and compares every printed number, the donut, the columns and the year table with the page&apos;s own; it joins the build as a gate. 63 input sets, no difference. Conventions are stated on each page (SIP converts the yearly return to the monthly rate that compounds to exactly it, not r ÷ 12; FD compounds quarterly; PPF yearly on a deposit at the start of the year; EMI on a reducing balance). The SIP default (₹25,000 a month, 10 years, 12%) gives ₹56,00,897, the figure the reference calculators that use the same convention give.
             </li>
             <li>
               <strong>From each reference, the best part:</strong>
               {' '}
-              Groww's plain card and the formula in words; Bajaj's worked example, its SIP-versus-lumpsum table and its advantages; Sipculator's "what if" cards (a 10% yearly step-up, starting later, the time to a milestone, today's money at 6% inflation, all worked out live from the visitor's numbers) and its note on why two calculators disagree, with a table of the same SIP worked both ways; Kotak's returns table by period and its use of both a table and a chart; SBI's goal-first use ("how much SIP for ₹1 crore", worked out in the FAQ); ICICI's grouped hub with a filter; Groww's hub cards with a line each. Beyond them: a column chart with the two parts the donut shows, the page's own tables and FAQ answers computed from the same engine so none can disagree with the calculator,
+              Groww&apos;s plain card and the formula in words; Bajaj&apos;s worked example, its SIP-versus-lumpsum table and its advantages; Sipculator&apos;s &quot;what if&quot; cards (a 10% yearly step-up, starting later, the time to a milestone, today&apos;s money at 6% inflation, all worked out live from the visitor&apos;s numbers) and its note on why two calculators disagree, with a table of the same SIP worked both ways; Kotak&apos;s returns table by period and its use of both a table and a chart; SBI&apos;s goal-first use (&quot;how much SIP for ₹1 crore&quot;, worked out in the FAQ); ICICI&apos;s grouped hub with a filter; Groww&apos;s hub cards with a line each. Beyond them: a column chart with the two parts the donut shows, the page&apos;s own tables and FAQ answers computed from the same engine so none can disagree with the calculator,
               {' '}
               <code>WebApplication</code>
               {' '}
@@ -360,7 +360,7 @@ export default function Page() {
             <li>
               <strong>Page:</strong>
               {' '}
-              title and lead, page tabs to the related calculators, the calculator, (SIP) the four "what if" cards, what it is, how to use it (four steps), how it is worked out (formula, worked example), a table of common results, benefits, comparison tables, mistakes to avoid (SIP), FAQs (6 to 10), an account card (side card on web, inline on phone and tablet), links to the next calculators. The side card lists eight more calculators. 1,500 to 2,600 words a page.
+              title and lead, page tabs to the related calculators, the calculator, (SIP) the four &quot;what if&quot; cards, what it is, how to use it (four steps), how it is worked out (formula, worked example), a table of common results, benefits, comparison tables, mistakes to avoid (SIP), FAQs (6 to 10), an account card (side card on web, inline on phone and tablet), links to the next calculators. The side card lists eight more calculators. 1,500 to 2,600 words a page.
             </li>
             <li>
               <strong>Hub:</strong>
@@ -390,7 +390,7 @@ export default function Page() {
             <li>
               <strong>Audit pass (calculator 1.1.0):</strong>
               {' '}
-              the headline figure and its sentence now sit on top of the card, so a phone shows the answer while the sliders move (it was below three sliders); an amount is also written in words under its box (₹25 lakh); a Reset button returns every input to the starting value; the phone's bottom bar says "Account opening ₹0" (it said the brokerage per order). Hub cards carry an icon tile from the system's own set. New content: SIP for a goal table (₹10 lakh to ₹5 crore over 5 to 25 years), lumpsum doubling table, SWP "how long a ₹1 crore corpus lasts", EMI tenure and total interest, CAGR examples and CAGR vs absolute return vs XIRR, FD cumulative vs payout, RD vs FD vs SIP, PPF rules at a glance; five more FAQs; the mutual fund risk line on the SIP, step-up, lumpsum and SWP pages; a "Which calculator do I need?" table on the hub. All figures come from the same engine, so
+              the headline figure and its sentence now sit on top of the card, so a phone shows the answer while the sliders move (it was below three sliders); an amount is also written in words under its box (₹25 lakh); a Reset button returns every input to the starting value; the phone&apos;s bottom bar says &quot;Account opening ₹0&quot; (it said the brokerage per order). Hub cards carry an icon tile from the system&apos;s own set. New content: SIP for a goal table (₹10 lakh to ₹5 crore over 5 to 25 years), lumpsum doubling table, SWP &quot;how long a ₹1 crore corpus lasts&quot;, EMI tenure and total interest, CAGR examples and CAGR vs absolute return vs XIRR, FD cumulative vs payout, RD vs FD vs SIP, PPF rules at a glance; five more FAQs; the mutual fund risk line on the SIP, step-up, lumpsum and SWP pages; a &quot;Which calculator do I need?&quot; table on the hub. All figures come from the same engine, so
               {' '}
               <code>calcverify</code>
               {' '}
@@ -399,7 +399,7 @@ export default function Page() {
             <li>
               <strong>Design pass (calculator 1.2.0):</strong>
               {' '}
-              the year chart is now the stock page's financials chart (
+              the year chart is now the stock page&apos;s financials chart (
               <code>bar-chart</code>
               ): keys above (the two parts, and a third figure for the year picked), paired bars with a right-hand axis, a year you can pick, a key that turns a series off, never more than eight columns, values in lakh and crore. The old stacked columns (
               <code>ds-columns--stack</code>
@@ -409,30 +409,30 @@ export default function Page() {
               {' '}
               (1.4.0). Wide amount ranges (₹1,000 to ₹1 crore) run on a log scale (
               <code>data-log</code>
-              ), so a start of ₹1 lakh sits mid-track. Reset moves to the top right of the card and the donut sits level with the middle of the sliders. Side cards as on Groww: "Popular Calculators" and the calculator's own topic (the second one stays in view on web), repeated at the end of a phone or tablet page. A phone shows as many table columns as fit (never a sideways scroll); sentence tables are left-aligned text tables, and two comparisons are cards. Western digit grouping in table labels fixed (₹10,00,000, not ₹1,000,000). SEO: formula and comparison headings carry the searched phrases, about 60 more FAQs from the reference pages' questions, four more hub FAQs.
+              ), so a start of ₹1 lakh sits mid-track. Reset moves to the top right of the card and the donut sits level with the middle of the sliders. Side cards as on Groww: &quot;Popular Calculators&quot; and the calculator&apos;s own topic (the second one stays in view on web), repeated at the end of a phone or tablet page. A phone shows as many table columns as fit (never a sideways scroll); sentence tables are left-aligned text tables, and two comparisons are cards. Western digit grouping in table labels fixed (₹10,00,000, not ₹1,000,000). SEO: formula and comparison headings carry the searched phrases, about 60 more FAQs from the reference pages&apos; questions, four more hub FAQs.
             </li>
             <li>
               <strong>Phone calculator:</strong>
               {' '}
-              the headline and Reset stay pinned under the header and section bar while a slider moves (card under 640px wide); the card's own 16px padding no longer sits outside the blocks' padding, so a phone gains 32px of width for the sliders and labels fit on one line; slider handles are 28px on a touch screen; tapping a number selects it, and Enter closes the keyboard.
+              the headline and Reset stay pinned under the header and section bar while a slider moves (card under 640px wide); the card&apos;s own 16px padding no longer sits outside the blocks&apos; padding, so a phone gains 32px of width for the sliders and labels fit on one line; slider handles are 28px on a touch screen; tapping a number selects it, and Enter closes the keyboard.
             </li>
             <li>
               <strong>Calculator colours and big numbers:</strong>
               {' '}
-              the second part of a calculator's donut, legend and year chart is green when it is a benefit (returns, gain, interest earned, balance left) and orange when it is a cost (interest paid on an EMI, a CAGR loss, which is now worded and drawn as a loss). Values from ₹1,000 Cr read
+              the second part of a calculator&apos;s donut, legend and year chart is green when it is a benefit (returns, gain, interest earned, balance left) and orange when it is a cost (interest paid on an EMI, a CAGR loss, which is now worded and drawn as a loss). Values from ₹1,000 Cr read
               {' '}
               <code>₹16,696Cr</code>
               {' '}
               or
               {' '}
               <code>₹1.67L Cr</code>
-              ; the chart's axis column widens for them (
+              ; the chart&apos;s axis column widens for them (
               <code>bar-chart</code>
               {' '}
               2.5.0,
               {' '}
               <code>--axis</code>
-              ); a year table of more than 12 years shows ten years and the last, with a "Show all" button, and a phone table shows short amounts so three columns fit. Size budget 35 KB (was 34).
+              ); a year table of more than 12 years shows ten years and the last, with a &quot;Show all&quot; button, and a phone table shows short amounts so three columns fit. Size budget 35 KB (was 34).
             </li>
             <li>
               <strong>Calculator audit pass (web and phone):</strong>
@@ -446,10 +446,10 @@ export default function Page() {
               {' '}
               1.2.1); a power or index in a formula is 80% of the line and never under 12px (
               <code>base.css</code>
-              ; the browser's own size gave 11.7px); the four "what if" cards go 2 by 2 on a tablet (
+              ; the browser&apos;s own size gave 11.7px); the four &quot;what if&quot; cards go 2 by 2 on a tablet (
               <code>stat</code>
               {' '}
-              1.5.2); five feature lists that had one item without an icon now have one; three FAQ questions that were the same on two pages are reworded. Left as they are: 40px icon buttons and 28px chips are the system's sizes (the stock page has them too); the hub's Loans group of five leaves one card alone on its row.
+              1.5.2); five feature lists that had one item without an icon now have one; three FAQ questions that were the same on two pages are reworded. Left as they are: 40px icon buttons and 28px chips are the system&apos;s sizes (the stock page has them too); the hub&apos;s Loans group of five leaves one card alone on its row.
             </li>
             <li>
               <strong>Calculator widget by type (calculator 1.3.0):</strong>
@@ -481,7 +481,7 @@ export default function Page() {
             <li>
               <strong>Option value and position size calculators:</strong>
               {' '}
-              Black-Scholes price split into intrinsic and time value with the break-even and the model's chance of finishing in the money; units to take for a chosen risk (money at risk divided by the stop distance, rounded down) with the target and the loss and profit as a split bar. Both are statement cards on the same engine and script. Not built: APY, Currency Converter.
+              Black-Scholes price split into intrinsic and time value with the break-even and the model&apos;s chance of finishing in the money; units to take for a chosen risk (money at risk divided by the stop distance, rounded down) with the target and the loss and profit as a split bar. Both are statement cards on the same engine and script. Not built: APY, Currency Converter.
             </li>
             <li>
               <strong>More calculators (15):</strong>
@@ -520,7 +520,7 @@ export default function Page() {
               Needs review before launch (all pages): compliance to check every tax and rate statement; NPS annuity share, Sukanya Samriddhi eligibility and withdrawal rules, EPF withdrawal and pension wording, starting rates (EPF 8.25%, SSY 8.2%, PPF 7.1%, NPS annuity 6%), gratuity eligibility, GST rates, HRA metro list, income tax slabs.
             </li>
             <li>
-              Needs review before launch: the wording of the tax notes (PPF, FD, SWP) and the PPF rate (the page starts at 7.1% and tells the visitor to check the current rate); the "mutual fund SIPs from ₹100 a month" line in the side card is the menu's own wording.
+              Needs review before launch: the wording of the tax notes (PPF, FD, SWP) and the PPF rate (the page starts at 7.1% and tells the visitor to check the current rate); the &quot;mutual fund SIPs from ₹100 a month&quot; line in the side card is the menu&apos;s own wording.
             </li>
           </ul>
           <h2 id="0-26-0-17-dec-2026-pricing-page">0.26.0, 17 Dec 2026 (Pricing page)</h2>
@@ -532,7 +532,7 @@ export default function Page() {
             ,
             {' '}
             <code>pages/pricing/index.html</code>
-            ) on the Open Demat Account page's chrome and rhythm: full width, no side card, section bar. Content is the live page's, with the same figures: ₹11 per executed order or 2.5% if lower; the equity, currency and commodity charge tables; the demat fees (no opening fee, AMC ₹25 + GST a month, no inactivity charge, pledge ₹35 or 0.02%, margin pledge ₹15); and its seven FAQs. The live page's FAQ answers also give Call and Trade (₹50 + GST per executed order) and the DP charge (₹20 + GST per transaction), so both are printed in the demat table. Structure follows the two reference screenshots in
+            ) on the Open Demat Account page&apos;s chrome and rhythm: full width, no side card, section bar. Content is the live page&apos;s, with the same figures: ₹11 per executed order or 2.5% if lower; the equity, currency and commodity charge tables; the demat fees (no opening fee, AMC ₹25 + GST a month, no inactivity charge, pledge ₹35 or 0.02%, margin pledge ₹15); and its seven FAQs. The live page&apos;s FAQ answers also give Call and Trade (₹50 + GST per executed order) and the DP charge (₹20 + GST per transaction), so both are printed in the demat table. Structure follows the two reference screenshots in
             {' '}
             <code>Reference/Pricing</code>
             {' '}
@@ -542,7 +542,7 @@ export default function Page() {
             <li>
               <strong>Sections:</strong>
               {' '}
-              hero (₹11 per executed order, the form, four facts: opening ₹0, AMC ₹25, inactive account ₹0, DP charge ₹20); Brokerage by Segment (eight segments with brokerage and STT/CTT, a phone folds the brokerage under the segment name); All Charges by Segment (Equity, Currency and Commodity tabs, each a table with the live page's rows, sideways scroll under a sticky first column on a phone); Demat Account and Other Charges; What a Trade Costs (an intraday round trip, 100 shares bought at ₹500 and sold at ₹510 on NSE, worked from the rates above: ₹43.99 in all, rows add up to the total); Trading Charges Explained (six terms); Why Trade with Indiabulls Securities; 12 FAQs with FAQ, breadcrumb and organisation schema.
+              hero (₹11 per executed order, the form, four facts: opening ₹0, AMC ₹25, inactive account ₹0, DP charge ₹20); Brokerage by Segment (eight segments with brokerage and STT/CTT, a phone folds the brokerage under the segment name); All Charges by Segment (Equity, Currency and Commodity tabs, each a table with the live page&apos;s rows, sideways scroll under a sticky first column on a phone); Demat Account and Other Charges; What a Trade Costs (an intraday round trip, 100 shares bought at ₹500 and sold at ₹510 on NSE, worked from the rates above: ₹43.99 in all, rows add up to the total); Trading Charges Explained (six terms); Why Trade with Indiabulls Securities; 12 FAQs with FAQ, breadcrumb and organisation schema.
             </li>
             <li>
               <strong>Worked example:</strong>
@@ -551,7 +551,7 @@ export default function Page() {
               {' '}
               <code>src/pricing.py</code>
               {' '}
-              so the printed rows and total cannot drift. It makes no claim about any other broker. The page does not call anything "lowest"; the live page's "lowest brokerage" wording is left out until it is substantiated.
+              so the printed rows and total cannot drift. It makes no claim about any other broker. The page does not call anything &quot;lowest&quot;; the live page&apos;s &quot;lowest brokerage&quot; wording is left out until it is substantiated.
             </li>
             <li>
               <strong>Hero 1.9.0:</strong>
@@ -580,7 +580,7 @@ export default function Page() {
               the charges table now shows the AMC and the DP charge instead of pointing to the pricing page for them.
             </li>
             <li>
-              Not on the page: the live page's blog and calculator link lists, its A to Z stock lists and its regulatory notices (the footer carries the registration and the risk statement).
+              Not on the page: the live page&apos;s blog and calculator link lists, its A to Z stock lists and its regulatory notices (the footer carries the registration and the risk statement).
             </li>
           </ul>
           <h2 id="0-25-0-16-dec-2026-gold-rate-today-in-mumbai-five-tabs">0.25.0, 16 Dec 2026 (Gold Rate Today in Mumbai: five tabs)</h2>
@@ -591,7 +591,7 @@ export default function Page() {
             <li>
               <strong>Reference pages, not one page for every place:</strong>
               {' '}
-              the site build writes 13 gold pages (Mumbai's five tabs, Pune, Lucknow, Thiruvananthapuram, Maharashtra, Tamil Nadu, Goa and the India page), as the stock page is done. Production prints the other 362 places from the same template and the rate feed.
+              the site build writes 13 gold pages (Mumbai&apos;s five tabs, Pune, Lucknow, Thiruvananthapuram, Maharashtra, Tamil Nadu, Goa and the India page), as the stock page is done. Production prints the other 362 places from the same template and the rate feed.
               {' '}
               <code>src/gold-places.json</code>
               {' '}
@@ -614,10 +614,10 @@ export default function Page() {
               {' '}
               <code>/silver-rates</code>
               {' '}
-              in the gold pages' layout: the India page, the 15 priced cities (five tabs each) and the 35 states, as reference pages like gold (11 in the site build, 111 with
+              in the gold pages&apos; layout: the India page, the 15 priced cities (five tabs each) and the 35 states, as reference pages like gold (11 in the site build, 111 with
               {' '}
               <code>SILVER_ALL=1</code>
-              ). Three purities (999, 925, 800), per gram and per kg, a Silver ETF in the cost calculator, MCX silver futures and a gold-silver ratio with a link to the same place's gold page.
+              ). Three purities (999, 925, 800), per gram and per kg, a Silver ETF in the cost calculator, MCX silver futures and a gold-silver ratio with a link to the same place&apos;s gold page.
               {' '}
               <code>data-ds-rates</code>
               {' '}
@@ -638,7 +638,7 @@ export default function Page() {
               {' '}
               <code>calc</code>
               {' '}
-              specs). No silver fund returns are printed. Silver rates other than Mumbai's 999 figure are derived for building and must come from a feed before launch. See
+              specs). No silver fund returns are printed. Silver rates other than Mumbai&apos;s 999 figure are derived for building and must come from a feed before launch. See
               {' '}
               <code>docs/GOLD_PAGES.md</code>
               .
@@ -648,17 +648,17 @@ export default function Page() {
               {' '}
               Overview (
               <code>/gold-rates/gold-rate-today-in-mumbai</code>
-              : summary, range gauges, returns, today vs yesterday, weight table, 15 cities, silver, FAQs), Price history (10 days, a fold per month with 24K, 22K and 18K, year by year, what moves the rate), Calculator (cost against a Gold ETF, how a bill is worked out, rupees to grams, gold loan value and what to compare), Invest in gold (comparison, Gold ETFs, SGB and SIP routes, is gold safe, MCX and festive buying) and Buying guide (units including the troy ounce, 22K vs 24K, hallmark and HUID, selling, tax, Mumbai's market). 22 FAQs in all, each on the tab it belongs to; the FAQ schema follows.
+              : summary, range gauges, returns, today vs yesterday, weight table, 15 cities, silver, FAQs), Price history (10 days, a fold per month with 24K, 22K and 18K, year by year, what moves the rate), Calculator (cost against a Gold ETF, how a bill is worked out, rupees to grams, gold loan value and what to compare), Invest in gold (comparison, Gold ETFs, SGB and SIP routes, is gold safe, MCX and festive buying) and Buying guide (units including the troy ounce, 22K vs 24K, hallmark and HUID, selling, tax, Mumbai&apos;s market). 22 FAQs in all, each on the tab it belongs to; the FAQ schema follows.
             </li>
             <li>
               <strong>Chart:</strong>
               {' '}
-              10D, 1M, 3M, 6M, 1Y, 3Y and 5Y. 6M and 1Y use the draft's month-end points; 3Y and 5Y join the draft's year-end rates month by month. These ranges are indicative and the page says so. The draft's 2025 year-end sits far below its January 2026 point, so the long ranges step up there.
+              10D, 1M, 3M, 6M, 1Y, 3Y and 5Y. 6M and 1Y use the draft&apos;s month-end points; 3Y and 5Y join the draft&apos;s year-end rates month by month. These ranges are indicative and the page says so. The draft&apos;s 2025 year-end sits far below its January 2026 point, so the long ranges step up there.
             </li>
             <li>
               <strong>Layout:</strong>
               {' '}
-              the stock page's range gauge, returns tiles and quick-read cards; no grey bands; whole rupees in tables and calculators (the quote keeps paise); on a phone, tables fold lower-value columns away instead of scrolling; FAQ full width; shorter H2s; link rows to related tabs and pages.
+              the stock page&apos;s range gauge, returns tiles and quick-read cards; no grey bands; whole rupees in tables and calculators (the quote keeps paise); on a phone, tables fold lower-value columns away instead of scrolling; FAQ full width; shorter H2s; link rows to related tabs and pages.
             </li>
             <li>
               <strong>Components:</strong>
@@ -669,7 +669,7 @@ export default function Page() {
               {' '}
               <code>ds-calc-in--3</code>
               {' '}
-              (three fields in a row from 641px); the script's rupee output is whole rupees.
+              (three fields in a row from 641px); the script&apos;s rupee output is whole rupees.
             </li>
             <li>
               <strong>Bottom bar</strong>
@@ -679,17 +679,17 @@ export default function Page() {
             <li>
               <strong>First screen:</strong>
               {' '}
-              the city list replaces the copy-link button in the price block's top right; the controls row under the price holds purity and weight only. The Overview H1 carries the date: "Gold Rate Today in Mumbai (16 Dec 2026)".
+              the city list replaces the copy-link button in the price block&apos;s top right; the controls row under the price holds purity and weight only. The Overview H1 carries the date: &quot;Gold Rate Today in Mumbai (16 Dec 2026)&quot;.
             </li>
             <li>
               <strong>Groww parity, in our own words and data:</strong>
               {' '}
-              a per gram / per 10 grams switch on the 10-day table (chip filter); links to 22 more Maharashtra cities under the city table; a "Gold Price in India Since 1964" section on Price history (every five years, yearly average per 10 g, labelled indicative until checked against the RBI series); 8 Gold ETFs and 6 gold mutual funds on Invest in gold; a "what affects the gold price" FAQ. Also from the earlier pass: this week's table, Gold ETF buying steps, icons on the loan, scheme, safety, selling, tax, MCX and festive cards, and the donut and legend in the cost calculator.
+              a per gram / per 10 grams switch on the 10-day table (chip filter); links to 22 more Maharashtra cities under the city table; a &quot;Gold Price in India Since 1964&quot; section on Price history (every five years, yearly average per 10 g, labelled indicative until checked against the RBI series); 8 Gold ETFs and 6 gold mutual funds on Invest in gold; a &quot;what affects the gold price&quot; FAQ. Also from the earlier pass: this week&apos;s table, Gold ETF buying steps, icons on the loan, scheme, safety, selling, tax, MCX and festive cards, and the donut and legend in the cost calculator.
             </li>
             <li>
               <strong>Phone:</strong>
               {' '}
-              today vs yesterday fits without scrolling (short heads, compact table); weight labels on one line; silver as three tiles; the duplicate "Gold rates in other cities" row is gone (the footer has it).
+              today vs yesterday fits without scrolling (short heads, compact table); weight labels on one line; silver as three tiles; the duplicate &quot;Gold rates in other cities&quot; row is gone (the footer has it).
             </li>
             <li>
               <strong>Components:</strong>
@@ -719,12 +719,12 @@ export default function Page() {
               a one-line summary of the three rates under the price (Overview,
               {' '}
               <code>ds-price-block-lead</code>
-              ); the day's change under every price in the weight table; a GST Include / Leave out switch in the cost calculator; the right rail now lists Gold ETFs and gold mutual funds under the offer (the offer no longer sticks when the rail has lists); Maharashtra cities as pill links; every year since 1964 with See all years. Link rows on the gold page are pills.
+              ); the day&apos;s change under every price in the weight table; a GST Include / Leave out switch in the cost calculator; the right rail now lists Gold ETFs and gold mutual funds under the offer (the offer no longer sticks when the rail has lists); Maharashtra cities as pill links; every year since 1964 with See all years. Link rows on the gold page are pills.
             </li>
             <li>
               <strong>Audit fixes:</strong>
               {' '}
-              FAQ and month folds no longer get a section gap between each other (wrapped, as on the stock page); rail card titles lose the browser's heading margins; the city table puts the state under the city; yesterday's rate in the same type as today's; silver tiles on one line; the cost table right-aligns its numbers with short labels; the units table puts "where you see it" under the unit; legend values end their row on a phone; the comparison of ways to own gold scrolls sideways on a phone; page tabs open with the current tab in view.
+              FAQ and month folds no longer get a section gap between each other (wrapped, as on the stock page); rail card titles lose the browser&apos;s heading margins; the city table puts the state under the city; yesterday&apos;s rate in the same type as today&apos;s; silver tiles on one line; the cost table right-aligns its numbers with short labels; the units table puts &quot;where you see it&quot; under the unit; legend values end their row on a phone; the comparison of ways to own gold scrolls sideways on a phone; page tabs open with the current tab in view.
             </li>
             <li>
               <strong>Components:</strong>
@@ -762,7 +762,7 @@ export default function Page() {
             <li>
               <strong>First screen, trimmed:</strong>
               {' '}
-              the freshness line reads "Last updated: 16 Dec 2026" (the source and what the rate leaves out stay in the notes, the source section and the FAQs); the "24K · 99.9% pure" line is gone and the purity is named in the per line instead ("24K · per 10 grams", following the purity chips).
+              the freshness line reads &quot;Last updated: 16 Dec 2026&quot; (the source and what the rate leaves out stay in the notes, the source section and the FAQs); the &quot;24K · 99.9% pure&quot; line is gone and the purity is named in the per line instead (&quot;24K · per 10 grams&quot;, following the purity chips).
               {' '}
               <code>price-block</code>
               {' '}
@@ -771,7 +771,7 @@ export default function Page() {
             <li>
               <strong>First screen, round 2:</strong>
               {' '}
-              the owner's gold-bars icon (gold pages) and Nifty icon (Nifty 50 pages) in a logo tile, shipped from
+              the owner&apos;s gold-bars icon (gold pages) and Nifty icon (Nifty 50 pages) in a logo tile, shipped from
               {' '}
               <code>foundations/images</code>
               {' '}
@@ -779,7 +779,7 @@ export default function Page() {
               {' '}
               <code>dist/images</code>
               {' '}
-              like the fonts (gold resized from 512 to 96px, 36 KB to 8 KB); "24K · per 10 grams" and "Last updated: 16 Dec 2026" on one line under the price (
+              like the fonts (gold resized from 512 to 96px, 36 KB to 8 KB); &quot;24K · per 10 grams&quot; and &quot;Last updated: 16 Dec 2026&quot; on one line under the price (
               <code>ds-price-block-meta</code>
               , price-block 1.4.0); Purity chips and a Weight select on one line (
               <code>ds-calc-in--2</code>
@@ -795,15 +795,15 @@ export default function Page() {
             <li>
               <strong>Notes trimmed:</strong>
               {' '}
-              the chart's "indicative" line and notes that repeated a table or heading are gone (returns, today vs yesterday, this week, cities, 10 days, months, why rates differ, units, hallmark, the calculators' "rate used"); the rest are one short line each, keeping the market-risk, not-a-recommendation, no-gold-loans and tax lines.
+              the chart&apos;s &quot;indicative&quot; line and notes that repeated a table or heading are gone (returns, today vs yesterday, this week, cities, 10 days, months, why rates differ, units, hallmark, the calculators&apos; &quot;rate used&quot;); the rest are one short line each, keeping the market-risk, not-a-recommendation, no-gold-loans and tax lines.
             </li>
             <li>
               <strong>Fund returns:</strong>
               {' '}
-              1Y and 3Y (yearly average) returns for 8 Gold ETFs and 6 gold mutual funds (Direct, growth), worked out from each scheme's AMFI NAV history to 15 Dec 2026, in the rail lists and the Invest in gold tables, with the date and source under each. Scheme codes are in
+              1Y and 3Y (yearly average) returns for 8 Gold ETFs and 6 gold mutual funds (Direct, growth), worked out from each scheme&apos;s AMFI NAV history to 15 Dec 2026, in the rail lists and the Invest in gold tables, with the date and source under each. Scheme codes are in
               {' '}
               <code>src/gold_data.py</code>
-              . ICICI's fund is listed by its current name, ICICI Prudential Gold ETF FOF.
+              . ICICI&apos;s fund is listed by its current name, ICICI Prudential Gold ETF FOF.
             </li>
             <li>
               <strong>Reveal:</strong>
@@ -813,14 +813,14 @@ export default function Page() {
             <li>
               <strong>Cities and states on the page:</strong>
               {' '}
-              the footer's "Gold rates" list moves into a section on every tab, "Gold Rate Today in Other Cities and States", above Also see: 27 Maharashtra cities, 25 other cities and 24 states and union territories as pills under keyword headings (the Maharashtra pills leave the overview's city table, so nothing repeats). The footer's first tab is optional (
+              the footer&apos;s &quot;Gold rates&quot; list moves into a section on every tab, &quot;Gold Rate Today in Other Cities and States&quot;, above Also see: 27 Maharashtra cities, 25 other cities and 24 states and union territories as pills under keyword headings (the Maharashtra pills leave the overview&apos;s city table, so nothing repeats). The footer&apos;s first tab is optional (
               <code>S.footer(..., None, ...)</code>
               ): the gold pages show Calculators and Learn.
             </li>
             <li>
               <strong>Price block:</strong>
               {' '}
-              the meta line reads "● Last updated: 16 Dec 2026 24K · per 10 grams". The one-sentence summary of the three rates shows on every tab and fills the block's width (price-block 1.4.x: no 64ch cap).
+              the meta line reads &quot;● Last updated: 16 Dec 2026 24K · per 10 grams&quot;. The one-sentence summary of the three rates shows on every tab and fills the block&apos;s width (price-block 1.4.x: no 64ch cap).
             </li>
             <li>
               <strong>Text width:</strong>
@@ -841,17 +841,17 @@ export default function Page() {
               {' '}
               <code>ds-table--even</code>
               {' '}
-              (table 1.6.0): number tables share the width equally on web, so column gaps are regular; the gold number tables use it. The phone weight table notes read "sovereign" and "tola" (no wrapped "1").
+              (table 1.6.0): number tables share the width equally on web, so column gaps are regular; the gold number tables use it. The phone weight table notes read &quot;sovereign&quot; and &quot;tola&quot; (no wrapped &quot;1&quot;).
             </li>
             <li>
               <strong>Design review fixes (web and phone):</strong>
               {' '}
-              the two year tables are one, "Year by Year Since 1964", from one series (every year to 2025, then today), with what moved gold under each year from 2018; short 10-day tile labels; 24K, 22K and 18K in the this-week, 10-day and city tables on every screen (the change column is web-only on a phone); "Mumbai and Other Major Cities"; "24, 22 and 18 Carat" in the today-vs-yesterday title; one tola note; one "not refunded" line; ₹2 lakh written one way; two-column tax cards; one-line unit notes; shorter fund notes; the Invest tab's side column keeps only the account card (its own tables list the funds); the phone account card uses the side card's copy.
+              the two year tables are one, &quot;Year by Year Since 1964&quot;, from one series (every year to 2025, then today), with what moved gold under each year from 2018; short 10-day tile labels; 24K, 22K and 18K in the this-week, 10-day and city tables on every screen (the change column is web-only on a phone); &quot;Mumbai and Other Major Cities&quot;; &quot;24, 22 and 18 Carat&quot; in the today-vs-yesterday title; one tola note; one &quot;not refunded&quot; line; ₹2 lakh written one way; two-column tax cards; one-line unit notes; shorter fund notes; the Invest tab&apos;s side column keeps only the account card (its own tables list the funds); the phone account card uses the side card&apos;s copy.
             </li>
             <li>
               <strong>DS rhythm:</strong>
               {' '}
-              a section h3 sits 16px above its content (layout); a table card in a fold runs to its right edge (accordion); stacked ranges are 24px apart (scale); a sideways-scrolling tab row fades at the edge with more tabs (tabs, chip-fade script); the price block title wraps in balanced lines; the side card's sub line uses the full width.
+              a section h3 sits 16px above its content (layout); a table card in a fold runs to its right edge (accordion); stacked ranges are 24px apart (scale); a sideways-scrolling tab row fades at the edge with more tabs (tabs, chip-fade script); the price block title wraps in balanced lines; the side card&apos;s sub line uses the full width.
             </li>
             <li>
               <strong>DS sync audit:</strong>
@@ -908,12 +908,12 @@ export default function Page() {
             <li>
               <strong>Smoke test:</strong>
               {' '}
-              the gold checks read each page's own rates and the city picker accepts 'Choose a city' on state and India pages.
+              the gold checks read each page&apos;s own rates and the city picker accepts &apos;Choose a city&apos; on state and India pages.
             </li>
             <li>
               <strong>Links:</strong>
               {' '}
-              one name per target: the section bar's first item is "At a glance" (the tab is Overview); the Demat page pill is "Demat account" (the button is Open a Demat account).
+              one name per target: the section bar&apos;s first item is &quot;At a glance&quot; (the tab is Overview); the Demat page pill is &quot;Demat account&quot; (the button is Open a Demat account).
             </li>
           </ul>
           <h2 id="0-24-0-16-dec-2026-gold-rate-today-in-mumbai">0.24.0, 16 Dec 2026 (Gold Rate Today in Mumbai)</h2>
@@ -929,7 +929,7 @@ export default function Page() {
             <code>src/gold_data.py</code>
             ). Research first (
             <code>reference/gold-research/SEO-SERP-RESEARCH.md</code>
-            : Groww, Goodreturns, Paytm and HDFC Bank read for structure and topics only; Moneycontrol refused the fetch, so it is not analysed), then content in our own words from the owner's draft, then the design in the system. All figures are the owner's draft rates dated 16 Dec 2026; the data module is the one place to swap for a live feed.
+            : Groww, Goodreturns, Paytm and HDFC Bank read for structure and topics only; Moneycontrol refused the fetch, so it is not analysed), then content in our own words from the owner&apos;s draft, then the design in the system. All figures are the owner&apos;s draft rates dated 16 Dec 2026; the data module is the one place to swap for a live feed.
           </p>
           <ul>
             <li>
@@ -940,7 +940,7 @@ export default function Page() {
             <li>
               <strong>Left out on purpose:</strong>
               {' '}
-              the draft's 6M and 1Y series (a month with no day, and a figure that disagrees with its own monthly cards), any competitor rate, any rating or count we cannot source, and tax rates (holding periods only).
+              the draft&apos;s 6M and 1Y series (a month with no day, and a figure that disagrees with its own monthly cards), any competitor rate, any rating or count we cannot source, and tax rates (holding periods only).
             </li>
             <li>
               <strong>New component:</strong>
@@ -979,7 +979,7 @@ export default function Page() {
               {' '}
               <code>price-block</code>
               {' '}
-              takes a rate as well as a stock (an "Au" tile,
+              takes a rate as well as a stock (an &quot;Au&quot; tile,
               {' '}
               <code>data-ds-quote</code>
               ,
@@ -1214,30 +1214,30 @@ export default function Page() {
               {' '}
               <code>illustration</code>
               {' '}
-              2.2.1: the step tiles have their soft neutral gradient back, and on a tablet they stop at 288px tall (the drawings had grown to 740px). Page: "What is a Demat account" now has the text on the left and the vault drawing above the order steps on the right, so the two columns balance.
+              2.2.1: the step tiles have their soft neutral gradient back, and on a tablet they stop at 288px tall (the drawings had grown to 740px). Page: &quot;What is a Demat account&quot; now has the text on the left and the vault drawing above the order steps on the right, so the two columns balance.
               {' '}
               <code>steps</code>
               {' '}
-              1.2.1: on a tablet the first step's picture was narrower than the others because its sentence is short; every step now fills the row.
+              1.2.1: on a tablet the first step&apos;s picture was narrower than the others because its sentence is short; every step now fills the row.
             </li>
             <li>
               <strong>First screen and drawings (owner):</strong>
               {' '}
               <code>hero</code>
               {' '}
-              1.8.0. A shorter lead (the fee now lives in the numbers below it), no note under the form (owner: just the number and the button), the labels "Brokerage per order" and "Aadhaar e-KYC" so each reads on one line, "Relationship manager on request" for the same reason, the four key numbers in one bordered card with hairline dividers (a larger label, two by two on phone), tighter spacing so the numbers are in view on a laptop, and the app's icon beside the Android and iOS links.
+              1.8.0. A shorter lead (the fee now lives in the numbers below it), no note under the form (owner: just the number and the button), the labels &quot;Brokerage per order&quot; and &quot;Aadhaar e-KYC&quot; so each reads on one line, &quot;Relationship manager on request&quot; for the same reason, the four key numbers in one bordered card with hairline dividers (a larger label, two by two on phone), tighter spacing so the numbers are in view on a laptop, and the app&apos;s icon beside the Android and iOS links.
               {' '}
               <code>illustration</code>
               {' '}
-              2.2.2: the dashed arrow above the "Start investing" bars is gone (its classes too); the NRI pin now sits on the globe's face instead of its rim; the HUF, company and trust drawing is an office with a door on a low podium, four rows of windows and a flag. The Play Store listing's own images were not used: they carry baked-in captions, a green gradient that is not in the system, a user's first name and a downloads figure.
+              2.2.2: the dashed arrow above the &quot;Start investing&quot; bars is gone (its classes too); the NRI pin now sits on the globe&apos;s face instead of its rim; the HUF, company and trust drawing is an office with a door on a low podium, four rows of windows and a flag. The Play Store listing&apos;s own images were not used: they carry baked-in captions, a green gradient that is not in the system, a user&apos;s first name and a downloads figure.
             </li>
             <li>
               <strong>Final pass (owner: check the whole page, fix UI and UX):</strong>
               {' '}
-              on a tablet (768 to 1024px) the hero form's button sat on top of the field; the two now stack there (
+              on a tablet (768 to 1024px) the hero form&apos;s button sat on top of the field; the two now stack there (
               <code>hero</code>
               {' '}
-              1.8.4). The tablet app column is 300px so the six segments fit. "Photograph" now reads "taken as you sign up" (the old line left "sign-up." alone on a row). Page, spec and demos regenerated together; the app panel, the strip and the form are in
+              1.8.4). The tablet app column is 300px so the six segments fit. &quot;Photograph&quot; now reads &quot;taken as you sign up&quot; (the old line left &quot;sign-up.&quot; alone on a row). Page, spec and demos regenerated together; the app panel, the strip and the form are in
               {' '}
               <code>hero.md</code>
               .
@@ -1245,7 +1245,7 @@ export default function Page() {
             <li>
               <strong>Charges note (owner):</strong>
               {' '}
-              the "As of 14 Dec 2026. GST applies on brokerage and DP charges." sentences are removed; the note keeps the pointer to the full tariff and the brokerage calculator.
+              the &quot;As of 14 Dec 2026. GST applies on brokerage and DP charges.&quot; sentences are removed; the note keeps the pointer to the full tariff and the brokerage calculator.
             </li>
             <li>
               <strong>Header and its menu (owner: use the pre-login header and menu):</strong>
@@ -1292,7 +1292,7 @@ export default function Page() {
               {' '}
               the hero drawing stays web and tablet only (hidden on phone); the step drawings are larger (
               <code>illustration --spot</code>
-              , 40px side padding); the "who can open" drawings are 80px (were 64px), 96px on web.
+              , 40px side padding); the &quot;who can open&quot; drawings are 80px (were 64px), 96px on web.
               {' '}
               <code>hero</code>
               {' '}
@@ -1320,7 +1320,7 @@ export default function Page() {
               {' '}
               <code>--plain</code>
               {' '}
-              (no tiles: icon, title and text on open space; on a tinted band the icon tile turns white). Removed: the Types, Before you open and After you open sections (their answers are now FAQs), the Benefits section (it repeated Why us) and the mid-page "Ready?" strip, so the actions are the hero form, the closing band and the phone bottom bar. FAQs 20 to 17: four that the sections already answer are gone, account types added. Section bar: eight links. Main text about 1,600 words, down from 2,300.
+              (no tiles: icon, title and text on open space; on a tinted band the icon tile turns white). Removed: the Types, Before you open and After you open sections (their answers are now FAQs), the Benefits section (it repeated Why us) and the mid-page &quot;Ready?&quot; strip, so the actions are the hero form, the closing band and the phone bottom bar. FAQs 20 to 17: four that the sections already answer are gone, account types added. Section bar: eight links. Main text about 1,600 words, down from 2,300.
             </li>
             <li>
               <strong>Hero redesign (owner: as a UI/UX expert):</strong>
@@ -1331,7 +1331,7 @@ export default function Page() {
               {' '}
               <code>--fs-display</code>
               {' '}
-              (36px on phone, 44px from 641px, 48px from 1025px). The lead now carries the offer (paperless KYC, no opening fee, flat ₹11), so the points list is gone. The drawing sits on a soft disc. The facts are an open strip under a hairline, four across with dividers on web, each value large and above its label (owner: like Groww's strip, with our data): ₹0 opening fee, ₹11 per executed order, paperless KYC, SEBI-registered broker. No customer count or AMC figure until the owner supplies them. Tablet: a 200px drawing beside the copy instead of a large one under it. More room above and below.
+              (36px on phone, 44px from 641px, 48px from 1025px). The lead now carries the offer (paperless KYC, no opening fee, flat ₹11), so the points list is gone. The drawing sits on a soft disc. The facts are an open strip under a hairline, four across with dividers on web, each value large and above its label (owner: like Groww&apos;s strip, with our data): ₹0 opening fee, ₹11 per executed order, paperless KYC, SEBI-registered broker. No customer count or AMC figure until the owner supplies them. Tablet: a 200px drawing beside the copy instead of a large one under it. More room above and below.
             </li>
             <li>
               <strong>Phone fixes:</strong>
@@ -1340,10 +1340,10 @@ export default function Page() {
               {' '}
               <code>field</code>
               {' '}
-              draws its edge as an inset ring instead of a border. The charges table drops its "What it is" column on phones and shows a short line under each charge name (
+              draws its edge as an inset ring instead of a border. The charges table drops its &quot;What it is&quot; column on phones and shows a short line under each charge name (
               <code>table</code>
               {' '}
-              1.4.1: a row heading can carry a note, as a cell can). The Demat vs trading vs bank table is turned round (a row per account: what it does, what it holds, who keeps it) and folds the same way, so it fits a phone without sideways scrolling; its all-"Yes" row is gone, as the note under the table says it.
+              1.4.1: a row heading can carry a note, as a cell can). The Demat vs trading vs bank table is turned round (a row per account: what it does, what it holds, who keeps it) and folds the same way, so it fits a phone without sideways scrolling; its all-&quot;Yes&quot; row is gone, as the note under the table says it.
             </li>
             <li>
               <strong>Dark theme:</strong>
@@ -1372,11 +1372,11 @@ export default function Page() {
             <li>
               <strong>Hero form (owner):</strong>
               {' '}
-              the hero's action is now a mobile-number form:
+              the hero&apos;s action is now a mobile-number form:
               {' '}
               <code>field</code>
               {' '}
-              with a +91 prefix, numeric keypad on phones, the browser's own checks (10 digits starting 6 to 9), and the "Open free Demat account" button, which posts the number to the onboarding site. A one-line note says an OTP will be sent. The "See the four steps" link is gone.
+              with a +91 prefix, numeric keypad on phones, the browser&apos;s own checks (10 digits starting 6 to 9), and the &quot;Open free Demat account&quot; button, which posts the number to the onboarding site. A one-line note says an OTP will be sent. The &quot;See the four steps&quot; link is gone.
               {' '}
               <code>hero</code>
               {' '}
@@ -1407,7 +1407,7 @@ export default function Page() {
             <code>src/demat.py</code>
             , built with the other pages). Research first (
             <code>reference/open-demat-research/SEO-SERP-RESEARCH.md</code>
-            , Groww as the benchmark plus the brokers ranking for "open demat account"), then content in our own words, then the design in the system. The owner's draft supplied the facts (₹0 opening fee, ₹11 per executed order or 2.5% if lower, MTF at 14%, NSDL and CDSL, account types).
+            , Groww as the benchmark plus the brokers ranking for &quot;open demat account&quot;), then content in our own words, then the design in the system. The owner&apos;s draft supplied the facts (₹0 opening fee, ₹11 per executed order or 2.5% if lower, MTF at 14%, NSDL and CDSL, account types).
           </p>
           <ul>
             <li>
@@ -1416,7 +1416,7 @@ export default function Page() {
               hero with an isometric drawing and four key numbers; plain section bar; why us; four steps with a drawing each and an inline call to action; documents; who can open (with drawings); charges and AMC (AMC and DP amounts point to the pricing page until the owner gives the tariff); what a demat account is and how an order settles (split section); demat vs trading vs bank account; types; what you can invest in; benefits; before you open (nominee, DDPI, security); after you open (BO and DP ID, moving shares, statements); 20 FAQs in a split section, server-rendered and matched to the JSON-LD; closing band; also see. Full width, no side card. Title, description and H1 from the research. JSON-LD: Organization (with the SEBI registration), WebPage with
               {' '}
               <code>dateModified</code>
-              , BreadcrumbList, HowTo, FAQPage. Left out of the draft: the unsourced rating, video view counts and testimonials (their names match another broker's), and internal notes.
+              , BreadcrumbList, HowTo, FAQPage. Left out of the draft: the unsourced rating, video view counts and testimonials (their names match another broker&apos;s), and internal notes.
             </li>
             <li>
               <strong>Colour (owner):</strong>
@@ -1531,7 +1531,7 @@ export default function Page() {
               ,
               {' '}
               <code>--ends</code>
-              ). New "Script hooks" sections in table, card, event, legend, price block, bottom bar, header, icon button, bar chart and stat name every
+              ). New &quot;Script hooks&quot; sections in table, card, event, legend, price block, bottom bar, header, icon button, bar chart and stat name every
               {' '}
               <code>data-ds-*</code>
               {' '}
@@ -1540,7 +1540,7 @@ export default function Page() {
             <li>
               <strong>Docs site:</strong>
               {' '}
-              every component page ends with a generated "In the code" block: its classes and the pages that use it. The foundations page lists the type role classes. Pages of removed components are deleted on each build (two stale "subnav" pages were left from 0.16.0).
+              every component page ends with a generated &quot;In the code&quot; block: its classes and the pages that use it. The foundations page lists the type role classes. Pages of removed components are deleted on each build (two stale &quot;subnav&quot; pages were left from 0.16.0).
             </li>
             <li>
               <strong>Removed, unused anywhere:</strong>
@@ -1682,7 +1682,7 @@ export default function Page() {
               {' '}
               <code>globe</code>
               {' '}
-              1.0.0, world markets on a canvas globe with the selected market and regions beside it (v1's globe, on tokens).
+              1.0.0, world markets on a canvas globe with the selected market and regions beside it (v1&apos;s globe, on tokens).
             </li>
             <li>
               <strong>Changed:</strong>
@@ -1727,17 +1727,17 @@ export default function Page() {
               {' '}
               {"the stock F&O page had two elements with"}
               {' '}
-              <code>id="top"</code>
+              <code>id=&quot;top&quot;</code>
               {' '}
-              (the price block and Top options), so the section bar's "Top options" jumped to the top of the page; Top options is now
+              (the price block and Top options), so the section bar&apos;s &quot;Top options&quot; jumped to the top of the page; Top options is now
               {' '}
               <code>#top-options</code>
-              . The 0.18.0 doc sync had written broken versions into 24 CSS headers ("table v1.3.0.2.1"); all repaired.
+              . The 0.18.0 doc sync had written broken versions into 24 CSS headers (&quot;table v1.3.0.2.1&quot;); all repaired.
             </li>
             <li>
               <strong>Stock pages (owner, same day):</strong>
               {' '}
-              the "Delayed prices as of …" line is back under the price on all five stock pages, as on the index pages (this reverses the 0.17.0 decision). It prints the stock data's own time, 04 Dec 2026, 1:24 PM IST, and follows the feed.
+              the &quot;Delayed prices as of …&quot; line is back under the price on all five stock pages, as on the index pages (this reverses the 0.17.0 decision). It prints the stock data&apos;s own time, 04 Dec 2026, 1:24 PM IST, and follows the feed.
             </li>
             <li>
               <strong>Gates:</strong>
@@ -1755,12 +1755,12 @@ export default function Page() {
             <li>
               <strong>Defects fixed:</strong>
               {' '}
-              the price chart has a 56px axis gutter, so ticks, "Prev close" and the candle chip no longer sit on the line (
+              the price chart has a 56px axis gutter, so ticks, &quot;Prev close&quot; and the candle chip no longer sit on the line (
               <code>price-chart</code>
               {' '}
               {"1.4.0); the F&O top options table fits a phone ("}
               <code>ds-table--compact</code>
-              , "1320 Call" on phone); the two meter cards sit level; the pivot row is tinted across every cell; negatives print a true minus everywhere (
+              , &quot;1320 Call&quot; on phone); the two meter cards sit level; the pivot row is tinted across every cell; negatives print a true minus everywhere (
               <code>render.indian</code>
               ,
               {' '}
@@ -1771,7 +1771,7 @@ export default function Page() {
               ); footer link lists are one per row on phone and a 2- or 3-column grid wider; tile values line up when a label wraps; option-chain bars stop short of the card edge; in-the-money cells, the strike column and event date tiles use
               {' '}
               <code>--bg-tint</code>
-              , which shows in dark; "Login / Sign up" lost its extra gap; heading tails are regular weight; the Events and option-chain intros are small grey lines under their titles.
+              , which shows in dark; &quot;Login / Sign up&quot; lost its extra gap; heading tails are regular weight; the Events and option-chain intros are small grey lines under their titles.
             </li>
             <li>
               <strong>Taken from the old pages:</strong>
@@ -1786,7 +1786,7 @@ export default function Page() {
               <code>ds-columns--up</code>
               {"); the account card shows at the end of Technicals, F&O, News and Events on phone and tablet ("}
               <code>ds-cta--no-rail</code>
-              ); How to buy is one card with brand step numbers and the brokerage as its foot; the shareholding centre value is 22px; the OI summary aligns put left, ratio centre, call right; "See more ›" and "Show all strikes ›" have a chevron and one line above; the overview ends with an "Also see" row; depth totals are primary text; FAQ lists are ruled top and bottom; footer legal lines run the full width and the link columns sit at the right; delivery takeaways sit inside the delivery card; pivot points show every method side by side on web (chips on phone,
+              ); How to buy is one card with brand step numbers and the brokerage as its foot; the shareholding centre value is 22px; the OI summary aligns put left, ratio centre, call right; &quot;See more ›&quot; and &quot;Show all strikes ›&quot; have a chevron and one line above; the overview ends with an &quot;Also see&quot; row; depth totals are primary text; FAQ lists are ruled top and bottom; footer legal lines run the full width and the link columns sit at the right; delivery takeaways sit inside the delivery card; pivot points show every method side by side on web (chips on phone,
               {' '}
               <code>ds-phone-only</code>
               {' '}
@@ -1798,7 +1798,7 @@ export default function Page() {
             <li>
               <strong>Judgment calls, all taken:</strong>
               {' '}
-              shareholding rows on web carry the bar inline; the technical summary card is compact; link lists space links 24px apart; "View financials →" is an arrow link (
+              shareholding rows on web carry the bar inline; the technical summary card is compact; link lists space links 24px apart; &quot;View financials →&quot; is an arrow link (
               <code>ds-link--arrow</code>
               ); event names are 16px; news headlines are regular weight at one measure; the news disclaimer appears once; bold in prose is 600; chip rows fade at an edge with more chips (
               <code>ds.js</code>
@@ -1828,7 +1828,7 @@ export default function Page() {
               ,
               {' '}
               <code>--ls-caps</code>
-              . Specs updated with a "Changed in 0.18.0" section for 24 components and patterns.
+              . Specs updated with a &quot;Changed in 0.18.0&quot; section for 24 components and patterns.
             </li>
             <li>
               <strong>Gates:</strong>
@@ -1840,7 +1840,7 @@ export default function Page() {
             0.17.0, 14 Dec 2026, 4:30 PM IST (design review of the stock pages: first screen, chart motion as on the old pages, layout bugs)
           </h2>
           <p>
-            Reviewed with the old pages as a reference, not a template: v1's better choices were taken, v2's own kept where they read better. The type scale is unchanged (the roles from 0.15.0); only the price takes the old pages' display size.
+            Reviewed with the old pages as a reference, not a template: v1&apos;s better choices were taken, v2&apos;s own kept where they read better. The type scale is unchanged (the roles from 0.15.0); only the price takes the old pages&apos; display size.
           </p>
           <ul>
             <li>
@@ -1850,7 +1850,7 @@ export default function Page() {
               <code>price-block</code>
               ), at 32px phone and 36px web (
               <code>--fs-xxl</code>
-              ); the "Delayed prices" line is left out of the stock pages (owner decision, 14 Dec 2026); logo 24px phone and 32px web, with the version for the current background (the word SECURITIES was invisible on light); more air above the breadcrumb; search says "Search stocks"; the selected tab in the brand text colour; the side card starts level with the logo, with its icon in a tinted tile, a quieter sub line and 16px ticks.
+              ); the &quot;Delayed prices&quot; line is left out of the stock pages (owner decision, 14 Dec 2026); logo 24px phone and 32px web, with the version for the current background (the word SECURITIES was invisible on light); more air above the breadcrumb; search says &quot;Search stocks&quot;; the selected tab in the brand text colour; the side card starts level with the logo, with its icon in a tinted tile, a quieter sub line and 16px ticks.
             </li>
             <li>
               <strong>price-chart 1.3.0, the chart as on the old pages:</strong>
@@ -1903,12 +1903,12 @@ export default function Page() {
               {' '}
               <code>ds-columns--latest</code>
               {' '}
-              marks the newest column; link lists: short links share a row on a phone; Quick read leads with the reading, not a repeat of the number; the financial chart note says "Select a year to see its figures."; tabs, cta, price-block docs updated.
+              marks the newest column; link lists: short links share a row on a phone; Quick read leads with the reading, not a repeat of the number; the financial chart note says &quot;Select a year to see its figures.&quot;; tabs, cta, price-block docs updated.
             </li>
             <li>
               <strong>Chart hover as on the old pages (line and candles):</strong>
               {' '}
-              the chart after the pointer dims, a crosshair follows, a point in the up or down colour replaces the end dot, and a time pill sits at the bottom of the plot; the price and change above the chart follow the pointer and return on leave. Candles get a faint band, a dashed price line with a price chip on the right edge, and an O H L C line at the top of the plot. There is no volume in the data, so the old pages' Vol is not shown.
+              the chart after the pointer dims, a crosshair follows, a point in the up or down colour replaces the end dot, and a time pill sits at the bottom of the plot; the price and change above the chart follow the pointer and return on leave. Candles get a faint band, a dashed price line with a price chip on the right edge, and an O H L C line at the top of the plot. There is no volume in the data, so the old pages&apos; Vol is not shown.
             </li>
             <li>
               <strong>Logos are square tiles everywhere</strong>
@@ -1931,7 +1931,7 @@ export default function Page() {
             <li>
               <strong>Docs in step with the pages:</strong>
               {' '}
-              each component changed in this release has its CSS version bumped and a "Changed in 0.17.0" section in its spec (price-chart, price-block, table, avatar, cta, tabs, bar, donut, gauge, meter, column-chart, bar-chart, option-chain, accordion, layout, link). Before this they still described the earlier behaviour.
+              each component changed in this release has its CSS version bumped and a &quot;Changed in 0.17.0&quot; section in its spec (price-chart, price-block, table, avatar, cta, tabs, bar, donut, gauge, meter, column-chart, bar-chart, option-chain, accordion, layout, link). Before this they still described the earlier behaviour.
             </li>
             <li>
               <strong>New gates:</strong>
@@ -1951,7 +1951,7 @@ export default function Page() {
               <code>--fs-lg</code>
               , was 18 / 22), sub-headings 16 / 18 (
               <code>--fs-h3</code>
-              , was 15 / 16, the same size as the numbers under them), Quick read values move down to the sub-heading size (they were 22px on web, bigger than their own "Quick read" heading and as big as the section titles). Numbers, reading text and labels are unchanged. Steps now run price 32/36, titles 20/24, sub-heads 16/18, numbers 15/16, text 14/15, labels 12.
+              , was 15 / 16, the same size as the numbers under them), Quick read values move down to the sub-heading size (they were 22px on web, bigger than their own &quot;Quick read&quot; heading and as big as the section titles). Numbers, reading text and labels are unchanged. Steps now run price 32/36, titles 20/24, sub-heads 16/18, numbers 15/16, text 14/15, labels 12.
             </li>
             <li>
               <strong>Market depth:</strong>
@@ -2009,7 +2009,7 @@ export default function Page() {
               {' '}
               <code>--sp</code>
               {' '}
-              40 to 48 on phone, 72 on web; sections 40; notes sit 12 below their card, a second note 8 below the first, "Learn more" 24 below.
+              40 to 48 on phone, 72 on web; sections 40; notes sit 12 below their card, a second note 8 below the first, &quot;Learn more&quot; 24 below.
             </li>
             <li>
               <strong>stat</strong>
@@ -2067,7 +2067,7 @@ export default function Page() {
             0.14.0, 11 Dec 2026 (the first full page; financials, shareholding and quick read back to the old design)
           </h2>
           <p>
-            Owner direction: use the old stock page's content, UX and UI throughout; reuse the old site's code where it helps. Decisions: sample data for market depth and circuit limits; the "Flat ₹11" wording stays (no compliance sign-off needed); 6M and 5Y chart data.
+            Owner direction: use the old stock page&apos;s content, UX and UI throughout; reuse the old site&apos;s code where it helps. Decisions: sample data for market depth and circuit limits; the &quot;Flat ₹11&quot; wording stays (no compliance sign-off needed); 6M and 5Y chart data.
           </p>
           <ul>
             <li>
@@ -2099,12 +2099,12 @@ export default function Page() {
             <li>
               <strong>6M and 5Y chart data</strong>
               {' '}
-              are derived from the real 1-year and all-time series (as the old page did), not made up. Sample values stay labelled on the page: market depth, circuit limits, DII and FII split, the peers' 1-day lines, quarterly financials.
+              are derived from the real 1-year and all-time series (as the old page did), not made up. Sample values stay labelled on the page: market depth, circuit limits, DII and FII split, the peers&apos; 1-day lines, quarterly financials.
             </li>
             <li>
               <strong>bar-chart</strong>
               {' '}
-              2.0.0 (breaking markup): the old financials chart back. Annual / Quarterly chips, Revenue and Profit toggle keys that show the period's value and growth, net margin, paired bars with a right-hand axis and dashed gridlines, a lit selected column. Server-printed by
+              2.0.0 (breaking markup): the old financials chart back. Annual / Quarterly chips, Revenue and Profit toggle keys that show the period&apos;s value and growth, net margin, paired bars with a right-hand axis and dashed gridlines, a lit selected column. Server-printed by
               {' '}
               <code>tools/render.py</code>
               , redrawn by
@@ -2210,7 +2210,7 @@ export default function Page() {
               {' '}
               <code>.ds-page</code>
               {' '}
-              had the browser's 8px body margin.
+              had the browser&apos;s 8px body margin.
             </li>
             <li>
               {"Not on the page yet: the Overview / Technicals / F&O / News / Events tab bar (the four pages do not exist; see the plan in"}
@@ -2220,7 +2220,7 @@ export default function Page() {
             </li>
           </ul>
           <h2 id="0-13-0-11-dec-2026-back-to-the-previous-version-s-design-360px-phone-baseline">
-            0.13.0, 11 Dec 2026 (back to the previous version's design; 360px phone baseline)
+            0.13.0, 11 Dec 2026 (back to the previous version&apos;s design; 360px phone baseline)
           </h2>
           <p>
             Owner direction: the old pages are the design and responsiveness reference (
@@ -2234,7 +2234,7 @@ export default function Page() {
             <li>
               <strong>price-chart</strong>
               {' '}
-              1.2.0: the old axis is back. Two round price ticks on faint dashed gridlines, a dot on the high and low, a ringed dot on the last price. 1D now runs on the session clock (9:15 AM to 3:30 PM, five time labels) so a part-day line stops where trading stopped. On phone the period row and the line/candle switch share one line and 3M and 3Y step aside, as on the old page. Readout shows "1D" beside the change.
+              1.2.0: the old axis is back. Two round price ticks on faint dashed gridlines, a dot on the high and low, a ringed dot on the last price. 1D now runs on the session clock (9:15 AM to 3:30 PM, five time labels) so a part-day line stops where trading stopped. On phone the period row and the line/candle switch share one line and 3M and 3Y step aside, as on the old page. Readout shows &quot;1D&quot; beside the change.
             </li>
             <li>
               New pattern
@@ -2245,7 +2245,7 @@ export default function Page() {
               {' '}
               <code>RELIANCE · NSE</code>
               {' '}
-              switch, title with a muted "Share Price", large price coloured by direction with its change and "1D", amber-dot delayed line.
+              switch, title with a muted &quot;Share Price&quot;, large price coloured by direction with its change and &quot;1D&quot;, amber-dot delayed line.
             </li>
             <li>
               <strong>icon-button</strong>
@@ -2259,7 +2259,7 @@ export default function Page() {
             <li>
               <strong>cta</strong>
               {' '}
-              1.1.0: bordered card, icon header, green ticks, ruled checklist, "Calculate your brokerage →" link.
+              1.1.0: bordered card, icon header, green ticks, ruled checklist, &quot;Calculate your brokerage →&quot; link.
             </li>
             <li>
               <strong>stat</strong>
@@ -2270,7 +2270,7 @@ export default function Page() {
               : green bullets.
               {' '}
               <strong>clamp</strong>
-              : "Read more ›" with a chevron and a 44px tap height.
+              : &quot;Read more ›&quot; with a chevron and a 44px tap height.
             </li>
             <li>
               <strong>table</strong>
@@ -2287,7 +2287,7 @@ export default function Page() {
             </li>
             <li>
               <strong>header</strong>
-              : search shows "Search" and gives its shortcut-badge room back on phone (the text was cut to "Sear" at 360).
+              : search shows &quot;Search&quot; and gives its shortcut-badge room back on phone (the text was cut to &quot;Sear&quot; at 360).
             </li>
             <li>Chart controls no longer clip the line/candle switch at 360.</li>
             <li>
@@ -2295,7 +2295,7 @@ export default function Page() {
               {' '}
               <code>h3</code>
               {' '}
-              inside a component (CTA and card titles looked like grey labels); now only the demo's own headings. Preview defaults to
+              inside a component (CTA and card titles looked like grey labels); now only the demo&apos;s own headings. Preview defaults to
               {' '}
               <strong>Phone 360</strong>
               ; the bottom-bar frame is 360 wide.
@@ -2375,7 +2375,7 @@ export default function Page() {
               {' '}
               <strong>live preview</strong>
               {' '}
-              in a real iframe at Phone 390, Tablet 768 or Web 1280 (so media queries behave as for a visitor; phone first), light or dark with the theme button, the demo markup, and the spec from the component's own
+              in a real iframe at Phone 390, Tablet 768 or Web 1280 (so media queries behave as for a visitor; phone first), light or dark with the theme button, the demo markup, and the spec from the component&apos;s own
               {' '}
               <code>.md</code>
               . Menu filter,
@@ -2483,7 +2483,7 @@ export default function Page() {
               {' '}
               <strong>cta</strong>
               {' '}
-              (the "open an account" card; sticky on web),
+              (the &quot;open an account&quot; card; sticky on web),
               {' '}
               <strong>clamp</strong>
               {' '}
@@ -2538,11 +2538,11 @@ export default function Page() {
               (in
               {' '}
               <code>tools/audit.py</code>
-              , run at phone width). It measures each control's real hit area, including the
+              , run at phone width). It measures each control&apos;s real hit area, including the
               {' '}
               <code>::after</code>
               {' '}
-              widener. First run found 7 failures; all fixed: small buttons were 42px (the border sits outside the measured box), "Read more" text buttons were 24px, and link-list rows were 32px on phones (now 44px on every screen, replacing the earlier 32px compromise).
+              widener. First run found 7 failures; all fixed: small buttons were 42px (the border sits outside the measured box), &quot;Read more&quot; text buttons were 24px, and link-list rows were 32px on phones (now 44px on every screen, replacing the earlier 32px compromise).
             </li>
             <li>
               Hierarchy: stat values and scale end values are now
@@ -2565,7 +2565,7 @@ export default function Page() {
               {' '}
               <strong>info</strong>
               {' '}
-              (the "i" beside jargon; opens on hover, keyboard focus and tap; stays inside the screen; Escape closes),
+              (the &quot;i&quot; beside jargon; opens on hover, keyboard focus and tap; stays inside the screen; Escape closes),
               {' '}
               <strong>tick</strong>
               {' '}
@@ -2635,7 +2635,7 @@ export default function Page() {
           <h2 id="0-7-0-09-dec-2026-signature-features-restored-motion-and-interactions">0.7.0, 09 Dec 2026 (signature features restored; motion and interactions)</h2>
           <ul>
             <li>
-              Owner feedback: keep the old site's character. Restored: the
+              Owner feedback: keep the old site&apos;s character. Restored: the
               {' '}
               <strong>dotted-fade price chart</strong>
               {' '}
@@ -2675,7 +2675,7 @@ export default function Page() {
               layer (the theme toggle showed both icons); chart hover guarded against hidden plots; theme toggle still applies if the browser never reaches a frame; chart time labels use the real last timestamp.
             </li>
             <li>
-              Note: the 0.4.0 to 0.6.0 simplification removed the dotted fill and the scale colour. That went against the owner's intent and is reversed here.
+              Note: the 0.4.0 to 0.6.0 simplification removed the dotted fill and the scale colour. That went against the owner&apos;s intent and is reversed here.
             </li>
           </ul>
           <h2 id="0-6-0-09-dec-2026-trust-and-accessibility">0.6.0, 09 Dec 2026 (trust and accessibility)</h2>
@@ -2685,14 +2685,14 @@ export default function Page() {
               {' '}
               <strong>asof</strong>
               {' '}
-              (the "As of 1:24 PM IST · NSE · Delayed 15 min" line under every data block). It replaces the old free-form
+              (the &quot;As of 1:24 PM IST · NSE · Delayed 15 min&quot; line under every data block). It replaces the old free-form
               {' '}
               <code>.ds-note</code>
               {' '}
               (removed from base).
             </li>
             <li>
-              Stat: demo and guidance for "meaning next to the number" (a plain comparison in the sub-line, never advice).
+              Stat: demo and guidance for &quot;meaning next to the number&quot; (a plain comparison in the sub-line, never advice).
             </li>
             <li>
               New gate:
@@ -2764,7 +2764,7 @@ export default function Page() {
           <ul>
             <li>
               <code>DIRECTION.md</code>
-              : added "Where we are better" (honest data, meaning next to numbers, speed, accessibility, cost at the decision, one signature element).
+              : added &quot;Where we are better&quot; (honest data, meaning next to numbers, speed, accessibility, cost at the decision, one signature element).
             </li>
             <li>
               Build: size budget gate (gzipped CSS under 30 KB).
@@ -2812,7 +2812,7 @@ export default function Page() {
               <code>style</code>
               {' '}
               may now set custom properties only (
-              <code>style="--v:62%"</code>
+              <code>style=&quot;--v:62%&quot;</code>
               ), which is how data reaches a bar.
             </li>
             <li>

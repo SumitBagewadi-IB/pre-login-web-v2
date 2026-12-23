@@ -120,7 +120,7 @@ export default function Page() {
                     <span className="ds-price-block-per" data-q="per">999 · per kg</span>
                   </div>
                   <p className="ds-price-block-lead">
-                    Today's silver price in Maharashtra, shown for Mumbai, is
+                    Today&apos;s silver price in Maharashtra, shown for Mumbai, is
                     {' '}
                     <b>₹165.00</b>
                     {' '}
@@ -272,7 +272,7 @@ export default function Page() {
               </div>
             </div>
             <section className="ds-section" id="state-overview">
-              <h2>Today's Silver Rate in Maharashtra at a Glance</h2>
+              <h2>Today&apos;s Silver Rate in Maharashtra at a Glance</h2>
               <div className="ds-prose ds-prose--full">
                 <p>
                   The
@@ -293,7 +293,7 @@ export default function Page() {
                     Across Mumbai, Navi Mumbai, Thane, Pune, Nashik and Nagpur, 999 silver runs from ₹165.00 to ₹165.02 per gram.
                   </li>
                   <li>
-                    A jeweller's bill adds 3% GST and making charges to these rates:
+                    A jeweller&apos;s bill adds 3% GST and making charges to these rates:
                     {' '}
                     <a href="/silver-rates/silver-rate-today-in-mumbai/calculator#cost-calculator">work out the total</a>
                     .
@@ -395,7 +395,7 @@ export default function Page() {
             </section>
             <section className="ds-section" id="faq">
               <h2>Silver Rate in Maharashtra: Frequently Asked Questions</h2>
-              <p className="ds-prose ds-prose--full">What people ask about today's rate, using the figures on this page.</p>
+              <p className="ds-prose ds-prose--full">What people ask about today&apos;s rate, using the figures on this page.</p>
               <div>
                 <details className="ds-accordion" name="faq" open>
                   <summary>What is the silver rate in Maharashtra today?</summary>
@@ -417,7 +417,7 @@ export default function Page() {
                   <summary>Is the silver rate the same in every city of Maharashtra?</summary>
                   <div className="ds-accordion-body">
                     <p>
-                      Across Mumbai, Navi Mumbai, Thane, Pune, Nashik and Nagpur, 999 silver runs from ₹165.00 to ₹165.02 per gram. Silver rates stay close from city to city. Local taxes and levies, transport and dealers' margins differ a little, so check the city page for your market.
+                      Across Mumbai, Navi Mumbai, Thane, Pune, Nashik and Nagpur, 999 silver runs from ₹165.00 to ₹165.02 per gram. Silver rates stay close from city to city. Local taxes and levies, transport and dealers&apos; margins differ a little, so check the city page for your market.
                     </p>
                   </div>
                 </details>
@@ -432,7 +432,7 @@ export default function Page() {
                 <details className="ds-accordion" name="faq">
                   <summary>How much did the silver rate change today in Maharashtra?</summary>
                   <div className="ds-accordion-body">
-                    <p>999 silver rose ₹0.61 per gram (0.37%) from yesterday's ₹164.39, to ₹165.00.</p>
+                    <p>999 silver rose ₹0.61 per gram (0.37%) from yesterday&apos;s ₹164.39, to ₹165.00.</p>
                   </div>
                 </details>
               </div>

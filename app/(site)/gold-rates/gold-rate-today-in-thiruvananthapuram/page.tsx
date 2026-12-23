@@ -123,7 +123,7 @@ export default function Page() {
                     <span className="ds-price-block-per" data-q="per">24K · per 10 grams</span>
                   </div>
                   <p className="ds-price-block-lead">
-                    Today's gold price in Thiruvananthapuram is
+                    Today&apos;s gold price in Thiruvananthapuram is
                     {' '}
                     <b>₹12,777</b>
                     {' '}
@@ -277,14 +277,14 @@ export default function Page() {
             </div>
             <section className="ds-section" id="overview">
               <h2>
-                Today's Gold Rate in Thiruvananthapuram at a Glance
+                Today&apos;s Gold Rate in Thiruvananthapuram at a Glance
                 {' '}
                 <span className="ds-info">
                   <button type="button" aria-label="About the rate range" aria-expanded="false" aria-describedby="tip1">
                     <i className="ds-icon ds-icon--info" aria-hidden="true"></i>
                   </button>
                   <span className="ds-info-tip" role="tooltip" id="tip1">
-                    Where today's 24K rate sits between the lowest and highest rate over the period, per 10 grams
+                    Where today&apos;s 24K rate sits between the lowest and highest rate over the period, per 10 grams
                   </span>
                 </span>
               </h2>
@@ -308,7 +308,7 @@ export default function Page() {
                   <li>24K gold fell ₹16 per gram since yesterday; 22K fell ₹15 and 18K ₹12.</li>
                   <li>After a fall of 8.53% in November, 24K gold is up 1.39% so far in December.</li>
                   <li>
-                    A jeweller's bill adds 3% GST, making charges, wastage and the hallmarking fee to these rates:
+                    A jeweller&apos;s bill adds 3% GST, making charges, wastage and the hallmarking fee to these rates:
                     {' '}
                     <a href="/gold-rates/gold-rate-today-in-kochi/calculator#cost-calculator">work out the total</a>
                     .
@@ -316,7 +316,7 @@ export default function Page() {
                 </ul>
               </div>
               <h3>
-                Where today's 24K rate sits
+                Where today&apos;s 24K rate sits
                 {' '}
                 <small className="ds-asof">per 10 grams</small>
               </h3>
@@ -368,7 +368,7 @@ export default function Page() {
               <h3>
                 Returns
                 {' '}
-                <small className="ds-asof">24K, to today's rate</small>
+                <small className="ds-asof">24K, to today&apos;s rate</small>
               </h3>
               <dl className="ds-stats ds-stats--tiles ds-stats--phone-3 ds-stats--web-7">
                 <div className="ds-stat">
@@ -415,7 +415,7 @@ export default function Page() {
                 </div>
               </dl>
               <p className="ds-asof">
-                Returns show the change in the 24K rate over each period up to today's rate. Updated 16 Dec 2026.
+                Returns show the change in the 24K rate over each period up to today&apos;s rate. Updated 16 Dec 2026.
               </p>
               <p className="ds-link-list">
                 <span>Learn more:</span>
@@ -910,10 +910,10 @@ export default function Page() {
             </section>
             <section className="ds-section" id="faq">
               <h2>Gold Rate in Thiruvananthapuram: Frequently Asked Questions</h2>
-              <p className="ds-prose ds-prose--full">What people ask about today's rate, using the figures on this page.</p>
+              <p className="ds-prose ds-prose--full">What people ask about today&apos;s rate, using the figures on this page.</p>
               <div>
                 <details className="ds-accordion" name="faq" open>
-                  <summary>What is today's gold rate in Thiruvananthapuram for 24K, 22K and 18K gold?</summary>
+                  <summary>What is today&apos;s gold rate in Thiruvananthapuram for 24K, 22K and 18K gold?</summary>
                   <div className="ds-accordion-body">
                     <p>
                       On 16 Dec 2026, 24K gold (99.9%) is ₹12,777 per gram (₹1,27,770 per 10 grams), 22K gold (91.6%) is ₹11,712 per gram (₹1,17,120 per 10 grams) and 18K gold (75%) is ₹9,583 per gram (₹95,830 per 10 grams). These rates are before 3% GST, making charges and the hallmarking fee.
@@ -924,7 +924,7 @@ export default function Page() {
                   <summary>How much did the gold rate change today compared with yesterday?</summary>
                   <div className="ds-accordion-body">
                     <p>
-                      24K gold fell ₹16 per gram (₹160 per 10 grams, 0.13%) from yesterday's ₹12,793. 22K fell ₹15 per gram (0.13%) from ₹11,727, and 18K fell ₹12 per gram (0.13%) from ₹9,595.
+                      24K gold fell ₹16 per gram (₹160 per 10 grams, 0.13%) from yesterday&apos;s ₹12,793. 22K fell ₹15 per gram (0.13%) from ₹11,727, and 18K fell ₹12 per gram (0.13%) from ₹9,595.
                     </p>
                   </div>
                 </details>
@@ -940,7 +940,7 @@ export default function Page() {
                   <summary>Why is the gold rate different in different cities?</summary>
                   <div className="ds-accordion-body">
                     <p>
-                      Local taxes and levies, transport and insurance, local demand and dealers' margins all differ a little from city to city. On this page, 24K gold in Chennai is ₹68 per gram above Thiruvananthapuram.
+                      Local taxes and levies, transport and insurance, local demand and dealers&apos; margins all differ a little from city to city. On this page, 24K gold in Chennai is ₹68 per gram above Thiruvananthapuram.
                     </p>
                   </div>
                 </details>
@@ -948,7 +948,7 @@ export default function Page() {
                   <summary>Is gold cheaper in Kochi than in Thiruvananthapuram today?</summary>
                   <div className="ds-accordion-body">
                     <p>
-                      On 16 Dec 2026, 24K gold is ₹12,777 per gram in Thiruvananthapuram and ₹12,775 in Kochi, so Kochi is ₹2 per gram cheaper. Jewellers' making charges, wastage and the 3% GST decide the final bill more than a gap of a few rupees on the rate.
+                      On 16 Dec 2026, 24K gold is ₹12,777 per gram in Thiruvananthapuram and ₹12,775 in Kochi, so Kochi is ₹2 per gram cheaper. Jewellers&apos; making charges, wastage and the 3% GST decide the final bill more than a gap of a few rupees on the rate.
                     </p>
                   </div>
                 </details>
@@ -972,7 +972,7 @@ export default function Page() {
                   <summary>What will the gold rate be tomorrow in Thiruvananthapuram?</summary>
                   <div className="ds-accordion-body">
                     <p>
-                      No one can say for certain. Tomorrow's rate is set by the international gold price, the dollar-rupee rate and local demand overnight. This page shows each day's rate as it is published, with the last 10 days and the monthly trend.
+                      No one can say for certain. Tomorrow&apos;s rate is set by the international gold price, the dollar-rupee rate and local demand overnight. This page shows each day&apos;s rate as it is published, with the last 10 days and the monthly trend.
                     </p>
                   </div>
                 </details>
@@ -982,7 +982,7 @@ export default function Page() {
               <h2>Gold in Thiruvananthapuram: How the Local Rate Is Set</h2>
               <div className="ds-prose ds-prose--full">
                 <p>
-                  India's benchmark gold rate is published twice a day by the IBJA from Mumbai's Zaveri Bazar. Jewellers in Thiruvananthapuram price from it and add the local difference, which covers transport, insurance, taxes and levies and local demand. 24K gold in Thiruvananthapuram is ₹2 per gram above the Mumbai benchmark today.
+                  India&apos;s benchmark gold rate is published twice a day by the IBJA from Mumbai&apos;s Zaveri Bazar. Jewellers in Thiruvananthapuram price from it and add the local difference, which covers transport, insurance, taxes and levies and local demand. 24K gold in Thiruvananthapuram is ₹2 per gram above the Mumbai benchmark today.
                 </p>
                 <p>
                   That is why a shop in Thiruvananthapuram, a shop in Kochi and an online price can differ by a few rupees a gram on the same morning, and why a bill can differ by far more once making charges and GST are added. Read the rate and the charges as two separate lines.
@@ -992,7 +992,7 @@ export default function Page() {
             <section className="ds-section" id="other-cities">
               <h2>Gold Rate Today in Other Cities and States</h2>
               <p className="ds-prose ds-prose--full">
-                Today's 24K, 22K and 18K gold rate in Kerala and 15 other major cities, and in 35 states and union territories. Rates differ a little from city to city with local transport costs, demand and the rate set by each city's jewellers' association.
+                Today&apos;s 24K, 22K and 18K gold rate in Kerala and 15 other major cities, and in 35 states and union territories. Rates differ a little from city to city with local transport costs, demand and the rate set by each city&apos;s jewellers&apos; association.
               </p>
               <h3>Gold rate near Thiruvananthapuram</h3>
               <nav className="ds-link-list ds-link-list--pills" aria-label="Gold rate near Thiruvananthapuram">

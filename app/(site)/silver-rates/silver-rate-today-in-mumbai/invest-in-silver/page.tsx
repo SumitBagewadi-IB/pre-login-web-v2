@@ -125,7 +125,7 @@ export default function Page() {
                     <span className="ds-price-block-per" data-q="per">999 · per kg</span>
                   </div>
                   <p className="ds-price-block-lead">
-                    Today's silver price in Mumbai is
+                    Today&apos;s silver price in Mumbai is
                     {' '}
                     <b>₹165.00</b>
                     {' '}
@@ -362,11 +362,11 @@ export default function Page() {
               </div>
               <h3>Silver ETFs on NSE</h3>
               <p className="ds-prose ds-prose--full">
-                A Silver ETF is a fund whose units are backed by silver. Several fund houses list one on NSE, such as Nippon India Silver ETF, ICICI Prudential Silver ETF, HDFC Silver ETF and Kotak Silver ETF. Compare their expense ratios and how closely each tracks the silver price in the fund's factsheet. Examples, not a recommendation.
+                A Silver ETF is a fund whose units are backed by silver. Several fund houses list one on NSE, such as Nippon India Silver ETF, ICICI Prudential Silver ETF, HDFC Silver ETF and Kotak Silver ETF. Compare their expense ratios and how closely each tracks the silver price in the fund&apos;s factsheet. Examples, not a recommendation.
               </p>
               <h3>Silver mutual funds</h3>
               <p className="ds-prose ds-prose--full">
-                A silver mutual fund (a fund of funds) puts your money into a Silver ETF, so you can start a SIP without a Demat account. Its expense ratio comes on top of the ETF's.
+                A silver mutual fund (a fund of funds) puts your money into a Silver ETF, so you can start a SIP without a Demat account. Its expense ratio comes on top of the ETF&apos;s.
               </p>
               <p className="ds-link-list">
                 <span>Learn more:</span>
@@ -400,7 +400,7 @@ export default function Page() {
                     <div>
                       <b>Find the Silver ETF</b>
                       <p>
-                        Search by fund name or NSE symbol, and read the fund's factsheet and its expense ratio.
+                        Search by fund name or NSE symbol, and read the fund&apos;s factsheet and its expense ratio.
                       </p>
                     </div>
                   </li>
@@ -545,7 +545,7 @@ export default function Page() {
             <section className="ds-section" id="other-cities">
               <h2>Silver Rate Today in Other Cities and States</h2>
               <p className="ds-prose ds-prose--full">
-                Today's 999, 925 and 800 silver rate in 14 other major cities and in 35 states and union territories. Rates differ a little from city to city with local transport costs and demand.
+                Today&apos;s 999, 925 and 800 silver rate in 14 other major cities and in 35 states and union territories. Rates differ a little from city to city with local transport costs and demand.
               </p>
               <h3>Silver rate near Mumbai</h3>
               <nav className="ds-link-list ds-link-list--pills" aria-label="Silver rate near Mumbai">

@@ -125,7 +125,7 @@ export default function Page() {
                       <button className="ds-button ds-button--secondary ds-button--sm" type="button" data-ds-calc-reset="">Reset</button>
                     </div>
                     <p className="ds-calculator-note" data-o="sentence" aria-live="polite">
-                      To keep spending ₹50,000 a month in today's money after you retire at 60, you need about ₹7,71,48,478. Your spending will be ₹2,87,175 a month by then, and the corpus lasts to age 85. A SIP of ₹37,103 a month builds it: you invest ₹1,33,57,163 and earn about ₹6,37,91,315.
+                      To keep spending ₹50,000 a month in today&apos;s money after you retire at 60, you need about ₹7,71,48,478. Your spending will be ₹2,87,175 a month by then, and the corpus lasts to age 85. A SIP of ₹37,103 a month builds it: you invest ₹1,33,57,163 and earn about ₹6,37,91,315.
                     </p>
                     <div className="ds-calculator-out">
                       <div className="ds-legend-card" data-ds-linked="">

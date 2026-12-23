@@ -117,7 +117,7 @@ export default function Page() {
                     <span className="ds-price-block-per" data-q="per">999 · per kg</span>
                   </div>
                   <p className="ds-price-block-lead">
-                    Today's silver price in India, the benchmark set in Mumbai, is
+                    Today&apos;s silver price in India, the benchmark set in Mumbai, is
                     {' '}
                     <b>₹165.00</b>
                     {' '}
@@ -272,7 +272,7 @@ export default function Page() {
               </div>
             </div>
             <section className="ds-section" id="india-overview">
-              <h2>Today's Silver Rate in India at a Glance</h2>
+              <h2>Today&apos;s Silver Rate in India at a Glance</h2>
               <div className="ds-prose ds-prose--full">
                 <p>
                   The
@@ -291,7 +291,7 @@ export default function Page() {
                 <ul>
                   <li>Across 15 major cities, 999 silver runs from ₹165.00 to ₹165.45 per gram.</li>
                   <li>
-                    A jeweller's bill adds 3% GST and making charges to these rates:
+                    A jeweller&apos;s bill adds 3% GST and making charges to these rates:
                     {' '}
                     <a href="/silver-rates/silver-rate-today-in-mumbai/calculator#cost-calculator">work out the total</a>
                     .
@@ -807,7 +807,7 @@ export default function Page() {
                   <dd>~77.4×</dd>
                 </div>
               </dl>
-              <p className="ds-asof">About 77 grams of silver buy 1 gram of 24K gold at today's rates.</p>
+              <p className="ds-asof">About 77 grams of silver buy 1 gram of 24K gold at today&apos;s rates.</p>
               <p className="ds-link-list">
                 <span>See also:</span>
                 <a className="ds-link" href="/gold-rates">Gold rate in India</a>
@@ -889,10 +889,10 @@ export default function Page() {
             </section>
             <section className="ds-section" id="faq">
               <h2>Silver Rate in India: Frequently Asked Questions</h2>
-              <p className="ds-prose ds-prose--full">What people ask about today's rate, using the figures on this page.</p>
+              <p className="ds-prose ds-prose--full">What people ask about today&apos;s rate, using the figures on this page.</p>
               <div>
                 <details className="ds-accordion" name="faq" open>
-                  <summary>What is today's silver rate in India?</summary>
+                  <summary>What is today&apos;s silver rate in India?</summary>
                   <div className="ds-accordion-body">
                     <p>
                       On 16 Dec 2026, 999 silver is ₹165.00 per gram (₹1,65,000 per kg), 925 sterling is ₹152.62 per gram and 800 silver is ₹132.00 per gram, the benchmark set in Mumbai. These rates are before 3% GST and making charges.
@@ -902,14 +902,14 @@ export default function Page() {
                 <details className="ds-accordion" name="faq">
                   <summary>How much did the silver rate change today?</summary>
                   <div className="ds-accordion-body">
-                    <p>999 silver rose ₹0.61 per gram (0.37%) from yesterday's ₹164.39, to ₹165.00.</p>
+                    <p>999 silver rose ₹0.61 per gram (0.37%) from yesterday&apos;s ₹164.39, to ₹165.00.</p>
                   </div>
                 </details>
                 <details className="ds-accordion" name="faq">
                   <summary>Is the silver rate the same in every Indian city?</summary>
                   <div className="ds-accordion-body">
                     <p>
-                      Silver rates stay close from city to city. Across the 15 major cities on this page, 999 silver runs from ₹165.00 to ₹165.45 per gram. Local taxes, transport and dealers' margins explain the gap.
+                      Silver rates stay close from city to city. Across the 15 major cities on this page, 999 silver runs from ₹165.00 to ₹165.45 per gram. Local taxes, transport and dealers&apos; margins explain the gap.
                     </p>
                   </div>
                 </details>

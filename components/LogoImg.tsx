@@ -11,6 +11,5 @@ export function LogoImg({ fallback, ...props }: ImgHTMLAttributes<HTMLImageEleme
     if (img && img.complete && img.naturalWidth === 0) setFailed(true);   // failed before React attached the handler
   }, []);
   if (failed) return <>{fallback}</>;
-  // eslint-disable-next-line @next/next/no-img-element
   return <img ref={ref} alt="" {...props} onError={() => setFailed(true)} />;
 }

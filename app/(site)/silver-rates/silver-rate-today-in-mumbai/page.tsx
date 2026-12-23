@@ -122,7 +122,7 @@ export default function Page() {
                     <span className="ds-price-block-per" data-q="per">999 · per kg</span>
                   </div>
                   <p className="ds-price-block-lead">
-                    Today's silver price in Mumbai is
+                    Today&apos;s silver price in Mumbai is
                     {' '}
                     <b>₹165.00</b>
                     {' '}
@@ -300,14 +300,14 @@ export default function Page() {
             </div>
             <section className="ds-section" id="overview">
               <h2>
-                Today's Silver Rate in Mumbai at a Glance
+                Today&apos;s Silver Rate in Mumbai at a Glance
                 {' '}
                 <span className="ds-info">
                   <button type="button" aria-label="About the rate range" aria-expanded="false" aria-describedby="tip1">
                     <i className="ds-icon ds-icon--info" aria-hidden="true"></i>
                   </button>
                   <span className="ds-info-tip" role="tooltip" id="tip1">
-                    Where today's 999 rate sits between the lowest and highest rate over the period, per kg
+                    Where today&apos;s 999 rate sits between the lowest and highest rate over the period, per kg
                   </span>
                 </span>
               </h2>
@@ -335,7 +335,7 @@ export default function Page() {
                     Over the last 10 days, 999 silver is up 4.11%, between ₹157.98 and ₹165.00 per gram.
                   </li>
                   <li>
-                    A jeweller's bill adds 3% GST and making charges to these rates:
+                    A jeweller&apos;s bill adds 3% GST and making charges to these rates:
                     {' '}
                     <a href="/silver-rates/silver-rate-today-in-mumbai/calculator#cost-calculator">work out the total</a>
                     .
@@ -343,7 +343,7 @@ export default function Page() {
                 </ul>
               </div>
               <h3>
-                Where today's 999 rate sits
+                Where today&apos;s 999 rate sits
                 {' '}
                 <small className="ds-asof">per kg</small>
               </h3>
@@ -397,7 +397,7 @@ export default function Page() {
               <h3>
                 Returns
                 {' '}
-                <small className="ds-asof">999, to today's rate</small>
+                <small className="ds-asof">999, to today&apos;s rate</small>
               </h3>
               <dl className="ds-stats ds-stats--tiles ds-stats--phone-3 ds-stats--web-7">
                 <div className="ds-stat">
@@ -444,7 +444,7 @@ export default function Page() {
                 </div>
               </dl>
               <p className="ds-asof">
-                Returns show the change in the 999 rate over each period up to today's rate. Updated 16 Dec 2026.
+                Returns show the change in the 999 rate over each period up to today&apos;s rate. Updated 16 Dec 2026.
               </p>
               <p className="ds-link-list">
                 <span>Learn more:</span>
@@ -928,7 +928,7 @@ export default function Page() {
                   <dd>~77.4×</dd>
                 </div>
               </dl>
-              <p className="ds-asof">About 77 grams of silver buy 1 gram of 24K gold at today's rates.</p>
+              <p className="ds-asof">About 77 grams of silver buy 1 gram of 24K gold at today&apos;s rates.</p>
               <p className="ds-link-list">
                 <span>See also:</span>
                 <a className="ds-link" href="/gold-rates/gold-rate-today-in-mumbai">Gold rate in Mumbai</a>
@@ -936,10 +936,10 @@ export default function Page() {
             </section>
             <section className="ds-section" id="faq">
               <h2>Silver Rate in Mumbai: Frequently Asked Questions</h2>
-              <p className="ds-prose ds-prose--full">What people ask about today's rate, using the figures on this page.</p>
+              <p className="ds-prose ds-prose--full">What people ask about today&apos;s rate, using the figures on this page.</p>
               <div>
                 <details className="ds-accordion" name="faq" open>
-                  <summary>What is today's silver rate in Mumbai?</summary>
+                  <summary>What is today&apos;s silver rate in Mumbai?</summary>
                   <div className="ds-accordion-body">
                     <p>
                       On 16 Dec 2026, 999 silver is ₹165.00 per gram (₹1,65,000 per kg), 925 sterling silver is ₹152.62 per gram and 800 silver is ₹132.00 per gram. These rates are before 3% GST and making charges.
@@ -950,7 +950,7 @@ export default function Page() {
                   <summary>How much did the silver rate change today compared with yesterday?</summary>
                   <div className="ds-accordion-body">
                     <p>
-                      999 silver rose ₹0.61 per gram (₹610 per kg, 0.37%) from yesterday's ₹164.39, to ₹165.00. 925 sterling rose ₹0.56 per gram, to ₹152.62.
+                      999 silver rose ₹0.61 per gram (₹610 per kg, 0.37%) from yesterday&apos;s ₹164.39, to ₹165.00. 925 sterling rose ₹0.56 per gram, to ₹152.62.
                     </p>
                   </div>
                 </details>
@@ -966,7 +966,7 @@ export default function Page() {
                   <summary>Why is the silver rate different in different cities?</summary>
                   <div className="ds-accordion-body">
                     <p>
-                      Local taxes and levies, transport, local demand and dealers' margins differ a little from city to city. Silver rates stay close: across the 15 cities on this page the gap between the cheapest and the dearest is ₹0.45 per gram for 999 silver.
+                      Local taxes and levies, transport, local demand and dealers&apos; margins differ a little from city to city. Silver rates stay close: across the 15 cities on this page the gap between the cheapest and the dearest is ₹0.45 per gram for 999 silver.
                     </p>
                   </div>
                 </details>
@@ -990,7 +990,7 @@ export default function Page() {
                   <summary>What will the silver rate be tomorrow in Mumbai?</summary>
                   <div className="ds-accordion-body">
                     <p>
-                      No one can say for certain. Tomorrow's rate is set by the international silver price, the dollar-rupee rate and local demand overnight. This page shows each day's rate, with the last 10 days and the monthly trend.
+                      No one can say for certain. Tomorrow&apos;s rate is set by the international silver price, the dollar-rupee rate and local demand overnight. This page shows each day&apos;s rate, with the last 10 days and the monthly trend.
                     </p>
                   </div>
                 </details>
@@ -1010,7 +1010,7 @@ export default function Page() {
             <section className="ds-section" id="other-cities">
               <h2>Silver Rate Today in Other Cities and States</h2>
               <p className="ds-prose ds-prose--full">
-                Today's 999, 925 and 800 silver rate in 14 other major cities and in 35 states and union territories. Rates differ a little from city to city with local transport costs and demand.
+                Today&apos;s 999, 925 and 800 silver rate in 14 other major cities and in 35 states and union territories. Rates differ a little from city to city with local transport costs and demand.
               </p>
               <h3>Silver rate near Mumbai</h3>
               <nav className="ds-link-list ds-link-list--pills" aria-label="Silver rate near Mumbai">

@@ -631,7 +631,7 @@ export default function Page() {
                     <div>
                       <b>The depository settles it</b>
                       <p>
-                        On the next working day (T+1) NSDL or CDSL moves the shares to the buyer's Demat account.
+                        On the next working day (T+1) NSDL or CDSL moves the shares to the buyer&apos;s Demat account.
                       </p>
                     </div>
                   </li>
@@ -875,7 +875,7 @@ export default function Page() {
                   <summary>Where do I find my BO ID and DP ID?</summary>
                   <div className="ds-accordion-body">
                     <p>
-                      Both are in your welcome email and app profile. On CDSL the first 8 digits of the 16-digit BO ID are the DP ID; on NSDL the DP ID starts with "IN".
+                      Both are in your welcome email and app profile. On CDSL the first 8 digits of the 16-digit BO ID are the DP ID; on NSDL the DP ID starts with &quot;IN&quot;.
                     </p>
                   </div>
                 </details>
