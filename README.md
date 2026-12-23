@@ -12,7 +12,7 @@ Node 20.9 or newer.
 npm install
 npm run dev          # http://localhost:3000
 npm run build        # static site in out/ (159 pages, 404.html, robots.txt, sitemap.xml)
-npm start            # serve out/ locally (npx serve out)
+npm start            # serve out/ locally (serve, a dev dependency)
 npm run lint         # ESLint (eslint-config-next, core-web-vitals + TypeScript)
 npm run typecheck
 npm run headers      # regenerate public/_headers and vercel.json from security/headers.json
