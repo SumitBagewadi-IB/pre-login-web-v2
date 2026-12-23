@@ -28,16 +28,24 @@ for row in re.findall(r'<tr[^>]*>(.*?)</tr>', home.decode('utf-8'), re.S):
     c = [html.unescape(re.sub(r'<[^>]+>', '', x).strip()) for x in re.findall(r'<t[dh][^>]*>(.*?)</t[dh]>', row, re.S)]
     if len(c) >= 3 and c[2].startswith('/'):
         paths.append(c[2])
+import urllib.error
+skipped, done = [], 0
 for p in paths:
     if p.endswith('/') or '.' in p.rsplit('/', 1)[-1]:
         url = p
     else:
         url = p + '/'          # the host redirects /pricing to /pricing/
-    save(url if url.endswith('.html') else url + 'index.html', get(url))
+    try:
+        body = get(url)
+    except urllib.error.HTTPError as e:   # the dashboard also lists pages the preview has not built yet (404)
+        skipped.append((p, e.code)); continue
+    save(url if url.endswith('.html') else url + 'index.html', body); done += 1
+print('listed', len(paths), 'fetched', done, 'skipped (not on the preview yet):', len(skipped))
+for p, c in skipped: print('  skipped', c, p)
 for p in ['/dist/design-system.css', '/dist/design-system.js', '/dist/fonts/inter-latin.woff2', '/dist/images/gold.png',
           '/dist/images/silver.png', '/dist/images/nifty.png', '/docs/docs.css', '/docs/docs.js', '/tools/audit.js']:
     save(p, get(p))
-print(len(paths) + 1, 'pages fetched')
+print(done + 1, 'pages fetched')
 
 # pages embedded in iframes (the docs demo frames): served by the preview but not listed on its dashboard
 frames = set()

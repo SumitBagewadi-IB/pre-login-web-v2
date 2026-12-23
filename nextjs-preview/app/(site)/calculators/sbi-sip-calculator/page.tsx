@@ -1,0 +1,1607 @@
+import type { Metadata, Viewport } from 'next';
+import { Header } from '@/components/Header';
+import { PageScripts } from '@/components/PageScripts';
+
+// Source: calculators/sbi-sip-calculator/index.html  (preview address /calculators/sbi-sip-calculator/)
+export const metadata: Metadata = {
+  title: "SBI Mutual Fund SIP Calculator: SIP Returns | Indiabulls",
+  description: "Free SBI Mutual Fund SIP Calculator: enter the monthly amount, the return you expect and the years to see your total value and a year-by-year chart.",
+  robots: {
+    index: true,
+    follow: true,
+    "max-image-preview": "large",
+    "max-snippet": -1,
+  },
+  alternates: {
+    canonical: "https://www.indiabullssecurities.com/calculators/sbi-sip-calculator",
+    languages: {
+      "en-in": "https://www.indiabullssecurities.com/calculators/sbi-sip-calculator",
+      "x-default": "https://www.indiabullssecurities.com/calculators/sbi-sip-calculator",
+    },
+  },
+  openGraph: {
+    type: "website",
+    siteName: "Indiabulls Securities",
+    locale: "en_IN",
+    title: "SBI Mutual Fund SIP Calculator: SIP Returns | Indiabulls Securities",
+    description: "Free SBI Mutual Fund SIP Calculator: enter the monthly amount, the return you expect and the years to see your total value and a year-by-year chart.",
+    url: "https://www.indiabullssecurities.com/calculators/sbi-sip-calculator",
+  },
+  twitter: {
+    card: "summary",
+    title: "SBI Mutual Fund SIP Calculator: SIP Returns | Indiabulls Securities",
+    description: "Free SBI Mutual Fund SIP Calculator: enter the monthly amount, the return you expect and the years to see your total value and a year-by-year chart.",
+  },
+  other: {
+    "og:updated_time": "2026-12-17T10:00:00+05:30",
+    "format-detection": "telephone=no",
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: [{
+    media: "(prefers-color-scheme: light)",
+    color: "#FFFFFF",
+  }, {
+    media: "(prefers-color-scheme: dark)",
+    color: "#131316",
+  }],
+  viewportFit: "cover",
+};
+
+export default function Page() {
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\n \"@context\": \"https://schema.org\",\n \"@graph\": [\n  {\n   \"@type\": \"Organization\",\n   \"@id\": \"https://www.indiabullssecurities.com/#org\",\n   \"name\": \"Indiabulls Securities Limited\",\n   \"url\": \"https://www.indiabullssecurities.com/\",\n   \"logo\": \"https://image.indiabullssecurities.com/prelogin/assets/images/ib_logo_lightbg.svg\"\n  },\n  {\n   \"@type\": \"WebPage\",\n   \"@id\": \"https://www.indiabullssecurities.com/calculators/sbi-sip-calculator#page\",\n   \"url\": \"https://www.indiabullssecurities.com/calculators/sbi-sip-calculator\",\n   \"name\": \"SBI Mutual Fund SIP Calculator: SIP Returns | Indiabulls\",\n   \"description\": \"Free SBI Mutual Fund SIP Calculator: enter the monthly amount, the return you expect and the years to see your total value and a year-by-year chart.\",\n   \"inLanguage\": \"en-IN\",\n   \"dateModified\": \"2026-12-17T10:00:00+05:30\",\n   \"publisher\": {\n    \"@id\": \"https://www.indiabullssecurities.com/#org\"\n   },\n   \"breadcrumb\": {\n    \"@id\": \"https://www.indiabullssecurities.com/calculators/sbi-sip-calculator#crumbs\"\n   },\n   \"mainEntity\": {\n    \"@id\": \"https://www.indiabullssecurities.com/calculators/sbi-sip-calculator#app\"\n   }\n  },\n  {\n   \"@type\": \"WebApplication\",\n   \"@id\": \"https://www.indiabullssecurities.com/calculators/sbi-sip-calculator#app\",\n   \"name\": \"SBI Mutual Fund SIP Calculator\",\n   \"description\": \"Estimate what a monthly SIP in SBI Mutual Fund schemes could grow into. Enter the amount, the yearly return you want to test and the years; the answer, the chart and the table update as you go.\",\n   \"url\": \"https://www.indiabullssecurities.com/calculators/sbi-sip-calculator\",\n   \"applicationCategory\": \"FinanceApplication\",\n   \"operatingSystem\": \"Any\",\n   \"browserRequirements\": \"Requires JavaScript\",\n   \"inLanguage\": \"en-IN\",\n   \"isAccessibleForFree\": true,\n   \"offers\": {\n    \"@type\": \"Offer\",\n    \"price\": \"0\",\n    \"priceCurrency\": \"INR\"\n   },\n   \"publisher\": {\n    \"@id\": \"https://www.indiabullssecurities.com/#org\"\n   }\n  },\n  {\n   \"@type\": \"BreadcrumbList\",\n   \"@id\": \"https://www.indiabullssecurities.com/calculators/sbi-sip-calculator#crumbs\",\n   \"itemListElement\": [\n    {\n     \"@type\": \"ListItem\",\n     \"position\": 1,\n     \"name\": \"Home\",\n     \"item\": \"https://www.indiabullssecurities.com/\"\n    },\n    {\n     \"@type\": \"ListItem\",\n     \"position\": 2,\n     \"name\": \"Calculators\",\n     \"item\": \"https://www.indiabullssecurities.com/calculators\"\n    },\n    {\n     \"@type\": \"ListItem\",\n     \"position\": 3,\n     \"name\": \"SBI Mutual Fund SIP Calculator\",\n     \"item\": \"https://www.indiabullssecurities.com/calculators/sbi-sip-calculator\"\n    }\n   ]\n  },\n  {\n   \"@type\": \"FAQPage\",\n   \"mainEntity\": [\n    {\n     \"@type\": \"Question\",\n     \"name\": \"What return should I enter for an SBI Mutual Fund SIP?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"Use the return of the scheme you are considering, from its factsheet, and try a lower one as well. No scheme can promise a return, and past returns do not guarantee future ones.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"How much would a ₹5,000 SIP in SBI Mutual Fund schemes be worth in 10 years?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"It depends on the scheme’s return, which nobody can promise. As an illustration, at an assumed 12% a year, ₹5,000 a month for 10 years grows to about ₹11,20,179. That is a calculation, not a return of any SBI Mutual Fund scheme.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"How much SIP do I need to reach ₹1 crore in SBI Mutual Fund schemes?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"As an illustration, at an assumed 12% a year it takes about ₹21,100 a month for 15 years. A lower return needs a larger SIP, so try a cautious rate too. This is a calculation, not a return of any SBI Mutual Fund scheme.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"What is the minimum SIP amount in SBI Mutual Fund schemes?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"It differs by scheme, and many accept a SIP from a small amount a month. Check the scheme’s documents before you start.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"Is this the official SBI Mutual Fund SIP calculator?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"No. It is a general calculator from Indiabulls Securities and is not issued by or linked to SBI Mutual Fund. It uses the standard SIP formula, so it works for any scheme once you enter its return.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"How is the SIP return calculated?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"The calculator treats each monthly instalment as invested at the start of its month and compounds it at the monthly rate that matches your yearly return. The total is the future value of all the instalments, using the formula FV = P × [(1 + i)^n − 1] ÷ i × (1 + i).\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"Are SIP returns guaranteed?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"No. Mutual fund SIPs are market-linked, so the value can be lower or higher than the estimate. The calculator shows what would happen if the fund earned the yearly return you entered, every year.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"What return rate should I enter?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"There is no right number. Past returns do not guarantee future ones. Many people test a cautious rate, a middle rate and a hopeful one, and plan so that the cautious case still meets the goal.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"How much SIP do I need to build ₹1 crore?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"At 12% a year it takes about ₹44,636 a month for 10 years, ₹21,011 for 15 years and ₹10,871 for 20 years. Starting earlier lowers the monthly amount a lot.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"Can I raise my SIP amount every year?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"Yes. A step-up SIP raises your monthly amount by a set percentage every year, usually in line with your income. Try it with the step-up SIP calculator; a 10% yearly step-up on a ₹25,000 SIP adds about ₹25,71,349 over 10 years at 12%.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"Why do different SIP calculators give different answers?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"Mostly the monthly rate. Some divide the yearly rate by 12, which overstates growth; this calculator converts the yearly rate so twelve months compound to exactly that rate. Some also assume the instalment is invested at the end of the month instead of the start.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"Does the result include tax, exit load and fund charges?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"No. It shows the growth at the rate you entered, before tax, exit load and the fund’s expense ratio. Your actual return will be lower by those costs.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"What is the minimum amount for a SIP?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"It depends on the fund. Many mutual fund schemes accept a SIP from a few hundred rupees a month. Check the scheme’s details before you start.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"Can I stop or change my SIP?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"Yes. You can usually pause, stop or change a SIP, subject to the fund’s rules. Stopping early means fewer instalments compounding, so the final value is lower than the plan shows.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"What is the SIP formula?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"The future value of a SIP is FV = P × [((1 + i)^n − 1) ÷ i] × (1 + i), where P is the monthly amount, i the monthly rate and n the number of months. This calculator takes i = (1 + yearly return)^(1/12) − 1, so the yearly return you enter is the effective yearly return.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"What will a ₹10,000 SIP be worth in 10 years?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"At 12% a year, a SIP of ₹10,000 a month for 10 years grows to about ₹22,40,359 on ₹12,00,000 invested. For 5 years it is about ₹8,11,036 on ₹6,00,000 invested. These are estimates, not promises: returns on market-linked investments vary.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"How does rupee-cost averaging work in a SIP?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"A SIP buys a fixed rupee amount every month, so it buys more units when the price is low and fewer when it is high. Over time your average cost per unit evens out, and you do not have to decide when to invest.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"What is the difference between SIP return and XIRR?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"A SIP puts money in at many dates, so a single yearly rate is hard to read from the totals. XIRR is the yearly rate that matches every instalment to its date, which is how fund factsheets and platforms usually show a SIP’s return. This calculator works the other way: you give the yearly rate and it shows the value.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"Does the SIP calculator adjust for inflation?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"The answer is in future rupees. The “today’s money” card on this page shows the same value in today’s prices, at 6% inflation. To size a goal in today’s prices, use the Inflation Calculator or the Goal Planning Calculator.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"Does this work for an ELSS SIP?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"It works for the growth estimate. ELSS funds have a three-year lock-in for each instalment, and under the old tax regime the investment qualifies for a deduction under Section 80C up to ₹1.5 lakh a year. Tax rules can change, so check the current rules.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"Are a SIP and a mutual fund the same thing?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"No. A SIP is a way of investing: a fixed amount goes into a scheme at regular intervals. A mutual fund is the product it goes into. You can invest in the same fund through a SIP or as a lumpsum.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"Does a SIP invest only in equity funds?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"No. You can start a SIP in equity, debt or hybrid schemes. Equity funds can swing more but have more room to grow over many years; debt funds move less. Pick by how long you will stay invested and how much risk you can take.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"What are the types of SIP?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"A regular SIP invests a fixed amount at fixed intervals. A step-up (top-up) SIP raises the amount every year. A flexible SIP lets you change the amount. A perpetual SIP has no end date. Some fund houses offer more, so check the scheme’s terms.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"Is there a maximum SIP amount or tenure?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"The minimum is set by the scheme, and many allow a small start. Most schemes do not cap the amount you can invest, and a perpetual SIP has no end date. This calculator covers ₹500 to ₹1,00,000 a month and 1 to 40 years; for other numbers, check the scheme’s terms.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"Can I pause or renew a SIP?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"Many fund houses let you pause a SIP for a few months and restart it, and you can usually extend or renew one when it ends. Rules differ by fund house, so check the terms of your scheme.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"Is this SIP calculator free to use?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"Yes. It runs in your browser, needs no sign-in and does not send the numbers you enter anywhere.\"\n     }\n    }\n   ]\n  }\n ]\n}" }} />
+      <a className="ds-skip" href="#main">Skip to main content</a>
+      <Header />
+      <div className="ds-wrap">
+        <div className="ds-layout ds-layout--spacious">
+          <main id="main">
+            <nav aria-label="Breadcrumb">
+              <ol className="ds-crumbs">
+                <li>
+                  <a href="/">Home</a>
+                </li>
+                <li>
+                  <a href="/calculators">Calculators</a>
+                </li>
+                <li>
+                  <span aria-current="page">SBI Mutual Fund SIP Calculator</span>
+                </li>
+              </ol>
+            </nav>
+            <section id="top" aria-label="SBI Mutual Fund SIP Calculator">
+              <div className="ds-price-block">
+                <h1 className="ds-price-block-title">
+                  SBI Mutual Fund SIP Calculator
+                  {' '}
+                  <span>for Monthly Investments</span>
+                </h1>
+              </div>
+            </section>
+            <nav className="ds-tabs" id="pagetabs" aria-label="Related calculators">
+              <a href="/calculators/sbi-sip-calculator" aria-current="page">SBI Mutual Fund SIP</a>
+              <a href="/calculators/sip-calculator">SIP</a>
+              <a href="/calculators/step-up-sip-calculator">Step-Up SIP</a>
+              <a href="/calculators/lumpsum-calculator">Lumpsum</a>
+              <a href="/calculators/swp-calculator">SWP</a>
+            </nav>
+            <div className="ds-secbar ds-secbar--plain" data-ds-watch="#calculator">
+              <div className="ds-wrap ds-secbar-in">
+                <div className="ds-secbar-id" aria-hidden="true">
+                  <b>SBI Mutual Fund SIP Calculator</b>
+                </div>
+                <button className="ds-secbar-arrow" type="button" hidden data-dir="-1" aria-label="Scroll sections left">
+                  <i className="ds-icon ds-icon--chevron-left" aria-hidden="true"></i>
+                </button>
+                <nav className="ds-secbar-list" aria-label="Sections of this page">
+                  <a href="#calculator">Calculator</a>
+                  <a href="#what-if">What if</a>
+                  <a href="#what-is">What is a SIP calculator</a>
+                  <a href="#how-to">How to use it</a>
+                  <a href="#brand">SBI Mutual Fund SIP</a>
+                  <a href="#formula">Formula</a>
+                  <a href="#returns-table">Returns table</a>
+                  <a href="#sip-goal">SIP for a goal</a>
+                  <a href="#why-sip">Benefits</a>
+                  <a href="#sip-vs-lumpsum">SIP vs lumpsum</a>
+                  <a href="#mistakes">Mistakes to avoid</a>
+                  <a href="#faq">FAQs</a>
+                </nav>
+                <button className="ds-secbar-arrow" type="button" hidden data-dir="1" aria-label="Scroll sections right">
+                  <i className="ds-icon ds-icon--chevron-right" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <section className="ds-section" id="calculator">
+              <h2 className="ds-sr-only">SBI Mutual Fund SIP Calculator</h2>
+              <div className="ds-card ds-calculator" data-ds-calculator="grow">
+                <div className="ds-calculator-body">
+                  <div className="ds-calculator-panel">
+                    <div className="ds-calculator-top">
+                      <p className="ds-calculator-head">
+                        <span data-o="head-label">Total value after 10 years</span>
+                        <b data-o="head">₹56,00,897</b>
+                      </p>
+                      <button className="ds-button ds-button--secondary ds-button--sm" type="button" data-ds-calc-reset="">Reset</button>
+                    </div>
+                    <p className="ds-calculator-note" data-o="sentence" aria-live="polite">
+                      A SIP of ₹25,000 a month for 10 years at 12% a year grows to about ₹56,00,897. You invest ₹30,00,000 and earn about ₹26,00,897.
+                    </p>
+                    <div className="ds-calculator-out">
+                      <div className="ds-legend-card" data-ds-linked="">
+                        <div className="ds-donut ds-donut--lg" role="img" aria-label="Invested amount ₹30,00,000, Est. returns ₹26,00,897">
+                          <svg viewBox="0 0 36 36" aria-hidden="true">
+                            <circle className="ds-donut-track" cx="18" cy="18" r="15.9155" pathLength="100" />
+                            <circle className="ds-donut-slice ds-donut-slice--1" cx="18" cy="18" r="15.9155" pathLength="100" style={{"--s": "53.56", "--o": "0.00"}} />
+                            <circle className="ds-donut-slice ds-donut-slice--2" cx="18" cy="18" r="15.9155" pathLength="100" style={{"--s": "46.44", "--o": "53.56"}} />
+                          </svg>
+                          <div className="ds-donut-label">
+                            <b data-o="share">46.4%</b>
+                            <span data-o="dn">est. returns</span>
+                          </div>
+                        </div>
+                        <ul className="ds-legend">
+                          <li className="ds-legend--1">
+                            <span className="ds-legend-name" data-o="n-0">Invested amount</span>
+                            <b className="ds-legend-value" data-o="v-0">₹30,00,000</b>
+                          </li>
+                          <li className="ds-legend--2">
+                            <span className="ds-legend-name" data-o="n-1">Est. returns</span>
+                            <b className="ds-legend-value" data-o="v-1">₹26,00,897</b>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="ds-calculator-in">
+                    <div className="ds-slider">
+                      <label htmlFor="c-amt">Monthly investment</label>
+                      <small className="ds-slider-hint" data-o="hint-amt">₹25 thousand</small>
+                      <div className="ds-field-control">
+                        <span className="ds-field-prefix">₹</span>
+                        <input id="c-amt" type="number" inputMode="decimal" step="any" min="500" max="100000" defaultValue="25000" data-in="amt" />
+                      </div>
+                      <input type="range" aria-label="Monthly investment, slider" min="500" max="100000" step="500" defaultValue="25000" style={{"--p": "24.62%"}} />
+                      <small className="ds-slider-ends" aria-hidden="true">
+                        <span>₹500</span>
+                        <span>₹1,00,000</span>
+                      </small>
+                    </div>
+                    <div className="ds-slider">
+                      <label htmlFor="c-rate">Expected return rate (p.a.)</label>
+                      <div className="ds-field-control">
+                        <input id="c-rate" type="number" inputMode="decimal" step="any" min="1" max="30" defaultValue="12" data-in="rate" />
+                        <span className="ds-field-suffix">%</span>
+                      </div>
+                      <input type="range" aria-label="Expected return rate (p.a.), slider" min="1" max="30" step="0.5" defaultValue="12" style={{"--p": "37.93%"}} />
+                      <small className="ds-slider-ends" aria-hidden="true">
+                        <span>1%</span>
+                        <span>30%</span>
+                      </small>
+                    </div>
+                    <div className="ds-slider">
+                      <label htmlFor="c-yrs">Time period</label>
+                      <div className="ds-field-control">
+                        <input id="c-yrs" type="number" inputMode="decimal" step="any" min="1" max="40" defaultValue="10" data-in="yrs" />
+                        <span className="ds-field-suffix">Yr</span>
+                      </div>
+                      <input type="range" aria-label="Time period, slider" min="1" max="40" step="1" defaultValue="10" style={{"--p": "23.08%"}} />
+                      <small className="ds-slider-ends" aria-hidden="true">
+                        <span>1 Yr</span>
+                        <span>40 Yr</span>
+                      </small>
+                    </div>
+                  </div>
+                  <div className="ds-calculator-chart">
+                    <div className="ds-bar-chart">
+                      <div className="ds-bar-chart-top">
+                        <p className="ds-bar-chart-cap" data-o="cap">
+                          <b>Year 10</b>
+                          {' '}
+                          · ₹, K = thousand, L = lakh, Cr = crore
+                        </p>
+                      </div>
+                      <div className="ds-bar-chart-keys">
+                        <button type="button" className="ds-bar-chart-key ds-bar-chart-key--rev" data-series="a" aria-pressed="true">
+                          <span data-o="kn-a">Invested</span>
+                          <div>
+                            <b data-o="k-a">₹30L</b>
+                          </div>
+                        </button>
+                        <button type="button" className="ds-bar-chart-key ds-bar-chart-key--pro" data-series="b" aria-pressed="true">
+                          <span data-o="kn-b">Returns</span>
+                          <div>
+                            <b data-o="k-b">₹26.01L</b>
+                          </div>
+                        </button>
+                        <p className="ds-bar-chart-margin">
+                          <span>Total value</span>
+                          <span>
+                            <b data-o="k-t">₹56.01L</b>
+                          </span>
+                        </p>
+                      </div>
+                      <div className="ds-bar-chart-plot" role="group" aria-label="Invested and estimated returns by year, by year">
+                        <div className="ds-bar-chart-grid" aria-hidden="true" data-o="grid">
+                          <span style={{"--i": "0"}}>0</span>
+                          <span style={{"--i": "1"}}>10L</span>
+                          <span style={{"--i": "2"}}>20L</span>
+                          <span style={{"--i": "3"}}>30L</span>
+                          <span style={{"--i": "4"}}>40L</span>
+                        </div>
+                        <div className="ds-bar-chart-cols" data-o="bars">
+                          <button type="button" aria-pressed="false" aria-label="Year 2: Invested amount ₹6,00,000, Est. returns ₹76,624" style={{"--r": "0.1500", "--p": "0.0192"}}>
+                            <i></i>
+                            <i className="ds-bar-chart-pro"></i>
+                            <span>Yr 2</span>
+                          </button>
+                          <button type="button" aria-pressed="false" aria-label="Year 4: Invested amount ₹12,00,000, Est. returns ₹3,25,382" style={{"--r": "0.3000", "--p": "0.0813"}}>
+                            <i></i>
+                            <i className="ds-bar-chart-pro"></i>
+                            <span>Yr 4</span>
+                          </button>
+                          <button type="button" aria-pressed="false" aria-label="Year 6: Invested amount ₹18,00,000, Est. returns ₹7,90,064" style={{"--r": "0.4500", "--p": "0.1975"}}>
+                            <i></i>
+                            <i className="ds-bar-chart-pro"></i>
+                            <span>Yr 6</span>
+                          </button>
+                          <button type="button" aria-pressed="false" aria-label="Year 8: Invested amount ₹24,00,000, Est. returns ₹15,25,600" style={{"--r": "0.6000", "--p": "0.3814"}}>
+                            <i></i>
+                            <i className="ds-bar-chart-pro"></i>
+                            <span>Yr 8</span>
+                          </button>
+                          <button type="button" aria-pressed="true" aria-label="Year 10: Invested amount ₹30,00,000, Est. returns ₹26,00,897" style={{"--r": "0.7500", "--p": "0.6502"}}>
+                            <i></i>
+                            <i className="ds-bar-chart-pro"></i>
+                            <span>Yr 10</span>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                    <details className="ds-accordion">
+                      <summary>Year-by-year table</summary>
+                      <div className="ds-accordion-body">
+                        <div className="ds-card ds-card--flush">
+                          <div className="ds-table ds-table--even" role="region" aria-label="SBI Mutual Fund SIP Calculator: year by year" tabIndex={0}>
+                            <table>
+                              <caption className="ds-sr-only">SBI Mutual Fund SIP Calculator: year by year</caption>
+                              <thead>
+                                <tr>
+                                  <th scope="col">Year</th>
+                                  <th scope="col">Invested</th>
+                                  <th scope="col" data-o="th-2">Est. returns</th>
+                                  <th scope="col">Value</th>
+                                </tr>
+                              </thead>
+                              <tbody data-o="rows">
+                                <tr>
+                                  <th scope="row">1</th>
+                                  <td>
+                                    <span className="ds-web-only">₹3,00,000</span>
+                                    <span className="ds-phone-only">₹3L</span>
+                                  </td>
+                                  <td>
+                                    <span className="ds-web-only">₹19,162</span>
+                                    <span className="ds-phone-only">₹19.16K</span>
+                                  </td>
+                                  <td>
+                                    <span className="ds-web-only">₹3,19,162</span>
+                                    <span className="ds-phone-only">₹3.19L</span>
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <th scope="row">2</th>
+                                  <td>
+                                    <span className="ds-web-only">₹6,00,000</span>
+                                    <span className="ds-phone-only">₹6L</span>
+                                  </td>
+                                  <td>
+                                    <span className="ds-web-only">₹76,624</span>
+                                    <span className="ds-phone-only">₹76.62K</span>
+                                  </td>
+                                  <td>
+                                    <span className="ds-web-only">₹6,76,624</span>
+                                    <span className="ds-phone-only">₹6.77L</span>
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <th scope="row">3</th>
+                                  <td>
+                                    <span className="ds-web-only">₹9,00,000</span>
+                                    <span className="ds-phone-only">₹9L</span>
+                                  </td>
+                                  <td>
+                                    <span className="ds-web-only">₹1,76,982</span>
+                                    <span className="ds-phone-only">₹1.77L</span>
+                                  </td>
+                                  <td>
+                                    <span className="ds-web-only">₹10,76,982</span>
+                                    <span className="ds-phone-only">₹10.77L</span>
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <th scope="row">4</th>
+                                  <td>
+                                    <span className="ds-web-only">₹12,00,000</span>
+                                    <span className="ds-phone-only">₹12L</span>
+                                  </td>
+                                  <td>
+                                    <span className="ds-web-only">₹3,25,382</span>
+                                    <span className="ds-phone-only">₹3.25L</span>
+                                  </td>
+                                  <td>
+                                    <span className="ds-web-only">₹15,25,382</span>
+                                    <span className="ds-phone-only">₹15.25L</span>
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <th scope="row">5</th>
+                                  <td>
+                                    <span className="ds-web-only">₹15,00,000</span>
+                                    <span className="ds-phone-only">₹15L</span>
+                                  </td>
+                                  <td>
+                                    <span className="ds-web-only">₹5,27,590</span>
+                                    <span className="ds-phone-only">₹5.28L</span>
+                                  </td>
+                                  <td>
+                                    <span className="ds-web-only">₹20,27,590</span>
+                                    <span className="ds-phone-only">₹20.28L</span>
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <th scope="row">6</th>
+                                  <td>
+                                    <span className="ds-web-only">₹18,00,000</span>
+                                    <span className="ds-phone-only">₹18L</span>
+                                  </td>
+                                  <td>
+                                    <span className="ds-web-only">₹7,90,064</span>
+                                    <span className="ds-phone-only">₹7.9L</span>
+                                  </td>
+                                  <td>
+                                    <span className="ds-web-only">₹25,90,064</span>
+                                    <span className="ds-phone-only">₹25.9L</span>
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <th scope="row">7</th>
+                                  <td>
+                                    <span className="ds-web-only">₹21,00,000</span>
+                                    <span className="ds-phone-only">₹21L</span>
+                                  </td>
+                                  <td>
+                                    <span className="ds-web-only">₹11,20,034</span>
+                                    <span className="ds-phone-only">₹11.2L</span>
+                                  </td>
+                                  <td>
+                                    <span className="ds-web-only">₹32,20,034</span>
+                                    <span className="ds-phone-only">₹32.2L</span>
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <th scope="row">8</th>
+                                  <td>
+                                    <span className="ds-web-only">₹24,00,000</span>
+                                    <span className="ds-phone-only">₹24L</span>
+                                  </td>
+                                  <td>
+                                    <span className="ds-web-only">₹15,25,600</span>
+                                    <span className="ds-phone-only">₹15.26L</span>
+                                  </td>
+                                  <td>
+                                    <span className="ds-web-only">₹39,25,600</span>
+                                    <span className="ds-phone-only">₹39.26L</span>
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <th scope="row">9</th>
+                                  <td>
+                                    <span className="ds-web-only">₹27,00,000</span>
+                                    <span className="ds-phone-only">₹27L</span>
+                                  </td>
+                                  <td>
+                                    <span className="ds-web-only">₹20,15,835</span>
+                                    <span className="ds-phone-only">₹20.16L</span>
+                                  </td>
+                                  <td>
+                                    <span className="ds-web-only">₹47,15,835</span>
+                                    <span className="ds-phone-only">₹47.16L</span>
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <th scope="row">10</th>
+                                  <td>
+                                    <span className="ds-web-only">₹30,00,000</span>
+                                    <span className="ds-phone-only">₹30L</span>
+                                  </td>
+                                  <td>
+                                    <span className="ds-web-only">₹26,00,897</span>
+                                    <span className="ds-phone-only">₹26.01L</span>
+                                  </td>
+                                  <td>
+                                    <span className="ds-web-only">₹56,00,897</span>
+                                    <span className="ds-phone-only">₹56.01L</span>
+                                  </td>
+                                </tr>
+                              </tbody>
+                            </table>
+                          </div>
+                        </div>
+                        <button className="ds-button ds-button--secondary ds-button--sm ds-calculator-all" type="button" data-ds-calc-all="" aria-expanded="false" hidden>Show all years</button>
+                      </div>
+                    </details>
+                  </div>
+                </div>
+                <script type="application/json" data-ds-calc-spec="" dangerouslySetInnerHTML={{ __html: "{\"kind\":\"grow\",\"inputs\":[{\"k\":\"amt\",\"f\":\"inr\",\"min\":500,\"max\":100000,\"val\":25000},{\"k\":\"rate\",\"f\":\"pct\",\"min\":1,\"max\":30,\"val\":12},{\"k\":\"yrs\",\"f\":\"yr\",\"min\":1,\"max\":40,\"val\":10}],\"head\":\"Total value after {yrs}\",\"hf\":\"inr\",\"sentence\":\"A SIP of {amt} a month for {yrs} at {rate} a year grows to about {head}. You invest {a} and earn about {b}.\",\"names\":[\"Invested amount\",\"Est. returns\"],\"bars\":\"Invested and estimated returns by year\",\"k3\":[\"Total value\",3],\"dn\":\"est. returns\",\"cols\":[\"Year\",\"Invested\",\"Est. returns\",\"Value\"],\"kn\":[\"Invested\",\"Returns\"],\"ins\":[{\"l\":\"With a 10% step-up each year\",\"v\":\"{su}\",\"n\":\"{su_pct} more than the same SIP with no step-up\"},{\"l\":\"If you start {wd} later\",\"v\":\"{w_val}\",\"n\":\"{w_loss} less than starting today\"},{\"l\":\"Time to cross {ms}\",\"v\":\"{ms_t}\",\"n\":\"at the same SIP and return\"},{\"l\":\"In today's money\",\"v\":\"{real}\",\"n\":\"what {head} buys after {yrs} of 6% inflation\"}]}" }} />
+              </div>
+              <p className="ds-asof">
+                Estimates only. Mutual fund returns are not guaranteed and the return rate is your assumption. Taxes, exit loads and fund expenses are not included. Mutual fund investments are subject to market risks. Read all scheme related documents carefully. This is an independent calculator from Indiabulls Securities; it is not issued by SBI Mutual Fund. Last updated 17 Dec 2026.
+              </p>
+              <p className="ds-prose">
+                Estimate what a monthly SIP in SBI Mutual Fund schemes could grow into. Enter the amount, the yearly return you want to test and the years; the answer, the chart and the table update as you go.
+              </p>
+            </section>
+            <section className="ds-section" id="what-if">
+              <h2>What If You Changed Your SIP?</h2>
+              <p className="ds-prose">
+                Four quick ways to see the same plan differently, worked out from the numbers in the calculator above.
+              </p>
+              <dl className="ds-stats ds-stats--tiles ds-stats--read ds-stats--phone-1 ds-stats--web-4">
+                <div className="ds-stat">
+                  <dt data-o="i-l-0">With a 10% step-up each year</dt>
+                  <dd>
+                    <span data-o="i-v-0">₹81,72,246</span>
+                    <small data-o="i-n-0">+46% more than the same SIP with no step-up</small>
+                  </dd>
+                </div>
+                <div className="ds-stat">
+                  <dt data-o="i-l-1">If you start 3 years later</dt>
+                  <dd>
+                    <span data-o="i-v-1">₹32,20,034</span>
+                    <small data-o="i-n-1">₹23,80,864 less than starting today</small>
+                  </dd>
+                </div>
+                <div className="ds-stat">
+                  <dt data-o="i-l-2">Time to cross ₹50 lakh</dt>
+                  <dd>
+                    <span data-o="i-v-2">9 years 5 months</span>
+                    <small data-o="i-n-2">at the same SIP and return</small>
+                  </dd>
+                </div>
+                <div className="ds-stat">
+                  <dt data-o="i-l-3">In today's money</dt>
+                  <dd>
+                    <span data-o="i-v-3">₹31,27,512</span>
+                    <small data-o="i-n-3">what ₹56,00,897 buys after 10 years of 6% inflation</small>
+                  </dd>
+                </div>
+              </dl>
+            </section>
+            <section className="ds-section" id="what-is">
+              <h2>What Is the SBI Mutual Fund SIP Calculator?</h2>
+              <p className="ds-prose">
+                A SIP calculator estimates what a monthly mutual fund SIP could be worth after some years. You enter the amount you plan to invest each month, the return you expect each year and how long you will stay invested. It shows what you will have put in, the growth on top of it and the total value at the end.
+              </p>
+              <p className="ds-prose">
+                The growth comes from compounding: each month’s gains are invested along with your money, so the later years add far more than the early ones. A calculator makes that visible in seconds, so you can compare a ₹5,000 SIP with a ₹10,000 one, or 10 years with 15, before you commit.
+              </p>
+              <p className="ds-asof">
+                A calculator projects an assumption. Real fund returns go up and down, and no fund can promise a rate. Use the result to size a plan, not to forecast one.
+              </p>
+            </section>
+            <section className="ds-section" id="how-to">
+              <h2>How to Use the SBI Mutual Fund SIP Calculator</h2>
+              <ol className="ds-steps ds-steps--stack">
+                <li>
+                  <div>
+                    <b>Set the monthly amount</b>
+                    <p>Drag the first slider or type the amount you can invest every month.</p>
+                  </div>
+                </li>
+                <li>
+                  <div>
+                    <b>Choose a return rate</b>
+                    <p>
+                      Enter the yearly return you want to test. Try a few rates; the table below shows what each does.
+                    </p>
+                  </div>
+                </li>
+                <li>
+                  <div>
+                    <b>Pick the time period</b>
+                    <p>Set the number of years you will keep the SIP running.</p>
+                  </div>
+                </li>
+                <li>
+                  <div>
+                    <b>Read the result</b>
+                    <p>
+                      See the total value, the split between what you invested and what it earned, and the value for every year.
+                    </p>
+                  </div>
+                </li>
+              </ol>
+            </section>
+            <section className="ds-section" id="brand">
+              <h2>SBI Mutual Fund SIP: What to Check Before You Start</h2>
+              <p className="ds-prose">
+                A SIP is a way of investing, not a product: the money goes into a scheme. SBI Mutual Fund has more than one, so the return you enter should be the one for the scheme you are considering, not a figure for the fund house as a whole.
+              </p>
+              <p className="ds-prose">
+                A scheme’s factsheet and its fund house page show the returns it has given over 1, 3 and 5 years. Past returns do not predict future ones, so try a lower rate too. The calculator starts at 12% a year to show an answer; that is a round figure, not a return of any SBI Mutual Fund scheme.
+              </p>
+              <div className="ds-card ds-card--flush">
+                <div className="ds-table ds-table--text ds-table--compact ds-table--prose" role="region" aria-label="What to check before you start a SIP in an SBI Mutual Fund scheme" tabIndex={0}>
+                  <table>
+                    <caption className="ds-sr-only">What to check before you start a SIP in an SBI Mutual Fund scheme</caption>
+                    <thead>
+                      <tr>
+                        <th scope="col">Check</th>
+                        <th scope="col">Why it matters</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <th scope="row">The type of scheme</th>
+                        <td>
+                          Equity, debt and hybrid schemes carry different risk and suit different periods. Match the scheme to how long you will stay invested.
+                        </td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Direct or regular plan</th>
+                        <td>
+                          A direct plan has a lower expense ratio than a regular plan of the same scheme, which adds up over many years.
+                        </td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Expense ratio</th>
+                        <td>
+                          It is deducted from the scheme’s return every year. The calculator’s result is before it.
+                        </td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Exit load</th>
+                        <td>A fee for selling within a set period. Check it before you plan to withdraw.</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Minimum SIP amount</th>
+                        <td>It differs by scheme, and many start from a small amount.</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Lock-in</th>
+                        <td>Tax-saving (ELSS) schemes lock each instalment for three years.</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Risk level</th>
+                        <td>Every scheme shows a risk level on its documents. Read it before you invest.</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <p className="ds-asof">
+                The calculator shows an estimate at the return you enter, before tax and charges. It does not say what any SBI Mutual Fund scheme will earn.
+              </p>
+            </section>
+            <section className="ds-section" id="formula">
+              <h2>SBI Mutual Fund SIP Formula: How to Calculate SIP Returns</h2>
+              <p className="ds-prose">
+                Each instalment is invested at the start of its month and grows until the end of the plan. The calculator adds them up with the standard future value formula:
+              </p>
+              <p className="ds-card ds-calculator-formula">
+                FV = P × [ (1 + i)
+                <sup>n</sup>
+                {' '}
+                − 1 ] ÷ i × (1 + i)
+              </p>
+              <div className="ds-prose">
+                <ul>
+                  <li>
+                    <b>FV</b>
+                    {' '}
+                    is the value at the end of the plan.
+                  </li>
+                  <li>
+                    <b>P</b>
+                    {' '}
+                    is the amount you invest each month.
+                  </li>
+                  <li>
+                    <b>i</b>
+                    {' '}
+                    is the monthly rate of return.
+                  </li>
+                  <li>
+                    <b>n</b>
+                    {' '}
+                    is the number of monthly instalments (years × 12).
+                  </li>
+                </ul>
+              </div>
+              <p className="ds-prose">
+                For
+                {' '}
+                <b>₹25,000 a month for 10 years at 12% a year</b>
+                : n is 120 and the monthly rate is (1.12)
+                <sup>1/12</sup>
+                {' '}
+                − 1 =
+                {' '}
+                <b>0.9489%</b>
+                . That gives a future value of
+                {' '}
+                <b>₹56,00,897</b>
+                , of which ₹30,00,000 is what you paid in and ₹26,00,897 is growth.
+              </p>
+              <h3>Why not divide the yearly rate by 12?</h3>
+              <p className="ds-prose">
+                A fund’s yearly return is a compounded figure. Twelve months at 1% compound to 12.68%, not 12%, so dividing 12% by 12 quietly assumes a higher return than the one you typed. The calculator converts the yearly rate into the monthly rate that compounds to exactly your yearly rate. Calculators that use the simpler division show a larger number for the same inputs:
+              </p>
+              <div className="ds-card ds-card--flush">
+                <div className="ds-table ds-table--compact" role="region" aria-label="The same SIP worked out two ways" tabIndex={0}>
+                  <table>
+                    <caption className="ds-sr-only">The same SIP worked out two ways</caption>
+                    <thead>
+                      <tr>
+                        <th scope="col">Method</th>
+                        <th scope="col">Monthly rate</th>
+                        <th scope="col">After 10 years</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <th scope="row">Yearly rate ÷ 12</th>
+                        <td>1.0000%</td>
+                        <td>₹58,08,477</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Compounds to the yearly rate (used here)</th>
+                        <td>0.9489%</td>
+                        <td>₹56,00,897</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <p className="ds-asof">
+                Neither is wrong; they answer slightly different questions. The second is the fair one to compare with a fund’s reported yearly return.
+              </p>
+            </section>
+            <section className="ds-section" id="returns-table">
+              <h2>SIP Returns for 5, 10, 15, 20 and 25 Years</h2>
+              <p className="ds-prose">
+                What a monthly SIP could grow to at 12% a year. Use it to get a feel for the numbers, then put in your own above.
+              </p>
+              <div className="ds-card ds-card--flush">
+                <div className="ds-table ds-table--compact" role="region" aria-label="SIP value at 12 percent a year for common amounts and periods" tabIndex={0}>
+                  <table>
+                    <caption className="ds-sr-only">SIP value at 12 percent a year for common amounts and periods</caption>
+                    <thead>
+                      <tr>
+                        <th scope="col">Monthly SIP</th>
+                        <th scope="col">5 years</th>
+                        <th scope="col">10 years</th>
+                        <th scope="col">15 years</th>
+                        <th scope="col">20 years</th>
+                        <th scope="col">25 years</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <th scope="row">₹1,000</th>
+                        <td>₹81,104</td>
+                        <td>₹2,24,036</td>
+                        <td>₹4,75,931</td>
+                        <td>₹9,19,857</td>
+                        <td>₹17,02,207</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">₹5,000</th>
+                        <td>₹4,05,518</td>
+                        <td>₹11,20,179</td>
+                        <td>₹23,79,657</td>
+                        <td>₹45,99,287</td>
+                        <td>₹85,11,033</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">₹10,000</th>
+                        <td>₹8,11,036</td>
+                        <td>₹22,40,359</td>
+                        <td>₹47,59,314</td>
+                        <td>₹91,98,574</td>
+                        <td>₹1,70,22,066</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">₹25,000</th>
+                        <td>₹20,27,590</td>
+                        <td>₹56,00,897</td>
+                        <td>₹1,18,98,285</td>
+                        <td>₹2,29,96,434</td>
+                        <td>₹4,25,55,164</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <h3>The same SIP at different yearly returns</h3>
+              <p className="ds-prose">
+                Monthly SIP and years in each column heading; the value at the end of the period at each yearly return:
+              </p>
+              <div className="ds-card ds-card--flush">
+                <div className="ds-table ds-table--compact" role="region" aria-label="SIP value at different yearly returns" tabIndex={0}>
+                  <table>
+                    <caption className="ds-sr-only">SIP value at different yearly returns</caption>
+                    <thead>
+                      <tr>
+                        <th scope="col">Return rate</th>
+                        <th scope="col">₹5,000, 15 yr</th>
+                        <th scope="col">₹10,000, 10 yr</th>
+                        <th scope="col">₹25,000, 10 yr</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <th scope="row">6% a year</th>
+                        <td>₹14,41,542</td>
+                        <td>₹16,32,643</td>
+                        <td>₹40,81,607</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">8% a year</th>
+                        <td>₹16,98,892</td>
+                        <td>₹18,12,832</td>
+                        <td>₹45,32,080</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">10% a year</th>
+                        <td>₹20,08,106</td>
+                        <td>₹20,14,576</td>
+                        <td>₹50,36,440</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">12% a year</th>
+                        <td>₹23,79,657</td>
+                        <td>₹22,40,359</td>
+                        <td>₹56,00,897</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">15% a year</th>
+                        <td>₹30,81,828</td>
+                        <td>₹26,30,182</td>
+                        <td>₹65,75,455</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <p className="ds-asof">
+                These rates are assumptions to test, not predictions of any fund. Many investors plan with a few rates, a cautious one and a hopeful one, so a plan still works if returns come in lower.
+              </p>
+            </section>
+            <section className="ds-section" id="sip-goal">
+              <h2>How Much SIP Do You Need for ₹1 Crore and Other Goals?</h2>
+              <p className="ds-prose">
+                Work backwards from the amount you want. This is the monthly SIP that reaches each goal at 12% a year, rounded up to the next ₹100. Pick a goal and the number of years you have, and read the SIP across.
+              </p>
+              <div className="ds-card ds-card--flush">
+                <div className="ds-table ds-table--compact" role="region" aria-label="Monthly SIP needed to reach a goal at 12 percent a year" tabIndex={0}>
+                  <table>
+                    <caption className="ds-sr-only">Monthly SIP needed to reach a goal at 12 percent a year</caption>
+                    <thead>
+                      <tr>
+                        <th scope="col">Goal</th>
+                        <th scope="col">5 years</th>
+                        <th scope="col">10 years</th>
+                        <th scope="col">15 years</th>
+                        <th scope="col">20 years</th>
+                        <th scope="col">25 years</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <th scope="row">₹10 lakh</th>
+                        <td>₹12,400</td>
+                        <td>₹4,500</td>
+                        <td>₹2,200</td>
+                        <td>₹1,100</td>
+                        <td>₹600</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">₹25 lakh</th>
+                        <td>₹30,900</td>
+                        <td>₹11,200</td>
+                        <td>₹5,300</td>
+                        <td>₹2,800</td>
+                        <td>₹1,500</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">₹50 lakh</th>
+                        <td>₹61,700</td>
+                        <td>₹22,400</td>
+                        <td>₹10,600</td>
+                        <td>₹5,500</td>
+                        <td>₹3,000</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">₹1 crore</th>
+                        <td>₹1,23,300</td>
+                        <td>₹44,700</td>
+                        <td>₹21,100</td>
+                        <td>₹10,900</td>
+                        <td>₹5,900</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">₹2 crore</th>
+                        <td>₹2,46,600</td>
+                        <td>₹89,300</td>
+                        <td>₹42,100</td>
+                        <td>₹21,800</td>
+                        <td>₹11,800</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">₹5 crore</th>
+                        <td>₹6,16,500</td>
+                        <td>₹2,23,200</td>
+                        <td>₹1,05,100</td>
+                        <td>₹54,400</td>
+                        <td>₹29,400</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <p className="ds-prose">
+                Then put that SIP into the calculator above and lower the return rate to see how much room you have if markets disappoint. To size a goal in today’s prices, add the cost of inflation first: the
+                {' '}
+                <a className="ds-link" href="/calculators/goal-planning-calculator">Goal Planning Calculator</a>
+                {' '}
+                does that, and the
+                {' '}
+                <a className="ds-link" href="/calculators/step-up-sip-calculator">Step-Up SIP Calculator</a>
+                {' '}
+                shows how a rising SIP lowers the amount you must start with.
+              </p>
+              <p className="ds-asof">
+                The monthly amount is a result of the rate you assume. At a lower rate you need a higher SIP, and a goal in the far future is far more sensitive to the rate than one in five years.
+              </p>
+            </section>
+            <section className="ds-section" id="why-sip">
+              <h2>Why Invest Through a SIP</h2>
+              <ul className="ds-features ds-features--web-2 ds-features--plain">
+                <li>
+                  <span className="ds-features-icon" aria-hidden="true">
+                    <i className="ds-icon ds-icon--show-chart"></i>
+                  </span>
+                  <div>
+                    <h3>Rupee-cost averaging</h3>
+                    <p>
+                      A fixed amount buys more units when the price is low and fewer when it is high, so your average cost evens out.
+                    </p>
+                  </div>
+                </li>
+                <li>
+                  <span className="ds-features-icon" aria-hidden="true">
+                    <i className="ds-icon ds-icon--bar-chart"></i>
+                  </span>
+                  <div>
+                    <h3>Compounding</h3>
+                    <p>
+                      Returns are reinvested, so growth builds on earlier growth. The longer the plan, the larger the share of your final value that is growth.
+                    </p>
+                  </div>
+                </li>
+                <li>
+                  <span className="ds-features-icon" aria-hidden="true">
+                    <i className="ds-icon ds-icon--calendar-month"></i>
+                  </span>
+                  <div>
+                    <h3>A saving habit</h3>
+                    <p>
+                      The money moves on a set date, before it can be spent, so saving does not depend on remembering.
+                    </p>
+                  </div>
+                </li>
+                <li>
+                  <span className="ds-features-icon" aria-hidden="true">
+                    <i className="ds-icon ds-icon--tune"></i>
+                  </span>
+                  <div>
+                    <h3>Flexibility</h3>
+                    <p>
+                      You can start small, raise the amount as your income grows, and pause or stop, within the fund’s rules.
+                    </p>
+                  </div>
+                </li>
+              </ul>
+            </section>
+            <section className="ds-section" id="sip-vs-lumpsum">
+              <h2>SIP vs Lumpsum: How They Differ</h2>
+              <div className="ds-card ds-card--flush">
+                <div className="ds-table ds-table--text ds-table--compact ds-table--prose" role="region" aria-label="SIP compared with a lumpsum investment" tabIndex={0}>
+                  <table>
+                    <caption className="ds-sr-only">SIP compared with a lumpsum investment</caption>
+                    <thead>
+                      <tr>
+                        <th scope="col"></th>
+                        <th scope="col">SIP</th>
+                        <th scope="col">Lumpsum</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <th scope="row">How you invest</th>
+                        <td>A fixed amount every month</td>
+                        <td>The whole amount at once</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Timing the market</th>
+                        <td>Spread over many months, so no single entry price matters</td>
+                        <td>The entry price decides much of the result</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">What you need</th>
+                        <td>A regular income</td>
+                        <td>A large sum ready to invest</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">When it tends to suit</th>
+                        <td>Building wealth from salary over years</td>
+                        <td>Money that arrives at once, such as a bonus</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Ups and downs</th>
+                        <td>Your average cost smooths them out</td>
+                        <td>You feel them in full</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <p className="ds-prose">
+                Try the same money both ways with the
+                {' '}
+                <a className="ds-link" href="/calculators/lumpsum-calculator">Lumpsum Calculator</a>
+                , or see what a rising SIP does with the
+                {' '}
+                <a className="ds-link" href="/calculators/step-up-sip-calculator">Step-Up SIP Calculator</a>
+                .
+              </p>
+            </section>
+            <section className="ds-section" id="mistakes">
+              <h2>Five Mistakes to Avoid When You Use a SIP Calculator</h2>
+              <ul className="ds-features ds-features--web-2 ds-features--plain">
+                <li>
+                  <div>
+                    <h3>Treating the rate as a promise</h3>
+                    <p>
+                      A calculator multiplies the rate you give it. Equity returns vary year to year; test a lower rate too.
+                    </p>
+                  </div>
+                </li>
+                <li>
+                  <div>
+                    <h3>Forgetting inflation</h3>
+                    <p>
+                      A crore in 20 years buys less than a crore today. Check the “today’s money” card above.
+                    </p>
+                  </div>
+                </li>
+                <li>
+                  <div>
+                    <h3>Leaving out costs and tax</h3>
+                    <p>
+                      Fund expenses, exit loads and tax on gains reduce what you keep. They are not in the result.
+                    </p>
+                  </div>
+                </li>
+                <li>
+                  <div>
+                    <h3>Never raising the SIP</h3>
+                    <p>
+                      Income grows, so a SIP that stays flat falls behind. A yearly step-up makes a large difference.
+                    </p>
+                  </div>
+                </li>
+                <li>
+                  <div>
+                    <h3>Starting late and planning short</h3>
+                    <p>
+                      Most of the growth comes in the last years. Cutting the period short, or starting later, costs more than it looks.
+                    </p>
+                  </div>
+                </li>
+              </ul>
+            </section>
+            <section className="ds-section" id="faq">
+              <h2>SBI Mutual Fund SIP Calculator FAQs</h2>
+              <div>
+                <details className="ds-accordion" name="faq" open>
+                  <summary>What return should I enter for an SBI Mutual Fund SIP?</summary>
+                  <div className="ds-accordion-body">
+                    <p>
+                      Use the return of the scheme you are considering, from its factsheet, and try a lower one as well. No scheme can promise a return, and past returns do not guarantee future ones.
+                    </p>
+                  </div>
+                </details>
+                <details className="ds-accordion" name="faq">
+                  <summary>How much would a ₹5,000 SIP in SBI Mutual Fund schemes be worth in 10 years?</summary>
+                  <div className="ds-accordion-body">
+                    <p>
+                      It depends on the scheme’s return, which nobody can promise. As an illustration, at an assumed 12% a year, ₹5,000 a month for 10 years grows to about ₹11,20,179. That is a calculation, not a return of any SBI Mutual Fund scheme.
+                    </p>
+                  </div>
+                </details>
+                <details className="ds-accordion" name="faq">
+                  <summary>How much SIP do I need to reach ₹1 crore in SBI Mutual Fund schemes?</summary>
+                  <div className="ds-accordion-body">
+                    <p>
+                      As an illustration, at an assumed 12% a year it takes about ₹21,100 a month for 15 years. A lower return needs a larger SIP, so try a cautious rate too. This is a calculation, not a return of any SBI Mutual Fund scheme.
+                    </p>
+                  </div>
+                </details>
+                <details className="ds-accordion" name="faq">
+                  <summary>What is the minimum SIP amount in SBI Mutual Fund schemes?</summary>
+                  <div className="ds-accordion-body">
+                    <p>
+                      It differs by scheme, and many accept a SIP from a small amount a month. Check the scheme’s documents before you start.
+                    </p>
+                  </div>
+                </details>
+                <details className="ds-accordion" name="faq">
+                  <summary>Is this the official SBI Mutual Fund SIP calculator?</summary>
+                  <div className="ds-accordion-body">
+                    <p>
+                      No. It is a general calculator from Indiabulls Securities and is not issued by or linked to SBI Mutual Fund. It uses the standard SIP formula, so it works for any scheme once you enter its return.
+                    </p>
+                  </div>
+                </details>
+                <details className="ds-accordion" name="faq">
+                  <summary>How is the SIP return calculated?</summary>
+                  <div className="ds-accordion-body">
+                    <p>
+                      The calculator treats each monthly instalment as invested at the start of its month and compounds it at the monthly rate that matches your yearly return. The total is the future value of all the instalments, using the formula FV = P × [(1 + i)^n − 1] ÷ i × (1 + i).
+                    </p>
+                  </div>
+                </details>
+                <details className="ds-accordion" name="faq">
+                  <summary>Are SIP returns guaranteed?</summary>
+                  <div className="ds-accordion-body">
+                    <p>
+                      No. Mutual fund SIPs are market-linked, so the value can be lower or higher than the estimate. The calculator shows what would happen if the fund earned the yearly return you entered, every year.
+                    </p>
+                  </div>
+                </details>
+                <details className="ds-accordion" name="faq">
+                  <summary>What return rate should I enter?</summary>
+                  <div className="ds-accordion-body">
+                    <p>
+                      There is no right number. Past returns do not guarantee future ones. Many people test a cautious rate, a middle rate and a hopeful one, and plan so that the cautious case still meets the goal.
+                    </p>
+                  </div>
+                </details>
+                <details className="ds-accordion" name="faq">
+                  <summary>How much SIP do I need to build ₹1 crore?</summary>
+                  <div className="ds-accordion-body">
+                    <p>
+                      At 12% a year it takes about ₹44,636 a month for 10 years, ₹21,011 for 15 years and ₹10,871 for 20 years. Starting earlier lowers the monthly amount a lot.
+                    </p>
+                  </div>
+                </details>
+                <details className="ds-accordion" name="faq">
+                  <summary>Can I raise my SIP amount every year?</summary>
+                  <div className="ds-accordion-body">
+                    <p>
+                      Yes. A step-up SIP raises your monthly amount by a set percentage every year, usually in line with your income. Try it with the step-up SIP calculator; a 10% yearly step-up on a ₹25,000 SIP adds about ₹25,71,349 over 10 years at 12%.
+                    </p>
+                  </div>
+                </details>
+                <details className="ds-accordion" name="faq">
+                  <summary>Why do different SIP calculators give different answers?</summary>
+                  <div className="ds-accordion-body">
+                    <p>
+                      Mostly the monthly rate. Some divide the yearly rate by 12, which overstates growth; this calculator converts the yearly rate so twelve months compound to exactly that rate. Some also assume the instalment is invested at the end of the month instead of the start.
+                    </p>
+                  </div>
+                </details>
+                <details className="ds-accordion" name="faq">
+                  <summary>Does the result include tax, exit load and fund charges?</summary>
+                  <div className="ds-accordion-body">
+                    <p>
+                      No. It shows the growth at the rate you entered, before tax, exit load and the fund’s expense ratio. Your actual return will be lower by those costs.
+                    </p>
+                  </div>
+                </details>
+                <details className="ds-accordion" name="faq">
+                  <summary>What is the minimum amount for a SIP?</summary>
+                  <div className="ds-accordion-body">
+                    <p>
+                      It depends on the fund. Many mutual fund schemes accept a SIP from a few hundred rupees a month. Check the scheme’s details before you start.
+                    </p>
+                  </div>
+                </details>
+                <details className="ds-accordion" name="faq">
+                  <summary>Can I stop or change my SIP?</summary>
+                  <div className="ds-accordion-body">
+                    <p>
+                      Yes. You can usually pause, stop or change a SIP, subject to the fund’s rules. Stopping early means fewer instalments compounding, so the final value is lower than the plan shows.
+                    </p>
+                  </div>
+                </details>
+                <details className="ds-accordion" name="faq">
+                  <summary>What is the SIP formula?</summary>
+                  <div className="ds-accordion-body">
+                    <p>
+                      The future value of a SIP is FV = P × [((1 + i)^n − 1) ÷ i] × (1 + i), where P is the monthly amount, i the monthly rate and n the number of months. This calculator takes i = (1 + yearly return)^(1/12) − 1, so the yearly return you enter is the effective yearly return.
+                    </p>
+                  </div>
+                </details>
+                <details className="ds-accordion" name="faq">
+                  <summary>What will a ₹10,000 SIP be worth in 10 years?</summary>
+                  <div className="ds-accordion-body">
+                    <p>
+                      At 12% a year, a SIP of ₹10,000 a month for 10 years grows to about ₹22,40,359 on ₹12,00,000 invested. For 5 years it is about ₹8,11,036 on ₹6,00,000 invested. These are estimates, not promises: returns on market-linked investments vary.
+                    </p>
+                  </div>
+                </details>
+                <details className="ds-accordion" name="faq">
+                  <summary>How does rupee-cost averaging work in a SIP?</summary>
+                  <div className="ds-accordion-body">
+                    <p>
+                      A SIP buys a fixed rupee amount every month, so it buys more units when the price is low and fewer when it is high. Over time your average cost per unit evens out, and you do not have to decide when to invest.
+                    </p>
+                  </div>
+                </details>
+                <details className="ds-accordion" name="faq">
+                  <summary>What is the difference between SIP return and XIRR?</summary>
+                  <div className="ds-accordion-body">
+                    <p>
+                      A SIP puts money in at many dates, so a single yearly rate is hard to read from the totals. XIRR is the yearly rate that matches every instalment to its date, which is how fund factsheets and platforms usually show a SIP’s return. This calculator works the other way: you give the yearly rate and it shows the value.
+                    </p>
+                  </div>
+                </details>
+                <details className="ds-accordion" name="faq">
+                  <summary>Does the SIP calculator adjust for inflation?</summary>
+                  <div className="ds-accordion-body">
+                    <p>
+                      The answer is in future rupees. The “today’s money” card on this page shows the same value in today’s prices, at 6% inflation. To size a goal in today’s prices, use the
+                      {' '}
+                      <a className="ds-link" href="/calculators/inflation-calculator">Inflation Calculator</a>
+                      {' '}
+                      or the
+                      {' '}
+                      <a className="ds-link" href="/calculators/goal-planning-calculator">Goal Planning Calculator</a>
+                      .
+                    </p>
+                  </div>
+                </details>
+                <details className="ds-accordion" name="faq">
+                  <summary>Does this work for an ELSS SIP?</summary>
+                  <div className="ds-accordion-body">
+                    <p>
+                      It works for the growth estimate. ELSS funds have a three-year lock-in for each instalment, and under the old tax regime the investment qualifies for a deduction under Section 80C up to ₹1.5 lakh a year. Tax rules can change, so check the current rules.
+                    </p>
+                  </div>
+                </details>
+                <details className="ds-accordion" name="faq">
+                  <summary>Are a SIP and a mutual fund the same thing?</summary>
+                  <div className="ds-accordion-body">
+                    <p>
+                      No. A SIP is a way of investing: a fixed amount goes into a scheme at regular intervals. A mutual fund is the product it goes into. You can invest in the same fund through a SIP or as a lumpsum.
+                    </p>
+                  </div>
+                </details>
+                <details className="ds-accordion" name="faq">
+                  <summary>Does a SIP invest only in equity funds?</summary>
+                  <div className="ds-accordion-body">
+                    <p>
+                      No. You can start a SIP in equity, debt or hybrid schemes. Equity funds can swing more but have more room to grow over many years; debt funds move less. Pick by how long you will stay invested and how much risk you can take.
+                    </p>
+                  </div>
+                </details>
+                <details className="ds-accordion" name="faq">
+                  <summary>What are the types of SIP?</summary>
+                  <div className="ds-accordion-body">
+                    <p>
+                      A regular SIP invests a fixed amount at fixed intervals. A step-up (top-up) SIP raises the amount every year. A flexible SIP lets you change the amount. A perpetual SIP has no end date. Some fund houses offer more, so check the scheme’s terms.
+                    </p>
+                  </div>
+                </details>
+                <details className="ds-accordion" name="faq">
+                  <summary>Is there a maximum SIP amount or tenure?</summary>
+                  <div className="ds-accordion-body">
+                    <p>
+                      The minimum is set by the scheme, and many allow a small start. Most schemes do not cap the amount you can invest, and a perpetual SIP has no end date. This calculator covers ₹500 to ₹1,00,000 a month and 1 to 40 years; for other numbers, check the scheme’s terms.
+                    </p>
+                  </div>
+                </details>
+                <details className="ds-accordion" name="faq">
+                  <summary>Can I pause or renew a SIP?</summary>
+                  <div className="ds-accordion-body">
+                    <p>
+                      Many fund houses let you pause a SIP for a few months and restart it, and you can usually extend or renew one when it ends. Rules differ by fund house, so check the terms of your scheme.
+                    </p>
+                  </div>
+                </details>
+                <details className="ds-accordion" name="faq">
+                  <summary>Is this SIP calculator free to use?</summary>
+                  <div className="ds-accordion-body">
+                    <p>
+                      Yes. It runs in your browser, needs no sign-in and does not send the numbers you enter anywhere.
+                    </p>
+                  </div>
+                </details>
+              </div>
+            </section>
+            <aside className="ds-cta ds-cta--inline ds-cta--no-rail" aria-label="Open a demat account">
+              <div>
+                <h3>Start your SIP with Indiabulls</h3>
+                <p>
+                  Open a free Demat account in minutes · paperless KYC · flat ₹11 per executed order
+                </p>
+              </div>
+              <a className="ds-button ds-button--primary" href="https://stocks-onboarding.indiabullssecurities.com" rel="noopener">Open a Demat account</a>
+            </aside>
+            <div className="ds-calculator-more">
+              <div className="ds-card ds-card--flush">
+                <div className="ds-card-head">
+                  <h3>Popular Calculators</h3>
+                </div>
+                <ul className="ds-calculator-list">
+                  <li>
+                    <a href="/calculators/sip-calculator">SIP Calculator</a>
+                  </li>
+                  <li>
+                    <a href="/calculators/lumpsum-calculator">Lumpsum Calculator</a>
+                  </li>
+                  <li>
+                    <a href="/calculators/swp-calculator">SWP Calculator</a>
+                  </li>
+                  <li>
+                    <a href="/calculators/step-up-sip-calculator">Step-Up SIP Calculator</a>
+                  </li>
+                  <li>
+                    <a href="/calculators/cagr-calculator">CAGR Calculator</a>
+                  </li>
+                  <li>
+                    <a href="/calculators/fd-calculator">FD Calculator</a>
+                  </li>
+                  <li>
+                    <a href="/calculators/rd-calculator">RD Calculator</a>
+                  </li>
+                  <li>
+                    <a href="/calculators/ppf-calculator">PPF Calculator</a>
+                  </li>
+                  <li>
+                    <a href="/calculators/epf-calculator">EPF Calculator</a>
+                  </li>
+                  <li>
+                    <a href="/calculators/nps-calculator">NPS Calculator</a>
+                  </li>
+                  <li>
+                    <a href="/calculators/compound-interest-calculator">Compound Interest Calculator</a>
+                  </li>
+                  <li>
+                    <a href="/calculators/simple-interest-calculator">Simple Interest Calculator</a>
+                  </li>
+                </ul>
+                <a className="ds-card-foot" href="/calculators">All calculators</a>
+              </div>
+              <div className="ds-card ds-card--flush ds-calculator-side">
+                <div className="ds-card-head">
+                  <h3>Mutual Fund SIP Calculators</h3>
+                </div>
+                <ul className="ds-calculator-list">
+                  <li>
+                    <a href="/calculators/hdfc-sip-calculator">HDFC Mutual Fund SIP Calculator</a>
+                  </li>
+                  <li>
+                    <a href="/calculators/icici-sip-calculator">ICICI Prudential SIP Calculator</a>
+                  </li>
+                  <li>
+                    <a href="/calculators/axis-sip-calculator">Axis Mutual Fund SIP Calculator</a>
+                  </li>
+                  <li>
+                    <a href="/calculators/kotak-sip-calculator">Kotak Mutual Fund SIP Calculator</a>
+                  </li>
+                  <li>
+                    <a href="/calculators/nippon-india-sip-calculator">Nippon India SIP Calculator</a>
+                  </li>
+                  <li>
+                    <a href="/calculators/tata-sip-calculator">Tata Mutual Fund SIP Calculator</a>
+                  </li>
+                  <li>
+                    <a href="/calculators/uti-sip-calculator">UTI Mutual Fund SIP Calculator</a>
+                  </li>
+                  <li>
+                    <a href="/calculators/mirae-asset-sip-calculator">Mirae Asset SIP Calculator</a>
+                  </li>
+                  <li>
+                    <a href="/calculators/aditya-birla-sip-calculator">Aditya Birla SIP Calculator</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </main>
+          <aside aria-label="Open a demat account">
+            <div className="ds-cta">
+              <header>
+                <span className="ds-cta-icon">
+                  <i className="ds-icon ds-icon--apartment" aria-hidden="true"></i>
+                </span>
+                <div>
+                  <h3>Start your SIP</h3>
+                  <p>Open a free account and start investing in minutes.</p>
+                </div>
+              </header>
+              <ul>
+                <li>Mutual fund SIPs from ₹100 a month</li>
+                <li>100% digital, paperless onboarding</li>
+                <li>Flat ₹11 per executed order</li>
+              </ul>
+              <a className="ds-button ds-button--primary ds-button--block" href="https://stocks-onboarding.indiabullssecurities.com" rel="noopener">Open a Demat account</a>
+              {' '}
+              <a href="/calculators/brokerage-calculator">Calculate your brokerage</a>
+            </div>
+            <div className="ds-card ds-card--flush">
+              <div className="ds-card-head">
+                <h3>Popular Calculators</h3>
+              </div>
+              <ul className="ds-calculator-list">
+                <li>
+                  <a href="/calculators/sip-calculator">SIP Calculator</a>
+                </li>
+                <li>
+                  <a href="/calculators/lumpsum-calculator">Lumpsum Calculator</a>
+                </li>
+                <li>
+                  <a href="/calculators/swp-calculator">SWP Calculator</a>
+                </li>
+                <li>
+                  <a href="/calculators/step-up-sip-calculator">Step-Up SIP Calculator</a>
+                </li>
+                <li>
+                  <a href="/calculators/cagr-calculator">CAGR Calculator</a>
+                </li>
+                <li>
+                  <a href="/calculators/fd-calculator">FD Calculator</a>
+                </li>
+                <li>
+                  <a href="/calculators/rd-calculator">RD Calculator</a>
+                </li>
+                <li>
+                  <a href="/calculators/ppf-calculator">PPF Calculator</a>
+                </li>
+                <li>
+                  <a href="/calculators/epf-calculator">EPF Calculator</a>
+                </li>
+                <li>
+                  <a href="/calculators/nps-calculator">NPS Calculator</a>
+                </li>
+                <li>
+                  <a href="/calculators/compound-interest-calculator">Compound Interest Calculator</a>
+                </li>
+                <li>
+                  <a href="/calculators/simple-interest-calculator">Simple Interest Calculator</a>
+                </li>
+              </ul>
+              <a className="ds-card-foot" href="/calculators">All calculators</a>
+            </div>
+            <div className="ds-card ds-card--flush ds-calculator-side">
+              <div className="ds-card-head">
+                <h3>Mutual Fund SIP Calculators</h3>
+              </div>
+              <ul className="ds-calculator-list">
+                <li>
+                  <a href="/calculators/hdfc-sip-calculator">HDFC Mutual Fund SIP Calculator</a>
+                </li>
+                <li>
+                  <a href="/calculators/icici-sip-calculator">ICICI Prudential SIP Calculator</a>
+                </li>
+                <li>
+                  <a href="/calculators/axis-sip-calculator">Axis Mutual Fund SIP Calculator</a>
+                </li>
+                <li>
+                  <a href="/calculators/kotak-sip-calculator">Kotak Mutual Fund SIP Calculator</a>
+                </li>
+                <li>
+                  <a href="/calculators/nippon-india-sip-calculator">Nippon India SIP Calculator</a>
+                </li>
+                <li>
+                  <a href="/calculators/tata-sip-calculator">Tata Mutual Fund SIP Calculator</a>
+                </li>
+                <li>
+                  <a href="/calculators/uti-sip-calculator">UTI Mutual Fund SIP Calculator</a>
+                </li>
+                <li>
+                  <a href="/calculators/mirae-asset-sip-calculator">Mirae Asset SIP Calculator</a>
+                </li>
+                <li>
+                  <a href="/calculators/aditya-birla-sip-calculator">Aditya Birla SIP Calculator</a>
+                </li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+      <footer className="ds-footer">
+        <div className="ds-wrap">
+          <nav aria-label="Breadcrumb">
+            <ol className="ds-crumbs">
+              <li>
+                <a href="/">Home</a>
+              </li>
+              <li>
+                <a href="/calculators">Calculators</a>
+              </li>
+              <li>
+                <span aria-current="page">SBI Mutual Fund SIP Calculator</span>
+              </li>
+            </ol>
+          </nav>
+          <div className="ds-footer-grid">
+            <div className="ds-footer-brand">
+              <a className="ds-header-logo" href="/" aria-label="Indiabulls Securities home">
+                <img src="https://image.indiabullssecurities.com/prelogin/assets/images/ib_logo_lightbg.svg" data-ds-logo="" alt="" width="150" height="30" />
+              </a>
+              <p>Equity and demat trading platform for NSE and BSE investors.</p>
+              <div className="ds-footer-social">
+                <a href="https://www.instagram.com/indiabullssec/" rel="noopener" aria-label="Instagram">IG</a>
+                <a href="https://www.linkedin.com/company/indiabullssec" rel="noopener" aria-label="LinkedIn">in</a>
+                <a href="https://www.facebook.com/indiabullssec" rel="noopener" aria-label="Facebook">f</a>
+                <a href="https://t.me/indiabullssecurities" rel="noopener" aria-label="Telegram">TG</a>
+              </div>
+            </div>
+            <div>
+              <h3>Indiabulls</h3>
+              <ul>
+                <li>
+                  <a href="/pricing">Pricing</a>
+                </li>
+                <li>
+                  <a href="/partner">Partner with us</a>
+                </li>
+                <li>
+                  <a href="/blog">Blog</a>
+                </li>
+                <li>
+                  <a href="/support">{"Help & Support"}</a>
+                </li>
+                <li>
+                  <a href="/sitemap">Sitemap</a>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h3>Products</h3>
+              <ul>
+                <li>
+                  <a href="/stock">Stocks</a>
+                </li>
+                <li>
+                  <a href="/calculators">Calculators</a>
+                </li>
+                <li>
+                  <a href="/power-indiabulls-exe">Terminal</a>
+                </li>
+                <li>
+                  <a href="https://play.google.com/store/apps/details?id=com.indiabulls.securities" rel="noopener">Android app</a>
+                </li>
+                <li>
+                  <a href="https://apps.apple.com/in/app/indiabulls-securities/id6774553361" rel="noopener">iOS app</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div className="ds-footer-links">
+            <div className="ds-tabs" role="tablist" aria-label="More links">
+              <button role="tab" id="ft-t2" aria-selected="true" aria-controls="ft-2" data-value="calc">Calculators</button>
+              {' '}
+              <button role="tab" id="ft-t3" aria-selected="false" aria-controls="ft-3" tabIndex={-1} data-value="learn">Learn</button>
+            </div>
+            <div className="ds-footer-panel" role="tabpanel" id="ft-2" aria-labelledby="ft-t2">
+              <h4>Calculators</h4>
+              <ul>
+                <li>
+                  <a href="/calculators/sip-calculator">SIP calculator</a>
+                </li>
+                <li>
+                  <a href="/calculators/lumpsum-calculator">Lumpsum calculator</a>
+                </li>
+                <li>
+                  <a href="/calculators/step-up-sip-calculator">Step-up SIP calculator</a>
+                </li>
+                <li>
+                  <a href="/calculators/swp-calculator">SWP calculator</a>
+                </li>
+                <li>
+                  <a href="/calculators/brokerage-calculator">Brokerage calculator</a>
+                </li>
+                <li>
+                  <a href="/calculators/cagr-calculator">CAGR calculator</a>
+                </li>
+                <li>
+                  <a href="/calculators/fd-calculator">FD calculator</a>
+                </li>
+                <li>
+                  <a href="/calculators/ppf-calculator">PPF calculator</a>
+                </li>
+                <li>
+                  <a href="/calculators/emi-calculator">EMI calculator</a>
+                </li>
+                <li>
+                  <a href="/calculators/income-tax-calculator">Income tax calculator</a>
+                </li>
+                <li>
+                  <a href="/calculators/retirement-calculator">Retirement calculator</a>
+                </li>
+              </ul>
+            </div>
+            <div className="ds-footer-panel" role="tabpanel" id="ft-3" aria-labelledby="ft-t3">
+              <h4>Learn</h4>
+              <ul>
+                <li>
+                  <a href="/blog/what-is-sip-investment-for-beginners">what is SIP investment for beginners</a>
+                </li>
+                <li>
+                  <a href="/blog/difference-between-market-and-limit-orders">difference between market and limit orders</a>
+                </li>
+                <li>
+                  <a href="/blog/market-breadth-sentiment-indicators-guide">market breadth and sentiment indicators</a>
+                </li>
+                <li>
+                  <a href="/blog/investment-behavioural-biases">investor behaviour and biases</a>
+                </li>
+                <li>
+                  <a href="/blog/sensex-vs-nifty-50">sensex vs nifty 50 explained</a>
+                </li>
+                <li>
+                  <a href="/blog/difference-between-nse-and-bse">difference between NSE and BSE</a>
+                </li>
+                <li>
+                  <a href="/blog/what-is-diversification-in-investing">what is diversification in investing</a>
+                </li>
+                <li>
+                  <a href="/blog/what-are-different-types-of-stocks">types of stocks to invest in</a>
+                </li>
+                <li>
+                  <a href="/blog/what-are-blue-chip-stocks-and-why-they-are-popular">what are blue chip stocks</a>
+                </li>
+                <li>
+                  <a href="/blog/candlestick-patterns-for-traders">candlestick patterns for traders</a>
+                </li>
+                <li>
+                  <a href="/blog/what-is-algo-trading">what is algo trading</a>
+                </li>
+                <li>
+                  <a href="/blog/understanding-stock-market-circuit-breakers">stock market circuit breakers explained</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div className="ds-footer-legal">
+            <p>
+              Indiabulls Securities Limited | SEBI Registration (Stock Broker): INZ000036136 | Customer Service: 022-61446300
+            </p>
+            <p>
+              Investment in the securities market is subject to market risks. Read all related documents carefully before investing.
+            </p>
+          </div>
+        </div>
+      </footer>
+      <div className="ds-bottom-bar">
+        <div>
+          <small>Account opening</small>
+          <b>₹0</b>
+        </div>
+        <a className="ds-button ds-button--primary" href="https://stocks-onboarding.indiabullssecurities.com" rel="noopener">Open account</a>
+      </div>
+      <a className="ds-icon-button ds-icon-button--floating ds-to-top" href="#top" aria-label="Back to top" data-ds-top="">
+        <i className="ds-icon ds-icon--arrow-upward" aria-hidden="true"></i>
+      </a>
+      <PageScripts srcs={["/dist/design-system.js"]} />
+    </>
+  );
+}
