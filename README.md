@@ -1,68 +1,44 @@
-# Indiabulls stock page and marketing pages (v8.0)
+# Indiabulls pre-login site: Next.js
 
-The finished Reliance Industries stock page, 10 revamped marketing pages and the Indiabulls design system, ready for development.
+Next.js 16 (App Router, TypeScript) app with the 159 pages of the preview at https://indiabulls-website.vercel.app/
+(115 calculators, gold and silver rates, Reliance and Nifty 50 tabs, indices, pricing, open account, and the design-system documentation).
+Static export: `next build` writes plain files to `out/`. Hosting is not decided; nothing is deployed from here.
 
-## Start here
+## Run
 
-| To | Open |
-|---|---|
-| See the pages | `stock-page/index.html` (Overview). The other tabs are `technicals.html`, `fno.html`, `news.html` and `events.html`. |
-| See the complete frontend | `web-pages/` (568 generated HTML pages, including blogs, calculators, company, investor, products and tools) |
-| See the 13 detail and marketing exemplars | `web-pages/index.html` (Home). Others: `pricing.html`, `calculators.html`, `sip-calculator.html`, `stock.html`, `derivative-trading.html`, `mutual-fund.html`, `ipo.html`, `market-movers.html`, `indices.html`. Detail templates: `mf-hdfc-aggressive-hybrid-fund.html`, `ipo-lalbaba-engineering-ltd.html`, `index-nifty-50.html`. |
-| See every component, light and dark | `design-system/design-system.html` |
-| Read the rules and specs | `DESIGN.md` |
-| Build a new page | Link `design-system/design-system.css` and follow `DESIGN.md` |
+```
+npm install
+npm run dev          # http://localhost:3000
+npm run build        # static site in out/ (159 pages + 404)
+npm run typecheck
+npm run headers      # regenerate public/_headers and vercel.json from security/headers.json
+```
 
-## Folder
+## Structure
 
 | Path | What it is |
 |---|---|
-| `DESIGN.md` | Design guide: principles, tokens, components, page patterns, accessibility criteria, handoff notes, change log |
-| `design-system/design-system.css` | Tokens (light and dark) and every `ds-` component |
-| `design-system/design-system.html` | Live preview of the design system |
-| `stock-page/` | Built site: 5 Reliance pages with the shared v8 header, footer and theme, plus the legacy stock data UI and chart |
-| `web-pages/` | Built site: 568 generated HTML pages, `assets/design-system.css`, `assets/site.js`, search index and page-family assets |
-| `source/web/` | Generates `web-pages/`: `build.py`, `boot.py`, `shell.py`, `menu.py`, `data.py`, pages modules for hubs/detail/blog/calculator/company/investor/product/tool families, CSS/JS partials and live fetch scripts |
-| `source/build.py` | Generates everything in `stock-page/` from the data |
-| `source/css_prune.py` | Runs after each build and removes overridden CSS (cascade-safe) |
-| `source/template-base.html` | Base page template read by `build.py` |
-| `source/raw/` | Data: financials, candles, peers. `extra.json` holds sample events, news and funds. |
+| `app/(site)/**/page.tsx` | One page per route: `export const metadata` (title, description, robots, canonical, hreflang, Open Graph, Twitter), `viewport`, JSON-LD and the page body as JSX. |
+| `app/(docs)/docs/**/page.tsx` | The 8 design-system documentation pages. Own root layout (own theme script, `lang="en"`, no site header). |
+| `app/(site)/layout.tsx`, `app/(docs)/layout.tsx` | Root layouts: html and body, stylesheet, font preload, theme script. |
+| `components/Header.tsx` | The shared site header (mega-menu, search, theme switch, mobile menu). Stock and index pages pass their own search suggestions as `results`. |
+| `components/LogoImg.tsx` | Company logo that falls back to its first letter when the image cannot load. |
+| `components/PageScripts.tsx` | Loads the design system's script after React has hydrated. |
+| `public/dist` | The design system: `design-system.css`, `design-system.js` (menus, calculators, charts, tabs), fonts and images. |
+| `public/docs`, `public/tools` | Assets of the documentation pages (including the `?audit` QA tool, see SECURITY.md). |
+| `security/headers.json` | One source for the HTTP security headers; generates `public/_headers` (Cloudflare) and `vercel.json` (Vercel). |
 
-## Rebuild
+## Routes
 
-```
-cd source
-python3 build.py
-```
+Clean routes, no `.html`: `/pricing`, `/calculators/sip-calculator`, `/gold-rates/gold-rate-today-in-mumbai/buying-guide`, `/stock/reliance-industries-ltd/fno`, `/docs`.
+Links to pages that do not exist yet (for example `/blog`, `/stock`, `/support`, `/partner`, `/ipo`) are left as they are and return 404 until those pages are added.
 
-This writes `../stock-page/`. Open `stock-page/index.html` to check the result.
+## Security and QA
 
-Marketing pages:
+See [SECURITY.md](SECURITY.md): review findings, header policy and open items, and the QA results.
 
-```
-python3 source/web/build.py     # every page in web-pages/ (add --assets to refresh only CSS, JS and search data)
-python3 source/build.py         # the five Reliance pages into stock-page/, then copied into web-pages/ (source/export_site.py)
-```
+## Current limits
 
-`npm run build` runs both. Open `web-pages/index.html`. Run the web build first: the Reliance build reads the shared header, footer and search files from `web-pages/assets/`.
-
-**Stock details pages.** Reliance Industries has the full five-tab page (`stock-reliance-industries-ltd.html`, `-technicals`, `-fno`, `-news`, `-events`), with chart, fundamentals, F&O data and news. Every other stock uses `source/web/pages_stock.py`: name, symbol, sector, last-session open, high, low and close, market cap, F&O and MTF eligibility and sector peers for the 900-odd stocks in the screener snapshot, and a plain "not on this page yet" state for the rest. Option-chain pages use the same module. To give another stock the full page, `source/build.py` needs that stock's candles, financials, peers and shareholding.
-
-## Before production
-
-- **Complete frontend rebuild:** 568 HTML pages are generated across blogs and articles, calculators and variants, company and legal pages, investor relations, products, screeners and A–Z directories. Run the full cross-page Playwright checks after any module or shared CSS change.
-- **Marketing pages:** connect the stock search feed, connect the lead form (`IB.leadEndpoint`), replace snapshot and sample tabs with live feeds, and have compliance review drafted FAQ and compliance copy.
-- **Detail pages:** loop the fund, IPO and index templates over real feeds, and replace exemplar-only records and fallback states.
-- **Reliance pages:** the 5 `stock-page/` pages use the shared header, footer and search, and are copied into `web-pages/` for the Worker. Recheck chart data, search, theme, tabs and sticky offsets after any shared header change.
-- **Other stock pages:** about 7,800 stock pages show a snapshot only for the stocks in the screener set. Connect the stock quote, chart and fundamentals feed for the rest.
-
-Older versions (v1 to v7), build backups, superseded docs and reference material are in `../archive/`.
-
-## Development and deployment
-
-- **Build:** `npm run build`
-- **Local Worker preview:** `npm run dev`
-- **Deploy to Cloudflare:** `npm run deploy`
-- The Worker serves the generated static files in `web-pages/`. `wrangler.toml` contains the Worker name and assets binding.
-
-Cloudflare deployment requires `npx wrangler login` once for the Cloudflare account, followed by `npm run deploy`.
+- Links are normal `<a>` tags (full page loads). The design system's script is not router-aware, so `next/link` navigation is not used yet.
+- Page behaviour (menus, calculators, charts, tabs) comes from `public/dist/design-system.js`, loaded after hydration; it is not rewritten as React components.
+- Static pages only. The preview's `X-Robots-Tag: noindex` is a hosting setting and is not part of this project.

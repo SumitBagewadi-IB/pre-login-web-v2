@@ -1,6 +1,0 @@
-/* header search: filter chips above the results (All, Stocks, F&O, Mutual funds, Commodity, Currency) */
-.ds-sf{position:sticky;top:0;z-index:1;margin:-8px -8px 4px;padding:6px 10px;overflow-x:auto;scrollbar-width:none;background:var(--card);border-radius:var(--rad-card) var(--rad-card) 0 0}
-.ds-sf::-webkit-scrollbar{display:none}
-.ds-sf .ds-chips{flex:none}
-.ds-sa{display:inline;min-height:0;padding:0;border:0;background:none;color:var(--accent);font:inherit;font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
-@media (min-width:1025px){.ds-smenu{width:520px}}   /* all six chips fit without scrolling */

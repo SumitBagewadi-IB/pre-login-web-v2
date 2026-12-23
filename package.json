@@ -1,12 +1,22 @@
 {
-  "name": "pre-login-web-mobile",
+  "name": "pre-login-web-v2",
+  "version": "0.1.0",
   "private": true,
   "scripts": {
-    "build": "python3 source/web/build.py && python3 source/build.py",
-    "dev": "npx wrangler dev",
-    "deploy": "npm run build && npx wrangler deploy"
+    "dev": "next dev",
+    "build": "next build",
+    "typecheck": "tsc --noEmit",
+    "headers": "python3 scripts/gen_headers.py"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
   },
   "devDependencies": {
-    "wrangler": "^4.172.1"
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "typescript": "^5.6.0"
   }
 }
